@@ -1,0 +1,105 @@
+{
+  "case": {
+    "illustration": "Source-reviewed chronology extending V06 after scoring. It is not a holdout or an extra test observation.",
+    "event": "Hurricane Laura",
+    "landfall_date": "2020-08-27",
+    "property": "L’Auberge Lake Charles, Louisiana",
+    "entity_cik": "0000921738",
+    "entity_names": ["Penn National Gaming, Inc.", "PENN Entertainment, Inc."],
+    "currency": "USD",
+    "time_basis": "EDGAR acceptance timestamps in UTC. Amounts describe their own accounting dates. The sample does not identify the earliest disclosure outside the filings reviewed."
+  },
+  "records": [
+    {
+      "accepted_at_utc": "2020-11-04T21:22:33Z",
+      "form": "10-Q",
+      "accession": "0000921738-20-000041",
+      "issuer_as_filed": "Penn National Gaming, Inc.",
+      "period_end": "2020-09-30",
+      "source_section": "Note 4—Hurricane Laura",
+      "source": "https://www.sec.gov/Archives/edgar/data/921738/000092173820000041/penn-20200930.htm",
+      "acceptance_source": "https://www.sec.gov/Archives/edgar/data/921738/000092173820000041/0000921738-20-000041-index.htm",
+      "evidence": ["recorded a receivable of $50.6 million", "the Company did not receive any proceeds relating to this event"],
+      "observations": [
+        {"metric": "insurance_cash_proceeds", "scope": "Laura claim cash through September 30, 2020", "amount_usd": 0, "status": "no_receipts_through_period_end", "update_type": "baseline_cash_status"},
+        {"metric": "insurance_receivable", "scope": "Probable recovery of incurred repair costs and identified property and equipment written off", "amount_usd": 50600000, "status": "balance_sheet_receivable", "update_type": "initial_receivable_in_selected_filings"}
+      ]
+    },
+    {
+      "accepted_at_utc": "2021-02-26T21:53:18Z",
+      "form": "10-K",
+      "accession": "0000921738-21-000009",
+      "issuer_as_filed": "Penn National Gaming, Inc.",
+      "period_end": "2020-12-31",
+      "source_section": "Note 4—Hurricane Laura",
+      "source": "https://www.sec.gov/Archives/edgar/data/921738/000092173821000009/penn-20201231.htm",
+      "acceptance_source": "https://www.sec.gov/Archives/edgar/data/921738/000092173821000009/0000921738-21-000009-index.htm",
+      "evidence": ["we received $47.5 million of insurance proceeds from our insurers", "upfront payments related to our anticipated policy claim", "recorded a receivable of $23.0 million"],
+      "observations": [
+        {"metric": "insurance_cash_proceeds", "scope": "Laura claim upfront payments received in Q4 2020", "amount_usd": 47500000, "status": "cash_received_as_advance", "update_type": "new_advance"},
+        {"metric": "insurance_receivable", "scope": "Probable recovery of incurred repair costs and identified written-off property and equipment at December 31", "amount_usd": 23000000, "status": "balance_sheet_receivable", "update_type": "updated_receivable"}
+      ]
+    },
+    {
+      "accepted_at_utc": "2022-02-28T21:32:01Z",
+      "form": "10-K",
+      "accession": "0000921738-22-000011",
+      "issuer_as_filed": "Penn National Gaming, Inc.",
+      "period_end": "2021-12-31",
+      "source_section": "Note 4—Hurricane Laura",
+      "source": "https://www.sec.gov/Archives/edgar/data/921738/000092173822000011/penn-20211231.htm",
+      "acceptance_source": "https://www.sec.gov/Archives/edgar/data/921738/000092173822000011/0000921738-22-000011-index.htm",
+      "evidence": ["No proceeds were received from our insurers", "the Company received insurance payments totaling $35.6 million"],
+      "observations": [
+        {"metric": "insurance_cash_proceeds", "scope": "Laura claim life to date through December 31, 2021", "amount_usd": 47500000, "status": "cumulative_cash_received", "update_type": "unchanged_repeat_no_2021_cash"},
+        {"metric": "insurance_cash_proceeds", "scope": "Laura claim receipts in Q1 2022 reported after year end; exact payment date not stated", "amount_usd": 35600000, "status": "subsequent_period_cash_received", "update_type": "subsequent_receipt"}
+      ]
+    },
+    {
+      "accepted_at_utc": "2023-02-23T21:26:47Z",
+      "form": "10-K",
+      "accession": "0000921738-23-000010",
+      "issuer_as_filed": "PENN Entertainment, Inc.",
+      "period_end": "2022-12-31",
+      "source_section": "Note 4—Hurricane Laura",
+      "source": "https://www.sec.gov/Archives/edgar/data/921738/000092173823000010/penn-20221231.htm",
+      "acceptance_source": "https://www.sec.gov/Archives/edgar/data/921738/000092173823000010/0000921738-23-000010-index.htm",
+      "evidence": ["we received insurance claim proceeds totaling $39.4 million", "Insurance proceeds received through the end of the period", "the insurance claim remains open"],
+      "observations": [
+        {"metric": "insurance_cash_proceeds", "scope": "Laura claim FY2022 receipts including the earlier Q1 amount", "amount_usd": 39400000, "status": "cash_received_in_reporting_period", "update_type": "full_year_period_update"},
+        {"metric": "insurance_cash_proceeds", "scope": "Laura claim life to date through December 31, 2022", "amount_usd": 86900000, "status": "cumulative_cash_received_claim_open", "update_type": "cumulative_update"}
+      ]
+    },
+    {
+      "accepted_at_utc": "2023-11-02T20:23:27Z",
+      "form": "10-Q",
+      "accession": "0000921738-23-000050",
+      "issuer_as_filed": "PENN Entertainment, Inc.",
+      "period_end": "2023-09-30",
+      "source_section": "Note 4—Hurricane Laura",
+      "source": "https://www.sec.gov/Archives/edgar/data/921738/000092173823000050/penn-20230930.htm",
+      "acceptance_source": "https://www.sec.gov/Archives/edgar/data/921738/000092173823000050/0000921738-23-000050-index.htm",
+      "evidence": ["final insurance payment related to business interruption proceeds totaling $5.6 million", "Insurance proceeds related to property damage received through the end of the period"],
+      "observations": [
+        {"metric": "insurance_cash_proceeds", "scope": "Property damage life to date through September 30, 2023", "amount_usd": 100800000, "status": "cumulative_cash_received", "update_type": "cumulative_update_with_coverage_split"},
+        {"metric": "insurance_cash_proceeds", "scope": "Business interruption life to date through September 30, 2023", "amount_usd": 14000000, "status": "cumulative_cash_received", "update_type": "initial_cumulative_business_interruption_amount"},
+        {"metric": "insurance_cash_proceeds", "scope": "Business interruption final payment after September 30 and reported by filing acceptance", "amount_usd": 5600000, "status": "subsequent_period_cash_received", "update_type": "final_business_interruption_payment"}
+      ]
+    },
+    {
+      "accepted_at_utc": "2024-02-22T14:01:33Z",
+      "form": "10-K",
+      "accession": "0000921738-24-000012",
+      "issuer_as_filed": "PENN Entertainment, Inc.",
+      "period_end": "2023-12-31",
+      "source_section": "Note 4—Hurricane Laura",
+      "source": "https://www.sec.gov/Archives/edgar/data/921738/000092173824000012/penn-20231231.htm",
+      "acceptance_source": "https://www.sec.gov/Archives/edgar/data/921738/000092173824000012/0000921738-24-000012-index.htm",
+      "evidence": ["we received final proceeds of $19.6 million related to business interruption insurance", "Insurance proceeds related to property damage received through the end of the period"],
+      "observations": [
+        {"metric": "insurance_cash_proceeds", "scope": "Property damage life to date through December 31, 2023", "amount_usd": 100800000, "status": "cumulative_cash_received", "update_type": "unchanged_cumulative_repeat"},
+        {"metric": "insurance_cash_proceeds", "scope": "Business interruption life to date through December 31, 2023 including the final payment after September", "amount_usd": 19600000, "status": "cumulative_cash_received", "update_type": "final_business_interruption_cumulative_amount"}
+      ]
+    }
+  ]
+}

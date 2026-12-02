@@ -4,6 +4,8 @@ A research pilot initiated by Timofey Petrov for his Mila × MSCI application. T
 
 [One-page research note (PDF)](research-note.pdf) · [Two-storm extraction test](disclosure-study/External/README.md) · [Full-filing search](disclosure-study/Full_Filings/README.md) · [Challenge description](https://www.msci-institute.com/education/research-challenges/mila-and-msci-institute-ai-research-challenge/)
 
+**Worked example — what did Penn know about its Hurricane Laura claim?** One filing reported a $50.6m insurance receivable with zero cash received through quarter end. A later filing reported a $47.5m advance. By the end of 2023 the company reported $100.8m in cumulative property-damage proceeds and separately described $19.6m received for business interruption during 2023. [Read the six-filing chronology or replay it as of a date](disclosure-study/Direct_Evidence/Penn_Laura/README.md).
+
 ## What survives a change of storm or reporting period?
 
 | What the analyst starts with | What happened |

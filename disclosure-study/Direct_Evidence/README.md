@@ -19,6 +19,8 @@ On seven previously unseen filings, a check that required a direct quote sent **
 
 The other examples included a fee allocated jointly to two hurricanes, a revenue claim paired with an expense figure, a payment on a different insured event and an aggregate that included an unrelated contract. Each [source row](holdout/source-pack.json) links to the filing. The [reference](holdout/reference.json) explains the economic role of each figure.
 
+The [Penn National claim timeline](Penn_Laura/README.md) follows the deferred $47.5m example across six original filings. You can compare the cash advance, receivable, cumulative property-damage receipts and business-interruption payments as of each SEC acceptance time.
+
 On nine **development** proposals visible during design, the direct-quote check advanced two of four supported amounts and none of five unsupported amounts. The seven test proposals came from different issuers and three other storms. A separate source-selection pass fixed one filing-based assessment per proposal before either screen ran on them. Both sets were deliberately chosen to test difficult attribution decisions. These experiments start with a supplied amount, event and metric. They do not measure extraction from a complete filing. [Development comparison](development-results.json) · [Frozen screen and metrics](protocol.json)
 
 An [input sensitivity check](Context/README.md) restored the continuous paragraphs from each original filing. All seven decisions stayed the same for both screens.
