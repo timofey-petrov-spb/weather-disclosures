@@ -1,0 +1,109 @@
+{
+  "frozen_source_sha256": "99bf6d2cec7d3be0671c71cbe600492ce409aa551d222b253727cd182adbe2df",
+  "max_chars": 1600,
+  "source_rows": [
+    {
+      "id": "V01",
+      "status": "covered",
+      "url": "https://www.sec.gov/Archives/edgar/data/1604665/000160466521000017/wlkp-20201231.htm",
+      "source_sha256": "4e0ed8b274200eae105b22e8983b6a309643c2c4ceae8534e5df4b84fa55cef9",
+      "source_bytes": 2054673,
+      "one_based_text_blocks": [
+        1099
+      ],
+      "same_amount_occurrences": 6,
+      "exact_frozen_amount_fragment": true,
+      "characters": 1568,
+      "full_event_name_visible": true
+    },
+    {
+      "id": "V02",
+      "status": "covered",
+      "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488719000044/a2019q3earningsrelease.htm",
+      "source_sha256": "8f7ac0ce0ab716388e17d92f32ac6bda3844a8840bee4cf301db40e7bd5d9eb1",
+      "source_bytes": 602477,
+      "one_based_text_blocks": [
+        37,
+        38
+      ],
+      "same_amount_occurrences": 1,
+      "exact_frozen_amount_fragment": true,
+      "characters": 386,
+      "full_event_name_visible": true
+    },
+    {
+      "id": "V03",
+      "status": "covered",
+      "url": "https://www.sec.gov/Archives/edgar/data/1030469/000103046923000010/ofg-20221231.htm",
+      "source_sha256": "cf345df82c5d56f251b06b1f5639f66f49afa555f8dee4ecbec10f75ee53505e",
+      "source_bytes": 7922578,
+      "one_based_text_blocks": [
+        524
+      ],
+      "same_amount_occurrences": 4,
+      "exact_frozen_amount_fragment": true,
+      "characters": 841,
+      "full_event_name_visible": true
+    },
+    {
+      "id": "V04",
+      "status": "covered",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692412/000169241224000075/plya-20231231.htm",
+      "source_sha256": "366137ff3f9b7bd902919af4348fb2a716625b42550a9a863601e37c81328a6e",
+      "source_bytes": 3078599,
+      "one_based_text_blocks": [
+        3776,
+        3777
+      ],
+      "same_amount_occurrences": 1,
+      "exact_frozen_amount_fragment": true,
+      "characters": 996,
+      "full_event_name_visible": true
+    },
+    {
+      "id": "V05",
+      "status": "covered",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045309/000104530921000028/R19.htm",
+      "source_sha256": "0b88649d1abaf6fe25050093b9ed5b6bd8569559c08683e61ec227ab89760600",
+      "source_bytes": 22834,
+      "one_based_text_blocks": [
+        52,
+        53
+      ],
+      "same_amount_occurrences": 1,
+      "exact_frozen_amount_fragment": true,
+      "characters": 732,
+      "full_event_name_visible": false
+    },
+    {
+      "id": "V06",
+      "status": "covered",
+      "url": "https://www.sec.gov/Archives/edgar/data/921738/000092173821000009/penn-20201231.htm",
+      "source_sha256": "85ab08dcb6f70ecf094687e20ed39685f194caf0eb4da57c4b6a5050b8fe624f",
+      "source_bytes": 4397472,
+      "one_based_text_blocks": [
+        3803,
+        3804
+      ],
+      "same_amount_occurrences": 2,
+      "exact_frozen_amount_fragment": true,
+      "characters": 1275,
+      "full_event_name_visible": false
+    },
+    {
+      "id": "V07",
+      "status": "covered",
+      "url": "https://www.sec.gov/Archives/edgar/data/1140625/000114062519000025/eqnr3q19_6k.pdf#page=20",
+      "source_sha256": "40e0430a4040a68af6bd898c0de6ef69c7013ff6e409a4339994fa59a6c41395",
+      "source_bytes": 496099,
+      "one_based_text_blocks": [
+        10,
+        11
+      ],
+      "same_amount_occurrences": 1,
+      "exact_frozen_amount_fragment": true,
+      "characters": 1308,
+      "full_event_name_visible": true
+    }
+  ]
+}

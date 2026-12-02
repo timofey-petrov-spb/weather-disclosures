@@ -14,7 +14,15 @@ A research pilot initiated by Timofey Petrov for his Mila × MSCI application. T
 
 To try the review task, [download the standalone exercise](disclosure-study/External/review.html?raw=true), open it locally, and classify the nine cases without an automatic model record. Each comes with a link to the original SEC document. The [earlier two-page case](case-study.pdf) and [historical timeline explorer](explorer.html?raw=true) cover the hospital example below.
 
-The [attribution follow-up](disclosure-study/Attribution/README.md) traces the Pyxus error to the original filing, then tests the same fix on nine new proposed amounts. It caught the known error and missed all five unsupported amounts on the new cases. The [next test protocol](disclosure-study/Direct_Evidence/protocol.json) asks whether requiring a direct, quotable link works better.
+The [attribution follow-up](disclosure-study/Attribution/README.md) traces the Pyxus error to the original filing, then tests the same fix on nine new proposed amounts. It caught the known error and missed all five unsupported amounts on the new cases. Requiring a direct quote [sent all seven proposals on a further test to manual review](disclosure-study/Direct_Evidence/README.md), including three valid amounts. Restoring the surrounding paragraphs from SEC did not change those decisions.
+
+To reproduce the published counts from a fresh checkout, use Python 3.10 or later:
+
+```sh
+python disclosure-study/reproduce.py
+```
+
+The command reruns both rules, checks the recorded language-model responses against their citations and scores archived search hits against filing-level labels. No API key, model download or network connection is needed for this replay.
 
 ## One estimate can appear in two filings
 

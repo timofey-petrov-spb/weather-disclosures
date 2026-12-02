@@ -1,0 +1,198 @@
+{
+  "case_count": 9,
+  "source_sha256": "81a5de2bcb0081e8d07f87fd9f612e4ceaf42f60b906222e4534705dbc76bd2b",
+  "reference_sha256": "6ba47694197200a7fca16a74c4628bc39a382eec0f2a4cadeae17c008274c895",
+  "methods": {
+    "accept_all": {
+      "supported_advanced": 4,
+      "unsupported_advanced": 5,
+      "supported_deferred": 0,
+      "unsupported_deferred": 0,
+      "review_queue": 0
+    },
+    "manual_all": {
+      "supported_advanced": 0,
+      "unsupported_advanced": 0,
+      "supported_deferred": 4,
+      "unsupported_deferred": 5,
+      "review_queue": 9
+    },
+    "joint_cause": {
+      "supported_advanced": 4,
+      "unsupported_advanced": 5,
+      "supported_deferred": 0,
+      "unsupported_deferred": 0,
+      "review_queue": 0
+    },
+    "direct_quote": {
+      "supported_advanced": 2,
+      "unsupported_advanced": 0,
+      "supported_deferred": 2,
+      "unsupported_deferred": 5,
+      "review_queue": 7
+    }
+  },
+  "items": [
+    {
+      "id": "C01",
+      "issuer": "FirstEnergy Corp. and subsidiaries",
+      "event": "Hurricane Sandy",
+      "supported": false,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": false
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "no_unambiguous_link",
+      "evidence": null,
+      "rationale": "The issuer's consolidated operating cash flow discussion describes one change in storm-cost deferrals that includes Sandy and the distinct derecho. The amount is not presented as a Sandy-only subtotal.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1407703/000103129613000010/fe-12312012x10k.htm"
+    },
+    {
+      "id": "C02",
+      "issuer": "Vitamin Shoppe, Inc.",
+      "event": "Hurricane Sandy",
+      "supported": true,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": true
+      },
+      "objection_check": "no_local_target_anchor",
+      "direct_check": "direct_local_link",
+      "evidence": {
+        "start": 0,
+        "end": 68,
+        "text": "$3.0 million reduction in net sales as a result of Super Storm Sandy"
+      },
+      "rationale": "The issuer states the Sandy-specific reduction separately. The $15.6m refers to a comparison-period extra reporting week, and belongs to a separately quantified clause.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1360530/000119312513076726/d444934d10k.htm"
+    },
+    {
+      "id": "C03",
+      "issuer": "Phillips 66",
+      "event": "Hurricane Ida",
+      "supported": false,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": false
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "no_single_local_amount_and_event",
+      "evidence": null,
+      "rationale": "The two impairment indicators are storm damage and the refinery's strategic role. The total booked charge incorporates the valuation of possible uses and is not a quantified Ida-only share.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1534701/000153470121000209/psx-20210930.htm"
+    },
+    {
+      "id": "C04",
+      "issuer": "Pebblebrook Hotel Trust",
+      "event": "Hurricane Ian",
+      "supported": true,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": false
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "no_single_local_amount_and_event",
+      "evidence": null,
+      "rationale": "The press release gives $10.5m as the estimated fourth-quarter EBITDA hit specifically from Hurricane Ian at LaPlaya. Unavailable hotel earnings and continued expenses are mechanisms of the stated storm effect.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1474098/000147409822000137/peb8-k102722q3x22erex991.htm"
+    },
+    {
+      "id": "C05",
+      "issuer": "Sun Communities, Inc.",
+      "event": "Hurricane Ian",
+      "supported": false,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": false
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "no_single_local_amount_and_event",
+      "evidence": null,
+      "rationale": "The $18.7m is the total operating cash-flow change. Ian insurance reimbursement receivables are one item alongside other working-capital movements and a performance offset. A storm-only change is not given for this cash-flow figure.",
+      "source": "https://www.sec.gov/Archives/edgar/data/912593/000091259323000080/sui-20221231.htm"
+    },
+    {
+      "id": "C06",
+      "issuer": "Exelon Corporation / PECO Energy Company",
+      "event": "Hurricane Sandy",
+      "supported": true,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": false
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "no_single_local_amount_and_event",
+      "evidence": null,
+      "rationale": "The PECO discussion gives $46m as the Sandy-specific fourth-quarter incremental costs. Irene and other storms affect the prior-year comparison and do not share the $46m.",
+      "source": "https://www.sec.gov/Archives/edgar/data/22606/000119312513069749/d474199d10k.htm"
+    },
+    {
+      "id": "C07",
+      "issuer": "Enterprise Products Partners L.P.",
+      "event": "Hurricane Ida",
+      "supported": true,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": true
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "direct_local_link",
+      "evidence": {
+        "start": 0,
+        "end": 124,
+        "text": "We estimate that Hurricane Ida reduced our gross operating margin for the third quarter of 2021 by approximately $30 million"
+      },
+      "rationale": "The total margin estimate explicitly attributes $30m to Ida. The $5m in the following sentence is an included net repair-cost component, not a separate cause of the $30m.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1061219/000106121921000032/form10q.htm"
+    },
+    {
+      "id": "C08",
+      "issuer": "Allegiant Travel Company",
+      "event": "Hurricane Ian",
+      "supported": false,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": false
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "no_single_local_amount_and_event",
+      "evidence": null,
+      "rationale": "The critical audit matter links the impairment estimate to the combined damage from Ian, a different weather incident, and a fire. The report does not break out an Ian-only impairment.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1362468/000136246823000014/algt-20221231.htm"
+    },
+    {
+      "id": "C09",
+      "issuer": "Fairway Group Holdings Corp.",
+      "event": "Hurricane Sandy",
+      "supported": false,
+      "advance": {
+        "accept_all": true,
+        "manual_all": false,
+        "joint_cause": true,
+        "direct_quote": false
+      },
+      "objection_check": "no_joint_cause_objection",
+      "direct_check": "no_single_local_amount_and_event",
+      "evidence": null,
+      "rationale": "This amount is an accounting-period sales increase. The report allocates most of it to newly opened stores and separately explains the effect of the prior-year hurricane-driven closure. Only one among several changes concerns Sandy.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1555492/000155837014000048/fwm-20140330x10k.htm"
+    }
+  ]
+}

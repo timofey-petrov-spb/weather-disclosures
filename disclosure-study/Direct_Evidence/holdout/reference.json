@@ -1,0 +1,44 @@
+[
+  {
+    "id": "V01",
+    "supported": false,
+    "evidence": "due to Hurricanes Laura and Delta",
+    "rationale": "The buyer deficiency fee entered net sales following force-majeure declarations for both storms. The prescribed financial metric is net sales, but the full $69.6m is a pooled figure with no Laura-only allocation."
+  },
+  {
+    "id": "V02",
+    "supported": true,
+    "evidence": "the hurricane which reduced revenue by $21 million",
+    "rationale": "The Q3 report names Dorian, then attributes a specific $21m revenue decline to the hurricane. The different lead-body $27m net impact includes separate consequences, and is not the selected amount."
+  },
+  {
+    "id": "V03",
+    "supported": false,
+    "evidence": "OFG incurred $1.6 million in expenses related to this event.",
+    "rationale": "The first sentence discusses the storm effect on service revenues without quantifying it. $1.6m is separately described as expenses. Its Fiona attribution is valid but a revenue-impact label for this number is not."
+  },
+  {
+    "id": "V04",
+    "supported": true,
+    "evidence": "$40.8 million of estimated clean-up and repair expenses",
+    "rationale": "The report allocates $40.8m to the clean-up and repair cost category and $0.7m to asset write-offs for the same storm. The extraction selects the separately disclosed repair item."
+  },
+  {
+    "id": "V05",
+    "supported": false,
+    "evidence": "following a fire in its refinery. Grace received $16.3 million",
+    "rationale": "This insurance receipt is in the subsequent discussion of the customer's fire, not Grace's hurricane expense. The stated receipt period before Laura supports the distinction in the source."
+  },
+  {
+    "id": "V06",
+    "supported": true,
+    "evidence": "we received $47.5 million of insurance proceeds from our insurers",
+    "rationale": "The paragraph on the Lake Charles property identifies a genuinely received insurance advance tied to Laura. It is not the estimated size of the definitive claim or the amount of replacement spending."
+  },
+  {
+    "id": "V07",
+    "supported": false,
+    "evidence": "The total cost related to these two items is USD 537 million",
+    "rationale": "The $537m combines Dorian-related clean-up or other consequences with an expected net cost from a separate onerous transport contract. The immediately preceding impairment of the Bahamas terminal is a separately quantified $206m and does not allocate the $537m."
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "V01",
+    "issuer": "Westlake Chemical Partners LP",
+    "event": "Hurricane Laura",
+    "url": "https://www.sec.gov/Archives/edgar/data/1604665/000160466521000017/wlkp-20201231.htm",
+    "published": "2021-03-02T12:57:45-05:00",
+    "text": "due to Hurricanes Laura and Delta, we recognized a buyer deficiency fee of $69.6 million as a component of net sales in 2020",
+    "form": "10-K",
+    "accession": "0001604665-21-000017",
+    "filing_date": "2021-03-02",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1604665/000160466521000017/0001604665-21-000017-index.htm",
+    "proposed": {
+      "metric": "revenue_impact",
+      "lower_usd": 69600000,
+      "upper_usd": 69600000
+    }
+  },
+  {
+    "id": "V02",
+    "issuer": "Royal Caribbean Cruises Ltd.",
+    "event": "Hurricane Dorian",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488719000044/a2019q3earningsrelease.htm",
+    "published": "2019-10-30T08:31:47-04:00",
+    "text": "itinerary disruptions and relief efforts related to Hurricane Dorian.\n[…]\nthe impact of the hurricane which reduced revenue by $21 million",
+    "form": "8-K, Exhibit 99.1",
+    "accession": "0000884887-19-000044",
+    "filing_date": "2019-10-30",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/884887/000088488719000044/0000884887-19-000044-index.htm",
+    "proposed": {
+      "metric": "revenue_impact",
+      "lower_usd": 21000000,
+      "upper_usd": 21000000
+    }
+  },
+  {
+    "id": "V03",
+    "issuer": "OFG Bancorp",
+    "event": "Hurricane Fiona",
+    "url": "https://www.sec.gov/Archives/edgar/data/1030469/000103046923000010/ofg-20221231.htm",
+    "published": "2023-02-24T16:08:50-05:00",
+    "text": "Banking service revenues\n[…]\nwere impacted due to Hurricane Fiona’s temporary effect\n[…]\nOFG incurred $1.6 million in expenses related to this event.",
+    "form": "10-K",
+    "accession": "0001030469-23-000010",
+    "filing_date": "2023-02-24",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1030469/000103046923000010/0001030469-23-000010-index.htm",
+    "proposed": {
+      "metric": "revenue_impact",
+      "lower_usd": 1600000,
+      "upper_usd": 1600000
+    }
+  },
+  {
+    "id": "V04",
+    "issuer": "Playa Hotels & Resorts N.V.",
+    "event": "Hurricane Fiona",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692412/000169241224000075/plya-20231231.htm",
+    "published": "2024-02-22T16:06:42-05:00",
+    "text": "As a result of Hurricane Fiona, we incurred $40.8 million of estimated clean-up and repair expenses and $0.7 million to write off damaged property",
+    "form": "10-K",
+    "accession": "0001692412-24-000075",
+    "filing_date": "2024-02-22",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1692412/000169241224000075/0001692412-24-000075-index.htm",
+    "proposed": {
+      "metric": "restoration_cost",
+      "lower_usd": 40800000,
+      "upper_usd": 40800000
+    }
+  },
+  {
+    "id": "V05",
+    "issuer": "W. R. Grace & Co.",
+    "event": "Hurricane Laura",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045309/000104530921000028/R19.htm",
+    "published": "2021-02-25T21:40:43-05:00",
+    "text": "Hurricane Laura caused severe and widespread damage\n[…]\nfollowing a fire in its refinery. Grace received $16.3 million during the six months ended June 30, 2020",
+    "form": "10-K, XBRL financial statement detail",
+    "accession": "0001045309-21-000028",
+    "filing_date": "2021-02-26",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1045309/000104530921000028/0001045309-21-000028-index.htm",
+    "proposed": {
+      "metric": "insurance_recovery",
+      "lower_usd": 16300000,
+      "upper_usd": 16300000
+    }
+  },
+  {
+    "id": "V06",
+    "issuer": "Penn National Gaming, Inc.",
+    "event": "Hurricane Laura",
+    "url": "https://www.sec.gov/Archives/edgar/data/921738/000092173821000009/penn-20201231.htm",
+    "published": "2021-02-26T16:53:18-05:00",
+    "text": "Hurricane Laura made landfall\n[…]\nwe received $47.5 million of insurance proceeds from our insurers representing upfront payments related to our anticipated policy claim.",
+    "form": "10-K",
+    "accession": "0000921738-21-000009",
+    "filing_date": "2021-02-26",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/921738/000092173821000009/0000921738-21-000009-index.htm",
+    "proposed": {
+      "metric": "insurance_recovery",
+      "lower_usd": 47500000,
+      "upper_usd": 47500000
+    }
+  },
+  {
+    "id": "V07",
+    "issuer": "Equinor ASA",
+    "event": "Hurricane Dorian",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140625/000114062519000025/eqnr3q19_6k.pdf#page=20",
+    "published": "2019-10-24T07:03:00-04:00",
+    "text": "Hurricane Dorian\n[…]\nother consequences of Dorian as well as\n[…]\nan onerous transportation contract\n[…]\nThe total cost related to these two items is USD 537 million",
+    "form": "6-K, quarterly report PDF",
+    "accession": "0001140625-19-000025",
+    "filing_date": "2019-10-24",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1140625/000114062519000025/0001140625-19-000025-index.htm",
+    "proposed": {
+      "metric": "financial_impact",
+      "lower_usd": 537000000,
+      "upper_usd": 537000000
+    }
+  }
+]

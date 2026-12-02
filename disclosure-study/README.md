@@ -2,6 +2,8 @@
 
 2 December 2026 · Hurricane Disclosures · Mila × MSCI Challenge 7
 
+[Reproduce the published counts](reproduce.py) · [Test of 16 proposed storm-related amounts across two successive panels](Direct_Evidence/README.md) · [Reconstruction from continuous SEC paragraphs](Direct_Evidence/Context/README.md)
+
 [Follow-up on nine Hurricane Beryl excerpts](Beryl/README.md)
 
 Latest results cover [the full-filing search](Full_Filings/README.md), [its later reporting window](Full_Filings/Forward/README.md), [a table recovered from the complete CenterPoint annual report](CenterPoint_PDF/README.md), and [the final two-storm extraction test](External/README.md). The earlier transfer attempts are documented for [Irma](Irma/README.md) and [Harvey](Harvey/README.md).

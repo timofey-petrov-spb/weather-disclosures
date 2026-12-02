@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "source-pack.json": "99bf6d2cec7d3be0671c71cbe600492ce409aa551d222b253727cd182adbe2df",
+    "reference.json": "edb2f21aea01002857148cca68643ba7d9166a44dd06611a85c0b3482219c921",
+    "source-selection.md": "4dfe895360a83ce5539375f374d1f6008264989481579ed8752c2c12a41b4927"
+  },
+  "method_commit": "2607d5c1208f03ed02806bffe3d800c5034cb7b3",
+  "scope": "Independent source-selection pass before running either frozen screen on these seven proposals; one label per filing."
+}

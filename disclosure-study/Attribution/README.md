@@ -16,6 +16,8 @@ The check flagged **0 of 5 unsupported amounts** and **0 of 4 supported amounts*
 
 ## Known-case replay
 
+A [second independent panel](../Direct_Evidence/README.md) compares this objection check with mandatory direct evidence on the same supplied amounts.
+
 On the earlier Florence and Michael panel, the added check removed the single incorrect V3 extraction, Pyxus, and left V3 with zero automatic records. The existing evidence-checked Qwen method retained its three exact automatic records. Across Helene, Beryl, Irma, Harvey and this earlier panel, the check preserved all 25 exact V3 records and all 12 exact records accepted by the existing Qwen evidence check. These replays show the change on known examples. The independent panel showed no reduction in attribution errors. [Replay data](replay.json) · [Earlier panel](../External/comparison.json)
 
 ## Reproduce

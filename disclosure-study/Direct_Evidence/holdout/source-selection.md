@@ -1,0 +1,8 @@
+# Conservative USD attribution — independent source selection
+
+Select seven real excerpts from distinct non-insurer issuers across Hurricane Laura, Hurricane Dorian and Hurricane Fiona. Exclude all documents and issuers in the preceding 51 storm excerpts and nine monetary-causation challenge items, including Pyxus. Choose some unambiguous directly disclosed amounts, some valid amounts with a neighboring figure that has a different financial meaning, and incorrect assignments that a shallow method might propose. Include a joint-storm total, a different financial metric, a non-storm payment near the event, and a storm cost combined with a contract cost. Choose cases and proposals by reading source material independently of the method.
+
+The excerpts are exact short text fragments after normalizing presentation whitespace. A line containing […] shows skipped intervening text. The candidate fields are constructed test proposals with explicit USD magnitudes and equal endpoints for point amounts. They are not real model outputs. In gold, accept a proposal when its exact observed or estimated amount and financial meaning refer to the target event. Reject a proposal when another cause shares its amount without apportionment, its metric is incorrect, the amount refers to a different peril, or a separately stated number better represents the fact. 
+   
+Scope: one reader, targeted cases and known excerpts. This is a conservative evidence validation check for a supplied proposal, with no inference about the prevalence of cases in full reports. Freeze the source, comparator claim and reference before running or viewing the new method.
+

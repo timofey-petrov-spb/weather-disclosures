@@ -7,3 +7,5 @@ models/*.gguf
 __pycache__/
 *.py[cod]
 disclosure-study/**/filing-text.json.gz
+/context-run/
+disclosure-study/**/continuous-source-pack.json
