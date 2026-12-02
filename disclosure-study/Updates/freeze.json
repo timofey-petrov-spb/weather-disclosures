@@ -1,0 +1,13 @@
+{
+  "method": "adjacent filing block comparison",
+  "frozen_utc": "2026-12-02T14:42:19Z",
+  "sha256": {
+    "changes.py": "08f61f2b089e92014db6ffa6636e0848dd2ac846143c0a4618810bb9fd2b9d1a",
+    "test_changes.py": "77b418e14a928bbbb60edc9edb3dc30db2a8310897a87d65a0312f53242fcfaf"
+  },
+  "interface": "compare_blocks(previous: list[str] | None, current: list[str]) -> list[dict]",
+  "output": "One record per current block, with type, reason, current and previous source references, and a list of changed-number span pairs. Offsets are zero-based and end-exclusive within the indexed block.",
+  "scope": "The caller supplies chronologically adjacent primary filing blocks. Text repetition uses whitespace-normalized equality. Numeric changes require unique matches in both filings on wording and units after masking explicitly displayed currency amounts, percentages or narrow labelled operating counts. Periods, currencies, units and qualifiers remain in the matched wording. Ambiguity leaves the current block unmatched. This audit trail reports changes in the quoted text and supplies source pointers. Missing disclosures, actual financial revisions and reconciliation across accounting bases require separate analysis.",
+  "development": "Nine synthetic tests. New filings, extracted blocks and labels were not examined while implementing or freezing the method.",
+  "reproduction_from_updates_directory": "python -m unittest -v test_changes"
+}

@@ -1,0 +1,15 @@
+{
+  "question": "Can a storm-triggered watchlist surface relevant periodic filings, show changes in their wording, and bring an analyst to a source-checked example?",
+  "event": "Hurricane Ian",
+  "landfall_utc": "2022-09-28T19:05:00Z",
+  "bulletin_utc": "2022-09-28T19:10:00Z",
+  "bulletin_url": "https://www.nhc.noaa.gov/archive/2022/al09/al092022.update.09281909.shtml",
+  "cutoff_exclusive_utc": "2023-06-01T04:00:00Z",
+  "ciks": ["0000891166", "0001400810"],
+  "forms": ["10-Q", "10-K"],
+  "event_regex": "\\b(?:hurricanes?|tropical (?:storm|cyclone)s?)\\s+Ian\\b",
+  "retrieval": "Search every visible HTML text block of every eligible primary filing for the explicit event name; case-insensitive. Compare only to the same issuer's immediately preceding eligible report. A filing with at least one match is a review lead.",
+  "review": "Present every matching block with optional neighboring blocks on either side. Give each match a same-issuer text comparison. An exact repeated block may be collapsed; a changed amount in similar text is a candidate for review, not an economic conclusion.",
+  "evaluation": "An independent source-selection pass takes one filing-level relevance decision and one illustrative economic observation per report. Keep all reports in the denominator. Match that observation's short proof in the normalized source. Report reach of the named blocks, their one-block neighbors, and the same neighborhoods after omitting repeated-text matches. Name the denominator, duplicate evidence occurrences, and any evidence which cannot be located. Passage overlap is navigation coverage, not extraction accuracy or verified revision detection.",
+  "exclusions": "The watchlist is supplied. Exhibits, 8-Ks, amendments, source capture latency and automatic classification of the financial metric are outside this run."
+}
