@@ -1,0 +1,111 @@
+"""Rebuild the autonomous Ian SEC timeline from the fixed source reviews."""
+
+from datetime import datetime
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
+
+
+HERE = Path(__file__).resolve().parent
+UPDATES = HERE.parent
+NAMES = {"HCI": "HCI Group", "UVE": "Universal Insurance Holdings"}
+TICKERS = {"0001400810": "HCI", "0000891166": "UVE"}
+STATUS_LABELS = {
+    "first_in_corpus": "First periodic example",
+    "repeated_prior": "Repeated estimate",
+    "revised_prior": "Revised estimate",
+    "new_information": "New information",
+}
+EARLY_METRICS = {
+    "gross_ultimate_loss": "Gross ultimate loss estimate",
+    "retained_loss": "Retained Hurricane Ian losses",
+    "retrospective_reinsurance_benefit_reduction": "Reduction in retrospective reinsurance benefits",
+}
+NOTES = {
+    "0000891166-22-000114": (
+        "The first periodic Universal filing repeats its rounded estimate of about USD 1 billion in "
+        "gross ultimate losses. The earlier October 11 exhibit reported the same rounded gross figure."
+    )
+}
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def base(source, ticker, url, index, form):
+    accepted = datetime.fromisoformat(source["accepted_at_utc"].replace("Z", "+00:00"))
+    if accepted.utcoffset() is None:
+        raise ValueError(f"Missing UTC offset for {source['accession']}")
+    return {
+        "accession": source["accession"],
+        "ticker": ticker,
+        "issuer": NAMES[ticker],
+        "accepted": round(accepted.timestamp() * 1000),
+        "accepted_at_utc": source["accepted_at_utc"],
+        "url": url,
+        "index": index,
+        "form": form,
+    }
+
+
+def periodic_rows():
+    manifest = {row["accession"]: row for row in load(UPDATES / "manifest.json")}
+    retrieved = {row["accession"]: row for row in load(UPDATES / "timeline.json")}
+    for row in load(UPDATES / "reference.json"):
+        accession = row["accession"]
+        metadata = manifest[accession]
+        if (row["accepted_at_utc"] != metadata["accepted_at_utc"] or
+                row["url"] != metadata["url"] or row["form"] != metadata["form"]):
+            raise ValueError(f"Periodic review contradicts its SEC manifest: {accession}")
+        yield {
+            **base(row, TICKERS[metadata["cik"]], row["url"], metadata["index_url"], row["form"]),
+            "period": row["period_end"], "metric": row["metric"],
+            "amount": row["amount_usd"], "qualifier": row["amount_qualifier"],
+            "status": row["status"], "prior": row["prior_accession"],
+            "label": STATUS_LABELS[row["status"]],
+            "note": NOTES.get(accession, row["rationale"]), "quote": row["quote"],
+            "section": row["section"], "matches": len(retrieved[accession]["matches"]),
+        }
+
+
+def early_rows():
+    for row in load(UPDATES / "Early/source-review.json")["filings"]:
+        selected = [source for source in row["exhibits"] if source.get("financial_measure")]
+        if len(selected) != 1:
+            raise ValueError(f"Expected one sourced example from the exhibit: {row['accession']}")
+        exhibit = selected[0]
+        measure = exhibit["financial_measure"]
+        yield {
+            **base(row, row["ticker"], row["primary"]["url"], row["index"]["url"], "8-K"),
+            "exhibit": exhibit["url"],
+            "metric": EARLY_METRICS[measure["role"]],
+            "amount": measure["usd"],
+            "qualifier": "approximately" if "approximate" in measure["qualifier"] else measure["qualifier"],
+            "status": "early_disclosure", "label": "Early disclosure",
+            "note": exhibit["note"], "quote": exhibit["quote"],
+            "section": "EX-99.1 filed with this 8-K", "matches": None,
+        }
+
+
+def build():
+    periodic, early = list(periodic_rows()), list(early_rows())
+    rows = sorted(periodic + early, key=lambda row: row["accepted"])
+    if (len(periodic), len(early)) != (6, 3) or len({row["accession"] for row in rows}) != 9:
+        raise ValueError("The fixed viewer dataset must contain six periodic and three early accessions")
+    for row in rows:
+        for field in ("url", "index", "exhibit"):
+            if field in row:
+                url = urlsplit(row[field])
+                if url.scheme != "https" or url.hostname != "www.sec.gov":
+                    raise ValueError(f"Invalid SEC source link: {row['accession']}")
+    template = (HERE / "viewer.template.html").read_text(encoding="utf-8")
+    if template.count("__FILING_DATA__") != 1:
+        raise ValueError("The viewer data placeholder must appear exactly once")
+    data = json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", r"<\/")
+    (HERE / "index.html").write_bytes(template.replace("__FILING_DATA__", data).encode("utf-8"))
+    print(f"Built {HERE / 'index.html'} with {len(rows)} SEC acceptance events.")
+
+
+if __name__ == "__main__":
+    build()

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A point-in-time replay of publicly accepted SEC reports following Hurricane Ian.">
+  <title>Hurricane Ian | SEC disclosure timeline</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f3f5f0;
+      --paper: #fff;
+      --ink: #182b26;
+      --muted: #4b5e56;
+      --line: #cfd9d2;
+      --accent: #14594a;
+      --soft: #edf5f0;
+      --focus: #1d5ca4;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--canvas); }
+    a { color: var(--accent); text-underline-offset: .17em; }
+    button, input, select { font: inherit; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .shell { max-width: 1180px; margin: auto; padding: 38px 28px 44px; }
+    h1 { margin: 0 0 .45rem; font: 600 clamp(2.1rem, 5vw, 3.8rem)/1.07 Georgia, serif; letter-spacing: -.035em; }
+    h2, h3, p { margin: 0; }
+    .intro, .scope { max-width: 68ch; color: var(--muted); line-height: 1.5; }
+    .intro { font-size: 1.08rem; }
+    .scope { margin-top: .5rem; font-size: .88rem; }
+    .controls {
+      display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 18px;
+      padding: 16px 0; margin: 24px 0 14px; border-block: 1px solid var(--line);
+    }
+    .controls label { display: block; margin-bottom: .36rem; font-size: .85rem; font-weight: 650; }
+    input, select, button { min-height: 42px; }
+    input, select {
+      color: var(--ink); background: var(--paper); border: 1px solid var(--line);
+      padding: .48rem .6rem; border-radius: 6px; max-width: 100%;
+    }
+    .time-control, .step-controls { display: flex; flex-wrap: wrap; gap: 7px; }
+    .step-controls { margin-left: auto; }
+    button {
+      color: var(--accent); background: var(--paper); border: 1px solid var(--line);
+      border-radius: 6px; padding: .46rem .72rem; cursor: pointer; font-weight: 620;
+    }
+    button:hover:not(:disabled) { border-color: var(--accent); background: var(--soft); }
+    button:disabled { color: #64746c; background: transparent; opacity: .7; cursor: default; }
+    .apply { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+    .apply:hover:not(:disabled) { background: #0b4639; color: var(--paper); }
+    .view-state { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 5px 16px; margin-bottom: 12px; }
+    .view-state p { font-size: .88rem; line-height: 1.4; color: var(--muted); }
+    .layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr); gap: 22px; align-items: start; }
+    .timeline-heading { font-size: 1.02rem; margin-bottom: 8px; }
+    .timeline { margin: 0; padding: 0; list-style: none; }
+    .timeline li { margin: 0 0 7px; }
+    .filing-button {
+      width: 100%; padding: 10px 12px; display: grid; gap: 3px 8px;
+      grid-template-columns: minmax(0,1fr) max-content; text-align: left; color: var(--ink);
+      border-left: 3px solid var(--line); font-weight: 500;
+    }
+    .filing-button[aria-current="true"] { border-color: #9ec7b7; border-left-color: var(--accent); background: var(--soft); }
+    .row-name, .row-metric { grid-column: 1; }
+    .row-name { font-weight: 650; }
+    .row-date { grid-column: 2; grid-row: 1; color: var(--muted); font-size: .8rem; align-self: baseline; }
+    .row-metric { grid-column: 1 / -1; color: var(--muted); font-size: .83rem; line-height: 1.35; }
+    .detail { background: var(--paper); border: 1px solid var(--line); border-radius: 9px; padding: 21px; min-width: 0; }
+    .detail h2 { font: 600 clamp(1.3rem, 3vw, 1.8rem)/1.15 Georgia, serif; }
+    .detail-meta { color: var(--muted); margin-top: .34rem; font-size: .86rem; line-height: 1.4; }
+    .part { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 13px; }
+    .part h3 { font-size: .91rem; margin-bottom: .5rem; }
+    .part p, .part li, .empty { color: var(--muted); line-height: 1.5; font-size: .91rem; }
+    .amount { color: var(--accent); font-weight: 700; font-size: clamp(1.17rem, 3vw, 1.55rem); margin: .25rem 0; }
+    .metric-line { color: var(--ink); font-weight: 610; line-height: 1.38; margin-bottom: .35rem; }
+    .quote { border-left: 2px solid #9ec7b7; margin: .7rem 0 .42rem; padding-left: .7rem; font-size: .93rem; line-height: 1.45; }
+    .source-links { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 11px; font-size: .86rem; }
+    .revision { padding: .82rem 1rem; margin-bottom: 13px; background: var(--soft); border: 1px solid #9ec7b7; border-radius: 6px; }
+    .revision h2 { font-size: .93rem; margin-bottom: .33rem; }
+    .revision p { line-height: 1.45; font-size: .9rem; }
+    .revision a { display: inline-block; font-size: .85rem; margin: .36rem .9rem 0 0; }
+    [hidden] { display: none !important; }
+    .error { width: 100%; margin-top: -.25rem; color: #8e2c29; font-size: .88rem; }
+    @media (max-width: 760px) {
+      .shell { padding: 25px 16px 35px; }
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+      .step-controls { margin-left: 0; }
+    }
+    @media (max-width: 410px) {
+      .controls { gap: 10px; }
+      .time-control input { width: min(230px, calc(100vw - 106px)); }
+      .controls .issuer-control, .controls select { width: 100%; }
+      .filing-button { grid-template-columns: minmax(0,1fr); }
+      .row-date { grid-column: 1; grid-row: 2; }
+      .detail { padding: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Hurricane Ian disclosure timeline</h1>
+      <p class="intro">Explore what HCI Group and Universal Insurance Holdings reported by a chosen SEC acceptance time.</p>
+      <p class="scope">The watch starts with the <a href="https://www.nhc.noaa.gov/archive/2022/al09/al092022.update.09281909.shtml" target="_blank" rel="noopener noreferrer">NHC bulletin</a> on September 28, 2022 at 19:10 UTC. Amounts are in US dollars. The records cover the selected early 8-Ks and periodic reports through May 31, 2023 Eastern time.</p>
+    </header>
+
+    <form class="controls" id="controls">
+      <div>
+        <label for="cutoff">As of (UTC)</label>
+        <div class="time-control">
+          <input id="cutoff" type="datetime-local" step="1" value="2022-10-31T23:59:59" required>
+          <button class="apply" type="submit">Apply</button>
+        </div>
+      </div>
+      <div class="issuer-control">
+        <label for="issuer">Issuer</label>
+        <select id="issuer">
+          <option value="all">Both issuers</option>
+          <option value="UVE">Universal Insurance Holdings</option>
+          <option value="HCI">HCI Group</option>
+        </select>
+      </div>
+      <div class="step-controls">
+        <button id="previous" type="button">Previous acceptance</button>
+        <button id="next" type="button">Next acceptance</button>
+      </div>
+      <p class="error" id="invalid" role="alert" hidden>Enter a valid UTC date and time.</p>
+    </form>
+
+    <div class="view-state">
+      <p id="applied-time"></p>
+      <p id="visible-count" aria-live="polite"></p>
+    </div>
+
+    <section class="revision" id="revision" aria-labelledby="revision-title" hidden>
+      <h2 id="revision-title">HCI Group’s revised gross loss estimate</h2>
+      <p id="revision-value"></p>
+      <div id="revision-sources"></div>
+    </section>
+
+    <div class="layout">
+      <section aria-labelledby="timeline-heading">
+        <h2 class="timeline-heading" id="timeline-heading">SEC acceptances</h2>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+      <section class="detail" id="detail" aria-label="Selected filing"></section>
+    </div>
+    <noscript><p class="empty">Enable browser JavaScript to replay the local timeline.</p></noscript>
+  </main>
+
+  <script type="application/json" id="filing-data">__FILING_DATA__</script>
+  <script>
+    "use strict";
+    const records = JSON.parse(document.getElementById("filing-data").textContent);
+    const dateInput = document.getElementById("cutoff");
+    const issuerInput = document.getElementById("issuer");
+    const list = document.getElementById("timeline");
+    const detail = document.getElementById("detail");
+    const revision = document.getElementById("revision");
+    const previous = document.getElementById("previous");
+    const next = document.getElementById("next");
+    const invalid = document.getElementById("invalid");
+    const numbers = new Intl.NumberFormat("en-US", {maximumFractionDigits: 3});
+    const day = new Intl.DateTimeFormat("en-US", {timeZone: "UTC", month: "short", day: "numeric", year: "numeric"});
+    const clock = new Intl.DateTimeFormat("en-GB", {timeZone: "UTC", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23"});
+    let cutoff = Date.parse(dateInput.value + "Z");
+    let selection = "0000891166-22-000107";
+
+    function node(tag, text, className) {
+      const element = document.createElement(tag);
+      if (text) element.textContent = text;
+      if (className) element.className = className;
+      return element;
+    }
+
+    function link(name, url) {
+      const element = node("a", name);
+      element.href = url;
+      element.target = "_blank";
+      element.rel = "noopener noreferrer";
+      return element;
+    }
+
+    function timeText(ms) {
+      const date = new Date(ms);
+      return day.format(date) + " at " + clock.format(date) + " UTC";
+    }
+
+    function usd(amount) {
+      if (amount >= 1e9) return "USD " + numbers.format(amount / 1e9) + " billion";
+      if (amount >= 1e6) return "USD " + numbers.format(amount / 1e6) + " million";
+      return "USD " + numbers.format(amount);
+    }
+
+    function heading(row) {
+      return row.issuer + " · " + row.form;
+    }
+
+    function displayAmount(row) {
+      const phrase = usd(row.amount);
+      return row.qualifier === "approximately" ? "About " + phrase : phrase;
+    }
+
+    function matchIssuer(row) {
+      return issuerInput.value === "all" || issuerInput.value === row.ticker;
+    }
+
+    function showDate(ms) {
+      cutoff = ms;
+      dateInput.value = new Date(ms).toISOString().slice(0, 19);
+      invalid.hidden = true;
+      render(true);
+    }
+
+    function selectedRow(row) {
+      selection = row.accession;
+      render(false);
+      document.getElementById("filing-" + row.accession).focus();
+    }
+
+    function renderList(rows) {
+      list.replaceChildren();
+      for (const row of rows) {
+        const card = node("button", null, "filing-button");
+        card.type = "button";
+        card.id = "filing-" + row.accession;
+        if (selection === row.accession) card.setAttribute("aria-current", "true");
+        card.append(
+          node("span", heading(row), "row-name"),
+          node("time", day.format(new Date(row.accepted)), "row-date"),
+          node("span", displayAmount(row) + " · " + row.metric, "row-metric")
+        );
+        card.children[1].dateTime = row.accepted_at_utc;
+        card.addEventListener("click", () => selectedRow(row));
+        const item = node("li");
+        item.append(card);
+        list.append(item);
+      }
+    }
+
+    function renderDetail(row) {
+      detail.replaceChildren();
+      if (!row) {
+        detail.append(node("h2", "No filings in view"), node("p", "Advance to the next acceptance or change the issuer filter.", "empty"));
+        return;
+      }
+      detail.append(node("h2", heading(row)),
+        node("p", timeText(row.accepted) + " · " + row.accession, "detail-meta"));
+      const manual = node("section", null, "part");
+      manual.append(node("h3", "Source-checked financial example"),
+        node("div", displayAmount(row), "amount"),
+        node("div", row.metric + " · " + row.label, "metric-line"));
+      if (row.period) manual.append(node("p", "Report period ended " + day.format(new Date(row.period + "T00:00:00Z")) + "."));
+      if (row.note) manual.append(node("p", row.note));
+      if (row.quote) manual.append(node("blockquote", "“" + row.quote + "”", "quote"));
+      if (row.section) manual.append(node("p", row.section));
+      const sources = node("nav", null, "source-links");
+      sources.setAttribute("aria-label", "SEC sources");
+      sources.append(link("SEC filing", row.url));
+      if (row.exhibit) sources.append(link("SEC evidence exhibit", row.exhibit));
+      if (row.index) sources.append(link("SEC filing index", row.index));
+      manual.append(sources);
+      const automatic = node("section", null, "part");
+      automatic.append(node("h3", "Automated retrieval"));
+      if (row.matches === null) {
+        automatic.append(node("p", "This 8-K and its exhibit come from a separate manual review."));
+      } else {
+        const blocks = row.matches === 1 ? " text block" : " text blocks";
+        automatic.append(node("p", row.matches + blocks + " matched the explicit hurricane name. The matcher locates evidence for review."));
+      }
+      detail.append(manual, automatic);
+    }
+
+    function renderRevision(rows) {
+      const update = rows.find(row => row.status === "revised_prior");
+      const baseline = update && rows.find(row => row.accession === update.prior);
+      revision.hidden = !baseline;
+      const value = document.getElementById("revision-value");
+      const sources = document.getElementById("revision-sources");
+      value.replaceChildren();
+      sources.replaceChildren();
+      if (!baseline) return;
+      value.textContent = usd(baseline.amount) + " in " + day.format(new Date(baseline.accepted)) + " → " +
+        usd(update.amount) + " in " + day.format(new Date(update.accepted)) + ". Both figures are gross estimates.";
+      sources.append(link("Initial SEC estimate", baseline.url), link("Revised SEC estimate", update.url));
+    }
+
+    function render(preferLatest) {
+      const matching = records.filter(matchIssuer);
+      const visible = matching.filter(row => row.accepted <= cutoff);
+      if (preferLatest || !visible.some(row => row.accession === selection)) {
+        selection = visible.length ? visible[visible.length - 1].accession : null;
+      }
+      document.getElementById("applied-time").textContent = "As of " + timeText(cutoff);
+      document.getElementById("visible-count").textContent = "Filings in view: " + visible.length;
+      previous.disabled = !matching.some(row => row.accepted < cutoff);
+      next.disabled = !matching.some(row => row.accepted > cutoff);
+      renderList(visible);
+      renderDetail(visible.find(row => row.accession === selection));
+      renderRevision(visible);
+    }
+
+    document.getElementById("controls").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const parsed = Date.parse(dateInput.value + "Z");
+      invalid.hidden = Number.isFinite(parsed);
+      if (Number.isFinite(parsed)) showDate(parsed);
+    });
+    issuerInput.addEventListener("change", () => render(false));
+    previous.addEventListener("click", () => {
+      const earlier = records.filter(row => matchIssuer(row) && row.accepted < cutoff);
+      if (earlier.length) showDate(earlier[earlier.length - 1].accepted);
+    });
+    next.addEventListener("click", () => {
+      const later = records.find(row => matchIssuer(row) && row.accepted > cutoff);
+      if (later) showDate(later.accepted);
+    });
+    render(false);
+  </script>
+</body>
+</html>
