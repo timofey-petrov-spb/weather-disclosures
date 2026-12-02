@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ian-hci-gross",
+    "status": "revised",
+    "before_usd": 970000000,
+    "after_usd": 847500000,
+    "basis": "gross",
+    "reason": "The Q3 MD&A gives a pre-tax consolidated gross Ian loss estimate in full dollars. Its two same-paragraph gross component estimates expressly include LAE and add to $970,000,000. The annual consolidated Note 14 estimate covers all insurance lines and includes LAE. The in-scope notes heading puts $847,500 in thousands, or $847,500,000. The amounts are estimates before reinsurance."
+  },
+  {
+    "id": "ian-uve-gross",
+    "status": "repeated",
+    "before_usd": 1000000000,
+    "after_usd": 1000000000,
+    "basis": "gross",
+    "reason": "Both management highlights give the same approximately $1 billion gross ultimate estimate, anchored to Ian in the same original paragraph. Repetition means the reported rounded value was unchanged, with underlying precision unavailable. The net retention and reinsurance tower are separate quantities."
+  }
+]

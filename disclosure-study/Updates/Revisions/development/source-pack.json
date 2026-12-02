@@ -1,0 +1,187 @@
+[
+  {
+    "id": "ian-hci-gross",
+    "event": "Hurricane Ian",
+    "issuer": "HCI Group, Inc.",
+    "before": {
+      "text": "On a pre-tax consolidated basis, estimated gross losses related to Hurricane Ian totaled $970,000,000.",
+      "unit_context": "",
+      "event_anchor": "Hurricane Ian",
+      "scope_context": "including loss adjustment expenses, for HCPCI and TypTap",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm",
+      "accepted_at_utc": "2022-11-09T21:01:52.000Z",
+      "accession": "0000950170-22-023815",
+      "proof": {
+        "original_html_sha256": "94d4a05e49e3194ab3fa8689ab4d85ec58a3c19bb2d6dc05ca028160913c9ef1",
+        "text": {
+          "block": 5113,
+          "start": 231,
+          "end": 333,
+          "block_sha256": "d33030b2237bb5c1430ced4c1295d63a7beee3a6f7c38ec67738acf7e53d5f71"
+        },
+        "event_anchor": {
+          "block": 5113,
+          "start": 23,
+          "end": 36
+        },
+        "scope_context": {
+          "block": 5113,
+          "start": 461,
+          "end": 517,
+          "block_sha256": "d33030b2237bb5c1430ced4c1295d63a7beee3a6f7c38ec67738acf7e53d5f71"
+        },
+        "section_heading": {
+          "block": 5112,
+          "start": 0,
+          "end": 23,
+          "block_sha256": "cf74db8280626455b876af037f7d58141dbfc2f0349b5211d67b220990213c3e"
+        },
+        "additional_evidence": {
+          "gross_components": {
+            "block": 5113,
+            "start": 523,
+            "end": 552,
+            "block_sha256": "d33030b2237bb5c1430ced4c1295d63a7beee3a6f7c38ec67738acf7e53d5f71"
+          }
+        },
+        "component_context": {
+          "block": 5113,
+          "start": 439,
+          "end": 567,
+          "block_sha256": "d33030b2237bb5c1430ced4c1295d63a7beee3a6f7c38ec67738acf7e53d5f71"
+        }
+      },
+      "component_context": "Gross loss estimates, including loss adjustment expenses, for HCPCI and TypTap were $550,518,000 and $419,482,000, respectively."
+    },
+    "after": {
+      "text": "Gross losses and LAE related to Hurricane Ian were estimated at $847,500",
+      "unit_context": "Amounts in thousands",
+      "event_anchor": "Hurricane Ian",
+      "scope_context": "for all insurance lines of business",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm",
+      "accepted_at_utc": "2023-03-10T21:09:32.000Z",
+      "accession": "0000950170-23-007271",
+      "proof": {
+        "original_html_sha256": "10fd0adb2bab164e485109222f95a25b995295a18f74280d3f81c663cc2990f0",
+        "text": {
+          "block": 4662,
+          "start": 231,
+          "end": 303,
+          "block_sha256": "0cab5a7ca25f5da6a5c7beb1766e2cb1daf0fd544122f12825c977f67c16d2aa"
+        },
+        "event_anchor": {
+          "block": 4662,
+          "start": 23,
+          "end": 36
+        },
+        "unit_context": {
+          "block": 4594,
+          "start": 1,
+          "end": 21,
+          "block_sha256": "f3bbf53d79ad05780335ef11ef5cc19de67eda6fde817250bab263c3d47f353a"
+        },
+        "scope_context": {
+          "block": 4662,
+          "start": 304,
+          "end": 339,
+          "block_sha256": "0cab5a7ca25f5da6a5c7beb1766e2cb1daf0fd544122f12825c977f67c16d2aa"
+        },
+        "section_heading": {
+          "block": 4569,
+          "start": 0,
+          "end": 46,
+          "block_sha256": "4268843b5cf4a5a884e807c6ee064ca70f4a8e678ff30512023b22b2f1cc31a9"
+        },
+        "additional_evidence": {
+          "unit_scope": {
+            "block": 4593,
+            "start": 0,
+            "end": 42,
+            "block_sha256": "96a803ffca85c035bfba97395da10233b4c50043bb033e524fc21e5bf89066e8"
+          },
+          "unit_confirmation_after_page_break": {
+            "block": 4666,
+            "start": 1,
+            "end": 21,
+            "block_sha256": "f3bbf53d79ad05780335ef11ef5cc19de67eda6fde817250bab263c3d47f353a"
+          },
+          "subsidiary_one": {
+            "block": 4662,
+            "start": 351,
+            "end": 359,
+            "block_sha256": "0cab5a7ca25f5da6a5c7beb1766e2cb1daf0fd544122f12825c977f67c16d2aa"
+          },
+          "subsidiary_two": {
+            "block": 4662,
+            "start": 395,
+            "end": 403,
+            "block_sha256": "0cab5a7ca25f5da6a5c7beb1766e2cb1daf0fd544122f12825c977f67c16d2aa"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "ian-uve-gross",
+    "event": "Hurricane Ian",
+    "issuer": "Universal Insurance Holdings, Inc.",
+    "before": {
+      "text": "Current estimates for UVE’s gross ultimate loss is approximately $1 billion",
+      "unit_context": "",
+      "event_anchor": "Hurricane Ian",
+      "scope_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm",
+      "accepted_at_utc": "2022-11-02T20:31:49.000Z",
+      "accession": "0000891166-22-000114",
+      "proof": {
+        "original_html_sha256": "cd7f25fb5fd2196a8420a34a6b34003b89449bb709178bb1ec93ebdb3756686f",
+        "text": {
+          "block": 2938,
+          "start": 186,
+          "end": 261,
+          "block_sha256": "a623ccbd2cb1f4626f43c1a1a75e82bf91b4e0f09a2ab2a7b60e41d5f23f3cc1"
+        },
+        "event_anchor": {
+          "block": 2938,
+          "start": 25,
+          "end": 38
+        },
+        "section_heading": {
+          "block": 2937,
+          "start": 0,
+          "end": 51,
+          "block_sha256": "2e0b5e9ebc9918a9e8c51bd632a6296f3ea6780c0a1a36627c6d791d99d3f468"
+        }
+      }
+    },
+    "after": {
+      "text": "Current estimates for UVE’s gross ultimate loss is approximately $1 billion",
+      "unit_context": "",
+      "event_anchor": "Hurricane Ian",
+      "scope_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm",
+      "accepted_at_utc": "2023-02-28T21:21:05.000Z",
+      "accession": "0000891166-23-000022",
+      "proof": {
+        "original_html_sha256": "8899cfdb88573be9389815e8d094225048408ab10fcf1b7822a01b9366893e14",
+        "text": {
+          "block": 1600,
+          "start": 186,
+          "end": 261,
+          "block_sha256": "9b43e600b14b317bc41f809238f53347f1a18a9a0201057a3934ba1a0c1eb2ef"
+        },
+        "event_anchor": {
+          "block": 1600,
+          "start": 25,
+          "end": 38
+        },
+        "section_heading": {
+          "block": 1599,
+          "start": 0,
+          "end": 38,
+          "block_sha256": "bf938cca8d12a5ee1c47a30c0d0d570482ca5894f7f0170cb17c33c1430226f4"
+        }
+      }
+    }
+  }
+]

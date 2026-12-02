@@ -1,0 +1,19 @@
+{
+  "method": "comparable issuer storm-loss amounts",
+  "frozen_utc": "2026-12-02T15:07:31Z",
+  "sha256": {
+    "method.py": "07b61a884f69053d8ad19b168c99707d5ea9e9dfa6024de5b123c2527d2567ca",
+    "test_method.py": "c3dfda03937e27c38af00034c0253c455056c79969c75c501d13fab9ad76ab93",
+    "development/source-pack.json": "7f1559d450bf65445a6d9c4a5105d8ec2d174217ffdccd1db44928b27b231d2e",
+    "development/reference.json": "f1d264b7ad1e4e1cab69251d945e6352b0b4084cd64e0daf05bfe568ad6cff8a"
+  },
+  "runtime": "Python 3.10 or later, standard library only.",
+  "interface": "compare_pair(pair, *, target_basis=None) returns a single comparable reported amount pair or a review decision. CLI reads an array of pairs.",
+  "source_offsets": "Evidence preserves literal quotes and zero-based, end-exclusive character spans within the identified supplied field. Optional event_anchor, scope_context and component_context must come from the same SEC source and applicable event scope. A unit_context string or object with text and URL can supply the applicable reporting unit.",
+  "scope": "The compared loss candidates share the event, gross or net basis, estimate status and LAE basis. The method uses literal source amounts, applicable unit headings and, where possible, exact same-source reconciliation of gross LAE components. Period-only, paid, premium, coverage, pooled-event and segment values are outside the comparison. Ambiguous values and changes within the printed approximate precision are sent to review. A repeated rounded estimate describes the reported number. It does not disclose underlying unrounded changes. Explicit target_basis is available for a requested basis in full-document review and stays unset for open supplied-pair evaluation.",
+  "development": "Two independently sourced HCI and Universal Ian development pairs plus nine synthetic tests. The independent pairs were not opened during implementation, testing or freeze.",
+  "reproduction_from_revisions_directory": [
+    "python -m unittest -v test_method",
+    "python method.py development/source-pack.json /path/to/development-results.json"
+  ]
+}
