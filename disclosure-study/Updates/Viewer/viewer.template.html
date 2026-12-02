@@ -133,7 +133,7 @@
     </div>
 
     <section class="revision" id="revision" aria-labelledby="revision-title" hidden>
-      <h2 id="revision-title">HCI Group’s revised gross loss estimate</h2>
+      <h2 id="revision-title">Source-checked revision for HCI Group</h2>
       <p id="revision-value"></p>
       <div id="revision-sources"></div>
     </section>
@@ -160,6 +160,7 @@
     const previous = document.getElementById("previous");
     const next = document.getElementById("next");
     const invalid = document.getElementById("invalid");
+    const comparisonResults = "https://github.com/timofey-petrov-spb/weather-disclosures/blob/main/disclosure-study/Updates/Revisions/full-results.json";
     const numbers = new Intl.NumberFormat("en-US", {maximumFractionDigits: 3});
     const day = new Intl.DateTimeFormat("en-US", {timeZone: "UTC", month: "short", day: "numeric", year: "numeric"});
     const clock = new Intl.DateTimeFormat("en-GB", {timeZone: "UTC", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23"});
@@ -238,6 +239,43 @@
       }
     }
 
+    function renderRetrieval(row) {
+      const section = node("section", null, "part");
+      section.append(node("h3", "Automated retrieval"));
+      if (row.release_matches) {
+        const counts = row.release_matches.map(document => document.role + " (" + document.count + ")");
+        section.append(node("p", "Blocks matching Hurricane Ian by source: " + counts.join(", ") + "."));
+      } else {
+        const blocks = row.matches === 1 ? " text block matched " : " text blocks matched ";
+        section.append(node("p", row.matches + blocks + "the explicit hurricane name."));
+      }
+      return section;
+    }
+
+    function renderComparison(row) {
+      const result = row.comparison;
+      const section = node("section", null, "part");
+      section.append(node("h3", "Automated comparison of gross estimates"));
+      if (result.status === "review") {
+        section.append(node("p", "No comparable gross estimate found in this report by the replay."));
+      } else if (result.status === "repeated") {
+        const amount = (result.approximate ? "about " : "") + usd(result.after_amount);
+        section.append(node("p", "Repeated at " + amount + ". Both full reports give the same estimate at the reported precision."));
+      } else {
+        section.append(node("div", usd(result.before_amount) + " → " + usd(result.after_amount), "amount"));
+        if (result.unit_label) {
+          section.append(node("p", "The annual note is headed “" + result.unit_label + "”. The replay applied that scale to the estimate."));
+        }
+      }
+      const sources = node("nav", null, "source-links");
+      sources.setAttribute("aria-label", "Comparison sources");
+      sources.append(link("Previous SEC report", result.prior_url),
+        link("Current SEC report", row.url),
+        link("Full replay results", comparisonResults));
+      section.append(sources);
+      return section;
+    }
+
     function renderDetail(row) {
       detail.replaceChildren();
       if (!row) {
@@ -260,15 +298,8 @@
       if (row.exhibit) sources.append(link("SEC evidence exhibit", row.exhibit));
       if (row.index) sources.append(link("SEC filing index", row.index));
       manual.append(sources);
-      const automatic = node("section", null, "part");
-      automatic.append(node("h3", "Automated retrieval"));
-      if (row.matches === null) {
-        automatic.append(node("p", "This 8-K and its exhibit come from a separate manual review."));
-      } else {
-        const blocks = row.matches === 1 ? " text block" : " text blocks";
-        automatic.append(node("p", row.matches + blocks + " matched the explicit hurricane name. The matcher locates evidence for review."));
-      }
-      detail.append(manual, automatic);
+      detail.append(manual, renderRetrieval(row));
+      if (row.comparison) detail.append(renderComparison(row));
     }
 
     function renderRevision(rows) {

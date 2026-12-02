@@ -1,4 +1,4 @@
-"""Rebuild the autonomous Ian SEC timeline from the fixed source reviews."""
+"""Rebuild the Ian SEC timeline from source reviews and recorded replays."""
 
 from datetime import datetime
 import json
@@ -71,12 +71,18 @@ def periodic_rows():
 
 
 def early_rows():
+    hits = {row["accession"]: row for row in load(UPDATES / "release-hits.json")}
     for row in load(UPDATES / "Early/source-review.json")["filings"]:
+        hit = hits.pop(row["accession"])
         selected = [source for source in row["exhibits"] if source.get("financial_measure")]
         if len(selected) != 1:
             raise ValueError(f"Expected one sourced example from the exhibit: {row['accession']}")
         exhibit = selected[0]
         measure = exhibit["financial_measure"]
+        counts = {source["url"]: len(source["blocks"]) for source in hit["documents"]}
+        if (hit["accepted_at_utc"] != row["accepted_at_utc"] or hit["index_url"] != row["index"]["url"] or
+                set(counts) != {row["primary"]["url"], *(source["url"] for source in row["exhibits"])}):
+            raise ValueError(f"8-K retrieval and source review disagree: {row['accession']}")
         yield {
             **base(row, row["ticker"], row["primary"]["url"], row["index"]["url"], "8-K"),
             "exhibit": exhibit["url"],
@@ -85,12 +91,60 @@ def early_rows():
             "qualifier": "approximately" if "approximate" in measure["qualifier"] else measure["qualifier"],
             "status": "early_disclosure", "label": "Early disclosure",
             "note": exhibit["note"], "quote": exhibit["quote"],
-            "section": "EX-99.1 filed with this 8-K", "matches": None,
+            "section": "EX-99.1 filed with this 8-K",
+            "release_matches": [
+                {"role": "Primary 8-K", "count": counts[row["primary"]["url"]]},
+                *({"role": source["form"], "count": counts[source["url"]]} for source in row["exhibits"]),
+            ],
         }
+    if hits:
+        raise ValueError("An early 8-K retrieval record has no source review")
+
+
+def add_comparisons(rows):
+    revision_dir = UPDATES / "Revisions"
+    result = load(revision_dir / "full-results.json")
+    unit_evidence = {
+        row["after"]["accession"]: row["after"]
+        for row in load(revision_dir / "development/source-pack.json")
+        if row["after"]["unit_context"]
+    }
+    by_id = {row["accession"]: row for row in rows}
+    reports = {row["accession"]: row for row in result["reports"]}
+    if set(reports) != set(by_id) or len(result["adjacent_pairs"]) != 4:
+        raise ValueError("Unexpected coverage in the full-report comparison")
+    for pair in result["adjacent_pairs"]:
+        before, after = by_id[pair["before"]], by_id[pair["after"]]
+        if before["ticker"] != after["ticker"] or before["accepted"] >= after["accepted"] or "comparison" in after:
+            raise ValueError(f"Invalid comparison dates or issuer: {pair['after']}")
+        if any((row["url"], row["accepted_at_utc"]) !=
+               (reports[row["accession"]]["url"], reports[row["accession"]]["accepted_at_utc"]) for row in (before, after)):
+            raise ValueError(f"Comparison source differs from the timeline: {pair['after']}")
+        comparison = {"status": pair["status"], "prior_url": before["url"]}
+        if pair["status"] in {"revised", "repeated"}:
+            candidate, = pair["candidates"]
+            if candidate["status"] != pair["status"]:
+                raise ValueError(f"Comparison candidates disagree: {pair['after']}")
+            comparison.update(
+                before_amount=candidate["before_usd"], after_amount=candidate["after_usd"],
+                approximate=before["qualifier"] == after["qualifier"] == "approximately",
+            )
+            if evidence := unit_evidence.get(pair["after"]):
+                proof = evidence["proof"]
+                supporting = {after_block for _, after_block in candidate["supporting_block_pairs"]}
+                block = next(row for row in reports[pair["after"]]["selected"] if row["block"] == proof["text"]["block"])
+                if (block["block"] not in supporting or block["sha256"] != proof["text"]["block_sha256"] or
+                        block["units_block"] != proof["unit_context"]["block"]):
+                    raise ValueError(f"Annual units do not match the confirmed comparison: {pair['after']}")
+                comparison["unit_label"] = evidence["unit_context"]
+        elif pair["status"] != "review" or pair["candidates"]:
+            raise ValueError(f"Unhandled full-report comparison result: {pair['after']}")
+        after["comparison"] = comparison
 
 
 def build():
     periodic, early = list(periodic_rows()), list(early_rows())
+    add_comparisons(periodic)
     rows = sorted(periodic + early, key=lambda row: row["accepted"])
     if (len(periodic), len(early)) != (6, 3) or len({row["accession"] for row in rows}) != 9:
         raise ValueError("The fixed viewer dataset must contain six periodic and three early accessions")
