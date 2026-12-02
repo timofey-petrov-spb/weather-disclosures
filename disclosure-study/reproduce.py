@@ -173,6 +173,13 @@ def main():
                 comparable = result["reference_counts"].get("revised", 0) + result["reference_counts"].get("repeated", 0)
                 print(f"Ian {name} passage pairs: {result['exact_assertions']}/{comparable} comparable pairs exact, "
                       f"{result['wrong_assertions']} incorrect comparisons.")
+            scoped = revision_dir / "scoped"
+            if (scoped / "evaluate.py").is_file():
+                updated = json.loads(run(scoped / "evaluate.py", "--check"))
+                new = updated["prospective_helene_milton"]["scoped_v2"]
+                print(f"Helene/Milton prospective pairs: {new['exact_assertions']} exact, "
+                      f"{new['withheld_comparable']} comparable revisions sent to review, "
+                      f"{new['wrong_assertions']} incorrect automatic comparisons.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

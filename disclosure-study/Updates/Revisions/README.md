@@ -2,6 +2,8 @@
 
 HCI's quarterly report put gross Hurricane Ian losses at **$970,000,000**. Its annual note printed **$847,500**, under a heading that specified thousands of dollars. Both amounts include loss adjustment expenses. On the six original HCI and Universal filings, the new comparison recovered **HCI's $122.5m downward revision** and the **repeat of Universal's approximately $1bn estimate**. These were known development cases. [HCI quarterly report](https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm) · [Annual note 14](https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm) · [Full-filing output and block locations](full-results.json)
 
+**Follow-up on a second set of storms.** A scope-aware version recovered a second repeat on the known Ian pairs. It missed all three actual revisions in five new pairs from Helene and Milton. See the table cells behind the misses and the reason two identical $57m figures at Heritage cover different costs. [Five-pair test and filing links](scoped/README.md)
+
 ### What happened on other insurers?
 
 A separate source-selection pass fixed seven passage pairs from six insurers. Each received the same question about comparable gross or net loss estimates. The original screen issued **one exact comparison**. Markel repeated **$850m of gross losses and adjustment expenses in its program services and fronting operations**. The result belongs to those operations. The rule withheld two other comparable pairs and all four pairs requiring review. The one revision in this test was missed. [Cases and SEC links](holdout/source-pack.json) · [All seven decisions](holdout/score.json) · [Method freeze](freeze.json)

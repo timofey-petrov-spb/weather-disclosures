@@ -1,0 +1,17 @@
+{
+  "evaluate.py": "f08d97e922a70b7498a778e1eb64b28131494a2c45993f38493dd285f35cde8f",
+  "freeze.json": "0bd9804379a62f3a89f09b95a0fe12e593e89a4e6069bf858b3a0cb0489ea6ef",
+  "holdout/independent-reference.json": "5033ecb4b3113deba1eb7119770156b7ef717687ecde793a71d4574488363222",
+  "holdout/provenance-correction.md": "a4386eb0b6cf4d7512e70953064ee49c4879b87ee290b3ea6a99378863ecd306",
+  "holdout/reference.json": "55bc57bfb57a3cd642124f5f186c314d8ba83fda962785bc5ec893cc33b8dbc1",
+  "holdout/scope-conditions.md": "a0b3f8b49dbafe04d5c649d5d9bd8b3e7c5755b32df4bae47b4fdf2e551bf023",
+  "holdout/second-review.json": "41c4487bf075536a734f57b5826e4755e1b7d484a44286cdcf8b1b1fc045a839",
+  "holdout/selection.md": "3be93b38a7d6870acc8dd9f26d50400859049da3f70cf70f2af1d0d583c8633f",
+  "holdout/source-pack.json": "ae73cf810007c2c451f50f5d437e970c81993e08b47e785060994e0b11c60562",
+  "holdout/source-proof.json": "1ceaeb149b8e302b2adbfbb53c2af260c5935b8a164b4b9adbe1660326589ab1",
+  "holdout/verify-sources.md": "de50692ebec4a7ade4918c66881d45e91b09d63288637b1bca98bde2ce5048f9",
+  "holdout/verify_sources.py": "c1a9aa84b2ef078e76297b5dff8e715a62f4ee7595511047b74b8f122032f410",
+  "method_v2.py": "0e25de3fdaede6c8f4a9a02955090f975111491348757df1d804e939bca3c830",
+  "results.json": "223320cbab85ba2bc5ad71245062457a0a01b709d9f42e2f8c04c7ffa242813a",
+  "test_method_v2.py": "80f89fc5a2e0aa28b27317e176b2439eb220738779a34968400123e032bfb54e"
+}

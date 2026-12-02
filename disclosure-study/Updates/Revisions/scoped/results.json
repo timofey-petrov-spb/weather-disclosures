@@ -1,0 +1,844 @@
+{
+  "initial_examples": {
+    "pairs": 2,
+    "reference_counts": {
+      "revised": 1,
+      "repeated": 1
+    },
+    "frozen_v1": {
+      "exact_assertions": 2,
+      "wrong_assertions": 0,
+      "withheld_comparable": 0,
+      "withheld_noncomparable": 0
+    },
+    "scoped_v2": {
+      "exact_assertions": 2,
+      "wrong_assertions": 0,
+      "withheld_comparable": 0,
+      "withheld_noncomparable": 0
+    },
+    "items": [
+      {
+        "id": "ian-hci-gross",
+        "issuer": "HCI Group, Inc.",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "revised",
+          "basis": "gross",
+          "before_usd": 970000000,
+          "after_usd": 847500000
+        },
+        "outcome": "exact_assertions",
+        "prediction": {
+          "id": "ian-hci-gross",
+          "status": "revised",
+          "before_usd": 970000000,
+          "after_usd": 847500000,
+          "basis": "gross",
+          "delta_usd": -122500000,
+          "reason": "matching_source_attributed_amounts_and_reported_scope",
+          "before_evidence": {
+            "start": 0,
+            "end": 102,
+            "quote": "On a pre-tax consolidated basis, estimated gross losses related to Hurricane Ian totaled $970,000,000.",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm",
+            "amount": {
+              "start": 89,
+              "end": 101,
+              "quote": "$970,000,000",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+            },
+            "event": {
+              "start": 0,
+              "end": 102,
+              "quote": "On a pre-tax consolidated basis, estimated gross losses related to Hurricane Ian totaled $970,000,000.",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+            },
+            "unit": {
+              "start": 89,
+              "end": 101,
+              "quote": "$970,000,000",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm",
+              "source": "printed_full_dollars",
+              "factor": 1
+            },
+            "scope": {
+              "start": 0,
+              "end": 56,
+              "quote": "including loss adjustment expenses, for HCPCI and TypTap",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+            },
+            "lae": "included",
+            "lae_evidence": {
+              "start": 0,
+              "end": 128,
+              "quote": "Gross loss estimates, including loss adjustment expenses, for HCPCI and TypTap were $550,518,000 and $419,482,000, respectively.",
+              "within": "component_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+            },
+            "comparable_scope": {
+              "key": "issuer_wide",
+              "kind": "explicit_issuer_wide",
+              "proof": {
+                "start": 13,
+                "end": 31,
+                "quote": "consolidated basis",
+                "within": "text",
+                "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+              }
+            }
+          },
+          "after_evidence": {
+            "start": 0,
+            "end": 72,
+            "quote": "Gross losses and LAE related to Hurricane Ian were estimated at $847,500",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm",
+            "amount": {
+              "start": 64,
+              "end": 72,
+              "quote": "$847,500",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+            },
+            "event": {
+              "start": 0,
+              "end": 72,
+              "quote": "Gross losses and LAE related to Hurricane Ian were estimated at $847,500",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+            },
+            "unit": {
+              "start": 0,
+              "end": 20,
+              "quote": "Amounts in thousands",
+              "within": "unit_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm",
+              "source": "source_unit_heading",
+              "factor": 1000
+            },
+            "scope": {
+              "start": 0,
+              "end": 35,
+              "quote": "for all insurance lines of business",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+            },
+            "lae": "included",
+            "lae_evidence": {
+              "start": 0,
+              "end": 72,
+              "quote": "Gross losses and LAE related to Hurricane Ian were estimated at $847,500",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+            },
+            "comparable_scope": {
+              "key": "issuer_wide",
+              "kind": "explicit_issuer_wide",
+              "proof": {
+                "start": 0,
+                "end": 23,
+                "quote": "for all insurance lines",
+                "within": "scope_context",
+                "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+              }
+            }
+          },
+          "before_accession": "0000950170-22-023815",
+          "after_accession": "0000950170-23-007271",
+          "before_accepted_at_utc": "2022-11-09T21:01:52.000Z",
+          "after_accepted_at_utc": "2023-03-10T21:09:32.000Z"
+        }
+      },
+      {
+        "id": "ian-uve-gross",
+        "issuer": "Universal Insurance Holdings, Inc.",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "repeated",
+          "basis": "gross",
+          "before_usd": 1000000000,
+          "after_usd": 1000000000
+        },
+        "outcome": "exact_assertions",
+        "prediction": {
+          "id": "ian-uve-gross",
+          "status": "repeated",
+          "before_usd": 1000000000,
+          "after_usd": 1000000000,
+          "basis": "gross",
+          "delta_usd": 0,
+          "reason": "matching_source_attributed_amounts_and_reported_scope",
+          "before_evidence": {
+            "start": 0,
+            "end": 75,
+            "quote": "Current estimates for UVE\u2019s gross ultimate loss is approximately $1 billion",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm",
+            "amount": {
+              "start": 65,
+              "end": 75,
+              "quote": "$1 billion",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm"
+            },
+            "event": {
+              "start": 0,
+              "end": 13,
+              "quote": "Hurricane Ian",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm"
+            },
+            "unit": {
+              "start": 65,
+              "end": 75,
+              "quote": "$1 billion",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm",
+              "source": "printed_currency_and_scale",
+              "factor": 1000000000
+            },
+            "scope": null,
+            "lae": "unstated",
+            "lae_evidence": null,
+            "comparable_scope": {
+              "key": "reported_subject:uve",
+              "kind": "reported_subject",
+              "proof": {
+                "start": 8,
+                "end": 47,
+                "quote": "estimates for UVE\u2019s gross ultimate loss",
+                "within": "text",
+                "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm"
+              },
+              "limit": "The comparison uses the reporting subject as named in the supplied text."
+            }
+          },
+          "after_evidence": {
+            "start": 0,
+            "end": 75,
+            "quote": "Current estimates for UVE\u2019s gross ultimate loss is approximately $1 billion",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm",
+            "amount": {
+              "start": 65,
+              "end": 75,
+              "quote": "$1 billion",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm"
+            },
+            "event": {
+              "start": 0,
+              "end": 13,
+              "quote": "Hurricane Ian",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm"
+            },
+            "unit": {
+              "start": 65,
+              "end": 75,
+              "quote": "$1 billion",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm",
+              "source": "printed_currency_and_scale",
+              "factor": 1000000000
+            },
+            "scope": null,
+            "lae": "unstated",
+            "lae_evidence": null,
+            "comparable_scope": {
+              "key": "reported_subject:uve",
+              "kind": "reported_subject",
+              "proof": {
+                "start": 8,
+                "end": 47,
+                "quote": "estimates for UVE\u2019s gross ultimate loss",
+                "within": "text",
+                "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm"
+              },
+              "limit": "The comparison uses the reporting subject as named in the supplied text."
+            }
+          },
+          "before_accession": "0000891166-22-000114",
+          "after_accession": "0000891166-23-000022",
+          "before_accepted_at_utc": "2022-11-02T20:31:49.000Z",
+          "after_accepted_at_utc": "2023-02-28T21:21:05.000Z"
+        }
+      }
+    ]
+  },
+  "previously_scored_ian": {
+    "pairs": 7,
+    "reference_counts": {
+      "revised": 1,
+      "repeated": 2,
+      "review": 4
+    },
+    "frozen_v1": {
+      "exact_assertions": 1,
+      "wrong_assertions": 0,
+      "withheld_comparable": 2,
+      "withheld_noncomparable": 4
+    },
+    "scoped_v2": {
+      "exact_assertions": 2,
+      "wrong_assertions": 0,
+      "withheld_comparable": 1,
+      "withheld_noncomparable": 4
+    },
+    "items": [
+      {
+        "id": "LP01",
+        "issuer": "Markel",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 70000000,
+          "after_usd": 46200000
+        },
+        "outcome": "withheld_comparable",
+        "prediction": {
+          "id": "LP01",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "unconfirmed_comparable_scope_or_loss_basis",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0001096343-22-000137",
+          "after_accession": "0001096343-23-000033",
+          "before_accepted_at_utc": "2022-11-01T20:32:34.000Z",
+          "after_accepted_at_utc": "2023-02-17T21:33:39.000Z"
+        }
+      },
+      {
+        "id": "LP02",
+        "issuer": "Markel",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "repeated",
+          "basis": "gross",
+          "before_usd": 850000000,
+          "after_usd": 850000000
+        },
+        "outcome": "exact_assertions",
+        "prediction": {
+          "id": "LP02",
+          "status": "repeated",
+          "before_usd": 850000000,
+          "after_usd": 850000000,
+          "basis": "gross",
+          "delta_usd": 0,
+          "reason": "matching_source_attributed_amounts_and_reported_scope",
+          "before_evidence": {
+            "start": 0,
+            "end": 145,
+            "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm",
+            "amount": {
+              "start": 45,
+              "end": 59,
+              "quote": "$850.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm"
+            },
+            "event": {
+              "start": 0,
+              "end": 145,
+              "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm"
+            },
+            "unit": {
+              "start": 45,
+              "end": 59,
+              "quote": "$850.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm",
+              "source": "printed_currency_and_scale",
+              "factor": 1000000
+            },
+            "scope": null,
+            "lae": "included",
+            "lae_evidence": {
+              "start": 0,
+              "end": 145,
+              "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm"
+            },
+            "comparable_scope": {
+              "key": "program services and other fronting operations",
+              "kind": "named_program_scope",
+              "proof": {
+                "start": 71,
+                "end": 117,
+                "quote": "program services and other fronting operations",
+                "within": "text",
+                "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm"
+              }
+            }
+          },
+          "after_evidence": {
+            "start": 0,
+            "end": 145,
+            "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm",
+            "amount": {
+              "start": 45,
+              "end": 59,
+              "quote": "$850.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+            },
+            "event": {
+              "start": 0,
+              "end": 145,
+              "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+            },
+            "unit": {
+              "start": 45,
+              "end": 59,
+              "quote": "$850.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm",
+              "source": "printed_currency_and_scale",
+              "factor": 1000000
+            },
+            "scope": null,
+            "lae": "included",
+            "lae_evidence": {
+              "start": 0,
+              "end": 145,
+              "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+            },
+            "comparable_scope": {
+              "key": "program services and other fronting operations",
+              "kind": "named_program_scope",
+              "proof": {
+                "start": 71,
+                "end": 117,
+                "quote": "program services and other fronting operations",
+                "within": "text",
+                "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+              }
+            }
+          },
+          "before_accession": "0001096343-22-000137",
+          "after_accession": "0001096343-24-000025",
+          "before_accepted_at_utc": "2022-11-01T20:32:34.000Z",
+          "after_accepted_at_utc": "2024-02-23T21:32:41.000Z"
+        }
+      },
+      {
+        "id": "LP03",
+        "issuer": "Hagerty, Inc.",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "repeated",
+          "basis": "net",
+          "before_usd": 10000000,
+          "after_usd": 10000000
+        },
+        "outcome": "exact_assertions",
+        "prediction": {
+          "id": "LP03",
+          "status": "repeated",
+          "before_usd": 10000000,
+          "after_usd": 10000000,
+          "basis": "net",
+          "delta_usd": 0,
+          "reason": "matching_source_attributed_amounts_and_reported_scope",
+          "before_evidence": {
+            "start": 0,
+            "end": 109,
+            "quote": "Net income (loss) and Adjusted EBITDA include $10.0 million of estimated net losses related to Hurricane Ian.",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm",
+            "amount": {
+              "start": 46,
+              "end": 59,
+              "quote": "$10.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm"
+            },
+            "event": {
+              "start": 59,
+              "end": 109,
+              "quote": " of estimated net losses related to Hurricane Ian.",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm"
+            },
+            "unit": {
+              "start": 46,
+              "end": 59,
+              "quote": "$10.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm",
+              "source": "printed_currency_and_scale",
+              "factor": 1000000
+            },
+            "lae": "unstated",
+            "lae_evidence": null,
+            "comparable_scope": {
+              "key": "earnings_context:net_income+adjusted_ebitda",
+              "kind": "same_reported_earnings_measures",
+              "proof": {
+                "start": 0,
+                "end": 46,
+                "quote": "Net income (loss) and Adjusted EBITDA include ",
+                "within": "text",
+                "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm"
+              },
+              "limit": "The stated earnings measures match. The excerpt supplies no independent segment allocation."
+            },
+            "net_definition": {
+              "kind": "as_reported_net",
+              "proof": null,
+              "limit": "Net is the stated loss label. Reinsurance or tax treatment remains unverified."
+            }
+          },
+          "after_evidence": {
+            "start": 0,
+            "end": 146,
+            "quote": "Net income (loss) and Adjusted EBITDA for the year ended December 31, 2022 include $10.0 million of estimated net losses related to Hurricane Ian.",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm",
+            "amount": {
+              "start": 83,
+              "end": 96,
+              "quote": "$10.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm"
+            },
+            "event": {
+              "start": 96,
+              "end": 146,
+              "quote": " of estimated net losses related to Hurricane Ian.",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm"
+            },
+            "unit": {
+              "start": 83,
+              "end": 96,
+              "quote": "$10.0 million",
+              "within": "text",
+              "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm",
+              "source": "printed_currency_and_scale",
+              "factor": 1000000
+            },
+            "lae": "unstated",
+            "lae_evidence": null,
+            "comparable_scope": {
+              "key": "earnings_context:net_income+adjusted_ebitda",
+              "kind": "same_reported_earnings_measures",
+              "proof": {
+                "start": 0,
+                "end": 83,
+                "quote": "Net income (loss) and Adjusted EBITDA for the year ended December 31, 2022 include ",
+                "within": "text",
+                "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm"
+              },
+              "limit": "The stated earnings measures match. The excerpt supplies no independent segment allocation."
+            },
+            "net_definition": {
+              "kind": "as_reported_net",
+              "proof": null,
+              "limit": "Net is the stated loss label. Reinsurance or tax treatment remains unverified."
+            }
+          },
+          "before_accession": "0001840776-22-000147",
+          "after_accession": "0001840776-23-000021",
+          "before_accepted_at_utc": "2022-11-10T21:14:55.000Z",
+          "after_accepted_at_utc": "2023-03-14T20:12:25.000Z"
+        }
+      },
+      {
+        "id": "LP04",
+        "issuer": "The Allstate Corporation",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "LP04",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000899051-22-000071",
+          "after_accession": "0000899051-23-000020",
+          "before_accepted_at_utc": "2022-10-19T20:54:45.000Z",
+          "after_accepted_at_utc": "2023-02-16T22:32:22.000Z"
+        }
+      },
+      {
+        "id": "LP05",
+        "issuer": "CNA Financial Corporation",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "LP05",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000021175-22-000094",
+          "after_accession": "0000021175-24-000007",
+          "before_accepted_at_utc": "2022-10-31T14:15:22.000Z",
+          "after_accepted_at_utc": "2024-02-06T12:33:17.000Z"
+        }
+      },
+      {
+        "id": "LP06",
+        "issuer": "United Insurance Holdings Corp.",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "LP06",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0001401521-22-000120",
+          "after_accession": "0001401521-23-000012",
+          "before_accepted_at_utc": "2022-11-09T21:13:42.000Z",
+          "after_accepted_at_utc": "2023-02-10T22:18:13.000Z"
+        }
+      },
+      {
+        "id": "LP07",
+        "issuer": "Kinsale Capital Group, Inc.",
+        "event": "Hurricane Ian",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "LP07",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0001669162-23-000009",
+          "after_accession": "0001669162-25-000010",
+          "before_accepted_at_utc": "2023-02-24T21:07:44.000Z",
+          "after_accepted_at_utc": "2025-02-21T21:11:20.000Z"
+        }
+      }
+    ]
+  },
+  "prospective_helene_milton": {
+    "pairs": 5,
+    "reference_counts": {
+      "revised": 3,
+      "review": 2
+    },
+    "frozen_v1": {
+      "exact_assertions": 0,
+      "wrong_assertions": 0,
+      "withheld_comparable": 3,
+      "withheld_noncomparable": 2
+    },
+    "scoped_v2": {
+      "exact_assertions": 0,
+      "wrong_assertions": 0,
+      "withheld_comparable": 3,
+      "withheld_noncomparable": 2
+    },
+    "items": [
+      {
+        "id": "NX01",
+        "issuer": "RenaissanceRe Holdings Ltd.",
+        "event": "Hurricane Helene",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 181065000,
+          "after_usd": 217767000
+        },
+        "outcome": "withheld_comparable",
+        "prediction": {
+          "id": "NX01",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000913144-24-000125",
+          "after_accession": "0000913144-25-000009",
+          "before_accepted_at_utc": "2024-11-07T21:33:34.000Z",
+          "after_accepted_at_utc": "2025-02-12T21:18:21.000Z"
+        }
+      },
+      {
+        "id": "NX02",
+        "issuer": "Cincinnati Financial Corporation",
+        "event": "Hurricane Helene",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 178000000,
+          "after_usd": 233000000
+        },
+        "outcome": "withheld_comparable",
+        "prediction": {
+          "id": "NX02",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000020286-24-000063",
+          "after_accession": "0000020286-25-000009",
+          "before_accepted_at_utc": "2024-10-24T20:10:03.000Z",
+          "after_accepted_at_utc": "2025-02-24T19:41:13.000Z"
+        }
+      },
+      {
+        "id": "NX03",
+        "issuer": "HCI Group, Inc.",
+        "event": "Hurricane Helene",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 40000000,
+          "after_usd": 43000000
+        },
+        "outcome": "withheld_comparable",
+        "prediction": {
+          "id": "NX03",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000950170-24-124033",
+          "after_accession": "0000950170-25-029999",
+          "before_accepted_at_utc": "2024-11-08T21:00:39.000Z",
+          "after_accepted_at_utc": "2025-02-28T21:09:02.000Z"
+        }
+      },
+      {
+        "id": "NX04",
+        "issuer": "Heritage Insurance Holdings, Inc.",
+        "event": "Hurricane Milton",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX04",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0001193125-24-241445",
+          "after_accession": "0001193125-25-052029",
+          "before_accepted_at_utc": "2024-10-23T11:31:27.000Z",
+          "after_accepted_at_utc": "2025-03-11T21:03:57.000Z"
+        }
+      },
+      {
+        "id": "NX05",
+        "issuer": "Arch Capital Group Ltd.",
+        "event": "Hurricane Milton",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX05",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000947484-24-000144",
+          "after_accession": "0000947484-25-000008",
+          "before_accepted_at_utc": "2024-11-07T21:30:33.000Z",
+          "after_accepted_at_utc": "2025-02-10T21:07:44.000Z"
+        }
+      }
+    ]
+  },
+  "prospective_source_review": {
+    "pairs": 5,
+    "matching": 5,
+    "differing_fields": {},
+    "readers_using_full_context": [
+      "NX03"
+    ]
+  }
+}
