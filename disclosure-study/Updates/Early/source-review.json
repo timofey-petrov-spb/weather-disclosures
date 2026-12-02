@@ -1,0 +1,151 @@
+{
+  "public_nhc_at_utc": "2022-09-28T19:10:00Z",
+  "nhc_source": "https://www.nhc.noaa.gov/archive/2022/al09/al092022.update.09281909.shtml",
+  "coverage": {
+    "eligible_8k": 3,
+    "eligible_8k_amendments": 0,
+    "official_indexes_checked": 3,
+    "primary_documents_reviewed": 3,
+    "ex99_earnings_or_press_releases_reviewed": 3
+  },
+  "filings": [
+    {
+      "ticker": "UVE",
+      "cik": "0000891166",
+      "accession": "0000891166-22-000107",
+      "accepted_at_utc": "2022-10-11T21:13:37.000Z",
+      "items": "7.01",
+      "index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/0000891166-22-000107-index.htm",
+        "bytes": 10603,
+        "sha256": "d72e367938af1be7c52947c77b5e7ee04e3a810945c3bbcce858fb3b47aeaf7e",
+        "accepted_eastern": "2022-10-11T17:13:37-04:00"
+      },
+      "primary": {
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/uve-20221011.htm",
+        "bytes": 43771,
+        "sha256": "7fdaf9898d312cc2045175392e87948e4d769222f3ee7da3bd4234e44bcdc04b",
+        "form": "8-K",
+        "status": "metadata_only",
+        "note": "Item 7.01 announces an Ian update and points to Exhibit 99.1; the primary form gives no issuer loss, claims or operational outcome."
+      },
+      "exhibits": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm",
+          "bytes": 10046,
+          "sha256": "1281e295aa5ecdcd14463ea8f19a2bc33a92ba542e4be87741a035d9372a388d",
+          "form": "EX-99.1",
+          "status": "issuer_effect",
+          "note": "Issued an approximately $1 billion gross ultimate loss estimate. The $3 billion figure in the same sentence is its reinsurance tower; net exposure was described in terms of subsidiary retentions.",
+          "quote": "Universal estimates its overall gross ultimate loss to be approximately $1 billion",
+          "quote_word_count": 12,
+          "financial_measure": {
+            "role": "gross_ultimate_loss",
+            "usd": 1000000000,
+            "qualifier": "approximate issuer estimate before reinsurance"
+          }
+        }
+      ]
+    },
+    {
+      "ticker": "UVE",
+      "cik": "0000891166",
+      "accession": "0000891166-22-000109",
+      "accepted_at_utc": "2022-10-27T20:23:45.000Z",
+      "items": "2.02,9.01",
+      "index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/0000891166-22-000109-index.htm",
+        "bytes": 10688,
+        "sha256": "f890f0e6e59f6fb45bd95b1d10cc48979173e30c92853b7f009775f64f6b8ed9",
+        "accepted_eastern": "2022-10-27T16:23:45-04:00"
+      },
+      "primary": {
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/uve-20221027.htm",
+        "bytes": 44013,
+        "sha256": "364f4f50b47b35836fd181aa6bcaf3d3095918c406d774974706659c2b3df71a",
+        "form": "8-K",
+        "status": "metadata_only",
+        "note": "Item 2.02 announces September quarterly earnings and points to Exhibit 99.1; the primary form supplies no Ian-related issuer effect."
+      },
+      "exhibits": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/a3q22uveex-991xearningspre.htm",
+          "bytes": 551550,
+          "sha256": "72b0e1e1c85cadd8ebc4c04e38b76c10a329922e3e2d744e34dfd9ac9eb50f55",
+          "form": "EX-99.1",
+          "status": "issuer_effect",
+          "note": "The earnings exhibit reports $111.0 million of retained Hurricane Ian losses and repeats the $1 billion gross estimate. These are separate measures.",
+          "quote": "$111.0 million of retained Hurricane Ian losses",
+          "quote_word_count": 7,
+          "financial_measure": {
+            "role": "retained_loss",
+            "usd": 111000000,
+            "qualifier": "quarterly earnings release, retained Hurricane Ian losses"
+          }
+        }
+      ]
+    },
+    {
+      "ticker": "HCI",
+      "cik": "0001400810",
+      "accession": "0000950170-22-023268",
+      "accepted_at_utc": "2022-11-08T21:30:16.000Z",
+      "items": "2.02",
+      "index": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/0000950170-22-023268-index.htm",
+        "bytes": 10167,
+        "sha256": "10b0a7460e49270f50f4c84198c0ba5d1b515fd64d2cd9ceb0ec1a8bde5bb9a2",
+        "accepted_eastern": "2022-11-08T16:30:16-05:00"
+      },
+      "primary": {
+        "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-20221108.htm",
+        "bytes": 61458,
+        "sha256": "e02e1dc2076452505c3a7c50f8d9db9f23b0087ef28f965767b9433a76ab6c4d",
+        "form": "8-K",
+        "status": "metadata_only",
+        "note": "Item 2.02 gives the earnings release and call arrangements. The primary form supplies no Ian-related issuer effect."
+      },
+      "exhibits": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm",
+          "bytes": 1197549,
+          "sha256": "ba519fe38db7250078e81f79b71c041b4cead2f4e44942c98a62c28514f3334d",
+          "form": "EX-99.1",
+          "status": "issuer_effect",
+          "note": "The quarterly earnings exhibit explicitly reports a $12.6 million adjustment reducing retrospective reinsurance benefits due to Ian. It also discusses claims consistent with views disclosed in October.",
+          "quote": "reduce benefits under a multi-year reinsurance contract with retrospective provisions as a result of Hurricane Ian.",
+          "quote_word_count": 16,
+          "financial_measure": {
+            "role": "retrospective_reinsurance_benefit_reduction",
+            "usd": 12600000,
+            "qualifier": "quarterly accounting adjustment, distinct from estimated net storm losses"
+          }
+        }
+      ]
+    }
+  ],
+  "first_by_issuer": [
+    {
+      "ticker": "HCI",
+      "accession": "0000950170-22-023268",
+      "accepted_at_utc": "2022-11-08T21:30:16.000Z",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/0000950170-22-023268-index.htm",
+      "disclosure_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm",
+      "periodic_accession": "0000950170-22-023815",
+      "periodic_accepted_at_utc": "2022-11-09T21:01:52.000Z",
+      "periodic_index_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/0000950170-22-023815-index.htm",
+      "lead_seconds": 84696
+    },
+    {
+      "ticker": "UVE",
+      "accession": "0000891166-22-000107",
+      "accepted_at_utc": "2022-10-11T21:13:37.000Z",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/0000891166-22-000107-index.htm",
+      "disclosure_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm",
+      "periodic_accession": "0000891166-22-000114",
+      "periodic_accepted_at_utc": "2022-11-02T20:31:49.000Z",
+      "periodic_index_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/0000891166-22-000114-index.htm",
+      "lead_seconds": 1898292
+    }
+  ]
+}

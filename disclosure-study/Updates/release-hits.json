@@ -1,0 +1,81 @@
+[
+  {
+    "accession": "0000891166-22-000107",
+    "cik": "0000891166",
+    "accepted_at_utc": "2022-10-11T21:13:37.000Z",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/0000891166-22-000107-index.htm",
+    "documents": [
+      {
+        "role": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/uve-20221011.htm",
+        "sha256": "7fdaf9898d312cc2045175392e87948e4d769222f3ee7da3bd4234e44bcdc04b",
+        "blocks": [
+          43
+        ]
+      },
+      {
+        "role": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm",
+        "sha256": "1281e295aa5ecdcd14463ea8f19a2bc33a92ba542e4be87741a035d9372a388d",
+        "blocks": [
+          2,
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "accession": "0000891166-22-000109",
+    "cik": "0000891166",
+    "accepted_at_utc": "2022-10-27T20:23:45.000Z",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/0000891166-22-000109-index.htm",
+    "documents": [
+      {
+        "role": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/uve-20221027.htm",
+        "sha256": "364f4f50b47b35836fd181aa6bcaf3d3095918c406d774974706659c2b3df71a",
+        "blocks": []
+      },
+      {
+        "role": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/a3q22uveex-991xearningspre.htm",
+        "sha256": "72b0e1e1c85cadd8ebc4c04e38b76c10a329922e3e2d744e34dfd9ac9eb50f55",
+        "blocks": [
+          8,
+          314,
+          326
+        ]
+      }
+    ]
+  },
+  {
+    "accession": "0000950170-22-023268",
+    "cik": "0001400810",
+    "accepted_at_utc": "2022-11-08T21:30:16.000Z",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/0000950170-22-023268-index.htm",
+    "documents": [
+      {
+        "role": "primary",
+        "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-20221108.htm",
+        "sha256": "e02e1dc2076452505c3a7c50f8d9db9f23b0087ef28f965767b9433a76ab6c4d",
+        "blocks": []
+      },
+      {
+        "role": "EX-99.1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm",
+        "sha256": "ba519fe38db7250078e81f79b71c041b4cead2f4e44942c98a62c28514f3334d",
+        "blocks": [
+          3,
+          8,
+          13,
+          15,
+          23,
+          26,
+          634,
+          763
+        ]
+      }
+    ]
+  }
+]

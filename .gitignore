@@ -8,4 +8,5 @@ __pycache__/
 *.py[cod]
 disclosure-study/**/filing-text.json.gz
 /context-run/
+/ian-cache/
 disclosure-study/**/continuous-source-pack.json

@@ -1,0 +1,36 @@
+[
+  {
+    "issuer": "HCI",
+    "eligible_8k": 1,
+    "first_10q_utc": "2022-11-09T21:01:52.000Z",
+    "primary_only": {
+      "hit_filings": 0,
+      "first_accession": null,
+      "first_hit_utc": null,
+      "seconds_before_first_10q": null
+    },
+    "primary_and_exhibits": {
+      "hit_filings": 1,
+      "first_accession": "0000950170-22-023268",
+      "first_hit_utc": "2022-11-08T21:30:16.000Z",
+      "seconds_before_first_10q": 84696
+    }
+  },
+  {
+    "issuer": "UVE",
+    "eligible_8k": 2,
+    "first_10q_utc": "2022-11-02T20:31:49.000Z",
+    "primary_only": {
+      "hit_filings": 1,
+      "first_accession": "0000891166-22-000107",
+      "first_hit_utc": "2022-10-11T21:13:37.000Z",
+      "seconds_before_first_10q": 1898292
+    },
+    "primary_and_exhibits": {
+      "hit_filings": 2,
+      "first_accession": "0000891166-22-000107",
+      "first_hit_utc": "2022-10-11T21:13:37.000Z",
+      "seconds_before_first_10q": 1898292
+    }
+  }
+]

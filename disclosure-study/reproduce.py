@@ -157,6 +157,15 @@ def main():
         full_filings(root)
         attribution(root, scratch)
         direct_evidence(root)
+        if (root / "Updates" / "audit.py").is_file():
+            updates = root / "Updates"
+            score = compare(json.loads(run(updates / "audit.py")), updates / "score.json")
+            releases = compare(json.loads(run(updates / "early_hits.py")), updates / "release-score.json")
+            with_exhibits = sum(row["primary_and_exhibits"]["hit_filings"] for row in releases)
+            primary_only = sum(row["primary_only"]["hit_filings"] for row in releases)
+            print(f"\nIan archived replay: {score['true_leads']}/{score['relevant']} relevant periodic filings; "
+                  f"{score['within_named_block']}/{score['observations']} selected proofs in named blocks. "
+                  f"Early 8-K leads: {primary_only} primary-only, {with_exhibits} including exhibits.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

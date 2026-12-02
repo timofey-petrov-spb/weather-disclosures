@@ -1,0 +1,74 @@
+{
+  "filings": 6,
+  "relevant": 6,
+  "true_leads": 6,
+  "false_leads": 0,
+  "negative_filings": 0,
+  "matched_blocks": 84,
+  "block_types": {
+    "first_seen": 40,
+    "new_text": 42,
+    "repeated_text": 2
+  },
+  "observations": 6,
+  "located": 6,
+  "within_named_block": 6,
+  "within_one_neighbor": 6,
+  "after_collapsing_repeats": 6,
+  "items": [
+    {
+      "accession": "0000891166-22-000114",
+      "lead": true,
+      "relevant": true,
+      "occurrences": 2,
+      "named_block": true,
+      "with_neighbors": true,
+      "queue_with_neighbors": true
+    },
+    {
+      "accession": "0000950170-22-023815",
+      "lead": true,
+      "relevant": true,
+      "occurrences": 1,
+      "named_block": true,
+      "with_neighbors": true,
+      "queue_with_neighbors": true
+    },
+    {
+      "accession": "0000891166-23-000022",
+      "lead": true,
+      "relevant": true,
+      "occurrences": 1,
+      "named_block": true,
+      "with_neighbors": true,
+      "queue_with_neighbors": true
+    },
+    {
+      "accession": "0000950170-23-007271",
+      "lead": true,
+      "relevant": true,
+      "occurrences": 1,
+      "named_block": true,
+      "with_neighbors": true,
+      "queue_with_neighbors": true
+    },
+    {
+      "accession": "0000891166-23-000044",
+      "lead": true,
+      "relevant": true,
+      "occurrences": 1,
+      "named_block": true,
+      "with_neighbors": true,
+      "queue_with_neighbors": true
+    },
+    {
+      "accession": "0000950170-23-020482",
+      "lead": true,
+      "relevant": true,
+      "occurrences": 1,
+      "named_block": true,
+      "with_neighbors": true,
+      "queue_with_neighbors": true
+    }
+  ]
+}

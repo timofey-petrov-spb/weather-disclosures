@@ -1,0 +1,80 @@
+{
+  "public_nhc_at_utc": "2022-09-28T19:10:00Z",
+  "nhc_source": "https://www.nhc.noaa.gov/archive/2022/al09/al092022.update.09281909.shtml",
+  "forms": [
+    "8-K",
+    "8-K/A"
+  ],
+  "issuers": [
+    {
+      "ticker": "HCI",
+      "issuer": "HCI Group, Inc.",
+      "cik": "0001400810",
+      "submissions_url": "https://data.sec.gov/submissions/CIK0001400810.json",
+      "submissions_sha256": "63aa2d25a61521dcfc18239195a99da7efdb851a6d099470aa3055fb1c2c8267",
+      "archive_sources": [],
+      "first_periodic": {
+        "accession": "0000950170-22-023815",
+        "form": "10-Q",
+        "accepted_at_utc": "2022-11-09T21:01:52.000Z",
+        "filing_date": "2022-11-09",
+        "report_date": "2022-09-30",
+        "items": "",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/0000950170-22-023815-index.htm",
+        "primary_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+      },
+      "eligible": [
+        {
+          "accession": "0000950170-22-023268",
+          "form": "8-K",
+          "accepted_at_utc": "2022-11-08T21:30:16.000Z",
+          "filing_date": "2022-11-08",
+          "report_date": "2022-11-08",
+          "items": "2.02",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/0000950170-22-023268-index.htm",
+          "primary_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-20221108.htm"
+        }
+      ]
+    },
+    {
+      "ticker": "UVE",
+      "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+      "cik": "0000891166",
+      "submissions_url": "https://data.sec.gov/submissions/CIK0000891166.json",
+      "submissions_sha256": "75253abf1cf0893d47de6da37385a5b9dd89454067fd11df67a51f28379f5004",
+      "archive_sources": [],
+      "first_periodic": {
+        "accession": "0000891166-22-000114",
+        "form": "10-Q",
+        "accepted_at_utc": "2022-11-02T20:31:49.000Z",
+        "filing_date": "2022-11-02",
+        "report_date": "2022-09-30",
+        "items": "",
+        "index_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/0000891166-22-000114-index.htm",
+        "primary_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm"
+      },
+      "eligible": [
+        {
+          "accession": "0000891166-22-000107",
+          "form": "8-K",
+          "accepted_at_utc": "2022-10-11T21:13:37.000Z",
+          "filing_date": "2022-10-11",
+          "report_date": "2022-10-11",
+          "items": "7.01",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/0000891166-22-000107-index.htm",
+          "primary_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/uve-20221011.htm"
+        },
+        {
+          "accession": "0000891166-22-000109",
+          "form": "8-K",
+          "accepted_at_utc": "2022-10-27T20:23:45.000Z",
+          "filing_date": "2022-10-27",
+          "report_date": "2022-10-27",
+          "items": "2.02,9.01",
+          "index_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/0000891166-22-000109-index.htm",
+          "primary_url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/uve-20221027.htm"
+        }
+      ]
+    }
+  ]
+}

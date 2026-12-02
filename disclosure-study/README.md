@@ -2,6 +2,8 @@
 
 2 December 2026 · Hurricane Disclosures · Mila × MSCI Challenge 7
 
+[Hurricane Ian: two insurers, early 8-K releases and later estimate revisions](Updates/README.md)
+
 [Reproduce the published counts](reproduce.py) · [Test of 16 proposed storm-related amounts across two successive panels](Direct_Evidence/README.md) · [Reconstruction from continuous SEC paragraphs](Direct_Evidence/Context/README.md)
 
 [Follow-up on nine Hurricane Beryl excerpts](Beryl/README.md)

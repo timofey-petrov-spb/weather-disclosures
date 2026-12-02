@@ -4,6 +4,8 @@ A research pilot initiated by Timofey Petrov for his Mila × MSCI application. T
 
 [One-page research note (PDF)](research-note.pdf) · [Two-storm extraction test](disclosure-study/External/README.md) · [Full-filing search](disclosure-study/Full_Filings/README.md) · [Challenge description](https://www.msci-institute.com/education/research-challenges/mila-and-msci-institute-ai-research-challenge/)
 
+**How much earlier could an analyst see Hurricane Ian's impact?** Universal's roughly $1bn gross ultimate loss estimate appeared in an SEC press-release exhibit almost 22 days before its 10-Q. The same event-name search found one of three early 8-Ks using the primary documents alone and all three when the exhibits were included. A separate six-report replay shows how HCI's estimate moved from $970m to $847.5m and why the automated comparison needed an analyst to recognize that revision. [Follow the Ian disclosures, with all nine SEC filings](disclosure-study/Updates/README.md).
+
 **Worked example — what did Penn know about its Hurricane Laura claim?** One filing reported a $50.6m insurance receivable with zero cash received through quarter end. A later filing reported a $47.5m advance. By the end of 2023 the company reported $100.8m in cumulative property-damage proceeds and separately described $19.6m received for business interruption during 2023. [Read the six-filing chronology or replay it as of a date](disclosure-study/Direct_Evidence/Penn_Laura/README.md).
 
 ## What survives a change of storm or reporting period?

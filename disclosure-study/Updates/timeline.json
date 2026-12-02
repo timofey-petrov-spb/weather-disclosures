@@ -1,0 +1,758 @@
+[
+  {
+    "accession": "0000891166-22-000114",
+    "cik": "0000891166",
+    "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+    "form": "10-Q",
+    "accepted_at_utc": "2022-11-02T20:31:49.000Z",
+    "report_period": "2022-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm",
+    "previous_accession": null,
+    "visible_blocks": 4667,
+    "lead": true,
+    "matches": [
+      {
+        "block": 2214,
+        "block_sha256": "077309dd2e048fe4a2da408a4e15aa3a17d41355d60f3be5da86f158136ed08b",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2345,
+        "block_sha256": "bafd19373e651b85f66d8850f0c83bb04aadeedbc5ca3c006c88efab8aca2c31",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2740,
+        "block_sha256": "984e02b4864220c2b02134a23c350c1bb0f7b40c9a63600b279d6b26a68fbd6f",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2938,
+        "block_sha256": "a623ccbd2cb1f4626f43c1a1a75e82bf91b4e0f09a2ab2a7b60e41d5f23f3cc1",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2942,
+        "block_sha256": "b9c4fd5abd7d8c07a3ef4e11db02d74cc4887e02807e5ed79059f5706afbc988",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2949,
+        "block_sha256": "50752952c7b990d1bea9358462362ecd2f2cd0c1a07bad97344d23cfee53bca1",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3166,
+        "block_sha256": "0440b3840bf5afa5e2dbdedf54d67d6b8507651eef909a546fd77f37caed0a11",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3171,
+        "block_sha256": "a1b191012ec223422cb72806b1282657e2df74feaa1e8c0e32ebffd8e0a10be0",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3175,
+        "block_sha256": "4d9d0ecd32ea23c3f268b7b6093ad1a7b546559accb02cf3fa60bc46bdbeccdc",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3316,
+        "block_sha256": "cf990dc0f95c054d82b979c35c72c8c00b8e56c4a398f53c581c02dc6376003a",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3326,
+        "block_sha256": "2cf582f827bcf4d8603ac02650f79e79ba25d39d0b85718daefe3572cc247b03",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3387,
+        "block_sha256": "0e785e59c00b3fe5a421a6f217b869b5232749f4ea8f8ad1c10fc17b34867039",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3389,
+        "block_sha256": "04f1f740c55606607eeada0f3c310807413afc2fe2ef4b16613d1bec901d4a67",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3399,
+        "block_sha256": "83fbe3a012313caee0fe8d5d18e9070906d71486d43dc0a8e9112963811d6e2e",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3612,
+        "block_sha256": "3f7514a22d3c421861cb1ea01ebdc9a3dde2fc84639ee1af27ff93cb7c85b865",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3621,
+        "block_sha256": "7e5ae96c80b32007961fc0511e19da6b6bc9b4a8afac0bd9680c4113477cee43",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3762,
+        "block_sha256": "6163a6ff763c93c75748102c59435620d9948b8fac4327e725d45120f2c0edcc",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3772,
+        "block_sha256": "77cc07d402f0d79fa8c32b666cebc903e8513b3d3bc769cb60fc0737cbd3b7ff",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3833,
+        "block_sha256": "6e55e2764a75362c0c1e48fb5fb2f3426400474a3261aab5045a8e867722cdb6",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3835,
+        "block_sha256": "92640e768307ae8cf8e7959547dd1351f0d8298b94e8fe59c103ef0c18e8ebe1",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3872,
+        "block_sha256": "af09838c055b37fc9e98e74e2bd729a76c0dc1266d8c2c96e4daa5aec9561cd4",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3878,
+        "block_sha256": "847fa6f760d21340094969989f41a3bda9fb3606e79a2d95f5f3f56d4135781b",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3891,
+        "block_sha256": "75196849f42d9f9eca54b87b23131fc748c19a4111ba5e1a156d1e2de8cf0da8",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      }
+    ]
+  },
+  {
+    "accession": "0000950170-22-023815",
+    "cik": "0001400810",
+    "issuer": "HCI Group, Inc.",
+    "form": "10-Q",
+    "accepted_at_utc": "2022-11-09T21:01:52.000Z",
+    "report_period": "2022-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm",
+    "previous_accession": null,
+    "visible_blocks": 5984,
+    "lead": true,
+    "matches": [
+      {
+        "block": 1645,
+        "block_sha256": "cf74db8280626455b876af037f7d58141dbfc2f0349b5211d67b220990213c3e",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1646,
+        "block_sha256": "48457aed20e3cbb41947003597237cb6799da84a7ae6dd1c346741d8e641048c",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1647,
+        "block_sha256": "1a56727fb708b0127ca5c2a984a85dc3e72396158c303f338c33611a1fbe3268",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1648,
+        "block_sha256": "c5eb5fea9dc34043b7427828daceba1346224e17b6aa38bbc2993329f901461b",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3388,
+        "block_sha256": "577e39231bff8b7384ece9d59f0f966203bf9504f78617b0c5b249f871586641",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 3490,
+        "block_sha256": "46a208ec6cf3192c07a9b2df4ccdf502bddc836d48f1b171d96d382a235abe48",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5112,
+        "block_sha256": "cf74db8280626455b876af037f7d58141dbfc2f0349b5211d67b220990213c3e",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5113,
+        "block_sha256": "d33030b2237bb5c1430ced4c1295d63a7beee3a6f7c38ec67738acf7e53d5f71",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5114,
+        "block_sha256": "53c36a65367d5248b5e6aaf3b155d74190977a558cd267fa0a897c9a71d93c83",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5115,
+        "block_sha256": "c5eb5fea9dc34043b7427828daceba1346224e17b6aa38bbc2993329f901461b",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5359,
+        "block_sha256": "954fb860dbfc715d701ab970989a20795cfbbc9434fd9855dd0ac745705926a5",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5388,
+        "block_sha256": "3f4b05ee9a421640a319325ce5f0ef8cb61bb32ad8a49104d1f9d06508a544c7",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5395,
+        "block_sha256": "84f86eb2c93a7e069c3ed443b48da37b5ec5de2027a0336d1206b89b68b23125",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5398,
+        "block_sha256": "ee26d0888d473d786b437ab0f304a867781f5f16f251c96ead3dc3f54eccaa95",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5404,
+        "block_sha256": "55e3f8a685887440769f3ed5d7124932dbb10765a11e324b7311c50b98b63eda",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5432,
+        "block_sha256": "52c6d1acf7833b738d32d003321080021edca7739c088c5b4fd0cdd9ff2e0373",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5514,
+        "block_sha256": "4ee6e1bee11c97f8b643aca0273f7c29862e4ec381939d202aa7fdeaa99e16a9",
+        "type": "first_seen",
+        "reason": "first_observed_report",
+        "prior_block": null,
+        "numbers": []
+      }
+    ]
+  },
+  {
+    "accession": "0000891166-23-000022",
+    "cik": "0000891166",
+    "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+    "form": "10-K",
+    "accepted_at_utc": "2023-02-28T21:21:05.000Z",
+    "report_period": "2022-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm",
+    "previous_accession": "0000891166-22-000114",
+    "visible_blocks": 7324,
+    "lead": true,
+    "matches": [
+      {
+        "block": 167,
+        "block_sha256": "554cfb7cca63d73444b4a4b9f17102ed9493959972d2bca9b1c5670d99d01883",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1600,
+        "block_sha256": "9b43e600b14b317bc41f809238f53347f1a18a9a0201057a3934ba1a0c1eb2ef",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1604,
+        "block_sha256": "8fae3d2a4f3e9b461a7cbd15ea77501efa16cac7f4c41948c2e1972c9068a4ac",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1613,
+        "block_sha256": "67c1ca20f408da3f4c23e8aa9c59dd35a15b6387f8237098779b59c9cc38016f",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1777,
+        "block_sha256": "05441b2fdc8649af9cb94f58e89eafc4c68f8d35fff1256ce0e3ca80acee1ce3",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1780,
+        "block_sha256": "8fddd29073d95f4e5d4800116d8eedfeeecb197a3258a087aa56b92b0a03487e",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1786,
+        "block_sha256": "6f582b23f5381ba6c979b2e7b398f85b6fd324eaef152e913c6004230e0365b1",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1793,
+        "block_sha256": "f8ab259f22a87e9c1a65ed2d67eb1b13ec0682cd09784a71aa96d9bee88e81ea",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1795,
+        "block_sha256": "4caf6682285ff77b0f32e001fee8a8ed6845aaa890bfab938b23f6d01296eb43",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1856,
+        "block_sha256": "3ec6d618f3ecda246968e4308b5350b4f9ec6fc15ea771227e21b2c2540897ef",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2287,
+        "block_sha256": "3eeb55e4e220e32348bc9fe5fbf1d5b16e38fabb054d40ccb8da87c195c5253c",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2292,
+        "block_sha256": "96c769658c5cc89a9660a7a9b2c183739ccd4cd917817a4803bb04ea6feb3190",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2297,
+        "block_sha256": "d203a06f12616ab27b33ec6d6d7340e440812c1f7da72f1457c69e57820e319c",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2298,
+        "block_sha256": "098f662b1bd8cd7e841351381564f17718764e90fda2c4618dd164de377698c0",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2304,
+        "block_sha256": "b674448b5be7a6f5ffcb18818bd052c591b4887295fed06e93d39db564986690",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2306,
+        "block_sha256": "16fe8db480de011aef322a5203d43dcb68581647fa3805467ba86015e95ff401",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 6512,
+        "block_sha256": "169923c92ac2aeb02db2bed2de6778be46059e1843bc16b4bb45d8f124022767",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 6513,
+        "block_sha256": "f8ab259f22a87e9c1a65ed2d67eb1b13ec0682cd09784a71aa96d9bee88e81ea",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 6550,
+        "block_sha256": "984e02b4864220c2b02134a23c350c1bb0f7b40c9a63600b279d6b26a68fbd6f",
+        "type": "repeated_text",
+        "reason": "same_text_after_whitespace",
+        "prior_block": 2740,
+        "numbers": []
+      },
+      {
+        "block": 6650,
+        "block_sha256": "de966e63e9008ae2b49e77294f74f631dda71a9fb07e09a5d78787a1ec42a4db",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      }
+    ]
+  },
+  {
+    "accession": "0000950170-23-007271",
+    "cik": "0001400810",
+    "issuer": "HCI Group, Inc.",
+    "form": "10-K",
+    "accepted_at_utc": "2023-03-10T21:09:32.000Z",
+    "report_period": "2022-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm",
+    "previous_accession": "0000950170-22-023815",
+    "visible_blocks": 8412,
+    "lead": true,
+    "matches": [
+      {
+        "block": 845,
+        "block_sha256": "3f104f2e65c6053c6a7270903ab64de8f750e7b67f10f54437259eb672fd8697",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 873,
+        "block_sha256": "815e881be3056dd7d13555edbf1edba836f342a9ebe08fdf089ea7552fc700e4",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 881,
+        "block_sha256": "43f555fad1f05b157207bd3a212353b929df4f89158255cb815553369f6cc701",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 884,
+        "block_sha256": "bf4e42439043b54462e5046b381992f1f8464c964ff9707e873ba2ebf474c029",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 1040,
+        "block_sha256": "564a154c913cef52af35165a43eba56c5a820588687c42b39b963d99664f5a7e",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 4551,
+        "block_sha256": "1edf5b5f31e4e341ab0ad23921657904901fcaa4f9b566ec7dc349f95f60d0d1",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 4557,
+        "block_sha256": "ccd6632904ade269aae616a8eeca0bd1c7ff0ff4df37ae37115c4d8894207d1b",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 4558,
+        "block_sha256": "f7904e6e8cd1e3db6025c40998e02a8ec1039c6f38b567006b4397a556d0cd9f",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 4662,
+        "block_sha256": "0cab5a7ca25f5da6a5c7beb1766e2cb1daf0fd544122f12825c977f67c16d2aa",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5508,
+        "block_sha256": "5343e48900cb82621c3224e64c7eed9acb909fbae5af16f4a3766ce34c02aef0",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5624,
+        "block_sha256": "74b5d046584efa976adbf295a819b4316523f54d5bd373c399788cd94b57d0d3",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 5733,
+        "block_sha256": "74b5d046584efa976adbf295a819b4316523f54d5bd373c399788cd94b57d0d3",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      }
+    ]
+  },
+  {
+    "accession": "0000891166-23-000044",
+    "cik": "0000891166",
+    "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+    "form": "10-Q",
+    "accepted_at_utc": "2023-05-02T20:23:31.000Z",
+    "report_period": "2023-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000044/uve-20230331.htm",
+    "previous_accession": "0000891166-23-000022",
+    "visible_blocks": 3313,
+    "lead": true,
+    "matches": [
+      {
+        "block": 2130,
+        "block_sha256": "984e02b4864220c2b02134a23c350c1bb0f7b40c9a63600b279d6b26a68fbd6f",
+        "type": "repeated_text",
+        "reason": "same_text_after_whitespace",
+        "prior_block": 6550,
+        "numbers": []
+      },
+      {
+        "block": 2318,
+        "block_sha256": "af73201d7210ea67f98fcf75191a4aeb0fb76efe86086079d41291e600c448fc",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2553,
+        "block_sha256": "282e571730ecc5d5a8ae8994b239e67907594948d95e270907ebe2ca59cc4407",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2558,
+        "block_sha256": "e0644cb2d898b2f23dac4d7418cd30afe1c691ab5144d6c6cd6e63d916c110e6",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2562,
+        "block_sha256": "0df125fba3a9a0804bc104cf6e620ee9dba9e3ee8ddc6f044fe3c7e7fac07217",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2575,
+        "block_sha256": "984bb00c6d6ae2710c4b17affb785f83f6e8023c97681fdedfd171f40d2a5934",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2678,
+        "block_sha256": "01910c502b4deb12c2a560aec93f634ea4691350cded76f94659ae2229b42fce",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2679,
+        "block_sha256": "684bab8c257206b33371dd74fbbf8a2c7e833642fdc273316c30bc59d185b6db",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2683,
+        "block_sha256": "0dfa94c1ef4f892439edc72db989fd21857a5038d12311c6ab73137419213aae",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2689,
+        "block_sha256": "1b1b9e4048ed00ecd4f23b62e30daf2606c2b22a39ff1c8693653c7033fb5e95",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      },
+      {
+        "block": 2695,
+        "block_sha256": "36b9d05ca6f2a8828130e2ef851f6369cbcb870f92746c4131a558178eb44426",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      }
+    ]
+  },
+  {
+    "accession": "0000950170-23-020482",
+    "cik": "0001400810",
+    "issuer": "HCI Group, Inc.",
+    "form": "10-Q",
+    "accepted_at_utc": "2023-05-10T20:01:48.000Z",
+    "report_period": "2023-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023020482/hci-20230331.htm",
+    "previous_accession": "0000950170-23-007271",
+    "visible_blocks": 4051,
+    "lead": true,
+    "matches": [
+      {
+        "block": 3645,
+        "block_sha256": "549fbe84b64c1aea27d51b5521c8ad52a34ee0c3bf8baffd6373c29920e37405",
+        "type": "new_text",
+        "reason": "no_compatible_number_frame",
+        "prior_block": null,
+        "numbers": []
+      }
+    ]
+  }
+]
