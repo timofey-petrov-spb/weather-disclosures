@@ -1,0 +1,51 @@
+{
+  "input_sha256": "ae73cf810007c2c451f50f5d437e970c81993e08b47e785060994e0b11c60562",
+  "independent_reference_sha256": "5033ecb4b3113deba1eb7119770156b7ef717687ecde793a71d4574488363222",
+  "items": [
+    {
+      "id": "NX01",
+      "status": "revised",
+      "before_usd": 181065000,
+      "after_usd": 217767000,
+      "basis": "net",
+      "reason": "The two consolidated tables provide Helene-specific claims and claim expenses incurred, net, in the Helene column and in USD thousands. The local parentheses mark an expense contribution to results. The output uses the corresponding positive loss magnitudes, which rose by $36.702m. Reinstatement premiums and the separate underwriting/common-shareholder impact rows are excluded.",
+      "requires_full_context": false
+    },
+    {
+      "id": "NX02",
+      "status": "revised",
+      "before_usd": 178000000,
+      "after_usd": 233000000,
+      "basis": "net",
+      "reason": "The matched September 25\u201328 Helene event row and Total column give consolidated property-casualty catastrophe loss and loss expenses incurred, USD millions net of reinsurance. The original annual passage confirms the table still covers the consolidated property-casualty cat losses. The quarterly event total is $178m in both three- and nine-month columns. The later annual event total is $233m.",
+      "requires_full_context": false
+    },
+    {
+      "id": "NX03",
+      "status": "revised",
+      "before_usd": 40000000,
+      "after_usd": 43000000,
+      "basis": "net",
+      "reason": "The interim sentence attaches $40m to net losses after anticipated reinsurance recoveries even though the previous sentence discusses the $61m gross estimate. The year-end excerpt lists $43m as the individually quantified Helene component of consolidated insurance losses and LAE. The original year-end Losses and Loss Adjustment Expenses note independently confirms $43m as net estimated Helene losses, anchoring comparability to a consolidated issuer loss estimate, rather than a separate cash or premium statistic. The external original is material confirmation for this pair.",
+      "requires_full_context": true
+    },
+    {
+      "id": "NX04",
+      "status": "review",
+      "before_usd": null,
+      "after_usd": null,
+      "basis": null,
+      "reason": "The October exhibit estimates $57m of net catastrophe loss from Milton. The March exhibit's equal printed number is a pretax earnings impact combining loss and reinstatement premium. There is no separate amount for the loss component in that selected excerpt.",
+      "requires_full_context": false
+    },
+    {
+      "id": "NX05",
+      "status": "review",
+      "before_usd": null,
+      "after_usd": null,
+      "basis": null,
+      "reason": "The interim Milton-specific net projection is an interval. The later point covers current-accident-year catastrophe losses from multiple events for insurance and reinsurance segments without an isolated Milton component, and names Milton and Helene only as contributors.",
+      "requires_full_context": false
+    }
+  ]
+}

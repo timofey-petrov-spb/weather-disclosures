@@ -1,0 +1,326 @@
+{
+  "RNRQ": {
+    "document": {
+      "accession": "0000913144-24-000125",
+      "cik": "913144",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/0000913144-24-000125-index.htm",
+      "raw_html_sha256": "fdc0db68513d7a1392f4aa5d85b0b0863bb3735ff458a7f4ffcc60e455761014",
+      "acceptanceDateTime": "2024-11-07T21:33:34.000Z",
+      "form": "10-Q",
+      "reportDate": "2024-09-30",
+      "filingDate": "2024-11-07",
+      "primaryDocument": "rnr-20240930.htm"
+    },
+    "kind": "selected table cell",
+    "table_xpath": "/html/body/div[394]/table",
+    "anchors": {
+      "scope_row": "/html/body/div[394]/table/tr[5]",
+      "header_row": "/html/body/div[394]/table/tr[3]",
+      "amount_cell": "/html/body/div[394]/table/tr[5]/td[5]"
+    },
+    "context_spans": {
+      "unit_context": {
+        "xpath": "/html/body/div[394]/table/tr[4]/td[2]",
+        "start": 0,
+        "end": 14
+      },
+      "local_table_definition": {
+        "xpath": "/html/body/div[393]/span",
+        "start": 131,
+        "end": 164
+      }
+    }
+  },
+  "RNRK": {
+    "document": {
+      "accession": "0000913144-25-000009",
+      "cik": "913144",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/0000913144-25-000009-index.htm",
+      "raw_html_sha256": "d1e066d77dcbf41f2f1161a0c01802006f4898f3ab7eb39d034a0ee3a461a5bc",
+      "acceptanceDateTime": "2025-02-12T21:18:21.000Z",
+      "form": "10-K",
+      "reportDate": "2024-12-31",
+      "filingDate": "2025-02-12",
+      "primaryDocument": "rnr-20241231.htm"
+    },
+    "kind": "selected table cell",
+    "table_xpath": "/html/body/div[873]/table",
+    "anchors": {
+      "scope_row": "/html/body/div[873]/table/tr[5]",
+      "header_row": "/html/body/div[873]/table/tr[3]",
+      "amount_cell": "/html/body/div[873]/table/tr[5]/td[8]"
+    },
+    "context_spans": {
+      "unit_context": {
+        "xpath": "/html/body/div[123]/table/tr[4]/td[2]",
+        "start": 0,
+        "end": 14
+      },
+      "local_table_definition": {
+        "xpath": "/html/body/div[872]/span",
+        "start": 128,
+        "end": 161
+      }
+    }
+  },
+  "CINFQ": {
+    "document": {
+      "accession": "0000020286-24-000063",
+      "cik": "20286",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/0000020286-24-000063-index.htm",
+      "raw_html_sha256": "0617dab416b71ccc29ba2ec35641ea6f285347d74608d5020e842aafccd76891",
+      "acceptanceDateTime": "2024-10-24T20:10:03.000Z",
+      "form": "10-Q",
+      "reportDate": "2024-09-30",
+      "filingDate": "2024-10-24",
+      "primaryDocument": "cinf-20240930.htm"
+    },
+    "kind": "selected table cell",
+    "table_xpath": "/html/body/div[368]/table",
+    "anchors": {
+      "event_row": "/html/body/div[368]/table/tr[11]",
+      "header_row": "/html/body/div[368]/table/tr[4]",
+      "amount_cell": "/html/body/div[368]/table/tr[11]/td[16]"
+    },
+    "context_spans": {
+      "unit_context": {
+        "xpath": "/html/body/div[368]/table/tr[2]/td[1]",
+        "start": 0,
+        "end": 41
+      },
+      "scope_title": {
+        "xpath": "/html/body/div[367]",
+        "start": 0,
+        "end": 86
+      },
+      "local_table_definition": {
+        "xpath": "/html/body/div[367]/span",
+        "start": 0,
+        "end": 86
+      }
+    }
+  },
+  "CINFK": {
+    "document": {
+      "accession": "0000020286-25-000009",
+      "cik": "20286",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/0000020286-25-000009-index.htm",
+      "raw_html_sha256": "f9389daee4c8fa8450451685f59232d27ebc7093d2176ef142a37f9c09b87cdb",
+      "acceptanceDateTime": "2025-02-24T19:41:13.000Z",
+      "form": "10-K",
+      "reportDate": "2024-12-31",
+      "filingDate": "2025-02-24",
+      "primaryDocument": "cinf-20241231.htm"
+    },
+    "kind": "selected table cell",
+    "table_xpath": "/html/body/div[1027]/table",
+    "anchors": {
+      "event_row": "/html/body/div[1027]/table/tr[11]",
+      "header_row": "/html/body/div[1027]/table/tr[4]",
+      "amount_cell": "/html/body/div[1027]/table/tr[11]/td[16]"
+    },
+    "context_spans": {
+      "unit_context": {
+        "xpath": "/html/body/div[1027]/table/tr[2]/td[1]",
+        "start": 0,
+        "end": 41
+      },
+      "scope_title": {
+        "xpath": "/html/body/div[1027]/span",
+        "start": 0,
+        "end": 27
+      },
+      "local_table_definition": {
+        "xpath": "/html/body/div[1027]/span",
+        "start": 0,
+        "end": 27
+      }
+    }
+  },
+  "HCIQ": {
+    "document": {
+      "accession": "0000950170-24-124033",
+      "cik": "1400810",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017024124033/hci-20240930.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017024124033/0000950170-24-124033-index.htm",
+      "raw_html_sha256": "c93f54602f0e5627cd0da612abc811cf78f47268d2be74428149e6c8b2e52784",
+      "acceptanceDateTime": "2024-11-08T21:00:39.000Z",
+      "form": "10-Q",
+      "reportDate": "2024-09-30",
+      "filingDate": "2024-11-08",
+      "primaryDocument": "hci-20240930.htm"
+    },
+    "kind": "prose",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/p[159]",
+        "start": 316,
+        "end": 401
+      },
+      "event_anchor": {
+        "xpath": "/html/body/p[159]",
+        "start": 23,
+        "end": 39
+      },
+      "scope_context": {
+        "xpath": "/html/body/p[159]",
+        "start": 233,
+        "end": 298
+      }
+    }
+  },
+  "HCIK": {
+    "document": {
+      "accession": "0000950170-25-029999",
+      "cik": "1400810",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017025029999/hci-20241231.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017025029999/0000950170-25-029999-index.htm",
+      "raw_html_sha256": "a71774b74fecd824e781ef83305122d15eaac7447a0772330c50d5ea9b532d90",
+      "acceptanceDateTime": "2025-02-28T21:09:02.000Z",
+      "form": "10-K",
+      "reportDate": "2024-12-31",
+      "filingDate": "2025-02-28",
+      "primaryDocument": "hci-20241231.htm"
+    },
+    "kind": "prose",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/p[337]/span[3]",
+        "start": 200,
+        "end": 233
+      },
+      "event_anchor": {
+        "xpath": "/html/body/p[337]/span[3]",
+        "start": 217,
+        "end": 233
+      },
+      "scope_context": {
+        "xpath": "/html/body/p[337]/span[3]",
+        "start": 118,
+        "end": 164
+      },
+      "entity_scope_context": {
+        "xpath": "/html/body/p[337]",
+        "start": 0,
+        "end": 52
+      }
+    }
+  },
+  "HRTGX1": {
+    "document": {
+      "accession": "0001193125-24-241445",
+      "cik": "1598665",
+      "url": "https://www.sec.gov/Archives/edgar/data/1598665/000119312524241445/d574598dex991.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1598665/000119312524241445/0001193125-24-241445-index.htm",
+      "raw_html_sha256": "babe9c9ab67ae0fd19ec69086501abdf470fba29f734286e143c17021f7d8b51",
+      "acceptanceDateTime": "2024-10-23T11:31:27.000Z",
+      "form": "8-K",
+      "reportDate": "2024-10-22",
+      "filingDate": "2024-10-23",
+      "primaryDocument": "d574598d8k.htm"
+    },
+    "kind": "prose",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/center[1]/div/p[8]",
+        "start": 29,
+        "end": 136
+      },
+      "event_anchor": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/center[1]/div/p[8]",
+        "start": 120,
+        "end": 136
+      }
+    }
+  },
+  "HRTGX2": {
+    "document": {
+      "accession": "0001193125-25-052029",
+      "cik": "1598665",
+      "url": "https://www.sec.gov/Archives/edgar/data/1598665/000119312525052029/d922142dex991.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/1598665/000119312525052029/0001193125-25-052029-index.htm",
+      "raw_html_sha256": "4ff55e83fc60d7c275964a2c879e1acee907630e70aff177da7889a1a3d84f5e",
+      "acceptanceDateTime": "2025-03-11T21:03:57.000Z",
+      "form": "8-K",
+      "reportDate": "2025-03-11",
+      "filingDate": "2025-03-11",
+      "primaryDocument": "d922142d8k.htm"
+    },
+    "kind": "prose",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/center[1]/div/table[1]/tr/td[4]",
+        "start": 195,
+        "end": 296
+      },
+      "event_anchor": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/center[1]/div/table[1]/tr/td[4]",
+        "start": 235,
+        "end": 251
+      }
+    }
+  },
+  "ACGLQ": {
+    "document": {
+      "accession": "0000947484-24-000144",
+      "cik": "947484",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000144/acgl-20240930.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000144/0000947484-24-000144-index.htm",
+      "raw_html_sha256": "648cd637954792f97a7e57061662130fd2e86c32b5078319a295bfe7801078af",
+      "acceptanceDateTime": "2024-11-07T21:30:33.000Z",
+      "form": "10-Q",
+      "reportDate": "2024-09-30",
+      "filingDate": "2024-11-07",
+      "primaryDocument": "acgl-20240930.htm"
+    },
+    "kind": "prose",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/div[231]/div[3]/ix:nonnumeric/div[2]",
+        "start": 199,
+        "end": 285
+      },
+      "event_anchor": {
+        "xpath": "/html/body/div[231]/div[3]/ix:nonnumeric/div[1]",
+        "start": 0,
+        "end": 16
+      }
+    }
+  },
+  "ACGLX": {
+    "document": {
+      "accession": "0000947484-25-000008",
+      "cik": "947484",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748425000008/ex-991release123124.htm",
+      "index_url": "https://www.sec.gov/Archives/edgar/data/947484/000094748425000008/0000947484-25-000008-index.htm",
+      "raw_html_sha256": "77d4ed0b1a685ce38cc9e41f641f610f6885a659f2bda06c502ee50b323ce6dd",
+      "acceptanceDateTime": "2025-02-10T21:07:44.000Z",
+      "form": "8-K",
+      "reportDate": "2025-02-10",
+      "filingDate": "2025-02-10",
+      "primaryDocument": "acgl-20250210.htm"
+    },
+    "kind": "prose",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[11]/font[2]",
+        "start": 154,
+        "end": 212
+      },
+      "event_anchor": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[11]/font[2]",
+        "start": 183,
+        "end": 211
+      },
+      "scope_context": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[11]/font[2]",
+        "start": 104,
+        "end": 149
+      }
+    }
+  }
+}

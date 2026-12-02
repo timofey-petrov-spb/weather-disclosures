@@ -1,0 +1,128 @@
+[
+  {
+    "id": "NX01",
+    "issuer": "RenaissanceRe Holdings Ltd.",
+    "event": "Hurricane Helene",
+    "before": {
+      "text": "(181,065)",
+      "unit_context": "(in thousands)",
+      "event_anchor": "Hurricane Helene",
+      "scope_context": "Net claims and claims expenses incurred",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm",
+      "accepted_at_utc": "2024-11-07T21:33:34.000Z",
+      "accession": "0000913144-24-000125",
+      "currency_context": "$",
+      "column_context": "Hurricane Helene",
+      "period_context": "Three months ended September 30, 2024",
+      "entity_scope_context": "consolidated financial statements"
+    },
+    "after": {
+      "text": "(217,767)",
+      "unit_context": "(in thousands)",
+      "event_anchor": "Hurricane Helene",
+      "scope_context": "Net claims and claim expenses incurred",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm",
+      "accepted_at_utc": "2025-02-12T21:18:21.000Z",
+      "accession": "0000913144-25-000009",
+      "currency_context": "$",
+      "column_context": "Hurricane Helene",
+      "period_context": "Year ended December 31, 2024",
+      "entity_scope_context": "consolidated financial statements"
+    }
+  },
+  {
+    "id": "NX02",
+    "issuer": "Cincinnati Financial Corporation",
+    "event": "Hurricane Helene",
+    "before": {
+      "text": "178",
+      "unit_context": "(Dollars in millions, net of reinsurance)",
+      "event_anchor": "Midwest, South (Helene)",
+      "scope_context": "Consolidated Property Casualty Insurance Catastrophe Losses and Loss Expenses Incurred",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm",
+      "accepted_at_utc": "2024-10-24T20:10:03.000Z",
+      "accession": "0000020286-24-000063",
+      "column_context": "Total",
+      "period_context": "Three months ended September 30,"
+    },
+    "after": {
+      "text": "233",
+      "unit_context": "(Dollars in millions, net of reinsurance)",
+      "event_anchor": "Midwest, South (Helene)",
+      "scope_context": "Catastrophe Losses Incurred",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm",
+      "accepted_at_utc": "2025-02-24T19:41:13.000Z",
+      "accession": "0000020286-25-000009",
+      "column_context": "Total"
+    }
+  },
+  {
+    "id": "NX03",
+    "issuer": "HCI Group, Inc.",
+    "event": "Hurricane Helene",
+    "before": {
+      "text": "After anticipated reinsurance recoveries, net losses are estimated to be $40,000,000.",
+      "unit_context": "",
+      "event_anchor": "Hurricane Helene",
+      "scope_context": "our consolidated gross losses, including loss adjustment expenses",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017024124033/hci-20240930.htm",
+      "accepted_at_utc": "2024-11-08T21:00:39.000Z",
+      "accession": "0000950170-24-124033"
+    },
+    "after": {
+      "text": "$43,000,000 from Hurricane Helene",
+      "unit_context": "",
+      "event_anchor": "Hurricane Helene",
+      "scope_context": "The increase was attributable to net losses of",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017025029999/hci-20241231.htm",
+      "accepted_at_utc": "2025-02-28T21:09:02.000Z",
+      "accession": "0000950170-25-029999"
+    }
+  },
+  {
+    "id": "NX04",
+    "issuer": "Heritage Insurance Holdings, Inc.",
+    "event": "Hurricane Milton",
+    "before": {
+      "text": "approximately $57 million of net current accident quarter catastrophe losses stemming from Hurricane Milton",
+      "unit_context": "",
+      "event_anchor": "Hurricane Milton",
+      "scope_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1598665/000119312524241445/d574598dex991.htm",
+      "accepted_at_utc": "2024-10-23T11:31:27.000Z",
+      "accession": "0001193125-24-241445"
+    },
+    "after": {
+      "text": "$57.0 million pre-tax impact related to Hurricane Milton losses and associated reinstatement premium.",
+      "unit_context": "",
+      "event_anchor": "Hurricane Milton",
+      "scope_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1598665/000119312525052029/d922142dex991.htm",
+      "accepted_at_utc": "2025-03-11T21:03:57.000Z",
+      "accession": "0001193125-25-052029"
+    }
+  },
+  {
+    "id": "NX05",
+    "issuer": "Arch Capital Group Ltd.",
+    "event": "Hurricane Milton",
+    "before": {
+      "text": "a range of $275 million to $375 million, net of reinsurance and reinstatement premiums",
+      "unit_context": "",
+      "event_anchor": "Hurricane Milton",
+      "scope_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748424000144/acgl-20240930.htm",
+      "accepted_at_utc": "2024-11-07T21:30:33.000Z",
+      "accession": "0000947484-24-000144"
+    },
+    "after": {
+      "text": "$393 million, due in part to Hurricanes Milton and Helene.",
+      "unit_context": "",
+      "event_anchor": "Hurricanes Milton and Helene",
+      "scope_context": "net of reinsurance and reinstatement premiums",
+      "url": "https://www.sec.gov/Archives/edgar/data/947484/000094748425000008/ex-991release123124.htm",
+      "accepted_at_utc": "2025-02-10T21:07:44.000Z",
+      "accession": "0000947484-25-000008"
+    }
+  }
+]

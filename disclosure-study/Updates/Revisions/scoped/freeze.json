@@ -1,0 +1,23 @@
+{
+  "method": "scoped comparable storm loss amounts v2",
+  "frozen_utc": "2026-12-02T15:13:39Z",
+  "sha256": {
+    "method_v2.py": "0e25de3fdaede6c8f4a9a02955090f975111491348757df1d804e939bca3c830",
+    "test_method_v2.py": "80f89fc5a2e0aa28b27317e176b2439eb220738779a34968400123e032bfb54e",
+    "../method.py": "07b61a884f69053d8ad19b168c99707d5ea9e9dfa6024de5b123c2527d2567ca",
+    "../development/source-pack.json": "7f1559d450bf65445a6d9c4a5105d8ec2d174217ffdccd1db44928b27b231d2e",
+    "../development/reference.json": "f1d264b7ad1e4e1cab69251d945e6352b0b4084cd64e0daf05bfe568ad6cff8a",
+    "../holdout/source-pack.json": "84b5fd952d9fe876ab55261067b6b4b1976601c9b67c8f302a594e27b33b5e06",
+    "../holdout/reference.json": "bff65f2ae3e824e56c362bfbd827d44898db336beac7f08c90d6a234f18d3446",
+    "../holdout/second-review.json": "8c4aab9217aa5bb5820fa4debff491a36b793a9237f38348585b5ad7f88782cf"
+  },
+  "runtime": "Python 3.10 or later using the standard library.",
+  "interface": "compare_pair(pair) preserves the v1 output shape. Successful evidence records add comparable_scope and, for net estimates, net_definition.",
+  "scope": "The compared amount must itself refer to the target event. Explicit named business scopes, issuer-wide amounts, named reporting subjects, and components directly attributed to matching stated earnings measures remain separate. The earnings comparison does not imply a verified segment. A net loss is labelled as reported unless the source explicitly states its reinsurance basis. Period sums, partially attributed aggregates, ranges, payments and multiple plausible candidates are sent to review.",
+  "development": "Two original Ian development pairs, the first seven-case panel after opening its labels, and six synthetic tests. The known seven-case replay matches 6/7 original decisions. LP01 is withheld because matching segment scope requires original-filing context beyond the supplied quotes. No independent post-freeze panel was opened during implementation, testing or freeze.",
+  "reproduction_from_scoped_directory": [
+    "python -m unittest -v test_method_v2",
+    "python method_v2.py ../development/source-pack.json /path/to/development-results.json",
+    "python method_v2.py ../holdout/source-pack.json /path/to/known-panel-results.json"
+  ]
+}

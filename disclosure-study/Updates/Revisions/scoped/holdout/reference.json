@@ -1,0 +1,42 @@
+[
+  {
+    "id": "NX01",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 181065000,
+    "after_usd": 217767000,
+    "reason": "The identical consolidated net incurred claims and claim expenses measure appears in both Hurricane Helene columns in thousands, with parentheses showing expenses, so its reported loss magnitude increased."
+  },
+  {
+    "id": "NX02",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 178000000,
+    "after_usd": 233000000,
+    "reason": "The same dated Helene catastrophe row in both consolidated incurred-loss tables shows a higher Total net of reinsurance in millions, without substituting a commercial or personal line value."
+  },
+  {
+    "id": "NX03",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 40000000,
+    "after_usd": 43000000,
+    "reason": "The quarterly net Helene estimate is $40 million after recoveries, and the annual consolidated loss and loss adjustment expense discussion allocates $43 million of net losses to Helene in the same scope."
+  },
+  {
+    "id": "NX04",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The equality of the printed amounts masks a measure change from estimated net current-quarter catastrophe losses to reported pre-tax impact that includes reinstatement premium."
+  },
+  {
+    "id": "NX05",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The initial Milton-specific amount is a range, and the later amount pools Milton, Helene and potentially other causes without an event-only allocation."
+  }
+]
