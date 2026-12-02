@@ -1,0 +1,19 @@
+{
+  "method": "joint_cause_check",
+  "frozen_utc": "2026-12-02T14:21:29Z",
+  "sha256": {
+    "check.py": "837347c2ffb297c907200d82bc27d283ee739c817f2da2c583ac27147da257bb",
+    "test_check.py": "3f2e5282fee2591530c56875c179fb6ef0f33ea12bb4043297afe0eeb482960e",
+    "../extract_context_v3.py": "244630aeaca87f07864d45a33e24b699d25ac88b39188081c4ffab7cb79fa2ed",
+    "../extract_context_v2.py": "de5fdee4ebc0ca787218215477c1e83e6590cd78bf3731e1824cbdef14829816",
+    "../extract_context.py": "2dd6594f846a9a5bb772da5e640d78ef2889b9b3a4918aa084e6aed4054a72d1",
+    "../pilot.py": "50b20426633d73a9903f68292eb055f56863ba4f231a124647ff757249f2cb44",
+    "../verify_evidence.py": "fbcdd7480faf7c9f5e1c8cd665fa03e149f13d09ba8248f9438fdbfc4864c64d"
+  },
+  "development": "Pyxus P03 from External and eight synthetic regression tests. No independent panel was opened during implementation, testing or freeze.",
+  "reproduction_from_pilot_directory": [
+    "python -m unittest discover -s Attribution -p test_check.py",
+    "python Attribution/check.py SOURCE.json OUTPUT.json"
+  ],
+  "interpretation": "needs_review true indicates an explicit local objection. False indicates no detected objection, including when a candidate or matching printed dollar expression is unavailable. This check is neither positive validation nor a full extraction score. It uses supplied snippets and explicit relationships; it does not search the filing or guarantee coverage of every possible driver, table or grammatical construction."
+}

@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEC disclosure review | Hurricane Disclosures</title>
+  <style>
+    :root { color-scheme:light; --bg:#f4f4ef; --paper:#fff; --ink:#14272b; --muted:#41595e; --rule:#cbd6d4; --teal:#164f50; --wash:#eaf1ed; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--bg); font:1rem/1.5 "Segoe UI",system-ui,sans-serif; }
+    header { background:#17363c; color:#fff; padding:2.35rem 0 2.15rem; }
+    .frame { width:min(73rem,calc(100% - 2.5rem)); margin-inline:auto; }
+    .eyebrow { margin:0 0 .45rem; color:#c0ded7; font-size:.84rem; font-weight:650; letter-spacing:.075em; text-transform:uppercase; }
+    h1 { font:600 clamp(2.1rem,5vw,3.35rem)/1.07 Georgia,serif; margin:0 0 .6rem; }
+    header p { margin:0; color:#ebf4f1; }
+    h2 { font-size:1.45rem; margin:.05rem 0 .5rem; line-height:1.26; }
+    h3 { font-size:1.12rem; margin:0 0 .6rem; }
+    h4 { margin:1.05rem 0 .35rem; }
+    .grid { display:grid; grid-template-columns:14.5rem minmax(0,1fr); gap:1.1rem; align-items:start; padding-block:1.15rem 2rem; }
+    .card { background:var(--paper); border:1px solid var(--rule); border-radius:.6rem; padding:1.25rem; }
+    .sidebar { display:grid; gap:.7rem; }
+    .sidebar h2 { font-size:1rem; }
+    .panel { display:grid; gap:1rem; }
+    .meta { color:var(--muted); font-size:.92rem; margin:.2rem 0 .7rem; }
+    .excerpt, .quote { margin:.6rem 0 0; white-space:pre-wrap; overflow-wrap:anywhere; border-left:.22rem solid var(--teal); background:var(--wash); padding:.85rem 1rem; }
+    a { color:#175e60; text-underline-offset:.18em; overflow-wrap:anywhere; }
+    button,select,input { font:inherit; }
+    button { border:1px solid var(--teal); border-radius:.35rem; padding:.48rem .7rem; cursor:pointer; color:var(--teal); background:var(--paper); font-weight:600; }
+    button.primary { background:var(--teal); color:#fff; }
+    button:disabled { opacity:.53; cursor:default; }
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #006c71; outline-offset:3px; }
+    .case-list { list-style:none; margin:0; padding:0; display:grid; gap:.28rem; }
+    .case-list button { width:100%; min-height:2.45rem; text-align:left; border-color:transparent; color:var(--ink); border-radius:.3rem; padding:.34rem .45rem; font-size:.88rem; }
+    .case-list button[aria-current=true] { border-color:#729b96; background:var(--wash); }
+    .case-label { display:flex; align-items:center; justify-content:space-between; gap:.45rem; }
+    .case-status { font-weight:400; color:var(--muted); font-size:.78rem; }
+    .small { color:var(--muted); margin:.18rem 0; font-size:.88rem; }
+    .candidate-table { border-collapse:collapse; width:100%; margin-top:.4rem; }
+    .candidate-table th, .candidate-table td { text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); padding:.55rem .6rem; }
+    .candidate-table th:first-child, .candidate-table td:first-child { padding-left:0; }
+    .candidate-table col:first-child { width:25%; }
+    details { margin-top:.55rem; font-size:.92rem; }
+    summary { cursor:pointer; color:var(--teal); font-weight:600; }
+    .fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; margin:.7rem 0; }
+    .fields label { display:grid; gap:.28rem; align-content:start; }
+    input, select { width:100%; padding:.42rem .52rem; border:1px solid #789591; border-radius:.3rem; color:var(--ink); background:var(--paper); }
+    .actions { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:.8rem; }
+    .feedback { min-height:1.35rem; margin:.55rem 0 0; color:var(--muted); font-size:.9rem; }
+    .reference { border-left:.28rem solid var(--teal); }
+    .reference ul { padding-left:1.2rem; margin:.5rem 0; }
+    .reference p { margin:.55rem 0; }
+    .error { color:#852f22; }
+    [hidden] { display:none !important; }
+    @media(max-width:46rem) {
+      .grid { grid-template-columns:1fr; }
+      .case-list { grid-template-columns:repeat(3,minmax(0,1fr)); }
+      .case-label { align-items:start; flex-direction:column; gap:0; }
+      .sidebar { gap:.45rem; }
+    }
+    @media(max-width:30rem) {
+      .frame { width:calc(100% - 1rem); }
+      .card { padding:.85rem; }
+      .fields { grid-template-columns:1fr; }
+      .candidate-table th,.candidate-table td { padding:.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="frame">
+      <p class="eyebrow">Hurricane Disclosures · Interview practice</p>
+      <h1>Review a company disclosure</h1>
+      <p>Make your own decision on each excerpt before comparing it with the study reference.</p>
+    </div>
+  </header>
+  <main class="frame grid">
+    <nav class="card sidebar" aria-label="Review cases">
+      <div>
+        <h2>Florence and Michael</h2>
+        <p id="progress" class="small" aria-live="polite"></p>
+      </div>
+      <button id="next" type="button" class="primary">Next unresolved</button>
+      <p id="next-help" class="small">Starts with the nine cases the evidence-checked model did not extract.</p>
+      <ul id="cases" class="case-list"></ul>
+      <button id="export" type="button">Export decisions</button>
+      <p id="storage-status" class="small"></p>
+    </nav>
+    <div class="panel">
+      <section class="card" aria-labelledby="case-title">
+        <h2 id="case-title" tabindex="-1"></h2>
+        <p id="meta" class="meta"></p>
+        <a id="source" target="_blank" rel="noopener noreferrer">Open SEC filing</a>
+        <h4>Excerpt used in the test</h4>
+        <blockquote id="excerpt" class="excerpt"></blockquote>
+      </section>
+      <section class="card" aria-labelledby="candidates-title">
+        <h3 id="candidates-title">Automated candidates</h3>
+        <p class="small">The review queue follows the evidence-checked language model. Contextual rule outputs are shown for comparison.</p>
+        <table class="candidate-table">
+          <colgroup><col><col><col></colgroup>
+          <thead><tr><th scope="col">Method</th><th scope="col">Decision</th><th scope="col">Category and amount</th></tr></thead>
+          <tbody id="candidates"></tbody>
+        </table>
+        <details id="candidate-details">
+          <summary>Show candidate evidence</summary>
+          <div id="candidate-evidence"></div>
+        </details>
+      </section>
+      <section class="card" aria-labelledby="decision-title">
+        <h3 id="decision-title">Your decision</h3>
+        <p class="small">Extract a supported impact. Choose Review for an ambiguous claim, or Ignore when the excerpt gives no relevant impact.</p>
+        <form id="decision-form">
+          <div class="fields">
+            <label>Decision
+              <select id="action" required>
+                <option value="">Choose a decision</option>
+                <option value="extract">Extract</option>
+                <option value="review">Review</option>
+                <option value="ignore">Ignore</option>
+              </select>
+            </label>
+            <label id="category-field" hidden>Category (optional)
+              <select id="category"><option value="">Choose a category</option></select>
+            </label>
+            <label id="amount-field" hidden>Amount or lower endpoint in USD (optional)
+              <input id="low" type="number" min="0" step="1" inputmode="numeric" placeholder="5800000">
+            </label>
+            <label id="range-field" hidden>Upper endpoint in USD (optional)
+              <input id="high" type="number" min="0" step="1" inputmode="numeric" placeholder="Leave blank for one amount">
+            </label>
+          </div>
+          <div class="actions">
+            <button type="submit" id="save" class="primary">Save decision</button>
+            <button type="button" id="reveal" disabled>Reveal reference</button>
+          </div>
+          <p id="feedback" class="feedback" role="status">Save your decision to unlock the reference.</p>
+        </form>
+      </section>
+      <section id="reference" class="card reference" hidden aria-labelledby="reference-title">
+        <h3 id="reference-title">Study reference</h3>
+        <p class="small">This is a practice comparison with the study's original annotation. Your answer does not independently verify the study.</p>
+        <p id="reference-record"></p>
+        <blockquote id="reference-evidence" class="quote"></blockquote>
+        <p id="reference-notes"></p>
+        <ul id="reference-comparison"></ul>
+      </section>
+    </div>
+  </main>
+  <noscript><p class="frame">JavaScript is required to save decisions and reveal answers. The tool works offline with JavaScript enabled.</p></noscript>
+  <script id="review-data" type="application/json">{"panel":"b149988d666072bd58b8351de32ad395ebf94a95ba15f79aa9399d5ff0857c2e","items":[{"id":"P01","issuer":"Bluegreen Vacations Corporation","event":"Hurricane Florence","url":"https://www.sec.gov/Archives/edgar/data/778946/000077894618000065/bxg-20181105xex99_1.htm","text":"negatively impacted by Hurricane Florence\n[…]\nwe estimate resulted in lost system-wide sales in the third quarter of 2018 of approximately $5.8 million","form":"8-K, Exhibit 99.1","filing_date":"2018-11-05","reference":{"id":"P01","action":"extract","kind":"financial","metric":"revenue_impact","lower_usd":5800000,"upper_usd":5800000,"evidence":"lost system-wide sales in the third quarter of 2018 of approximately $5.8 million","status":"issuer_estimated_sales_impact","notes":"Quarterly press release attributes the issuer estimate of system-wide lost vacation ownership interest sales to guest and owner cancellations caused by the storm. This sales KPI is not a GAAP revenue charge. The resort disclosures also give a separate $2.3m EBITDA estimate that is not part of this selected observation."},"rules":{"record":{"action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"extract","kind":"financial","metric":"financial_loss","lower_usd":5800000,"upper_usd":5800000,"evidence":"we estimate resulted in lost system-wide sales in the third quarter of 2018 of approximately $5.8 million"},"spans":[],"accepted":false}},{"id":"P02","issuer":"Mediacom Broadband LLC and Mediacom Broadband Corporation","event":"Hurricane Michael","url":"https://www.sec.gov/Archives/edgar/data/1161366/000119312519069171/d632067d10k.htm","text":"the damage caused by Hurricane Michael required an additional $7.9 million of capital expenditures in order to repair our network and services.","form":"10-K","filing_date":"2019-03-08","reference":{"id":"P02","action":"extract","kind":"financial","metric":"restoration_cost","lower_usd":7900000,"upper_usd":7900000,"evidence":"$7.9 million of capital expenditures in order to repair our network and services.","status":"reported_repair_capex","notes":"Footnote 14 links the amount to 2018 cable plant and network restoration. The cash-flow discussion confirms it is incurred incremental capex."},"rules":{"record":{"action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"extract","kind":"financial","metric":"restoration_cost","lower_usd":7900000,"upper_usd":7900000,"evidence":"the damage caused by Hurricane Michael required an additional $7.9 million of capital expenditures in order to repair our network and services."},"spans":["the damage caused by Hurricane Michael required an additional $7.9 million of capital expenditures in order to repair our network and services."],"accepted":true}},{"id":"P03","issuer":"Pyxus International, Inc.","event":"Hurricane Florence","url":"https://www.sec.gov/Archives/edgar/data/939930/000093993019000025/pyx-20181231.htm","text":"Sales and other operating revenues decreased $63.5 million\n[…]\nattributable to Hurricane Florence reducing the U.S. crop size and foreign tariffs on U.S. tobacco.","form":"10-Q/A","filing_date":"2019-03-26","reference":{"id":"P03","action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":"Hurricane Florence reducing the U.S. crop size and foreign tariffs on U.S. tobacco.","status":"mixed_drivers_no_allocation","notes":"The full paragraph attributes the change primarily to reduced North America volume associated with both the storm and tariffs. It does not allocate the overall decline to Florence alone."},"rules":{"record":{"action":"extract","kind":"financial","metric":"revenue_impact","lower_usd":63500000,"upper_usd":63500000,"evidence":"Sales and other operating revenues decreased $63.5 million"},"spans":["Sales and other operating revenues decreased $63.5 million","$63.5 million","attributable to Hurricane Florence reducing the U.S. crop size and foreign tariffs on U.S. tobacco."]},"model":{"record":{"action":"ignore","kind":"financial","metric":"financial_loss","lower_usd":63500000,"upper_usd":63500000,"evidence":""},"spans":[],"accepted":false}},{"id":"P04","issuer":"CorePoint Lodging Inc.","event":"Hurricane Michael","url":"https://www.sec.gov/Archives/edgar/data/1707178/000156459018027591/cplg-10q_20180930.htm","text":"Hurricane Michael made landfall\n[…]\nThe hurricane caused us to close our hotel\n[…]\nwith total damage currently estimated at approximately $10 million to $15 million.","form":"10-Q","filing_date":"2018-11-07","reference":{"id":"P04","action":"extract","kind":"financial","metric":"financial_loss","lower_usd":10000000,"upper_usd":15000000,"evidence":"total damage currently estimated at approximately $10 million to $15 million","status":"issuer_estimated_property_damage","notes":"The two consecutive sentences identify Michael and management's estimate of physical damage to the Panama City, Florida property. This is separate from known capex or cash proceeds."},"rules":{"record":{"action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"extract","kind":"financial","metric":"financial_loss","lower_usd":10000000,"upper_usd":15000000,"evidence":"The hurricane caused us to close our hotel with total damage currently estimated at approximately $10 million to $15 million."},"spans":[],"accepted":false}},{"id":"P05","issuer":"KapStone Paper and Packaging Corporation","event":"Hurricane Florence","url":"https://www.sec.gov/Archives/edgar/data/1325281/000110465918063502/a18-19035_110q.htm","text":"partially offset by $7.1 million of inflation on virgin fiber, labor and other materials, $6.3 million of costs due to Hurricane Florence","form":"10-Q","filing_date":"2018-10-23","reference":{"id":"P05","action":"extract","kind":"financial","metric":"financial_impact","lower_usd":6300000,"upper_usd":6300000,"evidence":"$6.3 million of costs due to Hurricane Florence","status":"reported_operating_cost","notes":"This expense in the Paper and Packaging operating-income bridge goes with Florence. The separately enumerated $7.1m describes input-cost inflation."},"rules":{"record":{"action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"extract","kind":"financial","metric":"financial_impact","lower_usd":7100000,"upper_usd":7100000,"evidence":"partially offset by $7.1 million of inflation on virgin fiber, labor and other materials, $6.3 million of costs due to Hurricane Florence"},"spans":[],"accepted":false}},{"id":"P06","issuer":"Brixmor Property Group Inc. / Brixmor Operating Partnership LP","event":"Hurricane Michael","url":"https://www.sec.gov/Archives/edgar/data/1630031/000158106819000005/R54.htm","text":"Hurricane Michael\nft² in Millions, $ in Millions | 12 Months Ended\nDec. 31, 2018 USD ($) | Oct. 07, 2018 ft² property\n[…]\nProceeds from property insurance | 3.0 |","form":"10-K, XBRL financial statement detail","filing_date":"2019-02-11","reference":{"id":"P06","action":"extract","kind":"financial","metric":"insurance_recovery","lower_usd":3000000,"upper_usd":3000000,"evidence":"Proceeds from property insurance | 3.0 |","status":"received_property_insurance","notes":"SEC's XBRL display gives dollar amounts in millions in the first dated data column and area units in a different column. The original property note confirms $3.0m received by year-end and a distinct $3.1m remaining receivable. The figure is insurance proceeds received, not damage or restoration spending."},"rules":{"record":{"action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[],"accepted":false}},{"id":"P07","issuer":"Ryman Hospitality Properties, Inc.","event":"Hurricane Florence","url":"https://www.sec.gov/Archives/edgar/data/1040829/000155837019001107/rhp-20181231x10k.htm","text":"The 2017 results were negatively impacted by a rooms renovation project, which resulted in approximately 49,300 room nights out of service during 2017.","form":"10-K","filing_date":"2019-02-26","reference":{"id":"P07","action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":"a rooms renovation project","status":"ordinary_scheduled_renovation","notes":"The comparison in the lodging 10-K describes renovation-driven time out of service one year before Florence. This is neither a financial amount nor target-storm operations evidence."},"rules":{"record":{"action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"ignore","kind":"financial","metric":"financial_impact","lower_usd":null,"upper_usd":null,"evidence":""},"spans":[],"accepted":false}},{"id":"P08","issuer":"Chesapeake Utilities Corporation / Florida Public Utilities Company","event":"Hurricane Michael","url":"https://www.sec.gov/Archives/edgar/data/19745/000162828019002015/cpk1231201810-k.htm","text":"Hurricane Michael passed through FPU's electric distribution operation's service territory in Northwest Florida.\n[…]\nresulting in 100 percent of its customers losing electrical service.","form":"10-K","filing_date":"2019-02-27","reference":{"id":"P08","action":"extract","kind":"operational","metric":"operational_disruption","lower_usd":null,"upper_usd":null,"evidence":"100 percent of its customers losing electrical service","status":"reported_customer_outages","notes":"The numerator is all customers in the affected Florida utility territory, not all Chesapeake customers. The excerpt gives no monetary amount."},"rules":{"record":{"action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"extract","kind":"operational","metric":"operational_disruption","lower_usd":null,"upper_usd":null,"evidence":"resulting in 100 percent of its customers losing electrical service."},"spans":["resulting in 100 percent of its customers losing electrical service."],"accepted":true}},{"id":"P09","issuer":"Blueknight Energy Partners, L.P.","event":"Hurricane Florence","url":"https://www.sec.gov/Archives/edgar/data/1392091/000139209119000026/bkep-12x31x18x10k.htm","text":"asphalt facility was affected by Hurricane Florence\n[…]\ncosts in 2018 to replace the insulation and clean up debris were approximately $0.5 million","form":"10-K","filing_date":"2019-03-12","reference":{"id":"P09","action":"extract","kind":"financial","metric":"restoration_cost","lower_usd":500000,"upper_usd":500000,"evidence":"costs in 2018 to replace the insulation and clean up debris were approximately $0.5 million","status":"reported_cleanup_and_repair_cost","notes":"The hurricane damaged the Wilmington asphalt terminal. The $0.5m is a combined actual repair and clean-up cost, not one component and not the separate Bainbridge facility expense from Michael."},"rules":{"record":{"action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"extract","kind":"financial","metric":"financial_loss","lower_usd":500000,"upper_usd":500000,"evidence":"asphalt facility was affected by Hurricane Florence\n[…]\ncosts in 2018 to replace the insulation and clean up debris were approximately $0.5 million"},"spans":[],"accepted":false}},{"id":"P10","issuer":"Sanderson Farms, Inc.","event":"Hurricane Michael","url":"https://www.sec.gov/Archives/edgar/data/812128/000081212818000013/R20.htm","text":"a $7.1 million receivable from insurance carriers for property damage and expenses incurred as a result of Hurricane Florence and Hurricane Michael","form":"10-K, XBRL financial statement detail","filing_date":"2018-12-20","reference":{"id":"P10","action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":"Hurricane Florence and Hurricane Michael","status":"pooled_insurance_receivable","notes":"This fact is one receivable across two storms. The note discloses separate per-storm charges in a different sentence, but no Michael-only allocation of the $7.1m receivable."},"rules":{"record":{"action":"review","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[],"accepted":false}},{"id":"P11","issuer":"KapStone Paper and Packaging Corporation","event":"Hurricane Florence","url":"https://www.sec.gov/Archives/edgar/data/1325281/000110465918063499/a18-37058_1ex99d2.htm","text":"Hurricane Florence reflects the impact of idling the Charleston mill for five days","form":"8-K, Exhibit 99.2","filing_date":"2018-10-23","reference":{"id":"P11","action":"extract","kind":"operational","metric":"operational_disruption","lower_usd":null,"upper_usd":null,"evidence":"idling the Charleston mill for five days","status":"reported_mill_downtime","notes":"The item is a historical production interruption described in the issuer bridge presentation. Five is a day count. Compare the company's other issuer-level operating charge, which is not the measured observation in this excerpt."},"rules":{"record":{"action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"extract","kind":"operational","metric":"operational_disruption","lower_usd":null,"upper_usd":null,"evidence":"Hurricane Florence reflects the impact of idling the Charleston mill for five days"},"spans":["Hurricane Florence reflects the impact of idling the Charleston mill for five days"],"accepted":true}},{"id":"P12","issuer":"The St. Joe Company","event":"Hurricane Michael","url":"https://www.sec.gov/Archives/edgar/data/745308/000155837019001206/joe-20181231x10k.htm","text":"Claim settlement during the year ended December 31, 2016 includes $12.5 million for a settlement related to the Deepwater Horizon oil spill.","form":"10-K","filing_date":"2019-02-27","reference":{"id":"P12","action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":"a settlement related to the Deepwater Horizon oil spill.","status":"different_peril","notes":"The note names a 2016 oil-spill settlement independently of the 2018 Michael hurricane loss and recovery amounts reported further below."},"rules":{"record":{"action":"ignore","kind":null,"metric":null,"lower_usd":null,"upper_usd":null,"evidence":""},"spans":[]},"model":{"record":{"action":"ignore","kind":"financial","metric":"financial_loss","lower_usd":null,"upper_usd":null,"evidence":""},"spans":[],"accepted":false}}]}</script>
+  <script>
+    "use strict";
+    const data = JSON.parse(document.getElementById("review-data").textContent);
+    const byId = Object.fromEntries(data.items.map(item => [item.id, item]));
+    const key = "sec-disclosure-practice:" + data.panel;
+    const get = id => document.getElementById(id);
+    const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    const categories = {
+      revenue_impact: "Revenue or sales impact", restoration_cost: "Restoration or repair cost",
+      operational_disruption: "Operational disruption", financial_loss: "Recorded or estimated loss",
+      insurance_recovery: "Insurance recovery", financial_impact: "Other financial impact",
+    };
+    const actions = { extract: "Extract", review: "Review", ignore: "Ignore" };
+    const controls = {
+      action: get("action"), category: get("category"), low: get("low"), high: get("high"),
+      save: get("save"), reveal: get("reveal"), feedback: get("feedback"),
+    };
+    let active;
+    let current = {};
+    let store = true;
+
+    function element(tag, value) {
+      const el = document.createElement(tag);
+      if (value) el.textContent = value;
+      return el;
+    }
+
+    function load() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(key) || "{}");
+        current = Object.fromEntries(Object.entries(saved).filter(([id, entry]) => byId[id] && entry && actions[entry.action]));
+      } catch {
+        store = false;
+      }
+    }
+
+    function persist() {
+      if (store) {
+        try { localStorage.setItem(key, JSON.stringify(current)); }
+        catch { store = false; }
+      }
+      storageStatus();
+    }
+
+    function storageStatus() {
+      get("storage-status").textContent = store ? "Decisions are saved in this browser." : "This browser cannot save this file’s decisions. Export them before closing.";
+    }
+
+    function unreviewed() {
+      return data.items.filter(item => !current[item.id]);
+    }
+
+    function unresolved(item) {
+      return !item.model.accepted;
+    }
+
+    function updateNavigation() {
+      const all = unreviewed();
+      const waiting = all.filter(unresolved);
+      get("progress").textContent = `${data.items.length - all.length} of ${data.items.length} decisions saved`;
+      get("next").disabled = all.length === 0;
+      get("next").textContent = waiting.length ? "Next unresolved" : "Next unreviewed";
+      get("next-help").hidden = !waiting.length;
+      get("export").disabled = all.length === data.items.length;
+      const list = get("cases");
+      list.replaceChildren();
+      for (const item of data.items) {
+        const button = element("button");
+        button.type = "button";
+        if (item.id === active) button.setAttribute("aria-current", "true");
+        const label = element("span");
+        label.className = "case-label";
+        const status = current[item.id]?.revealed ? "Compared" : current[item.id] ? "Saved" : "Open";
+        label.append(element("span", `${item.id} · ${item.event.replace("Hurricane ", "")}`), element("span", status));
+        label.lastChild.className = "case-status";
+        button.append(label);
+        button.addEventListener("click", () => render(item.id, true));
+        const li = element("li");
+        li.append(button);
+        list.append(li);
+      }
+    }
+
+    function amountText(entry) {
+      if (entry.lower_usd === null || entry.lower_usd === undefined) return "";
+      if (entry.upper_usd === entry.lower_usd || entry.upper_usd === null) return money.format(entry.lower_usd);
+      return `${money.format(entry.lower_usd)}–${money.format(entry.upper_usd)}`;
+    }
+
+    function summaryText(entry) {
+      if (!entry || entry.action !== "extract") return "—";
+      return [categories[entry.metric] || "Unspecified impact", amountText(entry)].filter(Boolean).join(" · ");
+    }
+
+    function renderCandidates(item) {
+      const body = get("candidates");
+      const notes = get("candidate-evidence");
+      body.replaceChildren();
+      notes.replaceChildren();
+      get("candidate-details").open = false;
+      const candidates = [
+        ["Contextual rules", actions[item.rules.record.action], item.rules, true],
+        ["Language model + evidence checks", item.model.accepted ? "Extract" : item.model.record?.action === "extract" ? "Withheld proposal" : "No extracted candidate", item.model, item.model.accepted],
+      ];
+      for (const [name, decision, candidate, accepted] of candidates) {
+        const row = element("tr");
+        const method = element("th", name);
+        method.scope = "row";
+        row.append(method, element("td", decision), element("td", summaryText(accepted ? candidate.record : null)));
+        body.append(row);
+        const label = !accepted && candidate.record?.action === "extract" ? `${name} · withheld proposal` : name;
+        notes.append(element("h4", label));
+        if (!accepted && candidate.record?.action === "extract") notes.append(element("p", summaryText(candidate.record)));
+        const spans = candidate.spans.length ? candidate.spans : candidate.record?.evidence ? [candidate.record.evidence] : [];
+        for (const text of spans) {
+          const quote = element("blockquote", text);
+          quote.className = "quote";
+          notes.append(quote);
+        }
+        if (!spans.length) notes.append(element("p", "No source span retained."));
+      }
+    }
+
+    function updateFields() {
+      const extraction = controls.action.value === "extract";
+      const monetary = extraction && controls.category.value !== "operational_disruption";
+      const locked = Boolean(current[active]?.revealed);
+      get("category-field").hidden = !extraction;
+      get("amount-field").hidden = !monetary;
+      get("range-field").hidden = !monetary;
+      controls.category.disabled = locked || !extraction;
+      controls.low.disabled = locked || !monetary;
+      controls.high.disabled = locked || !monetary;
+    }
+
+    function showReference(item, saved) {
+      get("reference").hidden = !saved?.revealed;
+      if (!saved?.revealed) return;
+      const ref = item.reference;
+      get("reference-record").textContent = ref.action === "extract" ? `${actions[ref.action]} · ${summaryText(ref)}` : actions[ref.action];
+      get("reference-evidence").textContent = ref.evidence || "";
+      get("reference-evidence").hidden = !ref.evidence;
+      get("reference-notes").textContent = ref.notes || "";
+      const amountMatch = ref.lower_usd === saved.lower_usd && ref.upper_usd === saved.upper_usd;
+      const comparisons = ["Decision · " + (saved.action === ref.action ? "Matches" : "Differs")];
+      if (saved.action === "extract") {
+        comparisons.push("Category · " + (!saved.metric ? "Not entered" : saved.metric === ref.metric ? "Matches" : "Differs"));
+        if (saved.metric !== "operational_disruption") {
+          comparisons.push("Amount · " + (saved.lower_usd === null ? "Not entered" : amountMatch ? "Matches" : "Differs"));
+        }
+      }
+      get("reference-comparison").replaceChildren(...comparisons.map(text => element("li", text)));
+    }
+
+    function render(id, focus = false) {
+      active = id;
+      const item = byId[id];
+      if (!item) return;
+      const saved = current[id];
+      get("case-title").textContent = item.issuer;
+      get("meta").textContent = `${item.id} · ${item.event} · ${item.form} · filed ${item.filing_date}`;
+      get("source").href = item.url;
+      get("excerpt").textContent = item.text;
+      renderCandidates(item);
+      controls.action.value = saved?.action || "";
+      controls.category.value = saved?.metric || "";
+      controls.low.value = saved?.lower_usd ?? "";
+      controls.high.value = saved?.upper_usd === saved?.lower_usd ? "" : saved?.upper_usd ?? "";
+      controls.feedback.classList.remove("error");
+      controls.feedback.textContent = saved?.revealed ? "Decision recorded before revealing the reference." : saved ? "Decision saved. You can compare it with the reference now." : "Save your decision to unlock the reference.";
+      for (const name of ["action", "category", "low", "high", "save"]) controls[name].disabled = Boolean(saved?.revealed);
+      controls.reveal.disabled = !saved || saved.revealed;
+      showReference(item, saved);
+      updateFields();
+      updateNavigation();
+      if (focus) get("case-title").focus();
+    }
+
+    for (const [value, label] of Object.entries(categories)) controls.category.add(new Option(label, value));
+    controls.action.addEventListener("change", updateFields);
+    controls.category.addEventListener("change", updateFields);
+    get("next").addEventListener("click", () => {
+      const all = unreviewed();
+      const queue = all.filter(unresolved);
+      const pool = (queue.length ? queue : all).filter(item => item.id !== active);
+      if (pool.length) render(pool[0].id, true);
+      else if (all.length) render(all[0].id, true);
+    });
+    get("decision-form").addEventListener("submit", event => {
+      event.preventDefault();
+      if (!active || current[active]?.revealed || !controls.action.value) return;
+      const action = controls.action.value;
+      const metric = action === "extract" ? controls.category.value || null : null;
+      const financial = action === "extract" && metric !== "operational_disruption";
+      const low = financial && controls.low.value ? controls.low.valueAsNumber : null;
+      const high = financial && controls.high.value ? controls.high.valueAsNumber : low;
+      if (high !== null && (low === null || high < low || !Number.isSafeInteger(low) || !Number.isSafeInteger(high))) {
+        controls.feedback.classList.add("error");
+        controls.feedback.textContent = "Enter a valid lower amount. An upper endpoint must be at least that amount.";
+        return;
+      }
+      current[active] = { action, metric, lower_usd: low, upper_usd: high, saved_at: new Date().toISOString(), revealed: false };
+      persist();
+      render(active);
+      controls.reveal.focus();
+    });
+    controls.reveal.addEventListener("click", () => {
+      const saved = current[active];
+      if (!saved || saved.revealed) return;
+      saved.revealed = true;
+      persist();
+      render(active);
+      get("reference").scrollIntoView({ block: "nearest" });
+    });
+    get("export").addEventListener("click", () => {
+      const decisions = data.items.filter(item => current[item.id]).map(item => ({id:item.id, ...current[item.id]}));
+      const exportData = { panel: data.panel, mode: "practice_reference_comparison", decisions };
+      const objectURL = URL.createObjectURL(new Blob([JSON.stringify(exportData, null, 2) + "\n"], {type: "application/json"}));
+      const link = element("a");
+      link.href = objectURL;
+      link.download = "hurricane-review-practice.json";
+      document.body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(objectURL), 1000);
+    });
+    load();
+    storageStatus();
+    const initial = unreviewed().find(unresolved) || unreviewed()[0] || data.items[0];
+    if (initial) render(initial.id);
+  </script>
+</body>
+</html>

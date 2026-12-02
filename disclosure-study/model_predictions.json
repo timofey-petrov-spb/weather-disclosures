@@ -1,0 +1,174 @@
+{
+  "method": "model",
+  "input_sha256": "5fca00d07ebf8525febdb1cc6f01560633b901beb544168085218396aa87f220",
+  "predictions": [
+    {
+      "id": "H01",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "recovery of $466 million USD for costs associated with Hurricane Idalia, Hurricane Debby, Hurricane Helene and Hurricane Milton and the associated interest"
+      },
+      "raw": "{\n  \"action\": \"review\",\n  \"kind\": null,\n  \"metric\": null,\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"recovery of $466 million USD for costs associated with Hurricane Idalia, Hurricane Debby, Hurricane Helene and Hurricane Milton and the associated interest\"\n}\n",
+      "seconds": 1.776,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H02",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\n  \"action\": \"ignore\",\n  \"kind\": null,\n  \"metric\": null,\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"\"\n}",
+      "seconds": 1.023,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H03",
+      "record": {
+        "action": "extract",
+        "kind": "operational",
+        "metric": "operational_disruption",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "Four of our stores sustained damage due to flooding and winds and are temporarily closed."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"operational\",\n  \"metric\": \"operational_disruption\",\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"Four of our stores sustained damage due to flooding and winds and are temporarily closed.\"\n}",
+      "seconds": 1.445,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H04",
+      "record": {
+        "action": "ignore",
+        "kind": "financial",
+        "metric": "financial_impact",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\"action\":\"ignore\",\"kind\":\"financial\",\"metric\":\"financial_impact\",\"lower_usd\":null,\"upper_usd\":null,\"evidence\":\"\"}",
+      "seconds": 0.81,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "H05",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 1500000000,
+        "upper_usd": 1900000000,
+        "evidence": "Total storm restoration costs for Duke Energy are currently estimated to be in the range of $1.5 billion to $1.9 billion"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"restoration_cost\",\n  \"lower_usd\": 1500000000,\n  \"upper_usd\": 1900000000,\n  \"evidence\": \"Total storm restoration costs for Duke Energy are currently estimated to be in the range of $1.5 billion to $1.9 billion\"\n}\n",
+      "seconds": 2.144,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "H06",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_impact",
+        "lower_usd": 100000,
+        "upper_usd": 100000,
+        "evidence": "$100,000 to support the American Red Cross in communities affected by Hurricane Helene"
+      },
+      "raw": "{\"action\":\"extract\",\"kind\":\"financial\",\"metric\":\"financial_impact\",\"lower_usd\":100000,\"upper_usd\":100000,\"evidence\":\"$100,000 to support the American Red Cross in communities affected by Hurricane Helene\"}",
+      "seconds": 1.401,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "H07",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 4600000,
+        "upper_usd": 4600000,
+        "evidence": "Hurricane Helene caused record flooding we recorded a net casualty loss related to the flooded property of approximately $4.6 million"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 4600000,\n  \"upper_usd\": 4600000,\n  \"evidence\": \"Hurricane Helene caused record flooding we recorded a net casualty loss related to the flooded property of approximately $4.6 million\"\n}\n",
+      "seconds": 1.967,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "H08",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 320000000,
+        "upper_usd": 370000000,
+        "evidence": "The total cost of restoration is estimated to be $320 million – $370 million USD."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"restoration_cost\",\n  \"lower_usd\": 320000000,\n  \"upper_usd\": 370000000,\n  \"evidence\": \"The total cost of restoration is estimated to be $320 million – $370 million USD.\"\n}\n",
+      "seconds": 1.956,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "H09",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 55000000,
+        "upper_usd": 65000000,
+        "evidence": "The Company estimates that approximately $55 to $65 million of revenue was lost during the three-week period as a result of Hurricane Helene."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 55000000,\n  \"upper_usd\": 65000000,\n  \"evidence\": \"The Company estimates that approximately $55 to $65 million of revenue was lost during the three-week period as a result of Hurricane Helene.\"\n}",
+      "seconds": 1.991,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "H10",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_impact",
+        "lower_usd": 35000000,
+        "upper_usd": 35000000,
+        "evidence": "Approximately 3.5 million customers were impacted by Hurricane Helene across Duke Energy's system"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_impact\",\n  \"lower_usd\": 35000000,\n  \"upper_usd\": 35000000,\n  \"evidence\": \"Approximately 3.5 million customers were impacted by Hurricane Helene across Duke Energy's system\"\n}",
+      "seconds": 1.8,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H11",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "impacted by Hurricanes Debby and Helene"
+      },
+      "raw": "{\n  \"action\": \"review\",\n  \"kind\": null,\n  \"metric\": null,\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"impacted by Hurricanes Debby and Helene\"\n}\n",
+      "seconds": 1.317,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H12",
+      "record": {
+        "action": "review",
+        "kind": "operational",
+        "metric": "financial_impact",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "the rebuild of the Blue Ridge subdivision after the devastation caused by Hurricane Helene"
+      },
+      "raw": "{\"action\":\"review\",\"kind\":\"operational\",\"metric\":\"financial_impact\",\"lower_usd\":null,\"upper_usd\":null,\"evidence\":\"the rebuild of the Blue Ridge subdivision after the devastation caused by Hurricane Helene\"}",
+      "seconds": 1.054,
+      "valid_evidence_and_schema": false
+    }
+  ]
+}

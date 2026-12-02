@@ -1,0 +1,85 @@
+{
+  "items": 9,
+  "exact": 5,
+  "positive_exact": 2,
+  "positives": 6,
+  "financial_amounts_exact": 3,
+  "financial_targets": 3,
+  "negative_emitted": 0,
+  "negatives": 3,
+  "valid": 9,
+  "by_item": [
+    {
+      "id": "V01",
+      "exact": false,
+      "numeric": true,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V02",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V03",
+      "exact": true,
+      "numeric": false,
+      "positive": false,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V04",
+      "exact": true,
+      "numeric": true,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V05",
+      "exact": true,
+      "numeric": false,
+      "positive": false,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V06",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V07",
+      "exact": true,
+      "numeric": true,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V08",
+      "exact": true,
+      "numeric": false,
+      "positive": false,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "V09",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    }
+  ]
+}

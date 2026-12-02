@@ -1,0 +1,154 @@
+{
+  "method": "contextual_rules",
+  "input_sha256": "8107b3c421d44e74f4e5cbe2493b89db4de2699924d2317b14d0c8ce7ece4351",
+  "predictions": [
+    {
+      "id": "I01",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "revenue_impact",
+        "lower_usd": 2300000,
+        "upper_usd": 2300000,
+        "evidence": "a decrease in revenue from the Hawks Cay Resort of $2.3 million as a result of its closure in September 2017 due to Hurricane Irma"
+      },
+      "reason": "contextual_usd",
+      "source_spans": [
+        {
+          "start": 0,
+          "end": 130,
+          "text": "a decrease in revenue from the Hawks Cay Resort of $2.3 million as a result of its closure in September 2017 due to Hurricane Irma"
+        },
+        {
+          "start": 51,
+          "end": 63,
+          "text": "$2.3 million"
+        }
+      ],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I02",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_documented_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I03",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "multiple_storms_without_separate_amount",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I04",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I05",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "explicitly_excluded_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I06",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "multiple_storms_without_separate_amount",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I07",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_target_event",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I08",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I09",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "revenue_impact",
+        "lower_usd": 21000000,
+        "upper_usd": 21000000,
+        "evidence": "We recorded $21.0 million of revenue for covered business interruption related to Hurricane Irma during the year ended December 31, 2018"
+      },
+      "reason": "contextual_usd",
+      "source_spans": [
+        {
+          "start": 0,
+          "end": 136,
+          "text": "We recorded $21.0 million of revenue for covered business interruption related to Hurricane Irma during the year ended December 31, 2018"
+        },
+        {
+          "start": 12,
+          "end": 25,
+          "text": "$21.0 million"
+        }
+      ],
+      "valid_evidence_and_schema": true
+    }
+  ]
+}

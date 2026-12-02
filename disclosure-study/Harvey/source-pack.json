@@ -1,0 +1,65 @@
+[
+  {
+    "id": "V01",
+    "issuer": "Magellan Midstream Partners, L.P.",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/1126975/000112697517000131/mmp-201793010q.htm",
+    "text": "We currently estimate the total negative DCF impact of Hurricane Harvey to be approximately $20 million, net of expected insurance reimbursements."
+  },
+  {
+    "id": "V02",
+    "issuer": "Ashland Global Holdings Inc.",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674862/000114036117034114/ex99_1.htm",
+    "text": "Ashland issues statement on impact from Hurricane Harvey\n[…]\nBoth plants were shut down according to plan last weekend due to the storm"
+  },
+  {
+    "id": "V03",
+    "issuer": "Exterran Corporation",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/1635881/000163588117000119/a8-kexhibit991harveyguidan.htm",
+    "text": "impact of Hurricane Harvey\n[…]\nup to $20 million of revenue and up to $3 million in gross margin shifting"
+  },
+  {
+    "id": "V04",
+    "issuer": "Boot Barn Holdings, Inc.",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/1610250/000155837018004844/R24.htm",
+    "text": "The Company also incurred $0.3 million of repairs and maintenance expense during fiscal 2018 as a result of Hurricane Harvey."
+  },
+  {
+    "id": "V05",
+    "issuer": "National Vision Holdings, Inc.",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/1710155/000156761917002184/s001582x10_s1a.htm",
+    "text": "cash and cash equivalents of approximately $27.6 million and total debt of approximately $922.4 million"
+  },
+  {
+    "id": "V06",
+    "issuer": "Denbury Resources Inc.",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/945764/000094576417000086/dnr-20171107x8kex991.htm",
+    "text": "Denbury’s production for the current quarter was reduced by approximately 2,000 BOE/d due to Hurricane Harvey"
+  },
+  {
+    "id": "V07",
+    "issuer": "Universal Health Realty Income Trust",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/798783/000156459019042274/R19.htm",
+    "text": "Impact of Hurricane Harvey\n[…]\napproximately $1.2 million of business interruption insurance recovery proceeds"
+  },
+  {
+    "id": "V08",
+    "issuer": "Ulta Beauty, Inc.",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403568/000155837017009136/ulta-20171028x10q.htm",
+    "text": "Hurricanes Harvey and Irma resulted in approximately $14 million in lost sales"
+  },
+  {
+    "id": "V09",
+    "issuer": "TriMas Corporation",
+    "event": "Hurricane Harvey",
+    "url": "https://www.sec.gov/Archives/edgar/data/842633/000084263318000010/trs201710-k.htm",
+    "text": "The third factor affecting our 2017 results was Hurricane Harvey\n[…]\nour manufacturing facility in Houston, Texas was closed for one week"
+  }
+]

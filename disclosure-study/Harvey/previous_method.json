@@ -1,0 +1,126 @@
+{
+  "excerpts": 9,
+  "impact_targets": 6,
+  "financial_targets": 3,
+  "legacy": {
+    "automatic_extractions": 8,
+    "correct_automatic_extractions": 3,
+    "incorrect_automatic_extractions": 5,
+    "correct_financial_extractions": 1,
+    "rejected_extraction_proposals": 0
+  },
+  "grounded": {
+    "automatic_extractions": 3,
+    "correct_automatic_extractions": 3,
+    "incorrect_automatic_extractions": 0,
+    "correct_financial_extractions": 1,
+    "rejected_extraction_proposals": 5
+  },
+  "by_item": [
+    {
+      "id": "V01",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "documented_usd",
+      "source_spans": [
+        "We currently estimate the total negative DCF impact of Hurricane Harvey to be approximately $20 million, net of expected insurance reimbursements."
+      ]
+    },
+    {
+      "id": "V02",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "literal_operational_evidence",
+      "source_spans": [
+        "Both plants were shut down according to plan last weekend due to the storm"
+      ]
+    },
+    {
+      "id": "V03",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "V04",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "V05",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "invalid_structure",
+      "source_spans": []
+    },
+    {
+      "id": "V06",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "V07",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "V08",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "ambiguous_or_missing_storm",
+      "source_spans": []
+    },
+    {
+      "id": "V09",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "literal_operational_evidence",
+      "source_spans": [
+        "our manufacturing facility in Houston, Texas was closed for one week"
+      ]
+    }
+  ]
+}

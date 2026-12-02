@@ -1,0 +1,11 @@
+{
+  "frozen_utc": "2026-12-02T13:57:44.4203763+00:00",
+  "method_sha256": "fbcdd7480faf7c9f5e1c8cd665fa03e149f13d09ba8248f9438fdbfc4864c64d",
+  "design": "Same frozen Qwen prompt and proposals for both validation methods. Neither validator sees reference labels. Both are measured on exact automatic outputs and incorrect automatic outputs, counting a rejected proposal as a human review candidate. Helene is development replay. Beryl is the independently labelled unseen excerpt set. No tuning on Beryl.",
+  "scope": "Source-supplied excerpts only. Currency and endpoint support, monetary metric cues, and conservative single-storm local context. No retrieval or end-to-end coverage claims.",
+  "input_sha256": {
+    "source-pack.json": "dde3f107f7d055613019c50a3b4cbd33720c26dba71dae867eae9a0a2e0aa4b4",
+    "source-selection.md": "73331f2b7d799622e077c6df124115ec3383ecccf003171a2ac4c0c886516e6e",
+    "reference.json": "baa8362c1ce137c945d0f6f2a7f86d01b065e73cbb517619a8e69aae304c6907"
+  }
+}

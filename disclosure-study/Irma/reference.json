@@ -1,0 +1,101 @@
+[
+  {
+    "id": "I01",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "revenue_impact",
+    "lower_usd": 2300000,
+    "upper_usd": 2300000,
+    "evidence": "a decrease in revenue from the Hawks Cay Resort of $2.3 million",
+    "status": "reported_property_revenue_impact",
+    "notes": "Quarterly analysis attributes this resort's revenue decrease to its Irma closure. This is the named property amount rather than the consolidated revenue movement."
+  },
+  {
+    "id": "I02",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Delivery of approximately 25 homes",
+    "status": "reported_delayed_home_deliveries",
+    "notes": "The section heading binds the event to the delayed deliveries. The number refers to homes, not dollars or lost sales."
+  },
+  {
+    "id": "I03",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "$16 million of casualty loss from Hurricanes Irma and Maria",
+    "status": "pooled_casualty_loss",
+    "notes": "A booked casualty loss covers both named storms. There is no separate amount for Irma in this statement."
+  },
+  {
+    "id": "I04",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "financial_loss",
+    "lower_usd": 4268000,
+    "upper_usd": 4268000,
+    "evidence": "a net loss in excess of estimated insurance recoveries of $4,268",
+    "status": "recorded_net_property_loss",
+    "notes": "The notes' USD thousands are inherited. $4.268m represents net property impairment and remediation after estimated insurance recovery for Irma, not the $14.291m gross estimate or amount received."
+  },
+  {
+    "id": "I05",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "committed to match up to $1.25 million of donations",
+    "status": "philanthropic_commitment",
+    "notes": "The amount is a capped, discretionary charitable matching commitment supporting other parties. It does not measure damage or disruption at the issuer."
+  },
+  {
+    "id": "I06",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Pollo Tropical lost approximately 719 operating days as a result of Hurricane Irma",
+    "status": "reported_restaurant_operating_days",
+    "notes": "The 719 days are aggregated across affected Pollo Tropical restaurants through September 14. The predecessor paragraph's 319 days pertain to Taco Cabana and Harvey. Neither value is monetary."
+  },
+  {
+    "id": "I07",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "insurance claims arising from Hurricane Matthew",
+    "status": "different_storm",
+    "notes": "The disclosed proceeds pertain to Hurricane Matthew. The receipt year overlaps the target storm's year, but the event attribution is explicit."
+  },
+  {
+    "id": "I08",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "financial_loss",
+    "lower_usd": 7008000,
+    "upper_usd": 7008000,
+    "evidence": "| $ 7,008",
+    "status": "recorded_net_property_loss_table",
+    "notes": "Exact net total is the bottom cell of the cited Irma-only hurricane-damage note table. The previous negative line is an insurance receivable offset. The narrative rounds the total to $7.0m."
+  },
+  {
+    "id": "I09",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "insurance_recovery",
+    "lower_usd": 21000000,
+    "upper_usd": 21000000,
+    "evidence": "$21.0 million of revenue for covered business interruption related to Hurricane Irma",
+    "status": "recognized_business_interruption_recovery",
+    "notes": "The fiscal-year recognized revenue is an insurance recovery and not forgone sales. The annual report also confirms receipt at the Hawks Cay Resort; the case asks for this single named amount."
+  }
+]

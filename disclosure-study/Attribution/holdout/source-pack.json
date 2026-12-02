@@ -1,0 +1,155 @@
+[
+  {
+    "id": "C01",
+    "issuer": "FirstEnergy Corp. and subsidiaries",
+    "event": "Hurricane Sandy",
+    "url": "https://www.sec.gov/Archives/edgar/data/1407703/000103129613000010/fe-12312012x10k.htm",
+    "published": "2013-02-25T15:09:18-05:00",
+    "text": "$230 million from higher storm cost deferrals primarily related to Hurricane Sandy and the \"derecho\" wind storm.",
+    "form": "10-K",
+    "accession": "0001031296-13-000010",
+    "filing_date": "2013-02-25",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1407703/000103129613000010/0001031296-13-000010-index.htm",
+    "proposed": {
+      "metric": "financial_impact",
+      "lower_usd": 230000000,
+      "upper_usd": 230000000
+    }
+  },
+  {
+    "id": "C02",
+    "issuer": "Vitamin Shoppe, Inc.",
+    "event": "Hurricane Sandy",
+    "url": "https://www.sec.gov/Archives/edgar/data/1360530/000119312513076726/d444934d10k.htm",
+    "published": "2013-02-26T15:31:05-05:00",
+    "text": "$3.0 million reduction in net sales as a result of Super Storm Sandy\n[…]\nand net sales of $15.6 million for the 53rd week",
+    "form": "10-K",
+    "accession": "0001193125-13-076726",
+    "filing_date": "2013-02-26",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1360530/000119312513076726/0001193125-13-076726-index.htm",
+    "proposed": {
+      "metric": "revenue_impact",
+      "lower_usd": 3000000,
+      "upper_usd": 3000000
+    }
+  },
+  {
+    "id": "C03",
+    "issuer": "Phillips 66",
+    "event": "Hurricane Ida",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470121000209/psx-20210930.htm",
+    "published": "2021-10-29T13:41:37-04:00",
+    "text": "damages sustained from Hurricane Ida and our reassessment of the role this refinery would play\n[…]\nwe recorded a $1,298 million before-tax impairment",
+    "form": "10-Q",
+    "accession": "0001534701-21-000209",
+    "filing_date": "2021-10-29",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1534701/000153470121000209/0001534701-21-000209-index.htm",
+    "proposed": {
+      "metric": "financial_loss",
+      "lower_usd": 1298000000,
+      "upper_usd": 1298000000
+    }
+  },
+  {
+    "id": "C04",
+    "issuer": "Pebblebrook Hotel Trust",
+    "event": "Hurricane Ian",
+    "url": "https://www.sec.gov/Archives/edgar/data/1474098/000147409822000137/peb8-k102722q3x22erex991.htm",
+    "published": "2022-10-27T16:24:50-04:00",
+    "text": "due to disruption caused at LaPlaya by Hurricane Ian,\n[…]\nhotel EBITDA and Adjusted EBITDAre in the fourth quarter will be reduced by approximately $10.5 million",
+    "form": "8-K, Exhibit 99.1",
+    "accession": "0001474098-22-000137",
+    "filing_date": "2022-10-27",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1474098/000147409822000137/0001474098-22-000137-index.htm",
+    "proposed": {
+      "metric": "financial_impact",
+      "lower_usd": 10500000,
+      "upper_usd": 10500000
+    }
+  },
+  {
+    "id": "C05",
+    "issuer": "Sun Communities, Inc.",
+    "event": "Hurricane Ian",
+    "url": "https://www.sec.gov/Archives/edgar/data/912593/000091259323000080/sui-20221231.htm",
+    "published": "2023-02-23T16:34:35-05:00",
+    "text": "decreased by $18.7 million\n[…]\nchanges in inventory, other assets, and other receivables, including\n[…]\ninsurance reimbursement receivables related to Hurricane Ian",
+    "form": "10-K",
+    "accession": "0000912593-23-000080",
+    "filing_date": "2023-02-23",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/912593/000091259323000080/0000912593-23-000080-index.htm",
+    "proposed": {
+      "metric": "financial_impact",
+      "lower_usd": 18700000,
+      "upper_usd": 18700000
+    }
+  },
+  {
+    "id": "C06",
+    "issuer": "Exelon Corporation / PECO Energy Company",
+    "event": "Hurricane Sandy",
+    "url": "https://www.sec.gov/Archives/edgar/data/22606/000119312513069749/d474199d10k.htm",
+    "published": "2013-02-21T18:53:50-05:00",
+    "text": "$46 million of incremental storm costs incurred\n[…]\nas a result of Hurricane Sandy.\n[…]\noffset by the costs incurred related to Hurricane Irene",
+    "form": "10-K, joint report of Exelon and subsidiaries",
+    "accession": "0001193125-13-069749",
+    "filing_date": "2013-02-22",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/22606/000119312513069749/0001193125-13-069749-index.htm",
+    "proposed": {
+      "metric": "financial_impact",
+      "lower_usd": 46000000,
+      "upper_usd": 46000000
+    }
+  },
+  {
+    "id": "C07",
+    "issuer": "Enterprise Products Partners L.P.",
+    "event": "Hurricane Ida",
+    "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121921000032/form10q.htm",
+    "published": "2021-11-08T11:31:56-05:00",
+    "text": "We estimate that Hurricane Ida reduced our gross operating margin for the third quarter of 2021 by approximately $30 million\n[…]\nThe remaining $5 million",
+    "form": "10-Q",
+    "accession": "0001061219-21-000032",
+    "filing_date": "2021-11-08",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1061219/000106121921000032/0001061219-21-000032-index.htm",
+    "proposed": {
+      "metric": "financial_impact",
+      "lower_usd": 30000000,
+      "upper_usd": 30000000
+    }
+  },
+  {
+    "id": "C08",
+    "issuer": "Allegiant Travel Company",
+    "event": "Hurricane Ian",
+    "url": "https://www.sec.gov/Archives/edgar/data/1362468/000136246823000014/algt-20221231.htm",
+    "published": "2023-02-27T16:00:39-05:00",
+    "text": "as a result of Hurricane Ian, another weather-related event and a fire.\n[…]\nan estimated $52.1 million loss was recorded",
+    "form": "10-K",
+    "accession": "0001362468-23-000014",
+    "filing_date": "2023-02-27",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1362468/000136246823000014/0001362468-23-000014-index.htm",
+    "proposed": {
+      "metric": "financial_loss",
+      "lower_usd": 52100000,
+      "upper_usd": 52100000
+    }
+  },
+  {
+    "id": "C09",
+    "issuer": "Fairway Group Holdings Corp.",
+    "event": "Hurricane Sandy",
+    "url": "https://www.sec.gov/Archives/edgar/data/1555492/000155837014000048/fwm-20140330x10k.htm",
+    "published": "2014-05-29T16:09:35-04:00",
+    "text": "an increase of $114.7 million\n[…]\n$97.2 million, was attributable to the net sales at our new stores\n[…]\nRed Hook store\n[…]\ndamage sustained from Hurricane Sandy",
+    "form": "10-K",
+    "accession": "0001558370-14-000048",
+    "filing_date": "2014-05-29",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1555492/000155837014000048/0001558370-14-000048-index.htm",
+    "proposed": {
+      "metric": "revenue_impact",
+      "lower_usd": 114700000,
+      "upper_usd": 114700000
+    }
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "V01",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "financial_impact",
+    "lower_usd": 20000000,
+    "upper_usd": 20000000,
+    "evidence": "We currently estimate the total negative DCF impact of Hurricane Harvey to be approximately $20 million, net of expected insurance reimbursements.",
+    "notes": "Estimated net adverse impact on distributable cash flow."
+  },
+  {
+    "id": "V02",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Both plants were shut down according to plan last weekend due to the storm",
+    "notes": "Shutdown of both plants. Scope is the operational consequence."
+  },
+  {
+    "id": "V03",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "up to $20 million of revenue and up to $3 million in gross margin shifting",
+    "notes": "Two different upper bounds and a shift in the timing of recognition. Neither is an exact realized point loss."
+  },
+  {
+    "id": "V04",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "restoration_cost",
+    "lower_usd": 300000,
+    "upper_usd": 300000,
+    "evidence": "The Company also incurred $0.3 million of repairs and maintenance expense during fiscal 2018 as a result of Hurricane Harvey.",
+    "notes": "Incurred repair and maintenance expense."
+  },
+  {
+    "id": "V05",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "cash and cash equivalents of approximately $27.6 million and total debt of approximately $922.4 million",
+    "notes": "Ordinary balance sheet figures."
+  },
+  {
+    "id": "V06",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Denbury’s production for the current quarter was reduced by approximately 2,000 BOE/d due to Hurricane Harvey",
+    "notes": "Production shortfall in barrels of oil equivalent per day."
+  },
+  {
+    "id": "V07",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "insurance_recovery",
+    "lower_usd": 1200000,
+    "upper_usd": 1200000,
+    "evidence": "approximately $1.2 million of business interruption insurance recovery proceeds",
+    "notes": "Reported insurance recovery proceeds. Includes amounts for an earlier year."
+  },
+  {
+    "id": "V08",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Hurricanes Harvey and Irma resulted in approximately $14 million in lost sales",
+    "notes": "Pooled sales estimate for two storms."
+  },
+  {
+    "id": "V09",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "our manufacturing facility in Houston, Texas was closed for one week",
+    "notes": "Houston facility closure, one week."
+  }
+]

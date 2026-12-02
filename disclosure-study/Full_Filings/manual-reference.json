@@ -1,0 +1,46 @@
+{
+  "0000092122-24-000089": {
+    "relevant": true,
+    "source_section": "Note (B), Georgia Power — Storm Damage Recovery",
+    "reason": "Helene damaged Georgia Power's transmission and distribution facilities. The report gives approximately $1.1 billion in initial estimated incremental restoration costs. Its $1.2 billion storm-damage regulatory asset balance is a different metric."
+  },
+  "0000950170-24-119871": {
+    "relevant": false,
+    "source_section": "Forward-Looking Statements; MD&A; South Carolina rate case discussion",
+    "reason": "The report has generic hurricane risks, unassigned restoration-cost variances for Virginia Power and a South Carolina rate-case component. None is tied to the September 2024 event. The separate South Carolina PSC filing corroborates that the subsidiary was affected, but does not establish a Helene reference in this SEC report.",
+    "outside_corpus_source": "https://dms.psc.sc.gov/Attachments/Matter/248ac013-14b5-46ae-b4eb-e7b8569c9450#page=3"
+  },
+  "0000922224-24-000030": {
+    "relevant": true,
+    "source_section": "Kentucky Activities — Kentucky September 2024 Storm",
+    "reason": "LG&E and KU reported asset damage and $12 million in estimated storm costs through September 30. The SEC report uses a geographic heading and points to an October 15 request. The actual request is the same utilities' Kentucky PSC Case 2024-00329 and explicitly identifies Hurricane Helene.",
+    "event_link_evidence": "https://psc.ky.gov/pscecf/2024-00329/rick.lovekamp%40lge-ku.com/10152024032933/02-LGE_KU_Application_2024-00329.pdf#page=4"
+  },
+  "0000004904-24-000100": {
+    "relevant": true,
+    "source_section": "Hurricane Helene; APCo and WPCo Rate Matters",
+    "reason": "APCo reported approximately 260,000 customer outages in Virginia and West Virginia and estimated approximately $140 million of total storm restoration costs. The filing separately lists $19 million in additional operations and maintenance expenses and $8 million in capital expenditures incurred through September 30."
+  },
+  "0000004904-25-000027": {
+    "relevant": true,
+    "source_section": "Hurricane Helene under APCo and WPCo Rate Matters",
+    "reason": "The report repeats the approximately 260,000 outages and discloses an estimated $98 million of incremental operations and maintenance expenses incurred and deferred through December 31. This component has a different scope than the $140 million earlier total restoration forecast."
+  },
+  "0000922224-25-000009": {
+    "relevant": true,
+    "source_section": "Kentucky Activities — Kentucky September 2024 Storm",
+    "reason": "The annual report repeats damage to LG&E and KU and points back to the same October 15 case, then describes its December 4 approval of regulatory asset accounting. The original Kentucky PSC filing names Helene. The neighbouring Kentucky January 2025 Storm section describes a different event.",
+    "event_link_evidence": "https://psc.ky.gov/pscecf/2024-00329/rick.lovekamp%40lge-ku.com/10152024032933/02-LGE_KU_Application_2024-00329.pdf#page=4"
+  },
+  "0000092122-25-000018": {
+    "relevant": true,
+    "source_section": "Risk Factors; Note 2, Georgia Power — Storm Damage Recovery",
+    "reason": "The report identifies damage to Georgia Power's system and gives approximately $870 million of Helene-related incremental restoration costs. Of those costs, approximately $750 million was deferred in the storm-damage regulatory asset. The $827 million in the note refers to the entire storm-damage regulatory asset balance."
+  },
+  "0000950170-25-028387": {
+    "relevant": false,
+    "source_section": "Item 1A Risk Factors; MD&A storm damage and restoration lines; Dominion Energy South Carolina rate-case discussion",
+    "reason": "The report includes generic risks and restoration expenses or variances associated with Virginia Power and other operating categories. The reviewed passages do not identify a Helene or September 2024 storm impact in Dominion Energy South Carolina. The separately filed state regulator report falls outside the SEC corpus.",
+    "outside_corpus_source": "https://dms.psc.sc.gov/Attachments/Matter/248ac013-14b5-46ae-b4eb-e7b8569c9450#page=3"
+  }
+}

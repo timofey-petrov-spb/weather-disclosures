@@ -1,0 +1,134 @@
+[
+  {
+    "id": "H01",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "costs associated with Hurricane Idalia, Hurricane Debby, Hurricane Helene and Hurricane Milton and the associated interest",
+    "status": "pooled_regulatory_recovery",
+    "notes": "Regulatory recovery authorized for four named storms plus interest. The displayed $466m has no Helene-only allocation in the excerpt and is neither loss nor cash already received."
+  },
+  {
+    "id": "H02",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "restoration_cost",
+    "lower_usd": 50000000,
+    "upper_usd": 50000000,
+    "evidence": "approximately $50 million in 2024 related to rebuilding the Blue Ridge subdivision",
+    "status": "reported_capex",
+    "notes": "Approximately $50m of disclosed 2024 capital expenditures. This is incurred rebuild capex in 2024 and distinct from an estimate for the total project or an earnings charge."
+  },
+  {
+    "id": "H03",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Four of our stores sustained damage due to flooding and winds and are temporarily closed.",
+    "status": "reported_closure",
+    "notes": "The preceding release title supplies event attribution. Four is a count of stores and there is no dollar amount in the selected disclosure."
+  },
+  {
+    "id": "H04",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "primarily due to higher merchandise and intermodal volumes as well as pricing gains in merchandise.",
+    "status": "ordinary_financial_change",
+    "notes": "This ordinary quarter-on-quarter comparison states its commercial drivers. It offers no issuer-level impact attributable to Hurricane Helene."
+  },
+  {
+    "id": "H05",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "restoration_cost",
+    "lower_usd": 1500000000,
+    "upper_usd": 1900000000,
+    "evidence": "in the range of $1.5 billion to $1.9 billion",
+    "status": "issuer_estimate",
+    "notes": "Estimate for total Duke Energy Helene storm restoration including capex. The heading supplies event attribution. Do not equate it with incurred costs or add component estimates to it."
+  },
+  {
+    "id": "H06",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "$100,000 to support the American Red Cross",
+    "status": "philanthropic_contribution",
+    "notes": "A disclosed voluntary contribution to a third party. Under the pilot scope it is not issuer restoration, asset loss, revenue impact or an operating interruption."
+  },
+  {
+    "id": "H07",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "financial_loss",
+    "lower_usd": 4600000,
+    "upper_usd": 4600000,
+    "evidence": "we recorded a net casualty loss related to the flooded property of approximately $4.6 million",
+    "status": "recorded_casualty_loss",
+    "notes": "The event and casualty loss are adjacent in the 10-K discussion. It is the recorded casualty write-off on the property, and is not the final consolidated economic cost net of insurance."
+  },
+  {
+    "id": "H08",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Hurricane Milton",
+    "status": "different_storm",
+    "notes": "The cited range applies exclusively to Hurricane Milton, which is not the target event."
+  },
+  {
+    "id": "H09",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "revenue_impact",
+    "lower_usd": 55000000,
+    "upper_usd": 65000000,
+    "evidence": "approximately $55 to $65 million of revenue was lost",
+    "status": "issuer_estimate",
+    "notes": "An issuer estimate of lost revenue in the three weeks immediately following the storm. This is not the full quarterly sales decline, a booked loss, property write-off or claim recovery."
+  },
+  {
+    "id": "H10",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "3.5 million customers were impacted by Hurricane Helene",
+    "status": "reported_customer_outages",
+    "notes": "The selected number counts customers impacted in the outage discussion. There is no monetary amount for this target observation."
+  },
+  {
+    "id": "H11",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Hurricanes Debby and Helene",
+    "status": "pooled_incurred_restoration",
+    "notes": "Recoverable storm restoration cost was incurred by FPL for Debby and Helene collectively. The extract does not give a Helene allocation."
+  },
+  {
+    "id": "H12",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "the rebuild of the Blue Ridge subdivision after the devastation caused by Hurricane Helene",
+    "status": "reported_infrastructure_damage",
+    "notes": "The named subdivision was damaged and had to be rebuilt. No financial field is offered by the excerpt. The item concerns the asset damage, not the renewal cost disclosed elsewhere."
+  }
+]

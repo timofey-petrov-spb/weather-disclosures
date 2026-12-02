@@ -1,0 +1,109 @@
+{
+  "items": 12,
+  "exact": 3,
+  "positive_exact": 1,
+  "positives": 7,
+  "financial_amounts_exact": 0,
+  "financial_targets": 4,
+  "negative_emitted": 2,
+  "negatives": 5,
+  "valid": 5,
+  "by_item": [
+    {
+      "id": "H01",
+      "exact": true,
+      "numeric": false,
+      "positive": false,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "H02",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "H03",
+      "exact": true,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "H04",
+      "exact": false,
+      "numeric": false,
+      "positive": false,
+      "false_extract": false,
+      "valid": false
+    },
+    {
+      "id": "H05",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": false
+    },
+    {
+      "id": "H06",
+      "exact": false,
+      "numeric": false,
+      "positive": false,
+      "false_extract": true,
+      "valid": false
+    },
+    {
+      "id": "H07",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": false
+    },
+    {
+      "id": "H08",
+      "exact": false,
+      "numeric": false,
+      "positive": false,
+      "false_extract": true,
+      "valid": false
+    },
+    {
+      "id": "H09",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": false
+    },
+    {
+      "id": "H10",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "H11",
+      "exact": true,
+      "numeric": false,
+      "positive": false,
+      "false_extract": false,
+      "valid": true
+    },
+    {
+      "id": "H12",
+      "exact": false,
+      "numeric": false,
+      "positive": true,
+      "false_extract": false,
+      "valid": false
+    }
+  ]
+}

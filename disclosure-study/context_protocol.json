@@ -1,0 +1,37 @@
+{
+  "method": "contextual_rules",
+  "frozen_utc": "2026-12-02T14:05:27Z",
+  "method_sha256": "2dd6594f846a9a5bb772da5e640d78ef2889b9b3a4918aa084e6aed4054a72d1",
+  "dependencies": {
+    "pilot.py": "50b20426633d73a9903f68292eb055f56863ba4f231a124647ff757249f2cb44",
+    "verify_evidence.py": "fbcdd7480faf7c9f5e1c8cd665fa03e149f13d09ba8248f9438fdbfc4864c64d"
+  },
+  "development_replays": {
+    "Helene": {
+      "source": "source-pack.json",
+      "source_sha256": "5fca00d07ebf8525febdb1cc6f01560633b901beb544168085218396aa87f220",
+      "reference": "reference.json",
+      "reference_sha256": "92b41fb648410ac16a962dbb0f065bee33dc538dbe4b49e1e4b8168cd318c091",
+      "exact": "12/12",
+      "positive_exact": "7/7",
+      "financial_endpoints_exact": "4/4",
+      "negative_extractions": "0/5"
+    },
+    "Beryl": {
+      "source": "Beryl/source-pack.json",
+      "source_sha256": "dde3f107f7d055613019c50a3b4cbd33720c26dba71dae867eae9a0a2e0aa4b4",
+      "reference": "Beryl/reference.json",
+      "reference_sha256": "baa8362c1ce137c945d0f6f2a7f86d01b065e73cbb517619a8e69aae304c6907",
+      "exact": "9/9",
+      "positive_exact": "6/6",
+      "financial_endpoints_exact": "4/4",
+      "negative_extractions": "0/3"
+    }
+  },
+  "reproduction_from_pilot_directory": [
+    "python -m unittest -v test_extract_context",
+    "python extract_context.py SOURCE_PACK.json CONTEXT_PREDICTIONS.json",
+    "python pilot.py score REFERENCE.json CONTEXT_PREDICTIONS.json CONTEXT_SCORE.json"
+  ],
+  "scope": "This deterministic method emits one observation from a supplied excerpt. It checks ordered lists with explicit correspondence, a single selected value column with currency and scale evidence, locally attributed prose, and operational cues. Its record schema grades action, kind, metric, and both monetary endpoints. Operating counts, currency direction, accounting status and full-document retrieval require separate evaluation. Source spans are character offsets into the supplied excerpt. Helene and Beryl informed rule design and were replayed for regression only."
+}

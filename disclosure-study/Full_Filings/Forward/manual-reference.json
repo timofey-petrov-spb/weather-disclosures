@@ -1,0 +1,38 @@
+{
+  "0000922224-25-000017": {
+    "relevant": false,
+    "source_section": "Kentucky Activities — Kentucky January 2025 Storm; Storm costs in regulatory assets",
+    "reason": "LG&E and KU describe a January 2025 ice and snow event in the same service territories. The storm-cost balances pool costs with no linkage to a September 2024 event."
+  },
+  "0000092122-25-000042": {
+    "relevant": true,
+    "source_section": "Notes — Accounts Receivable, Contract Assets, and Contract Liabilities",
+    "reason": "Georgia Power quarterly contract assets include 2024 unbilled open-access transmission tariff charges. The filing explicitly points to the 2024 10-K Georgia Power Storm Damage Recovery note for these charges. That previously available note identifies them as the Helene restoration component deferred for billing in 2025. The quarter contains no Helene-only amount. Its $231m contract asset total contains other categories, and the 10-K's $30m amount remains an earlier figure.",
+    "event_link_evidence": "https://www.sec.gov/Archives/edgar/data/92122/000009212225000018/so-20241231.htm"
+  },
+  "0000950170-25-061558": {
+    "relevant": false,
+    "source_section": "MD&A — Virginia Power, Other Operations and Maintenance",
+    "reason": "The report describes a $50m increase from severe weather charges including storm damage and restoration costs for Virginia Power. It provides no evidence linking that change to Helene."
+  },
+  "0000004904-25-000061": {
+    "relevant": true,
+    "source_section": "APCo and WPCo Rate Matters — West Virginia Securitization Filing",
+    "reason": "The proposed securitization includes consideration of additional deferred West Virginia major storm O&M explicitly including Helene and Winter Storms Blair, Harlow and Jett. This is a relevant pooled follow-up for manual review. The separate $117.9m of regulatory assets was as of June 30, 2024, before Helene."
+  },
+  "0000004904-25-000141": {
+    "relevant": true,
+    "source_section": "APCo and WPCo Rate Matters — West Virginia Securitization Filing",
+    "reason": "The report repeats the proposal to consider Helene and the three winter storms in additional deferred major storm costs and updates the hearing status. Neither the $117.9m pre-Helene West Virginia balance nor the separate $141m Virginia major-storm pool establishes a distinct Helene-only amount."
+  },
+  "0000092122-25-000076": {
+    "relevant": false,
+    "source_section": "Georgia Power cash flows; Georgia PSC 2022 Alternate Rate Plan extension",
+    "reason": "The report cross-references the earlier annual storm damage note for general restoration costs and discusses a regulatory proceeding to recover storm costs through December 31, 2025. The reviewed quarterly text does not isolate a component explicitly linked to Helene, unlike the March 31 filing's specific tariff charges."
+  },
+  "0000922224-25-000034": {
+    "relevant": false,
+    "source_section": "Kentucky Activities — Kentucky January 2025 Storm; Storm costs in regulatory assets",
+    "reason": "The filing discusses the January 2025 storm separately and shows grouped costs with no evidence of a September 2024 event reference. Neither the Kentucky September heading nor the October 15 application reference occurs in this eligible filing."
+  }
+}

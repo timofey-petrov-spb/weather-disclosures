@@ -1,0 +1,48 @@
+{
+  "method": "contextual_rules_v2",
+  "frozen_utc": "2026-12-02T14:09:16Z",
+  "method_sha256": "de5fdee4ebc0ca787218215477c1e83e6590cd78bf3731e1824cbdef14829816",
+  "dependencies": {
+    "extract_context.py": "2dd6594f846a9a5bb772da5e640d78ef2889b9b3a4918aa084e6aed4054a72d1",
+    "pilot.py": "50b20426633d73a9903f68292eb055f56863ba4f231a124647ff757249f2cb44",
+    "verify_evidence.py": "fbcdd7480faf7c9f5e1c8cd665fa03e149f13d09ba8248f9438fdbfc4864c64d"
+  },
+  "development_replays": {
+    "Helene": {
+      "source": "source-pack.json",
+      "source_sha256": "5fca00d07ebf8525febdb1cc6f01560633b901beb544168085218396aa87f220",
+      "reference": "reference.json",
+      "reference_sha256": "92b41fb648410ac16a962dbb0f065bee33dc538dbe4b49e1e4b8168cd318c091",
+      "exact": "12/12",
+      "positive_exact": "7/7",
+      "financial_endpoints_exact": "4/4",
+      "negative_extractions": "0/5"
+    },
+    "Beryl": {
+      "source": "Beryl/source-pack.json",
+      "source_sha256": "dde3f107f7d055613019c50a3b4cbd33720c26dba71dae867eae9a0a2e0aa4b4",
+      "reference": "Beryl/reference.json",
+      "reference_sha256": "baa8362c1ce137c945d0f6f2a7f86d01b065e73cbb517619a8e69aae304c6907",
+      "exact": "9/9",
+      "positive_exact": "6/6",
+      "financial_endpoints_exact": "4/4",
+      "negative_extractions": "0/3"
+    },
+    "Irma": {
+      "source": "Irma/source-pack.json",
+      "source_sha256": "8107b3c421d44e74f4e5cbe2493b89db4de2699924d2317b14d0c8ce7ece4351",
+      "reference": "Irma/reference.json",
+      "reference_sha256": "b1948e0bc3d3928769eea7ce20e6cfaf75095ea09694dfd207b08aa67b23b776",
+      "exact": "9/9",
+      "positive_exact": "6/6",
+      "financial_endpoints_exact": "4/4",
+      "negative_extractions": "0/3"
+    }
+  },
+  "reproduction_from_pilot_directory": [
+    "python -m unittest -v test_extract_context test_extract_context_v2",
+    "python extract_context_v2.py SOURCE_PACK.json CONTEXT_V2_PREDICTIONS.json",
+    "python pilot.py score REFERENCE.json CONTEXT_V2_PREDICTIONS.json CONTEXT_V2_SCORE.json"
+  ],
+  "scope": "This iteration adds rules for separate storm clauses, delays and lost operating days, insurance reimbursement, monetary denominators, and explicitly scoped financial note units and loss-table totals. Scores use the original action, kind, metric, and two-endpoint rubric. They do not measure numerical operational counts, the sign of a loss, accounting status accuracy, independent agreement, or whole-filing retrieval. Irma was held out only for version one. Its labels were known during version two design. No second held-out sample was available to the implementer at the freeze."
+}

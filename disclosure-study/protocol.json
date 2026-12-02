@@ -1,0 +1,13 @@
+{
+  "registered_utc": "2026-12-02 13:40:39 UTC",
+  "question": "Can a local language model improve recognition of company-specific monetary and operational effects from exactly the same supplied excerpt as simple sentence rules?",
+  "target": "Hurricane Helene (2024). Company-issued SEC disclosures filed within the stated source window. Use curated real snippets from previously unexamined firms only, with restricted excerpt text and source citations. One designated observation per item. One source reviewer writes and seals independent labels before either system receives these cases.",
+  "systems": [
+    "Lightweight same-sentence rules in pilot.py. This comparator is new and simpler than the historical production prototype.",
+    "Qwen2.5-1.5B-Instruct Q4_K_M under the fixed prompt and JSON schema in the same file, llama.cpp build b1-ac4cdde, context 4096, seed 42, temperature 0, four threads, local CPU. Model SHA-256 6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e."
+  ],
+  "comparison": "No tuning or source-based changes after the freeze. Both get the same excerpt, issuer and one target storm. Golden annotations are withheld from input. Schema/evidence validity and exact fields (action, kind, metric, both USD endpoints) are scored, along with exact USD amounts among financial targets and hard false automatic extractions among review/ignore cases (including those later caught by the validator). No semantic quote sufficiency in the exact comparator; manually review visible failure examples. Counts over a purposive small sample are descriptive. A comparison of provided text does not measure document retrieval, timeliness, OCR or accuracy on whole filings.",
+  "method_sha256": "50b20426633d73a9903f68292eb055f56863ba4f231a124647ff757249f2cb44",
+  "frozen_utc": "2026-12-02T13:41:12.3069242Z",
+  "prompt_development": "Four invented examples added after a separate four-case synthetic smoke run. The real case pack, excerpts, and labels were not opened during coding. The source reviewer already knew how to scope samples but never saw model outputs."
+}

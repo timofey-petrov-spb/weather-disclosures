@@ -1,0 +1,8 @@
+# Irma evidence attribution pilot — frozen selection and reference
+
+Target: Hurricane Irma. Purposive convenience sample from public SEC reports, their XBRL detail and earnings exhibits filed between the September 2017 Florida landfall and March 31, 2019. Issuer names were checked against Helene and Beryl case packs and the prior project datasets and documentation. No training-data exclusion is asserted. The sample targets industries with relevant issuer disclosures and a mix of direct financial consequences, operational measures, non-target quantities, and pooled impacts. It contains nine cases from seven issuers, including three distinct metrics from one issuer. It is not representative and does not measure discovery in full reports.
+
+Passages use exact snippets with normalized whitespace; […] marks omitted context, and bars delimit copied table cells. Consolidated financial note or table units are inherited within the relevant subsection. Do not equate reported ranges, estimated and reported amounts, gross losses, recoveries, and net losses. Positive adverse amounts are magnitudes. Operational measures leave money fields null; descriptive statuses record period and context.
+
+Extract a directly attributable operational or financial observation. Review an inseparable multi-storm amount with no Irma-only allocation. Ignore financial quantities restricted to a different named event and discretionary third-party matching commitments in this scope. Use quoted source spans for attribution and preserve filing and acceptance dates separately. This record, input and one-reader annotations were frozen before opening the method or its results.
+

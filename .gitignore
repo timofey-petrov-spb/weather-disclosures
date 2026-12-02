@@ -6,3 +6,4 @@ data/validation_passages.jsonl
 models/*.gguf
 __pycache__/
 *.py[cod]
+disclosure-study/**/filing-text.json.gz

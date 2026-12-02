@@ -1,0 +1,134 @@
+[
+  {
+    "id": "P01",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "revenue_impact",
+    "lower_usd": 5800000,
+    "upper_usd": 5800000,
+    "evidence": "lost system-wide sales in the third quarter of 2018 of approximately $5.8 million",
+    "status": "issuer_estimated_sales_impact",
+    "notes": "Quarterly press release attributes the issuer estimate of system-wide lost vacation ownership interest sales to guest and owner cancellations caused by the storm. This sales KPI is not a GAAP revenue charge. The resort disclosures also give a separate $2.3m EBITDA estimate that is not part of this selected observation."
+  },
+  {
+    "id": "P02",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "restoration_cost",
+    "lower_usd": 7900000,
+    "upper_usd": 7900000,
+    "evidence": "$7.9 million of capital expenditures in order to repair our network and services.",
+    "status": "reported_repair_capex",
+    "notes": "Footnote 14 links the amount to 2018 cable plant and network restoration. The cash-flow discussion confirms it is incurred incremental capex."
+  },
+  {
+    "id": "P03",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Hurricane Florence reducing the U.S. crop size and foreign tariffs on U.S. tobacco.",
+    "status": "mixed_drivers_no_allocation",
+    "notes": "The full paragraph attributes the change primarily to reduced North America volume associated with both the storm and tariffs. It does not allocate the overall decline to Florence alone."
+  },
+  {
+    "id": "P04",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "financial_loss",
+    "lower_usd": 10000000,
+    "upper_usd": 15000000,
+    "evidence": "total damage currently estimated at approximately $10 million to $15 million",
+    "status": "issuer_estimated_property_damage",
+    "notes": "The two consecutive sentences identify Michael and management's estimate of physical damage to the Panama City, Florida property. This is separate from known capex or cash proceeds."
+  },
+  {
+    "id": "P05",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "financial_impact",
+    "lower_usd": 6300000,
+    "upper_usd": 6300000,
+    "evidence": "$6.3 million of costs due to Hurricane Florence",
+    "status": "reported_operating_cost",
+    "notes": "This expense in the Paper and Packaging operating-income bridge goes with Florence. The separately enumerated $7.1m describes input-cost inflation."
+  },
+  {
+    "id": "P06",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "insurance_recovery",
+    "lower_usd": 3000000,
+    "upper_usd": 3000000,
+    "evidence": "Proceeds from property insurance | 3.0 |",
+    "status": "received_property_insurance",
+    "notes": "SEC's XBRL display gives dollar amounts in millions in the first dated data column and area units in a different column. The original property note confirms $3.0m received by year-end and a distinct $3.1m remaining receivable. The figure is insurance proceeds received, not damage or restoration spending."
+  },
+  {
+    "id": "P07",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "a rooms renovation project",
+    "status": "ordinary_scheduled_renovation",
+    "notes": "The comparison in the lodging 10-K describes renovation-driven time out of service one year before Florence. This is neither a financial amount nor target-storm operations evidence."
+  },
+  {
+    "id": "P08",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "100 percent of its customers losing electrical service",
+    "status": "reported_customer_outages",
+    "notes": "The numerator is all customers in the affected Florida utility territory, not all Chesapeake customers. The excerpt gives no monetary amount."
+  },
+  {
+    "id": "P09",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "restoration_cost",
+    "lower_usd": 500000,
+    "upper_usd": 500000,
+    "evidence": "costs in 2018 to replace the insulation and clean up debris were approximately $0.5 million",
+    "status": "reported_cleanup_and_repair_cost",
+    "notes": "The hurricane damaged the Wilmington asphalt terminal. The $0.5m is a combined actual repair and clean-up cost, not one component and not the separate Bainbridge facility expense from Michael."
+  },
+  {
+    "id": "P10",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Hurricane Florence and Hurricane Michael",
+    "status": "pooled_insurance_receivable",
+    "notes": "This fact is one receivable across two storms. The note discloses separate per-storm charges in a different sentence, but no Michael-only allocation of the $7.1m receivable."
+  },
+  {
+    "id": "P11",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "idling the Charleston mill for five days",
+    "status": "reported_mill_downtime",
+    "notes": "The item is a historical production interruption described in the issuer bridge presentation. Five is a day count. Compare the company's other issuer-level operating charge, which is not the measured observation in this excerpt."
+  },
+  {
+    "id": "P12",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "a settlement related to the Deepwater Horizon oil spill.",
+    "status": "different_peril",
+    "notes": "The note names a 2016 oil-spill settlement independently of the 2018 Michael hurricane loss and recovery amounts reported further below."
+  }
+]

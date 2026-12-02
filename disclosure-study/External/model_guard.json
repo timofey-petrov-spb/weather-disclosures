@@ -1,0 +1,159 @@
+{
+  "excerpts": 12,
+  "impact_targets": 8,
+  "financial_targets": 6,
+  "legacy": {
+    "automatic_extractions": 6,
+    "correct_automatic_extractions": 3,
+    "incorrect_automatic_extractions": 3,
+    "correct_financial_extractions": 1,
+    "rejected_extraction_proposals": 1
+  },
+  "grounded": {
+    "automatic_extractions": 3,
+    "correct_automatic_extractions": 3,
+    "incorrect_automatic_extractions": 0,
+    "correct_financial_extractions": 1,
+    "rejected_extraction_proposals": 4
+  },
+  "by_item": [
+    {
+      "id": "P01",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "P02",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "documented_usd",
+      "source_spans": [
+        "the damage caused by Hurricane Michael required an additional $7.9 million of capital expenditures in order to repair our network and services."
+      ]
+    },
+    {
+      "id": "P03",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "invalid_structure",
+      "source_spans": []
+    },
+    {
+      "id": "P04",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "P05",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "P06",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "valid_non_extract",
+      "source_spans": []
+    },
+    {
+      "id": "P07",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "invalid_structure",
+      "source_spans": []
+    },
+    {
+      "id": "P08",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "literal_operational_evidence",
+      "source_spans": [
+        "resulting in 100 percent of its customers losing electrical service."
+      ]
+    },
+    {
+      "id": "P09",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "P10",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "valid_non_extract",
+      "source_spans": []
+    },
+    {
+      "id": "P11",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "literal_operational_evidence",
+      "source_spans": [
+        "Hurricane Florence reflects the impact of idling the Charleston mill for five days"
+      ]
+    },
+    {
+      "id": "P12",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "invalid_structure",
+      "source_spans": []
+    }
+  ]
+}

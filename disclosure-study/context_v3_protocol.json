@@ -1,0 +1,28 @@
+{
+  "method": "contextual_rules_v3",
+  "frozen_utc": "2026-12-02T14:12:36Z",
+  "method_sha256": "244630aeaca87f07864d45a33e24b699d25ac88b39188081c4ffab7cb79fa2ed",
+  "dependencies": {
+    "extract_context_v2.py": "de5fdee4ebc0ca787218215477c1e83e6590cd78bf3731e1824cbdef14829816",
+    "extract_context.py": "2dd6594f846a9a5bb772da5e640d78ef2889b9b3a4918aa084e6aed4054a72d1",
+    "pilot.py": "50b20426633d73a9903f68292eb055f56863ba4f231a124647ff757249f2cb44",
+    "verify_evidence.py": "fbcdd7480faf7c9f5e1c8cd665fa03e149f13d09ba8248f9438fdbfc4864c64d"
+  },
+  "prior_development_packs": "context_v2_protocol.json",
+  "harvey_source": "Harvey/source-pack.json",
+  "harvey_source_sha256": "4e5e7320f4fb506f5bde3ba8a64f06fefe3a69f67785f8171ab0e67294d86495",
+  "harvey_reference": "Harvey/reference.json",
+  "harvey_reference_sha256": "b256ec852e14cfdb6a7f2c559522d0558582ecbb835d7bda7aca0dc4145548e6",
+  "development_replays": {
+    "Helene": {"exact": "12/12", "positive_exact": "7/7", "financial_endpoints_exact": "4/4", "negative_extractions": "0/5"},
+    "Beryl": {"exact": "9/9", "positive_exact": "6/6", "financial_endpoints_exact": "4/4", "negative_extractions": "0/3"},
+    "Irma": {"exact": "9/9", "positive_exact": "6/6", "financial_endpoints_exact": "4/4", "negative_extractions": "0/3"},
+    "Harvey": {"exact": "9/9", "positive_exact": "6/6", "financial_endpoints_exact": "3/3", "negative_extractions": "0/3"}
+  },
+  "reproduction_from_pilot_directory": [
+    "python -m unittest -v test_extract_context test_extract_context_v2 test_extract_context_v3",
+    "python extract_context_v3.py SOURCE_PACK.json CONTEXT_V3_PREDICTIONS.json",
+    "python pilot.py score REFERENCE.json CONTEXT_V3_PREDICTIONS.json CONTEXT_V3_SCORE.json"
+  ],
+  "scope": "One observation per supplied excerpt. This iteration adds realized closure and production grammar; separate literal anchors for nearby event attributions; filters for hypothetical, canceled, unrelated and industry-only claims; and correction of financial roles across insurance-offset modifiers. Sums stated as upper bounds are sent to review. Harvey was held out only for version two. Its labels were known when implementing version three. The two final panel samples were neither opened nor provided during development and freeze. Exact-match metrics cover actions, type, metric and both dollar endpoints. Operational rates/counts, monetary signs, accounting status accuracy and full-filing retrieval are outside this metric."
+}

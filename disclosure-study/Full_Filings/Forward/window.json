@@ -1,0 +1,5 @@
+{
+  "acceptance_window_start_utc": "2025-04-01T04:00:00Z",
+  "acceptance_cutoff_exclusive_utc": "2025-08-01T04:00:00Z",
+  "selection": "Every primary 10-Q/K accepted April 1 through July 31, 2025 inclusive, Eastern time, from the same four parent CIKs as the initial corpus. No content/keyword condition. Every accession once. Same original keyword and regulatory-docket alias files."
+}

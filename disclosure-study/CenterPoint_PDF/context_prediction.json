@@ -1,0 +1,36 @@
+{
+  "method": "contextual_rules",
+  "input_sha256": "5dd776291d178a99234df217cada5227eb8be11ca3be696f0393b00b7291e048",
+  "predictions": [
+    {
+      "id": "B06",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 102000000,
+        "upper_usd": 102000000,
+        "evidence": "Estimated restoration costs associated with Hurricane Beryl (2) | 102"
+      },
+      "reason": "table_column_currency_and_scale",
+      "source_spans": [
+        {
+          "start": 104,
+          "end": 117,
+          "text": "(in millions)"
+        },
+        {
+          "start": 118,
+          "end": 162,
+          "text": "Estimated capital expenditures (1) | $ 4,802"
+        },
+        {
+          "start": 163,
+          "end": 232,
+          "text": "Estimated restoration costs associated with Hurricane Beryl (2) | 102"
+        }
+      ],
+      "valid_evidence_and_schema": true
+    }
+  ]
+}

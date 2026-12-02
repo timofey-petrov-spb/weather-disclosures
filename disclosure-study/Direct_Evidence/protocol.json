@@ -1,0 +1,17 @@
+{
+  "frozen_utc": "2026-12-02T14:24:20Z",
+  "question": "Can a short contiguous quote justify advancing a proposed storm-specific USD amount to an analyst?",
+  "unit": "One constructed monetary attribution per excerpt. The proposal and amount are supplied to every screen.",
+  "development": "The first nine attribution cases, the existing excerpt study, and synthetic cases were available during development. A separate source-selection task prepares new cases without access to this screen.",
+  "freeze": "Do not edit the method or its dependencies after scoring the independent second panel. Preserve evidence offsets and all passed and failed examples.",
+  "comparisons": ["Pass all supplied amounts", "Send every amount to manual review", "Frozen first-pass joint-cause objection", "Frozen direct textual link"],
+  "metrics": ["Unsupported proposals advanced", "Supported proposals advanced", "Supported proposals deferred", "Total sent to manual review"],
+  "bounds": "This checks local event-to-amount attribution and basic metric wording. It does not retrieve reports, extract new numbers, verify estimates against later realizations, or certify every field of a financial record.",
+  "sha256": {
+    "screen.py": "9463178ece411a22147ef39f49eccd7584e5fd59e7665286fc1a998bd270283c",
+    "test_screen.py": "bf4c215cdb8e2fea12ded784baed4c7e9f024de2b1e2a65592b7d4bf3abd9095",
+    "../extract_context.py": "2dd6594f846a9a5bb772da5e640d78ef2889b9b3a4918aa084e6aed4054a72d1",
+    "../pilot.py": "50b20426633d73a9903f68292eb055f56863ba4f231a124647ff757249f2cb44",
+    "../verify_evidence.py": "fbcdd7480faf7c9f5e1c8cd665fa03e149f13d09ba8248f9438fdbfc4864c64d"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "language_model_with_guard": {
+    "all": {
+      "excerpts": 12,
+      "positive_targets": 8,
+      "correct_automatic": 3,
+      "incorrect_automatic": 0,
+      "not_emitted": 9
+    },
+    "by_storm": {
+      "Hurricane Florence": {
+        "excerpts": 6,
+        "positive_targets": 4,
+        "correct_automatic": 1,
+        "incorrect_automatic": 0,
+        "not_emitted": 5
+      },
+      "Hurricane Michael": {
+        "excerpts": 6,
+        "positive_targets": 4,
+        "correct_automatic": 2,
+        "incorrect_automatic": 0,
+        "not_emitted": 4
+      }
+    },
+    "items": [
+      {
+        "id": "P01",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P02",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": true,
+        "exact": true
+      },
+      {
+        "id": "P03",
+        "event": "Hurricane Florence",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P04",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P05",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P06",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P07",
+        "event": "Hurricane Florence",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P08",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": true,
+        "exact": true
+      },
+      {
+        "id": "P09",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P10",
+        "event": "Hurricane Michael",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P11",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": true,
+        "exact": true
+      },
+      {
+        "id": "P12",
+        "event": "Hurricane Michael",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      }
+    ]
+  },
+  "context_v2": {
+    "all": {
+      "excerpts": 12,
+      "positive_targets": 8,
+      "correct_automatic": 0,
+      "incorrect_automatic": 1,
+      "not_emitted": 11
+    },
+    "by_storm": {
+      "Hurricane Florence": {
+        "excerpts": 6,
+        "positive_targets": 4,
+        "correct_automatic": 0,
+        "incorrect_automatic": 1,
+        "not_emitted": 5
+      },
+      "Hurricane Michael": {
+        "excerpts": 6,
+        "positive_targets": 4,
+        "correct_automatic": 0,
+        "incorrect_automatic": 0,
+        "not_emitted": 6
+      }
+    },
+    "items": [
+      {
+        "id": "P01",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P02",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P03",
+        "event": "Hurricane Florence",
+        "positive": false,
+        "automatic": true,
+        "exact": false
+      },
+      {
+        "id": "P04",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P05",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P06",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P07",
+        "event": "Hurricane Florence",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P08",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P09",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P10",
+        "event": "Hurricane Michael",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P11",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P12",
+        "event": "Hurricane Michael",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      }
+    ]
+  },
+  "context_v3": {
+    "all": {
+      "excerpts": 12,
+      "positive_targets": 8,
+      "correct_automatic": 0,
+      "incorrect_automatic": 1,
+      "not_emitted": 11
+    },
+    "by_storm": {
+      "Hurricane Florence": {
+        "excerpts": 6,
+        "positive_targets": 4,
+        "correct_automatic": 0,
+        "incorrect_automatic": 1,
+        "not_emitted": 5
+      },
+      "Hurricane Michael": {
+        "excerpts": 6,
+        "positive_targets": 4,
+        "correct_automatic": 0,
+        "incorrect_automatic": 0,
+        "not_emitted": 6
+      }
+    },
+    "items": [
+      {
+        "id": "P01",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P02",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P03",
+        "event": "Hurricane Florence",
+        "positive": false,
+        "automatic": true,
+        "exact": false
+      },
+      {
+        "id": "P04",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P05",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P06",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P07",
+        "event": "Hurricane Florence",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P08",
+        "event": "Hurricane Michael",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P09",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P10",
+        "event": "Hurricane Michael",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P11",
+        "event": "Hurricane Florence",
+        "positive": true,
+        "automatic": false,
+        "exact": false
+      },
+      {
+        "id": "P12",
+        "event": "Hurricane Michael",
+        "positive": false,
+        "automatic": false,
+        "exact": false
+      }
+    ]
+  }
+}

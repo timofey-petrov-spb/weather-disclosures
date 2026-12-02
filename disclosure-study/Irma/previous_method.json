@@ -1,0 +1,122 @@
+{
+  "excerpts": 9,
+  "impact_targets": 6,
+  "financial_targets": 4,
+  "legacy": {
+    "automatic_extractions": 6,
+    "correct_automatic_extractions": 3,
+    "incorrect_automatic_extractions": 3,
+    "correct_financial_extractions": 1,
+    "rejected_extraction_proposals": 0
+  },
+  "grounded": {
+    "automatic_extractions": 1,
+    "correct_automatic_extractions": 1,
+    "incorrect_automatic_extractions": 0,
+    "correct_financial_extractions": 0,
+    "rejected_extraction_proposals": 5
+  },
+  "by_item": [
+    {
+      "id": "I01",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "I02",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "literal_operational_evidence",
+      "source_spans": [
+        "Delivery of approximately 25 homes that had been scheduled to close during the 2017 third quarter were delayed to later periods."
+      ]
+    },
+    {
+      "id": "I03",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "valid_non_extract",
+      "source_spans": []
+    },
+    {
+      "id": "I04",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "I05",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "ambiguous_or_missing_storm",
+      "source_spans": []
+    },
+    {
+      "id": "I06",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "ambiguous_or_missing_storm",
+      "source_spans": []
+    },
+    {
+      "id": "I07",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "invalid_structure",
+      "source_spans": []
+    },
+    {
+      "id": "I08",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "valid_non_extract",
+      "source_spans": []
+    },
+    {
+      "id": "I09",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    }
+  ]
+}

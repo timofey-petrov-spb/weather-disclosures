@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "source-pack.json": "81a5de2bcb0081e8d07f87fd9f612e4ceaf42f60b906222e4534705dbc76bd2b",
+    "reference.json": "6ba47694197200a7fca16a74c4628bc39a382eec0f2a4cadeae17c008274c895",
+    "source-selection.md": "0749d4d227758571bcd971437d48bc77ba1a9b8e6f24842875b65fa1599c737f"
+  },
+  "method_protocol": "../protocol.json",
+  "scope": "Independent proposals and manual reference copied byte for byte and verified against their recorded SHA-256 digests before running the frozen check."
+}

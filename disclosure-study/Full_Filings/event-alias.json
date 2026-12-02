@@ -1,0 +1,12 @@
+{
+  "parent_cik": "922224",
+  "event": "Hurricane Helene (AL092024)",
+  "docket": "Kentucky PSC 2024-00329",
+  "public_case_url": "https://psc.ky.gov/Case/ViewCaseFilings/2024-00329",
+  "application_url": "https://psc.ky.gov/pscecf/2024-00329/rick.lovekamp%40lge-ku.com/10152024032933/02-LGE_KU_Application_2024-00329.pdf#page=4",
+  "filing_date_eastern": "2024-10-15",
+  "conservative_availability_proxy_utc": "2024-10-16T04:00:00Z",
+  "availability_note": "The public docket confirms the local filing date. The exact public dissemination time was not established. The replay uses the first instant of the next Eastern date as a proxy and does not apply the alias to SEC reports accepted before that boundary. The state application is evidence for the alias, not a counted SEC lead.",
+  "heading_regex": "\\bKentucky September 2024 Storm\\b",
+  "required_local_patterns": ["\\bLG&E and KU\\b", "\\bOctober 15, 2024\\b", "\\bKPSC\\b"]
+}

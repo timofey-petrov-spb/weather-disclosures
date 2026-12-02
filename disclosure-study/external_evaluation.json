@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-12-02T14:10:53.6380956+00:00",
+  "design": "Final external evaluation after development on Helene, Beryl, Irma and Harvey. A separate source reviewer selects two further storms before viewing extractor outputs. No rule or label edits after seeing the final panel. One target judgment per selected SEC excerpt.",
+  "endpoints": [
+    "Exact positive records among extractable company impacts, matching action, financial or operational category, financial role, both USD endpoints, schema and literal evidence",
+    "Wrong automatic extractions among ALL excerpts, including wrong metrics on positive cases",
+    "Correct/total automatic extractions and number of review/ignore decisions",
+    "Per-storm counts; control excerpts handled correctly"
+  ],
+  "baselines": [
+    "Frozen local Qwen with the evidence guard",
+    "Contextual extractor v2",
+    "Final frozen extractor"
+  ],
+  "bounds": "One source annotator per set; targeted excerpts, repeated structures, small denominators; operations and timing measures in full filings use a separate design. Historical development replays kept separate. Stop adjusting when the final unseen panel is scored; improvements after that require a future external sample."
+}

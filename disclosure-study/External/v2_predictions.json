@@ -1,0 +1,190 @@
+{
+  "method": "contextual_rules_v2",
+  "input_sha256": "b149988d666072bd58b8351de32ad395ebf94a95ba15f79aa9399d5ff0857c2e",
+  "predictions": [
+    {
+      "id": "P01",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P02",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P03",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "revenue_impact",
+        "lower_usd": 63500000,
+        "upper_usd": 63500000,
+        "evidence": "Sales and other operating revenues decreased $63.5 million"
+      },
+      "reason": "contextual_usd",
+      "source_spans": [
+        {
+          "start": 0,
+          "end": 58,
+          "text": "Sales and other operating revenues decreased $63.5 million"
+        },
+        {
+          "start": 45,
+          "end": 58,
+          "text": "$63.5 million"
+        },
+        {
+          "start": 63,
+          "end": 162,
+          "text": "attributable to Hurricane Florence reducing the U.S. crop size and foreign tariffs on U.S. tobacco."
+        }
+      ],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P04",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P05",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P06",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P07",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_target_event",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P08",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_documented_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P09",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P10",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "multiple_storms_without_separate_amount",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P11",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_documented_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P12",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_target_event",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    }
+  ]
+}

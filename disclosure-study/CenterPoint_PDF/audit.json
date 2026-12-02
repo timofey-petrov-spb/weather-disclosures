@@ -1,0 +1,69 @@
+{
+  "source": {
+    "pdf_url": "https://www.annualreports.com/HostedData/AnnualReportArchive/c/NYSE_CNP_2024.pdf",
+    "pdf_sha256": "e1a9238228a71bafffdad8c71082a7136a90b0705938d1726047239fd2bf9feb",
+    "file_bytes": 11374216,
+    "pdf_page_count": 232,
+    "candidate_pages": [
+      87
+    ],
+    "sec_10k_url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031025000040/cnp-20241231.htm",
+    "sec_accession": "0001130310-25-000040"
+  },
+  "recovered_table": {
+    "pdf_page": 87,
+    "printed_page": 68,
+    "heading": "Registrants’ principal anticipated cash requirements for 2025 include the following:",
+    "currency_marked_row_label": "Estimated capital expenditures (1)",
+    "units": "(in millions)",
+    "row_label": "Estimated restoration costs associated with Hurricane Beryl (2)",
+    "columns": [
+      {
+        "header": "CenterPoint Energy",
+        "body": "102",
+        "currency_anchor": "$ 4,802",
+        "body_bbox_points": [
+          426.755,
+          509.257,
+          440.255,
+          518.257
+        ]
+      },
+      {
+        "header": "Houston Electric",
+        "body": "102",
+        "currency_anchor": "$ 2,560",
+        "body_bbox_points": [
+          485.255,
+          509.257,
+          498.755,
+          518.257
+        ]
+      },
+      {
+        "header": "CERC",
+        "body": "—",
+        "currency_anchor": "$ 1,391",
+        "body_bbox_points": [
+          548.255,
+          509.257,
+          557.255,
+          518.257
+        ]
+      }
+    ],
+    "footnote": "(2) Represents cash requirements associated with estimated storm restoration costs for 2025.",
+    "period": 2025,
+    "usd": 102000000
+  },
+  "items": [
+    {
+      "id": "B06",
+      "issuer": "CenterPoint Energy",
+      "event": "Hurricane Beryl",
+      "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031025000040/cnp-20241231.htm",
+      "published": "2025-02-20T06:05:52-05:00",
+      "text": "Registrants’ principal anticipated cash requirements for 2025 include the following:\nCenterPoint Energy\n(in millions)\nEstimated capital expenditures (1) | $ 4,802\nEstimated restoration costs associated with Hurricane Beryl (2) | 102\n(2) Represents cash requirements associated with estimated storm restoration costs for 2025."
+    }
+  ]
+}

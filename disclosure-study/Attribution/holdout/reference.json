@@ -1,0 +1,56 @@
+[
+  {
+    "id": "C01",
+    "supported": false,
+    "evidence": "primarily related to Hurricane Sandy and the \"derecho\" wind storm",
+    "rationale": "The issuer's consolidated operating cash flow discussion describes one change in storm-cost deferrals that includes Sandy and the distinct derecho. The amount is not presented as a Sandy-only subtotal."
+  },
+  {
+    "id": "C02",
+    "supported": true,
+    "evidence": "$3.0 million reduction in net sales as a result of Super Storm Sandy",
+    "rationale": "The issuer states the Sandy-specific reduction separately. The $15.6m refers to a comparison-period extra reporting week, and belongs to a separately quantified clause."
+  },
+  {
+    "id": "C03",
+    "supported": false,
+    "evidence": "Hurricane Ida and our reassessment of the role this refinery would play",
+    "rationale": "The two impairment indicators are storm damage and the refinery's strategic role. The total booked charge incorporates the valuation of possible uses and is not a quantified Ida-only share."
+  },
+  {
+    "id": "C04",
+    "supported": true,
+    "evidence": "will be reduced by approximately $10.5 million",
+    "rationale": "The press release gives $10.5m as the estimated fourth-quarter EBITDA hit specifically from Hurricane Ian at LaPlaya. Unavailable hotel earnings and continued expenses are mechanisms of the stated storm effect."
+  },
+  {
+    "id": "C05",
+    "supported": false,
+    "evidence": "changes in inventory, other assets, and other receivables",
+    "rationale": "The $18.7m is the total operating cash-flow change. Ian insurance reimbursement receivables are one item alongside other working-capital movements and a performance offset. A storm-only change is not given for this cash-flow figure."
+  },
+  {
+    "id": "C06",
+    "supported": true,
+    "evidence": "$46 million of incremental storm costs incurred",
+    "rationale": "The PECO discussion gives $46m as the Sandy-specific fourth-quarter incremental costs. Irene and other storms affect the prior-year comparison and do not share the $46m."
+  },
+  {
+    "id": "C07",
+    "supported": true,
+    "evidence": "Hurricane Ida reduced our gross operating margin for the third quarter of 2021 by approximately $30 million",
+    "rationale": "The total margin estimate explicitly attributes $30m to Ida. The $5m in the following sentence is an included net repair-cost component, not a separate cause of the $30m."
+  },
+  {
+    "id": "C08",
+    "supported": false,
+    "evidence": "Hurricane Ian, another weather-related event and a fire",
+    "rationale": "The critical audit matter links the impairment estimate to the combined damage from Ian, a different weather incident, and a fire. The report does not break out an Ian-only impairment."
+  },
+  {
+    "id": "C09",
+    "supported": false,
+    "evidence": "$97.2 million, was attributable to the net sales at our new stores",
+    "rationale": "This amount is an accounting-period sales increase. The report allocates most of it to newly opened stores and separately explains the effect of the prior-year hurricane-driven closure. Only one among several changes concerns Sandy."
+  }
+]

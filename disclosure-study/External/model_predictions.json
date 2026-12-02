@@ -1,0 +1,174 @@
+{
+  "method": "model",
+  "input_sha256": "b149988d666072bd58b8351de32ad395ebf94a95ba15f79aa9399d5ff0857c2e",
+  "predictions": [
+    {
+      "id": "P01",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 5800000,
+        "upper_usd": 5800000,
+        "evidence": "we estimate resulted in lost system-wide sales in the third quarter of 2018 of approximately $5.8 million"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 5800000,\n  \"upper_usd\": 5800000,\n  \"evidence\": \"we estimate resulted in lost system-wide sales in the third quarter of 2018 of approximately $5.8 million\"\n}\n",
+      "seconds": 2.059,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P02",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 7900000,
+        "upper_usd": 7900000,
+        "evidence": "the damage caused by Hurricane Michael required an additional $7.9 million of capital expenditures in order to repair our network and services."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"restoration_cost\",\n  \"lower_usd\": 7900000,\n  \"upper_usd\": 7900000,\n  \"evidence\": \"the damage caused by Hurricane Michael required an additional $7.9 million of capital expenditures in order to repair our network and services.\"\n}",
+      "seconds": 1.914,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P03",
+      "record": {
+        "action": "ignore",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 63500000,
+        "upper_usd": 63500000,
+        "evidence": ""
+      },
+      "raw": "{\"action\":\"ignore\",\"kind\":\"financial\",\"metric\":\"financial_loss\",\"lower_usd\":63500000,\"upper_usd\":63500000,\"evidence\":\"\"}",
+      "seconds": 1.093,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "P04",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 10000000,
+        "upper_usd": 15000000,
+        "evidence": "The hurricane caused us to close our hotel with total damage currently estimated at approximately $10 million to $15 million."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 10000000,\n  \"upper_usd\": 15000000,\n  \"evidence\": \"The hurricane caused us to close our hotel with total damage currently estimated at approximately $10 million to $15 million.\"\n}\n",
+      "seconds": 2.029,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "P05",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_impact",
+        "lower_usd": 7100000,
+        "upper_usd": 7100000,
+        "evidence": "partially offset by $7.1 million of inflation on virgin fiber, labor and other materials, $6.3 million of costs due to Hurricane Florence"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_impact\",\n  \"lower_usd\": 7100000,\n  \"upper_usd\": 7100000,\n  \"evidence\": \"partially offset by $7.1 million of inflation on virgin fiber, labor and other materials, $6.3 million of costs due to Hurricane Florence\"\n}",
+      "seconds": 2.073,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P06",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\n  \"action\": \"ignore\",\n  \"kind\": null,\n  \"metric\": null,\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"\"\n}\n",
+      "seconds": 1.24,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P07",
+      "record": {
+        "action": "ignore",
+        "kind": "financial",
+        "metric": "financial_impact",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\"action\":\"ignore\",\"kind\":\"financial\",\"metric\":\"financial_impact\",\"lower_usd\":null,\"upper_usd\":null,\"evidence\":\"\"}",
+      "seconds": 0.815,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "P08",
+      "record": {
+        "action": "extract",
+        "kind": "operational",
+        "metric": "operational_disruption",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "resulting in 100 percent of its customers losing electrical service."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"operational\",\n  \"metric\": \"operational_disruption\",\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"resulting in 100 percent of its customers losing electrical service.\"\n}",
+      "seconds": 1.482,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P09",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 500000,
+        "upper_usd": 500000,
+        "evidence": "asphalt facility was affected by Hurricane Florence\n[…]\ncosts in 2018 to replace the insulation and clean up debris were approximately $0.5 million"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 500000,\n  \"upper_usd\": 500000,\n  \"evidence\": \"asphalt facility was affected by Hurricane Florence\\n[…]\\ncosts in 2018 to replace the insulation and clean up debris were approximately $0.5 million\"\n}",
+      "seconds": 2.134,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P10",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\n  \"action\": \"ignore\",\n  \"kind\": null,\n  \"metric\": null,\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"\"\n}\n",
+      "seconds": 1.09,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P11",
+      "record": {
+        "action": "extract",
+        "kind": "operational",
+        "metric": "operational_disruption",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "Hurricane Florence reflects the impact of idling the Charleston mill for five days"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"operational\",\n  \"metric\": \"operational_disruption\",\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"Hurricane Florence reflects the impact of idling the Charleston mill for five days\"\n}",
+      "seconds": 1.468,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "P12",
+      "record": {
+        "action": "ignore",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\"action\":\"ignore\",\"kind\":\"financial\",\"metric\":\"financial_loss\",\"lower_usd\":null,\"upper_usd\":null,\"evidence\":\"\"}",
+      "seconds": 0.775,
+      "valid_evidence_and_schema": false
+    }
+  ]
+}

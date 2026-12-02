@@ -1,0 +1,472 @@
+{
+  "Helene": {
+    "source_sha256": "5fca00d07ebf8525febdb1cc6f01560633b901beb544168085218396aa87f220",
+    "case_count": 12,
+    "rules_source": "frozen V3 replay",
+    "contextual_rules_v3": {
+      "before": {
+        "accepted": 7,
+        "exact": 7,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 7,
+        "exact": 7,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "H02",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "H03",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "H05",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "H07",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "H09",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "H10",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "H12",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        }
+      ]
+    },
+    "qwen_with_existing_evidence_check": {
+      "before": {
+        "accepted": 3,
+        "exact": 3,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 3,
+        "exact": 3,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "H03",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "H05",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "H07",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        }
+      ]
+    }
+  },
+  "Beryl": {
+    "source_sha256": "dde3f107f7d055613019c50a3b4cbd33720c26dba71dae867eae9a0a2e0aa4b4",
+    "case_count": 9,
+    "rules_source": "frozen V3 replay",
+    "contextual_rules_v3": {
+      "before": {
+        "accepted": 6,
+        "exact": 6,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 6,
+        "exact": 6,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "B01",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "B02",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "B05",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "B06",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_matching_printed_amount"
+        },
+        {
+          "id": "B07",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "B09",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        }
+      ]
+    },
+    "qwen_with_existing_evidence_check": {
+      "before": {
+        "accepted": 2,
+        "exact": 2,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 2,
+        "exact": 2,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "B01",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "B09",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        }
+      ]
+    }
+  },
+  "Irma": {
+    "source_sha256": "8107b3c421d44e74f4e5cbe2493b89db4de2699924d2317b14d0c8ce7ece4351",
+    "case_count": 9,
+    "rules_source": "frozen V3 replay",
+    "contextual_rules_v3": {
+      "before": {
+        "accepted": 6,
+        "exact": 6,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 6,
+        "exact": 6,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "I01",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "I02",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "I04",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_matching_printed_amount"
+        },
+        {
+          "id": "I06",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "I08",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_matching_printed_amount"
+        },
+        {
+          "id": "I09",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        }
+      ]
+    },
+    "qwen_with_existing_evidence_check": {
+      "before": {
+        "accepted": 1,
+        "exact": 1,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 1,
+        "exact": 1,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "I02",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        }
+      ]
+    }
+  },
+  "Harvey": {
+    "source_sha256": "4e5e7320f4fb506f5bde3ba8a64f06fefe3a69f67785f8171ab0e67294d86495",
+    "case_count": 9,
+    "rules_source": "frozen V3 replay",
+    "contextual_rules_v3": {
+      "before": {
+        "accepted": 6,
+        "exact": 6,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 6,
+        "exact": 6,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "V01",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "V02",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "V04",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "V06",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "V07",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "V09",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        }
+      ]
+    },
+    "qwen_with_existing_evidence_check": {
+      "before": {
+        "accepted": 3,
+        "exact": 3,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 3,
+        "exact": 3,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "V01",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "V02",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "V09",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        }
+      ]
+    }
+  },
+  "External": {
+    "source_sha256": "b149988d666072bd58b8351de32ad395ebf94a95ba15f79aa9399d5ff0857c2e",
+    "case_count": 12,
+    "rules_source": "archived V3 predictions",
+    "contextual_rules_v3": {
+      "before": {
+        "accepted": 1,
+        "exact": 0,
+        "incorrect": 1
+      },
+      "after": {
+        "accepted": 0,
+        "exact": 0,
+        "incorrect": 0
+      },
+      "accepted_removed": [
+        "P03"
+      ],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "P03",
+          "accepted_before": true,
+          "exact": false,
+          "flagged_by_attribution": true,
+          "reason": "mixed_causes_without_storm_allocation"
+        }
+      ]
+    },
+    "qwen_with_existing_evidence_check": {
+      "before": {
+        "accepted": 3,
+        "exact": 3,
+        "incorrect": 0
+      },
+      "after": {
+        "accepted": 3,
+        "exact": 3,
+        "incorrect": 0
+      },
+      "accepted_removed": [],
+      "useful_accepted_removed": [],
+      "useful_raw_candidates_flagged": [],
+      "by_item": [
+        {
+          "id": "P02",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_joint_cause_objection"
+        },
+        {
+          "id": "P05",
+          "accepted_before": false,
+          "exact": false,
+          "flagged_by_attribution": true,
+          "reason": "mixed_causes_without_storm_allocation"
+        },
+        {
+          "id": "P08",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        },
+        {
+          "id": "P11",
+          "accepted_before": true,
+          "exact": true,
+          "flagged_by_attribution": false,
+          "reason": "no_monetary_candidate"
+        }
+      ]
+    }
+  }
+}

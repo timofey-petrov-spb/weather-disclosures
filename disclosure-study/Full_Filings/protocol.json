@@ -1,0 +1,16 @@
+{
+  "event": "Hurricane Helene (AL092024)",
+  "trigger_source": "https://www.nhc.noaa.gov/archive/2024/al09/al092024.update.09270318.shtml",
+  "trigger_at_utc": "2024-09-27T03:20:00Z",
+  "acceptance_cutoff_exclusive_utc": "2025-04-01T04:00:00Z",
+  "forms": ["10-K", "10-Q"],
+  "watchlist": [
+    {"cik": "92122", "name": "The Southern Company", "territory": "Georgia Power"},
+    {"cik": "715957", "name": "Dominion Energy", "territory": "Dominion Energy South Carolina"},
+    {"cik": "4904", "name": "American Electric Power", "territory": "Appalachian Power in Tennessee, Virginia and West Virginia"},
+    {"cik": "922224", "name": "PPL Corporation", "territory": "Louisville Gas and Electric and Kentucky Utilities, including southwest Virginia"}
+  ],
+  "keyword_regex": "\\bHelene\\b",
+  "selection": "Territory-based purposive watchlist of four electric utility parents that were absent from the Beryl and Helene excerpt pilots. Include all exact eligible primary 10-Q and 10-K documents in the parent CIK submissions feeds within the acceptance window, independently of contents and reporting period. Score each unique accession once.",
+  "reference": "An eligible filing is relevant if a human reading finds an operational or financial impact on the parent or one of its consolidated operations directly linked to Helene. Identified pooled effects including Helene count as document-level review leads only. General geography, unrelated uses of the string, generic risk and assistance to outside beneficiaries without own disclosed business impact do not count. A broad scan of other storm, restoration and disaster passages also checks for likely unnamed references. Report unknown economic magnitude as unknown."
+}

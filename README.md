@@ -2,7 +2,19 @@
 
 A research pilot initiated by Timofey Petrov for his Mila × MSCI application. The study asks what an analyst could have known from company filings on a given date after a hurricane.
 
-[Read the two-page case study](case-study.pdf) · [Download the offline explorer](explorer.html?raw=true) · [Challenge description](https://www.msci-institute.com/education/research-challenges/mila-and-msci-institute-ai-research-challenge/)
+[One-page research note (PDF)](research-note.pdf) · [Two-storm extraction test](disclosure-study/External/README.md) · [Full-filing search](disclosure-study/Full_Filings/README.md) · [Challenge description](https://www.msci-institute.com/education/research-challenges/mila-and-msci-institute-ai-research-challenge/)
+
+## What survives a change of storm or reporting period?
+
+| What the analyst starts with | What happened |
+|---|---|
+| 12 excerpts from filings about Florence and Michael | The evidence-checked model returned 3 of 8 target impacts with no incorrect automatic records. One rules-based error assigned a whole segment's $63.5m sales decline to Florence. Pyxus also named tariffs. [Cases and source quotes](disclosure-study/External/README.md) |
+| Every eligible periodic filing from four utility parents in a later window | The frozen search found 2 of 3 relevant filings in 7 reports, with no false alerts. The missed filing referred to an earlier accounting note for the storm connection. [Chronological replay](disclosure-study/Full_Filings/Forward/README.md) |
+| A 232-page annual report and a known row label | A table on PDF page 87 linked $102m to CenterPoint Energy's estimated 2025 cash requirements for Beryl restoration. The subsidiary column repeated the amount. [Table, footnote and accounting scope](disclosure-study/CenterPoint_PDF/README.md) |
+
+To try the review task, [download the standalone exercise](disclosure-study/External/review.html?raw=true), open it locally, and classify the nine cases without an automatic model record. Each comes with a link to the original SEC document. The [earlier two-page case](case-study.pdf) and [historical timeline explorer](explorer.html?raw=true) cover the hospital example below.
+
+The [attribution follow-up](disclosure-study/Attribution/README.md) traces the Pyxus error to the original filing, then tests the same fix on nine new proposed amounts. It caught the known error and missed all five unsupported amounts on the new cases. The [next test protocol](disclosure-study/Direct_Evidence/protocol.json) asks whether requiring a direct, quotable link works better.
 
 ## One estimate can appear in two filings
 

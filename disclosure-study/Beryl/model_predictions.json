@@ -1,0 +1,132 @@
+{
+  "method": "model",
+  "input_sha256": "dde3f107f7d055613019c50a3b4cbd33720c26dba71dae867eae9a0a2e0aa4b4",
+  "predictions": [
+    {
+      "id": "B01",
+      "record": {
+        "action": "extract",
+        "kind": "operational",
+        "metric": "operational_disruption",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "The port facility was impacted by the storm, where a portion of the alumina conveyor was damaged."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"operational\",\n  \"metric\": \"operational_disruption\",\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"The port facility was impacted by the storm, where a portion of the alumina conveyor was damaged.\"\n}\n",
+      "seconds": 2.933,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "B02",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 425000000,
+        "upper_usd": 475000000,
+        "evidence": "$425 million to $475 million and $1.2 billion to $1.3 billion, respectively"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"restoration_cost\",\n  \"lower_usd\": 425000000,\n  \"upper_usd\": 475000000,\n  \"evidence\": \"$425 million to $475 million and $1.2 billion to $1.3 billion, respectively\"\n}\n",
+      "seconds": 2.104,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "B03",
+      "record": {
+        "action": "ignore",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\"action\":\"ignore\",\"kind\":\"financial\",\"metric\":\"financial_loss\",\"lower_usd\":null,\"upper_usd\":null,\"evidence\":\"\"}",
+      "seconds": 0.786,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "B04",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 55100,
+        "upper_usd": 55100,
+        "evidence": "Hurricanes Milton, Beryl, Debby, and Helene damaged certain of our properties approximately $55,100 of hurricane damage."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 55100,\n  \"upper_usd\": 55100,\n  \"evidence\": \"Hurricanes Milton, Beryl, Debby, and Helene damaged certain of our properties approximately $55,100 of hurricane damage.\"\n}\n",
+      "seconds": 2.013,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "B05",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": -3000000,
+        "upper_usd": -3000000,
+        "evidence": "The rebased performance was driven by a $3m negative impact related to Hurricane Beryl, primarily in Jamaica."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": -3000000,\n  \"upper_usd\": -3000000,\n  \"evidence\": \"The rebased performance was driven by a $3m negative impact related to Hurricane Beryl, primarily in Jamaica.\"\n}\n",
+      "seconds": 1.889,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "B06",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 102,
+        "upper_usd": 102,
+        "evidence": "Estimated restoration costs associated with Hurricane Beryl (2) | 102"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"restoration_cost\",\n  \"lower_usd\": 102,\n  \"upper_usd\": 102,\n  \"evidence\": \"Estimated restoration costs associated with Hurricane Beryl (2) | 102\"\n}\n",
+      "seconds": 1.653,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "B07",
+      "record": {
+        "action": "extract",
+        "kind": "operational",
+        "metric": "financial_impact",
+        "lower_usd": 116000,
+        "upper_usd": 116000,
+        "evidence": "Hurricane Beryl made landfall in the Texas Gulf Coast leaving approximately 116,000 customers in the TNMP service area without power."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"operational\",\n  \"metric\": \"financial_impact\",\n  \"lower_usd\": 116000,\n  \"upper_usd\": 116000,\n  \"evidence\": \"Hurricane Beryl made landfall in the Texas Gulf Coast leaving approximately 116,000 customers in the TNMP service area without power.\"\n}\n",
+      "seconds": 2.131,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "B08",
+      "record": {
+        "action": "review",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "to power outages following Hurricane Beryl and each seeking damages in excess of $100 million"
+      },
+      "raw": "{\"action\":\"review\",\"kind\":\"financial\",\"metric\":\"financial_loss\",\"lower_usd\":null,\"upper_usd\":null,\"evidence\":\"to power outages following Hurricane Beryl and each seeking damages in excess of $100 million\"}",
+      "seconds": 1.175,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "B09",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_impact",
+        "lower_usd": 109400000,
+        "upper_usd": 109400000,
+        "evidence": "The third quarter 2024 results included a negative pretax impact of $109.4 million associated with Hurricane Beryl"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_impact\",\n  \"lower_usd\": 109400000,\n  \"upper_usd\": 109400000,\n  \"evidence\": \"The third quarter 2024 results included a negative pretax impact of $109.4 million associated with Hurricane Beryl\"\n}\n",
+      "seconds": 2.153,
+      "valid_evidence_and_schema": true
+    }
+  ]
+}

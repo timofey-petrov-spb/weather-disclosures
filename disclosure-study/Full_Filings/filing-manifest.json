@@ -1,0 +1,162 @@
+[
+  {
+    "accession": "0000092122-24-000089",
+    "form": "10-Q",
+    "accepted_at_utc": "2024-10-30T22:17:34.000Z",
+    "filing_date": "2024-10-31",
+    "report_period": "2024-09-30",
+    "issuers": [
+      {
+        "cik": "92122",
+        "name": "The Southern Company",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000092122.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212224000089/so-20240930.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/92122/000009212224000089/0000092122-24-000089-index.htm",
+    "raw_html_bytes": 7323378,
+    "raw_html_sha256": "6b69cce4a410176410e86badc565f425e87df6916c87fbc342242a7f9e36d5f7",
+    "visible_text_characters": 432933,
+    "visible_text_sha256": "5d0439bddb83adeee637ab2d9a96c7a76b7cda32ce22f7f051e6a2cdb928ecde"
+  },
+  {
+    "accession": "0000950170-24-119871",
+    "form": "10-Q",
+    "accepted_at_utc": "2024-11-01T14:59:10.000Z",
+    "filing_date": "2024-11-01",
+    "report_period": "2024-09-30",
+    "issuers": [
+      {
+        "cik": "715957",
+        "name": "Dominion Energy",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000715957.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/715957/000095017024119871/d-20240930.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/715957/000095017024119871/0000950170-24-119871-index.htm",
+    "raw_html_bytes": 8557733,
+    "raw_html_sha256": "1e944f8cdd3ae2f23093e9ac2682070f1dcb9034d92258d62e277a0032d67169",
+    "visible_text_characters": 316284,
+    "visible_text_sha256": "8080c8e81a830c80475c1cbb9a5d4394f00b11bdf234f671157f7f59f484221c"
+  },
+  {
+    "accession": "0000922224-24-000030",
+    "form": "10-Q",
+    "accepted_at_utc": "2024-11-01T16:34:38.000Z",
+    "filing_date": "2024-11-01",
+    "report_period": "2024-09-30",
+    "issuers": [
+      {
+        "cik": "922224",
+        "name": "PPL Corporation",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000922224.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222424000030/ppl-20240930.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/922224/000092222424000030/0000922224-24-000030-index.htm",
+    "raw_html_bytes": 5132805,
+    "raw_html_sha256": "c6420ae46911700ad9aedce1599c5dcb858eab4e44f1e07231a6ced3867d64c2",
+    "visible_text_characters": 274082,
+    "visible_text_sha256": "5e8423de590891a06dacbe557f4cac34894f0a56e581b5a5e1a5d5377e58a8f0"
+  },
+  {
+    "accession": "0000004904-24-000100",
+    "form": "10-Q",
+    "accepted_at_utc": "2024-11-06T12:05:51.000Z",
+    "filing_date": "2024-11-06",
+    "report_period": "2024-09-30",
+    "issuers": [
+      {
+        "cik": "4904",
+        "name": "American Electric Power",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000004904.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490424000100/aep-20240930.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490424000100/0000004904-24-000100-index.htm",
+    "raw_html_bytes": 10768976,
+    "raw_html_sha256": "ea614df85993f10c8fb0773ebc76ba0725dc01d6b1d5ff2b23ece8e1a242dc80",
+    "visible_text_characters": 531770,
+    "visible_text_sha256": "2311d7df0aff1da24e0abca129fa71309eadd16b012a13bccfb26017c35f8f84"
+  },
+  {
+    "accession": "0000004904-25-000027",
+    "form": "10-K",
+    "accepted_at_utc": "2025-02-13T15:25:44.000Z",
+    "filing_date": "2025-02-13",
+    "report_period": "2024-12-31",
+    "issuers": [
+      {
+        "cik": "4904",
+        "name": "American Electric Power",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000004904.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490425000027/aep-20241231.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/4904/000000490425000027/0000004904-25-000027-index.htm",
+    "raw_html_bytes": 18022234,
+    "raw_html_sha256": "0403ded4439048e05e12fb128b5788318e7b22668c3309e4f3ec8273615de2b6",
+    "visible_text_characters": 1117994,
+    "visible_text_sha256": "41c34c75754a8c9c6b67df3b673bb548925de762f247c9ea8a5df133595b951a"
+  },
+  {
+    "accession": "0000922224-25-000009",
+    "form": "10-K",
+    "accepted_at_utc": "2025-02-13T17:21:22.000Z",
+    "filing_date": "2025-02-13",
+    "report_period": "2024-12-31",
+    "issuers": [
+      {
+        "cik": "922224",
+        "name": "PPL Corporation",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000922224.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222425000009/ppl-20241231.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/922224/000092222425000009/0000922224-25-000009-index.htm",
+    "raw_html_bytes": 8639249,
+    "raw_html_sha256": "4156fa7f823f7a8fd7b0f5ceb66131bd63d18d08b750685e29bcc19510c1ccbf",
+    "visible_text_characters": 675655,
+    "visible_text_sha256": "6af17a35b0fd9ca298616c9ea0e029043ddd174dc59053400d0096f7a57e1ef2"
+  },
+  {
+    "accession": "0000092122-25-000018",
+    "form": "10-K",
+    "accepted_at_utc": "2025-02-19T22:55:26.000Z",
+    "filing_date": "2025-02-20",
+    "report_period": "2024-12-31",
+    "issuers": [
+      {
+        "cik": "92122",
+        "name": "The Southern Company",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000092122.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212225000018/so-20241231.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/92122/000009212225000018/0000092122-25-000018-index.htm",
+    "raw_html_bytes": 15366015,
+    "raw_html_sha256": "7c7d5127a9a5baa857ad02de50d5247a5d9952629b02486fbcc02709dda6061f",
+    "visible_text_characters": 1119049,
+    "visible_text_sha256": "6b4475e92071b0a8dfb2b956aba123df76aeca267e4d492ea388960c568ec7a9"
+  },
+  {
+    "accession": "0000950170-25-028387",
+    "form": "10-K",
+    "accepted_at_utc": "2025-02-27T13:17:17.000Z",
+    "filing_date": "2025-02-27",
+    "report_period": "2024-12-31",
+    "issuers": [
+      {
+        "cik": "715957",
+        "name": "Dominion Energy",
+        "submissions_url": "https://data.sec.gov/submissions/CIK0000715957.json"
+      }
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/715957/000095017025028387/d-20241231.htm",
+    "index_url": "https://www.sec.gov/Archives/edgar/data/715957/000095017025028387/0000950170-25-028387-index.htm",
+    "raw_html_bytes": 16224728,
+    "raw_html_sha256": "6057d82b76c1c5f4fa57425e75cef1ad17f31b41bffee604180b7e9c6aaef64e",
+    "visible_text_characters": 865261,
+    "visible_text_sha256": "655ac9f2efc7e6f766e3c5e27cb64a820a504f1573460041ed0b569ade716c8d"
+  }
+]

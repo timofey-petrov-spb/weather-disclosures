@@ -1,0 +1,170 @@
+{
+  "method": "contextual_rules_v2",
+  "input_sha256": "4e5e7320f4fb506f5bde3ba8a64f06fefe3a69f67785f8171ab0e67294d86495",
+  "predictions": [
+    {
+      "id": "V01",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "insurance_recovery",
+        "lower_usd": 20000000,
+        "upper_usd": 20000000,
+        "evidence": "We currently estimate the total negative DCF impact of Hurricane Harvey to be approximately $20 million, net of expected insurance reimbursements."
+      },
+      "reason": "isolated_financial_role",
+      "source_spans": [
+        {
+          "start": 0,
+          "end": 146,
+          "text": "We currently estimate the total negative DCF impact of Hurricane Harvey to be approximately $20 million, net of expected insurance reimbursements."
+        },
+        {
+          "start": 92,
+          "end": 103,
+          "text": "$20 million"
+        }
+      ],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V02",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_documented_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V03",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "unresolved_or_competing_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V04",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 300000,
+        "upper_usd": 300000,
+        "evidence": "The Company also incurred $0.3 million of repairs and maintenance expense during fiscal 2018 as a result of Hurricane Harvey."
+      },
+      "reason": "contextual_usd",
+      "source_spans": [
+        {
+          "start": 0,
+          "end": 125,
+          "text": "The Company also incurred $0.3 million of repairs and maintenance expense during fiscal 2018 as a result of Hurricane Harvey."
+        },
+        {
+          "start": 26,
+          "end": 38,
+          "text": "$0.3 million"
+        }
+      ],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V05",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_target_event",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V06",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_documented_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V07",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "insurance_recovery",
+        "lower_usd": 1200000,
+        "upper_usd": 1200000,
+        "evidence": "approximately $1.2 million of business interruption insurance recovery proceeds"
+      },
+      "reason": "contextual_usd",
+      "source_spans": [
+        {
+          "start": 0,
+          "end": 26,
+          "text": "Impact of Hurricane Harvey"
+        },
+        {
+          "start": 31,
+          "end": 110,
+          "text": "approximately $1.2 million of business interruption insurance recovery proceeds"
+        },
+        {
+          "start": 45,
+          "end": 57,
+          "text": "$1.2 million"
+        }
+      ],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V08",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "multiple_storms_without_separate_amount",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "V09",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "reason": "no_documented_impact",
+      "source_spans": [],
+      "valid_evidence_and_schema": true
+    }
+  ]
+}

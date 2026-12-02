@@ -1,0 +1,174 @@
+{
+  "method": "rules",
+  "input_sha256": "5fca00d07ebf8525febdb1cc6f01560633b901beb544168085218396aa87f220",
+  "predictions": [
+    {
+      "id": "H01",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H02",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "restoration_cost",
+        "lower_usd": 50000000,
+        "upper_usd": 50000000,
+        "evidence": "Capital expenditures above include approximately $50 million in 2024 related to rebuilding the Blue Ridge subdivision as a result of impacts from Hurricane Helene."
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H03",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H04",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H05",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H06",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H07",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H08",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H09",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H10",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H11",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "H12",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": null,
+      "seconds": 0.0,
+      "valid_evidence_and_schema": true
+    }
+  ]
+}

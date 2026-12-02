@@ -1,0 +1,101 @@
+[
+  {
+    "id": "B01",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "a portion of the alumina conveyor was damaged",
+    "status": "reported_asset_damage",
+    "notes": "Hurricane Beryl is the original heading. The selected asset-damage statement addresses the Jamalco port facility. It reports no money."
+  },
+  {
+    "id": "B02",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "restoration_cost",
+    "lower_usd": 1200000000,
+    "upper_usd": 1300000000,
+    "evidence": "$1.2 billion to $1.3 billion, respectively",
+    "status": "issuer_estimate",
+    "notes": "The linked ranges in the original sentence use 'respectively.' The first is for the preceding May Storm Events and only the second is for Beryl. Both are early estimates, not actual booked costs."
+  },
+  {
+    "id": "B03",
+    "action": "ignore",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "aggregate cash consideration of approximately $83 million",
+    "status": "unrelated_m_and_a_fx",
+    "notes": "In the subsection immediately after the Beryl disclosure, the USD values and local-currency expression relate to an equity acquisition transaction. CRC 22 billion is not USD and none of these numbers is a Beryl consequence."
+  },
+  {
+    "id": "B04",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "Hurricanes Milton, Beryl, Debby, and Helene",
+    "status": "pooled_hurricane_damage",
+    "notes": "The net estimated damage in dollars in thousands is $55.1m across four storms. The selected note gives no Beryl-only amount. $55,100 alone would misstate both the unit and the event."
+  },
+  {
+    "id": "B05",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "revenue_impact",
+    "lower_usd": 3000000,
+    "upper_usd": 3000000,
+    "evidence": "a $3m negative impact related to Hurricane Beryl",
+    "status": "reported_segment_revenue_impact",
+    "notes": "An adverse effect of $3m on rebased fourth-quarter fixed residential revenue in the C&W Caribbean segment. Store the magnitude separately from the reported negative direction. It is not the whole-company annual effect."
+  },
+  {
+    "id": "B06",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "restoration_cost",
+    "lower_usd": 102000000,
+    "upper_usd": 102000000,
+    "evidence": "Estimated restoration costs associated with Hurricane Beryl (2) | 102",
+    "status": "estimated_2025_cash_requirement",
+    "notes": "A transcription of the metric column and CenterPoint Energy column of the anticipated cash requirements table, where dollar units of millions are explicit. Footnote (2) defines this as estimated 2025 cash requirements. It is not the $4.802bn ordinary capex amount or total event costs."
+  },
+  {
+    "id": "B07",
+    "action": "extract",
+    "kind": "operational",
+    "metric": "operational_disruption",
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "116,000 customers in the TNMP service area without power",
+    "status": "reported_customer_outages",
+    "notes": "116,000 is a customer outage count. The selected item contains no financial amount."
+  },
+  {
+    "id": "B08",
+    "action": "review",
+    "kind": null,
+    "metric": null,
+    "lower_usd": null,
+    "upper_usd": null,
+    "evidence": "each seeking damages in excess of $100 million",
+    "status": "unadjudicated_third_party_claim",
+    "notes": "The actor in the full risk factor is plaintiffs in putative class actions. This is a claimed, open-ended amount for each action. No booked, settled, paid or independently measured Beryl cost is shown in this excerpt."
+  },
+  {
+    "id": "B09",
+    "action": "extract",
+    "kind": "financial",
+    "metric": "financial_impact",
+    "lower_usd": 109400000,
+    "upper_usd": 109400000,
+    "evidence": "a negative pretax impact of $109.4 million associated with Hurricane Beryl",
+    "status": "reported_pretax_impact",
+    "notes": "A reported business impact comprising costs to restore operations, unabsorbed manufacturing costs and lost profits in the full sentence. It is not solely restoration capex or solely revenue loss. Amounts represent nonnegative magnitudes of named impact types."
+  }
+]

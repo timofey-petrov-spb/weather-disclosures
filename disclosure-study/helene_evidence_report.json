@@ -1,0 +1,162 @@
+{
+  "excerpts": 12,
+  "impact_targets": 7,
+  "financial_targets": 4,
+  "legacy": {
+    "automatic_extractions": 2,
+    "correct_automatic_extractions": 1,
+    "incorrect_automatic_extractions": 1,
+    "correct_financial_extractions": 0,
+    "rejected_extraction_proposals": 5
+  },
+  "grounded": {
+    "automatic_extractions": 3,
+    "correct_automatic_extractions": 3,
+    "incorrect_automatic_extractions": 0,
+    "correct_financial_extractions": 2,
+    "rejected_extraction_proposals": 4
+  },
+  "by_item": [
+    {
+      "id": "H01",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "valid_non_extract",
+      "source_spans": []
+    },
+    {
+      "id": "H02",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "valid_non_extract",
+      "source_spans": []
+    },
+    {
+      "id": "H03",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": true,
+      "grounded_accept": true,
+      "reason": "literal_operational_evidence",
+      "source_spans": [
+        "Four of our stores sustained damage due to flooding and winds and are temporarily closed."
+      ]
+    },
+    {
+      "id": "H04",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "invalid_structure",
+      "source_spans": []
+    },
+    {
+      "id": "H05",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": false,
+      "grounded_accept": true,
+      "reason": "documented_usd",
+      "source_spans": [
+        "Hurricane Helene",
+        "Total storm restoration costs",
+        "for Duke Energy are currently estimated to be in the range of $1.5 billion to $1.9 billion"
+      ]
+    },
+    {
+      "id": "H06",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "H07",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": true,
+      "legacy_accept": false,
+      "grounded_accept": true,
+      "reason": "documented_usd",
+      "source_spans": [
+        "Hurricane Helene caused record flooding",
+        "we recorded a net casualty loss related to the flooded property of approximately $4.6 million"
+      ]
+    },
+    {
+      "id": "H08",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "ambiguous_or_missing_storm",
+      "source_spans": []
+    },
+    {
+      "id": "H09",
+      "target_impact": true,
+      "target_financial": true,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "H10",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": true,
+      "exact_if_accepted": false,
+      "legacy_accept": true,
+      "grounded_accept": false,
+      "reason": "unsupported_usd_or_context",
+      "source_spans": []
+    },
+    {
+      "id": "H11",
+      "target_impact": false,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "valid_non_extract",
+      "source_spans": []
+    },
+    {
+      "id": "H12",
+      "target_impact": true,
+      "target_financial": false,
+      "proposed": false,
+      "exact_if_accepted": false,
+      "legacy_accept": false,
+      "grounded_accept": false,
+      "reason": "invalid_structure",
+      "source_spans": []
+    }
+  ]
+}

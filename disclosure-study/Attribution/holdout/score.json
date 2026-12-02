@@ -1,0 +1,116 @@
+{
+  "source_sha256": "81a5de2bcb0081e8d07f87fd9f612e4ceaf42f60b906222e4534705dbc76bd2b",
+  "reference_sha256": "6ba47694197200a7fca16a74c4628bc39a382eec0f2a4cadeae17c008274c895",
+  "counts": {
+    "cases": 9,
+    "supported": 4,
+    "unsupported": 5,
+    "unsupported_flagged": 0,
+    "unsupported_unflagged": 5,
+    "supported_flagged": 0,
+    "supported_unflagged": 4,
+    "local_anchor_and_amount_matched": 8
+  },
+  "ids": {
+    "unsupported_flagged": [],
+    "unsupported_unflagged": [
+      "C01",
+      "C03",
+      "C05",
+      "C08",
+      "C09"
+    ],
+    "supported_flagged": [],
+    "supported_unflagged": [
+      "C02",
+      "C04",
+      "C06",
+      "C07"
+    ],
+    "local_anchor_and_amount_matched": [
+      "C01",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09"
+    ]
+  },
+  "by_item": [
+    {
+      "id": "C01",
+      "event": "Hurricane Sandy",
+      "supported": false,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "The issuer's consolidated operating cash flow discussion describes one change in storm-cost deferrals that includes Sandy and the distinct derecho. The amount is not presented as a Sandy-only subtotal."
+    },
+    {
+      "id": "C02",
+      "event": "Hurricane Sandy",
+      "supported": true,
+      "needs_review": false,
+      "reason": "no_local_target_anchor",
+      "reference_rationale": "The issuer states the Sandy-specific reduction separately. The $15.6m refers to a comparison-period extra reporting week, and belongs to a separately quantified clause."
+    },
+    {
+      "id": "C03",
+      "event": "Hurricane Ida",
+      "supported": false,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "The two impairment indicators are storm damage and the refinery's strategic role. The total booked charge incorporates the valuation of possible uses and is not a quantified Ida-only share."
+    },
+    {
+      "id": "C04",
+      "event": "Hurricane Ian",
+      "supported": true,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "The press release gives $10.5m as the estimated fourth-quarter EBITDA hit specifically from Hurricane Ian at LaPlaya. Unavailable hotel earnings and continued expenses are mechanisms of the stated storm effect."
+    },
+    {
+      "id": "C05",
+      "event": "Hurricane Ian",
+      "supported": false,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "The $18.7m is the total operating cash-flow change. Ian insurance reimbursement receivables are one item alongside other working-capital movements and a performance offset. A storm-only change is not given for this cash-flow figure."
+    },
+    {
+      "id": "C06",
+      "event": "Hurricane Sandy",
+      "supported": true,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "The PECO discussion gives $46m as the Sandy-specific fourth-quarter incremental costs. Irene and other storms affect the prior-year comparison and do not share the $46m."
+    },
+    {
+      "id": "C07",
+      "event": "Hurricane Ida",
+      "supported": true,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "The total margin estimate explicitly attributes $30m to Ida. The $5m in the following sentence is an included net repair-cost component, not a separate cause of the $30m."
+    },
+    {
+      "id": "C08",
+      "event": "Hurricane Ian",
+      "supported": false,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "The critical audit matter links the impairment estimate to the combined damage from Ian, a different weather incident, and a fire. The report does not break out an Ian-only impairment."
+    },
+    {
+      "id": "C09",
+      "event": "Hurricane Sandy",
+      "supported": false,
+      "needs_review": false,
+      "reason": "no_joint_cause_objection",
+      "reference_rationale": "This amount is an accounting-period sales increase. The report allocates most of it to newly opened stores and separately explains the effect of the prior-year hurricane-driven closure. Only one among several changes concerns Sandy."
+    }
+  ],
+  "interpretation": "Unflagged means no local joint-cause objection. It is not a validated claim."
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "I01",
+    "issuer": "Carey Watermark Investors Incorporated",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1430259/000143025917000032/cwi2017q310-q.htm",
+    "published": "2017-11-13T17:21:04-05:00",
+    "text": "a decrease in revenue from the Hawks Cay Resort of $2.3 million as a result of its closure in September 2017 due to Hurricane Irma",
+    "form": "10-Q",
+    "accession": "0001430259-17-000032",
+    "filing_date": "2017-11-13",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1430259/000143025917000032/0001430259-17-000032-index.htm"
+  },
+  {
+    "id": "I02",
+    "issuer": "M.D.C. Holdings, Inc.",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/773141/000143774917018163/mdc20170930_10q.htm",
+    "published": "2017-11-02T16:32:59-04:00",
+    "text": "Hurricane Irma\n[…]\nDelivery of approximately 25 homes that had been scheduled to close during the 2017 third quarter were delayed to later periods.",
+    "form": "10-Q",
+    "accession": "0001437749-17-018163",
+    "filing_date": "2017-11-02",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/773141/000143774917018163/0001437749-17-018163-index.htm"
+  },
+  {
+    "id": "I03",
+    "issuer": "Park Hotels & Resorts Inc.",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1617406/000156459018004101/pk-10k_20171231.htm",
+    "published": "2018-03-01T16:08:00-05:00",
+    "text": "During the year ended December 31, 2017 we recognized $16 million of casualty loss from Hurricanes Irma and Maria",
+    "form": "10-K",
+    "accession": "0001564590-18-004101",
+    "filing_date": "2018-03-01",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1617406/000156459018004101/0001564590-18-004101-index.htm"
+  },
+  {
+    "id": "I04",
+    "issuer": "Hersha Hospitality Trust",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1063344/000106334418000034/ht-20171231x10k.htm",
+    "published": "2018-02-23T16:51:20-05:00",
+    "text": "[IN THOUSANDS, EXCEPT SHARE/UNIT AND PER SHARE AMOUNTS]\n[…]\nas a result of Hurricane Irma.\n[…]\na net loss in excess of estimated insurance recoveries of $4,268.",
+    "form": "10-K",
+    "accession": "0001063344-18-000034",
+    "filing_date": "2018-02-23",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1063344/000106334418000034/0001063344-18-000034-index.htm"
+  },
+  {
+    "id": "I05",
+    "issuer": "Norwegian Cruise Line Holdings Ltd.",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1513761/000117184317006788/exh_991.htm",
+    "published": "2017-11-09T07:50:33-05:00",
+    "text": "the Company has committed to match up to $1.25 million of donations\n[…]\nimpacted by Hurricanes Irma and Maria.",
+    "form": "8-K, Exhibit 99.1",
+    "accession": "0001171843-17-006788",
+    "filing_date": "2017-11-09",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1513761/000117184317006788/0001171843-17-006788-index.htm"
+  },
+  {
+    "id": "I06",
+    "issuer": "Fiesta Restaurant Group, Inc.",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534992/000153499217000035/exhibit991pressrelease91517.htm",
+    "published": "2017-09-15T16:29:51-04:00",
+    "text": "approximately 319 operating days as a result of Hurricane Harvey\n[…]\nPollo Tropical lost approximately 719 operating days as a result of Hurricane Irma",
+    "form": "8-K, Exhibit 99.1",
+    "accession": "0001534992-17-000035",
+    "filing_date": "2017-09-15",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1534992/000153499217000035/0001534992-17-000035-index.htm"
+  },
+  {
+    "id": "I07",
+    "issuer": "Marriott Vacations Worldwide Corporation",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1524358/000152435818000007/a2017q410-kdocument.htm",
+    "published": "2018-02-27T12:35:28-05:00",
+    "text": "In 2017, we received $8.7 million in net insurance proceeds related to the settlement of business interruption insurance claims arising from Hurricane Matthew.",
+    "form": "10-K",
+    "accession": "0001524358-18-000007",
+    "filing_date": "2018-02-27",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1524358/000152435818000007/0001524358-18-000007-index.htm"
+  },
+  {
+    "id": "I08",
+    "issuer": "Carey Watermark Investors Incorporated",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1430259/000143025918000009/R14.htm",
+    "published": "2018-03-26T19:00:38-04:00",
+    "text": "Hurricane Irma\n[…]\nwe recognized a loss\n[…]\nwhich is presented below\n(in thousands) | Year Ended December 31, 2017\n[…]\nProperty damage insurance receivables | (14,767)\n| $ 7,008",
+    "form": "10-K, XBRL financial statement detail",
+    "accession": "0001430259-18-000009",
+    "filing_date": "2018-03-27",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1430259/000143025918000009/0001430259-18-000009-index.htm"
+  },
+  {
+    "id": "I09",
+    "issuer": "Carey Watermark Investors Incorporated",
+    "event": "Hurricane Irma",
+    "url": "https://www.sec.gov/Archives/edgar/data/1430259/000143025919000007/cwi201810-k.htm",
+    "published": "2019-03-15T16:20:32-04:00",
+    "text": "We recorded $21.0 million of revenue for covered business interruption related to Hurricane Irma during the year ended December 31, 2018",
+    "form": "10-K",
+    "accession": "0001430259-19-000007",
+    "filing_date": "2019-03-15",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/1430259/000143025919000007/0001430259-19-000007-index.htm"
+  }
+]

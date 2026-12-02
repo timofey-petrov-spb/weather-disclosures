@@ -1,0 +1,132 @@
+{
+  "method": "model",
+  "input_sha256": "8107b3c421d44e74f4e5cbe2493b89db4de2699924d2317b14d0c8ce7ece4351",
+  "predictions": [
+    {
+      "id": "I01",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 2300000,
+        "upper_usd": 2300000,
+        "evidence": "a decrease in revenue from the Hawks Cay Resort of $2.3 million as a result of its closure in September 2017 due to Hurricane Irma"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 2300000,\n  \"upper_usd\": 2300000,\n  \"evidence\": \"a decrease in revenue from the Hawks Cay Resort of $2.3 million as a result of its closure in September 2017 due to Hurricane Irma\"\n}",
+      "seconds": 3.472,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I02",
+      "record": {
+        "action": "extract",
+        "kind": "operational",
+        "metric": "operational_disruption",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "Delivery of approximately 25 homes that had been scheduled to close during the 2017 third quarter were delayed to later periods."
+      },
+      "raw": "{\"action\":\"extract\",\"kind\":\"operational\",\"metric\":\"operational_disruption\",\"lower_usd\":null,\"upper_usd\":null,\"evidence\":\"Delivery of approximately 25 homes that had been scheduled to close during the 2017 third quarter were delayed to later periods.\"}",
+      "seconds": 1.494,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I03",
+      "record": {
+        "action": "review",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "During the year ended December 31, 2017 we recognized $16 million of casualty loss from Hurricanes Irma and Maria"
+      },
+      "raw": "{\n  \"action\": \"review\",\n  \"kind\": null,\n  \"metric\": null,\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"During the year ended December 31, 2017 we recognized $16 million of casualty loss from Hurricanes Irma and Maria\"\n}\n",
+      "seconds": 1.771,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I04",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 4268000,
+        "upper_usd": 4268000,
+        "evidence": "as a result of Hurricane Irma."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 4268000,\n  \"upper_usd\": 4268000,\n  \"evidence\": \"as a result of Hurricane Irma.\"\n}\n",
+      "seconds": 1.63,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I05",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_impact",
+        "lower_usd": 1250000,
+        "upper_usd": 1250000,
+        "evidence": "the Company has committed to match up to $1.25 million of donations\n[…]\nimpacted by Hurricanes Irma and Maria."
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_impact\",\n  \"lower_usd\": 1250000,\n  \"upper_usd\": 1250000,\n  \"evidence\": \"the Company has committed to match up to $1.25 million of donations\\n[…]\\nimpacted by Hurricanes Irma and Maria.\"\n}",
+      "seconds": 1.961,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I06",
+      "record": {
+        "action": "extract",
+        "kind": "operational",
+        "metric": "operational_disruption",
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": "Pollo Tropical lost approximately 719 operating days as a result of Hurricane Irma"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"operational\",\n  \"metric\": \"operational_disruption\",\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"Pollo Tropical lost approximately 719 operating days as a result of Hurricane Irma\"\n}\n",
+      "seconds": 1.68,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I07",
+      "record": {
+        "action": "ignore",
+        "kind": "financial",
+        "metric": "insurance_recovery",
+        "lower_usd": 8700000,
+        "upper_usd": 8700000,
+        "evidence": ""
+      },
+      "raw": "{\"action\":\"ignore\",\"kind\":\"financial\",\"metric\":\"insurance_recovery\",\"lower_usd\":8700000,\"upper_usd\":8700000,\"evidence\":\"\"}",
+      "seconds": 1.109,
+      "valid_evidence_and_schema": false
+    },
+    {
+      "id": "I08",
+      "record": {
+        "action": "ignore",
+        "kind": null,
+        "metric": null,
+        "lower_usd": null,
+        "upper_usd": null,
+        "evidence": ""
+      },
+      "raw": "{\n  \"action\": \"ignore\",\n  \"kind\": null,\n  \"metric\": null,\n  \"lower_usd\": null,\n  \"upper_usd\": null,\n  \"evidence\": \"\"\n}\n",
+      "seconds": 1.256,
+      "valid_evidence_and_schema": true
+    },
+    {
+      "id": "I09",
+      "record": {
+        "action": "extract",
+        "kind": "financial",
+        "metric": "financial_loss",
+        "lower_usd": 21000000,
+        "upper_usd": 21000000,
+        "evidence": "We recorded $21.0 million of revenue for covered business interruption related to Hurricane Irma during the year ended December 31, 2018"
+      },
+      "raw": "{\n  \"action\": \"extract\",\n  \"kind\": \"financial\",\n  \"metric\": \"financial_loss\",\n  \"lower_usd\": 21000000,\n  \"upper_usd\": 21000000,\n  \"evidence\": \"We recorded $21.0 million of revenue for covered business interruption related to Hurricane Irma during the year ended December 31, 2018\"\n}",
+      "seconds": 2.062,
+      "valid_evidence_and_schema": true
+    }
+  ]
+}
