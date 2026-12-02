@@ -34,6 +34,8 @@ The search surfaced **6 of 6 relevant periodic filings**. All six filings contai
 
 Finding the source passage still leaves work for the analyst. The comparison tagged **zero** changes in amounts under otherwise identical wording. HCI restated the estimate in a different sentence and dollar scale; its passage was marked as new text. The $122.5m revision above comes from comparing the two disclosures on a common accounting basis. The six selected observations are examples, not a census of every impact in these reports.
 
+A [follow-up comparison of storm loss estimates](Revisions/README.md) recovered HCI's revision automatically on the six known filings. It also distinguishes performance on selected passages from retrieval in other insurers' original documents.
+
 ### Replay a date or inspect the sources
 
 From the repository root, use Python 3.10 or later. These commands work offline on the published block indices and SEC acceptance times. The date filter is inclusive. A lower bound passed to `--since` is exclusive, and comparison with the prior filing still uses the earlier history.

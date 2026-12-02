@@ -1,0 +1,251 @@
+{
+  "pairs": 7,
+  "issuers": 6,
+  "reference_counts": {
+    "revised": 1,
+    "repeated": 2,
+    "review": 4
+  },
+  "exact_assertions": 1,
+  "wrong_assertions": 0,
+  "withheld_comparable": 2,
+  "withheld_noncomparable": 4,
+  "old_revision_alerts": 0,
+  "old_alerts_on_true_revisions": 0,
+  "baseline_all_review": {
+    "assertions": 0,
+    "withheld_comparable": 3
+  },
+  "items": [
+    {
+      "id": "LP01",
+      "issuer": "Markel",
+      "reference": "revised",
+      "old_block_label": "new_text",
+      "exact_assertion": false,
+      "result": {
+        "id": "LP01",
+        "status": "review",
+        "before_usd": null,
+        "after_usd": null,
+        "basis": null,
+        "delta_usd": null,
+        "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+        "before_evidence": null,
+        "after_evidence": null,
+        "before_accession": "0001096343-22-000137",
+        "after_accession": "0001096343-23-000033",
+        "before_accepted_at_utc": "2022-11-01T20:32:34.000Z",
+        "after_accepted_at_utc": "2023-02-17T21:33:39.000Z"
+      }
+    },
+    {
+      "id": "LP02",
+      "issuer": "Markel",
+      "reference": "repeated",
+      "old_block_label": "repeated_text",
+      "exact_assertion": true,
+      "result": {
+        "id": "LP02",
+        "status": "repeated",
+        "before_usd": 850000000,
+        "after_usd": 850000000,
+        "basis": "gross",
+        "delta_usd": 0,
+        "reason": "matching_issuer_event_loss_basis",
+        "before_evidence": {
+          "start": 0,
+          "end": 145,
+          "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+          "within": "text",
+          "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm",
+          "amount": {
+            "start": 45,
+            "end": 59,
+            "quote": "$850.0 million",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm"
+          },
+          "event": {
+            "start": 0,
+            "end": 145,
+            "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm"
+          },
+          "unit": {
+            "start": 45,
+            "end": 59,
+            "quote": "$850.0 million",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm",
+            "source": "printed_currency_and_scale",
+            "factor": 1000000
+          },
+          "scope": null,
+          "lae": "included",
+          "lae_evidence": {
+            "start": 0,
+            "end": 145,
+            "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm"
+          }
+        },
+        "after_evidence": {
+          "start": 0,
+          "end": 145,
+          "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+          "within": "text",
+          "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm",
+          "amount": {
+            "start": 45,
+            "end": 59,
+            "quote": "$850.0 million",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+          },
+          "event": {
+            "start": 0,
+            "end": 145,
+            "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+          },
+          "unit": {
+            "start": 45,
+            "end": 59,
+            "quote": "$850.0 million",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm",
+            "source": "printed_currency_and_scale",
+            "factor": 1000000
+          },
+          "scope": null,
+          "lae": "included",
+          "lae_evidence": {
+            "start": 0,
+            "end": 145,
+            "quote": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+          }
+        },
+        "before_accession": "0001096343-22-000137",
+        "after_accession": "0001096343-24-000025",
+        "before_accepted_at_utc": "2022-11-01T20:32:34.000Z",
+        "after_accepted_at_utc": "2024-02-23T21:32:41.000Z"
+      }
+    },
+    {
+      "id": "LP03",
+      "issuer": "Hagerty, Inc.",
+      "reference": "repeated",
+      "old_block_label": "new_text",
+      "exact_assertion": false,
+      "result": {
+        "id": "LP03",
+        "status": "review",
+        "before_usd": null,
+        "after_usd": null,
+        "basis": null,
+        "delta_usd": null,
+        "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+        "before_evidence": null,
+        "after_evidence": null,
+        "before_accession": "0001840776-22-000147",
+        "after_accession": "0001840776-23-000021",
+        "before_accepted_at_utc": "2022-11-10T21:14:55.000Z",
+        "after_accepted_at_utc": "2023-03-14T20:12:25.000Z"
+      }
+    },
+    {
+      "id": "LP04",
+      "issuer": "The Allstate Corporation",
+      "reference": "review",
+      "old_block_label": "new_text",
+      "exact_assertion": false,
+      "result": {
+        "id": "LP04",
+        "status": "review",
+        "before_usd": null,
+        "after_usd": null,
+        "basis": null,
+        "delta_usd": null,
+        "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+        "before_evidence": null,
+        "after_evidence": null,
+        "before_accession": "0000899051-22-000071",
+        "after_accession": "0000899051-23-000020",
+        "before_accepted_at_utc": "2022-10-19T20:54:45.000Z",
+        "after_accepted_at_utc": "2023-02-16T22:32:22.000Z"
+      }
+    },
+    {
+      "id": "LP05",
+      "issuer": "CNA Financial Corporation",
+      "reference": "review",
+      "old_block_label": "new_text",
+      "exact_assertion": false,
+      "result": {
+        "id": "LP05",
+        "status": "review",
+        "before_usd": null,
+        "after_usd": null,
+        "basis": null,
+        "delta_usd": null,
+        "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+        "before_evidence": null,
+        "after_evidence": null,
+        "before_accession": "0000021175-22-000094",
+        "after_accession": "0000021175-24-000007",
+        "before_accepted_at_utc": "2022-10-31T14:15:22.000Z",
+        "after_accepted_at_utc": "2024-02-06T12:33:17.000Z"
+      }
+    },
+    {
+      "id": "LP06",
+      "issuer": "United Insurance Holdings Corp.",
+      "reference": "review",
+      "old_block_label": "new_text",
+      "exact_assertion": false,
+      "result": {
+        "id": "LP06",
+        "status": "review",
+        "before_usd": null,
+        "after_usd": null,
+        "basis": null,
+        "delta_usd": null,
+        "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+        "before_evidence": null,
+        "after_evidence": null,
+        "before_accession": "0001401521-22-000120",
+        "after_accession": "0001401521-23-000012",
+        "before_accepted_at_utc": "2022-11-09T21:13:42.000Z",
+        "after_accepted_at_utc": "2023-02-10T22:18:13.000Z"
+      }
+    },
+    {
+      "id": "LP07",
+      "issuer": "Kinsale Capital Group, Inc.",
+      "reference": "review",
+      "old_block_label": "new_text",
+      "exact_assertion": false,
+      "result": {
+        "id": "LP07",
+        "status": "review",
+        "before_usd": null,
+        "after_usd": null,
+        "basis": null,
+        "delta_usd": null,
+        "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+        "before_evidence": null,
+        "after_evidence": null,
+        "before_accession": "0001669162-23-000009",
+        "after_accession": "0001669162-25-000010",
+        "before_accepted_at_utc": "2023-02-24T21:07:44.000Z",
+        "after_accepted_at_utc": "2025-02-21T21:11:20.000Z"
+      }
+    }
+  ]
+}

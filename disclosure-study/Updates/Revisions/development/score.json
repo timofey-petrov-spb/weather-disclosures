@@ -1,0 +1,216 @@
+{
+  "pairs": 2,
+  "issuers": 2,
+  "reference_counts": {
+    "revised": 1,
+    "repeated": 1
+  },
+  "exact_assertions": 2,
+  "wrong_assertions": 0,
+  "withheld_comparable": 0,
+  "withheld_noncomparable": 0,
+  "old_revision_alerts": 0,
+  "old_alerts_on_true_revisions": 0,
+  "baseline_all_review": {
+    "assertions": 0,
+    "withheld_comparable": 2
+  },
+  "items": [
+    {
+      "id": "ian-hci-gross",
+      "issuer": "HCI Group, Inc.",
+      "reference": "revised",
+      "old_block_label": "new_text",
+      "exact_assertion": true,
+      "result": {
+        "id": "ian-hci-gross",
+        "status": "revised",
+        "before_usd": 970000000,
+        "after_usd": 847500000,
+        "basis": "gross",
+        "delta_usd": -122500000,
+        "reason": "matching_issuer_event_loss_basis",
+        "before_evidence": {
+          "start": 0,
+          "end": 102,
+          "quote": "On a pre-tax consolidated basis, estimated gross losses related to Hurricane Ian totaled $970,000,000.",
+          "within": "text",
+          "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm",
+          "amount": {
+            "start": 89,
+            "end": 101,
+            "quote": "$970,000,000",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+          },
+          "event": {
+            "start": 0,
+            "end": 102,
+            "quote": "On a pre-tax consolidated basis, estimated gross losses related to Hurricane Ian totaled $970,000,000.",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+          },
+          "unit": {
+            "start": 89,
+            "end": 101,
+            "quote": "$970,000,000",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm",
+            "source": "printed_full_dollars",
+            "factor": 1
+          },
+          "scope": {
+            "start": 0,
+            "end": 56,
+            "quote": "including loss adjustment expenses, for HCPCI and TypTap",
+            "within": "scope_context",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+          },
+          "lae": "included",
+          "lae_evidence": {
+            "start": 0,
+            "end": 128,
+            "quote": "Gross loss estimates, including loss adjustment expenses, for HCPCI and TypTap were $550,518,000 and $419,482,000, respectively.",
+            "within": "component_context",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm"
+          }
+        },
+        "after_evidence": {
+          "start": 0,
+          "end": 72,
+          "quote": "Gross losses and LAE related to Hurricane Ian were estimated at $847,500",
+          "within": "text",
+          "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm",
+          "amount": {
+            "start": 64,
+            "end": 72,
+            "quote": "$847,500",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+          },
+          "event": {
+            "start": 0,
+            "end": 72,
+            "quote": "Gross losses and LAE related to Hurricane Ian were estimated at $847,500",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+          },
+          "unit": {
+            "start": 0,
+            "end": 20,
+            "quote": "Amounts in thousands",
+            "within": "unit_context",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm",
+            "source": "source_unit_heading",
+            "factor": 1000
+          },
+          "scope": {
+            "start": 0,
+            "end": 35,
+            "quote": "for all insurance lines of business",
+            "within": "scope_context",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+          },
+          "lae": "included",
+          "lae_evidence": {
+            "start": 0,
+            "end": 72,
+            "quote": "Gross losses and LAE related to Hurricane Ian were estimated at $847,500",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm"
+          }
+        },
+        "before_accession": "0000950170-22-023815",
+        "after_accession": "0000950170-23-007271",
+        "before_accepted_at_utc": "2022-11-09T21:01:52.000Z",
+        "after_accepted_at_utc": "2023-03-10T21:09:32.000Z"
+      }
+    },
+    {
+      "id": "ian-uve-gross",
+      "issuer": "Universal Insurance Holdings, Inc.",
+      "reference": "repeated",
+      "old_block_label": "repeated_text",
+      "exact_assertion": true,
+      "result": {
+        "id": "ian-uve-gross",
+        "status": "repeated",
+        "before_usd": 1000000000,
+        "after_usd": 1000000000,
+        "basis": "gross",
+        "delta_usd": 0,
+        "reason": "matching_issuer_event_loss_basis",
+        "before_evidence": {
+          "start": 0,
+          "end": 75,
+          "quote": "Current estimates for UVE’s gross ultimate loss is approximately $1 billion",
+          "within": "text",
+          "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm",
+          "amount": {
+            "start": 65,
+            "end": 75,
+            "quote": "$1 billion",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm"
+          },
+          "event": {
+            "start": 0,
+            "end": 13,
+            "quote": "Hurricane Ian",
+            "within": "event_anchor",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm"
+          },
+          "unit": {
+            "start": 65,
+            "end": 75,
+            "quote": "$1 billion",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm",
+            "source": "printed_currency_and_scale",
+            "factor": 1000000000
+          },
+          "scope": null,
+          "lae": "unstated",
+          "lae_evidence": null
+        },
+        "after_evidence": {
+          "start": 0,
+          "end": 75,
+          "quote": "Current estimates for UVE’s gross ultimate loss is approximately $1 billion",
+          "within": "text",
+          "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm",
+          "amount": {
+            "start": 65,
+            "end": 75,
+            "quote": "$1 billion",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm"
+          },
+          "event": {
+            "start": 0,
+            "end": 13,
+            "quote": "Hurricane Ian",
+            "within": "event_anchor",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm"
+          },
+          "unit": {
+            "start": 65,
+            "end": 75,
+            "quote": "$1 billion",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm",
+            "source": "printed_currency_and_scale",
+            "factor": 1000000000
+          },
+          "scope": null,
+          "lae": "unstated",
+          "lae_evidence": null
+        },
+        "before_accession": "0000891166-22-000114",
+        "after_accession": "0000891166-23-000022",
+        "before_accepted_at_utc": "2022-11-02T20:31:49.000Z",
+        "after_accepted_at_utc": "2023-02-28T21:21:05.000Z"
+      }
+    }
+  ]
+}

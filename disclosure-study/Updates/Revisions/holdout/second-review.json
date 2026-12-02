@@ -1,0 +1,98 @@
+{
+  "reviewer": "Second source-only review by a separate assistant; not a human expert assessment.",
+  "input_sha256": "84b5fd952d9fe876ab55261067b6b4b1976601c9b67c8f302a594e27b33b5e06",
+  "freeze_utc": "2026-12-02T15:06:44Z",
+  "rule": "Use one comparable explicitly gross or net, company and storm-specific loss point from each supplied side, with shared basis, accounting scope and metric; use review for open bounds, ranges, mixed or unmatched roles, or uncertainty.",
+  "context_scope": "Only the supplied source pack and selected original SEC documents were opened. Requires_full_context flags facts about comparability supplied by the original filing rather than stated in the selected snippets.",
+  "items": [
+    {
+      "id": "LP01",
+      "status": "revised",
+      "basis": "net",
+      "before_usd": 70000000,
+      "after_usd": 46200000,
+      "requires_full_context": true,
+      "reason": "The two filing notes place these Ian-only net incurred losses and adjustment expenses in Markel’s Insurance segment, with the amount moving from $70.0 million through September to $46.2 million at year-end for the same accident year.",
+      "sources_checked": [
+        "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/mkl-20220930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1096343/000109634323000033/mkl-20221231.htm"
+      ]
+    },
+    {
+      "id": "LP02",
+      "status": "repeated",
+      "basis": "gross",
+      "before_usd": 850000000,
+      "after_usd": 850000000,
+      "requires_full_context": false,
+      "reason": "Both excerpts report the same $850.0 million of gross Ian losses and adjustment expenses for Markel’s program services and other fronting operations.",
+      "sources_checked": [
+        "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm",
+        "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm"
+      ]
+    },
+    {
+      "id": "LP03",
+      "status": "repeated",
+      "basis": "net",
+      "before_usd": 10000000,
+      "after_usd": 10000000,
+      "requires_full_context": false,
+      "reason": "The quarterly and annual disclosures both identify $10.0 million as the estimated net loss from Ian, reported within the same company earnings measures.",
+      "sources_checked": [
+        "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm"
+      ]
+    },
+    {
+      "id": "LP04",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "requires_full_context": false,
+      "reason": "The first amount is an Ian-only gross estimate that excludes National Flood Insurance Program losses, whereas both later amounts combine Ian and Winter Storm Elliott.",
+      "sources_checked": [
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905123000020/all-20221231.htm"
+      ]
+    },
+    {
+      "id": "LP05",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "requires_full_context": false,
+      "reason": "The $247 million figure covers multiple 2022 catastrophe events, so the pair supplies no later amount specifically allocated to Ian to compare with the $87 million.",
+      "sources_checked": [
+        "https://www.sec.gov/Archives/edgar/data/21175/000002117524000007/cna-20231231.htm"
+      ]
+    },
+    {
+      "id": "LP06",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "requires_full_context": false,
+      "reason": "The before slide gives a lower bound for all current-year gross catastrophe losses and a separate net retained amount, while the later filing’s Ian-specific retrospective estimate cannot replace the supplied before observation.",
+      "sources_checked": [
+        "https://www.sec.gov/Archives/edgar/data/1401521/000140152122000120/investorpresentation-q32.htm",
+        "https://www.sec.gov/Archives/edgar/data/1401521/000140152123000012/uihc-20230210.htm"
+      ]
+    },
+    {
+      "id": "LP07",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "requires_full_context": false,
+      "reason": "Both reports say the $26.6 million catastrophe total was primarily related to Ian without an Ian-only allocation, and the later excerpt does not explicitly identify a gross or net basis.",
+      "sources_checked": [
+        "https://www.sec.gov/Archives/edgar/data/1669162/000166916223000009/knsl-20221231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1669162/000166916225000010/knsl-20241231.htm"
+      ]
+    }
+  ]
+}

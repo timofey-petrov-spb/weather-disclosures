@@ -1,0 +1,158 @@
+{
+  "reports": [
+    {
+      "accession": "0000891166-22-000114",
+      "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm",
+      "accepted_at_utc": "2022-11-02T20:31:49.000Z",
+      "selected": [
+        {
+          "block": 2214,
+          "sha256": "077309dd2e048fe4a2da408a4e15aa3a17d41355d60f3be5da86f158136ed08b",
+          "units_block": null,
+          "scope_verified": true
+        },
+        {
+          "block": 2938,
+          "sha256": "a623ccbd2cb1f4626f43c1a1a75e82bf91b4e0f09a2ab2a7b60e41d5f23f3cc1",
+          "units_block": null,
+          "scope_verified": true
+        }
+      ]
+    },
+    {
+      "accession": "0000950170-22-023815",
+      "issuer": "HCI Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023815/hci-20220930.htm",
+      "accepted_at_utc": "2022-11-09T21:01:52.000Z",
+      "selected": [
+        {
+          "block": 1646,
+          "sha256": "48457aed20e3cbb41947003597237cb6799da84a7ae6dd1c346741d8e641048c",
+          "units_block": 1642,
+          "scope_verified": true
+        },
+        {
+          "block": 5113,
+          "sha256": "d33030b2237bb5c1430ced4c1295d63a7beee3a6f7c38ec67738acf7e53d5f71",
+          "units_block": null,
+          "scope_verified": true
+        }
+      ]
+    },
+    {
+      "accession": "0000891166-23-000022",
+      "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000022/uve-20221231.htm",
+      "accepted_at_utc": "2023-02-28T21:21:05.000Z",
+      "selected": [
+        {
+          "block": 1600,
+          "sha256": "9b43e600b14b317bc41f809238f53347f1a18a9a0201057a3934ba1a0c1eb2ef",
+          "units_block": null,
+          "scope_verified": true
+        }
+      ]
+    },
+    {
+      "accession": "0000950170-23-007271",
+      "issuer": "HCI Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023007271/hci-20221231.htm",
+      "accepted_at_utc": "2023-03-10T21:09:32.000Z",
+      "selected": [
+        {
+          "block": 4662,
+          "sha256": "0cab5a7ca25f5da6a5c7beb1766e2cb1daf0fd544122f12825c977f67c16d2aa",
+          "units_block": 4594,
+          "scope_verified": true
+        }
+      ]
+    },
+    {
+      "accession": "0000891166-23-000044",
+      "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+      "url": "https://www.sec.gov/Archives/edgar/data/891166/000089116623000044/uve-20230331.htm",
+      "accepted_at_utc": "2023-05-02T20:23:31.000Z",
+      "selected": []
+    },
+    {
+      "accession": "0000950170-23-020482",
+      "issuer": "HCI Group, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1400810/000095017023020482/hci-20230331.htm",
+      "accepted_at_utc": "2023-05-10T20:01:48.000Z",
+      "selected": []
+    }
+  ],
+  "adjacent_pairs": [
+    {
+      "before": "0000891166-22-000114",
+      "after": "0000891166-23-000022",
+      "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+      "possible_pairs": 2,
+      "withheld_block_pairs": {},
+      "candidates": [
+        {
+          "status": "repeated",
+          "before_usd": 1000000000,
+          "after_usd": 1000000000,
+          "delta_usd": 0,
+          "supporting_block_pairs": [
+            [
+              2214,
+              1600
+            ],
+            [
+              2938,
+              1600
+            ]
+          ]
+        }
+      ],
+      "status": "repeated"
+    },
+    {
+      "before": "0000950170-22-023815",
+      "after": "0000950170-23-007271",
+      "issuer": "HCI Group, Inc.",
+      "possible_pairs": 2,
+      "withheld_block_pairs": {},
+      "candidates": [
+        {
+          "status": "revised",
+          "before_usd": 970000000,
+          "after_usd": 847500000,
+          "delta_usd": -122500000,
+          "supporting_block_pairs": [
+            [
+              1646,
+              4662
+            ],
+            [
+              5113,
+              4662
+            ]
+          ]
+        }
+      ],
+      "status": "revised"
+    },
+    {
+      "before": "0000891166-23-000022",
+      "after": "0000891166-23-000044",
+      "issuer": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+      "possible_pairs": 0,
+      "withheld_block_pairs": {},
+      "candidates": [],
+      "status": "review"
+    },
+    {
+      "before": "0000950170-23-007271",
+      "after": "0000950170-23-020482",
+      "issuer": "HCI Group, Inc.",
+      "possible_pairs": 0,
+      "withheld_block_pairs": {},
+      "candidates": [],
+      "status": "review"
+    }
+  ]
+}

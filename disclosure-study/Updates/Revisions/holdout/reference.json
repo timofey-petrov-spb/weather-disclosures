@@ -1,0 +1,58 @@
+[
+  {
+    "id": "LP01",
+    "status": "revised",
+    "before_usd": 70000000,
+    "after_usd": 46200000,
+    "basis": "net",
+    "reason": "Both disclosures isolate the Ian event in net underwriting losses and loss adjustment expenses. The initial September estimate and full-year estimate cover the same affected Insurance segment. The 2022 earnings exhibit expressly identifies a $23.8m reduction from the third-quarter estimate."
+  },
+  {
+    "id": "LP02",
+    "status": "repeated",
+    "before_usd": 850000000,
+    "after_usd": 850000000,
+    "basis": "gross",
+    "reason": "Both filings state $850m gross losses plus LAE for the same program services and other fronting operations. The later annual filing restates the 2022 amount. The gross estimate is limited to this named scope and is fully ceded."
+  },
+  {
+    "id": "LP03",
+    "status": "repeated",
+    "before_usd": 10000000,
+    "after_usd": 10000000,
+    "basis": "net",
+    "reason": "These both explicitly state one estimated Ian net loss. The annual and interim earn-out periods advance, but the Ian valuation is the same at reported precision and corresponds to Hagerty Re's net catastrophe exposure."
+  },
+  {
+    "id": "LP04",
+    "status": "review",
+    "before_usd": null,
+    "after_usd": null,
+    "basis": null,
+    "reason": "The first excerpt provides a single Ian gross figure excluding NFIP losses. The annual figures are a pool of Ian and Elliott with both gross and net versions. Neither pooled amount identifies a new Ian-only estimate."
+  },
+  {
+    "id": "LP05",
+    "status": "review",
+    "before_usd": null,
+    "after_usd": null,
+    "basis": null,
+    "reason": "Prior sentence in the first note identifies the disclosed catastrophe loss amounts as net of reinsurance. The first excerpt names the Ian component, while the annual amount pools Elliott, Ian and other catastrophe loss without allocating an Ian component."
+  },
+  {
+    "id": "LP06",
+    "status": "review",
+    "before_usd": null,
+    "after_usd": null,
+    "basis": null,
+    "reason": "The earlier presentation gives an all-catastrophe gross lower-bound estimate driven by Ian, alongside all-catastrophe net losses. The later 8-K explicitly revises its own retrospective Ian-only gross estimate. This is review for the pair task because the earlier selected excerpt does not itself quantify an Ian-only point, even though the second filing documents a valid within-filing revision."
+  },
+  {
+    "id": "LP07",
+    "status": "review",
+    "before_usd": null,
+    "after_usd": null,
+    "basis": null,
+    "reason": "The same reported aggregate recurs for the 2022 period. In both time points, primarily related supplies no Ian-only allocation. Repetition of the aggregate does not establish repetition of an event-specific amount."
+  }
+]

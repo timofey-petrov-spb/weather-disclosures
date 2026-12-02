@@ -166,6 +166,13 @@ def main():
             print(f"\nIan archived replay: {score['true_leads']}/{score['relevant']} relevant periodic filings; "
                   f"{score['within_named_block']}/{score['observations']} selected proofs in named blocks. "
                   f"Early 8-K leads: {primary_only} primary-only, {with_exhibits} including exhibits.")
+            revision_dir = updates / "Revisions"
+            for name in ("development", "holdout"):
+                panel = revision_dir / name
+                result = json.loads(run(revision_dir / "score.py", panel, "--check"))
+                comparable = result["reference_counts"].get("revised", 0) + result["reference_counts"].get("repeated", 0)
+                print(f"Ian {name} passage pairs: {result['exact_assertions']}/{comparable} comparable pairs exact, "
+                      f"{result['wrong_assertions']} incorrect comparisons.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

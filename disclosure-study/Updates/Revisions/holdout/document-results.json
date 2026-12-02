@@ -1,0 +1,97 @@
+{
+  "target": "gross issuer-level loss from Ian",
+  "source_files": 14,
+  "accessions": 13,
+  "pairs": [
+    {
+      "id": "LP01",
+      "before_url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/mkl-20220930.htm",
+      "after_url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634323000033/mkl-20221231.htm",
+      "before": "0001096343-22-000137",
+      "after": "0001096343-23-000033",
+      "issuer": "Markel",
+      "possible_pairs": 1,
+      "withheld_block_pairs": {
+        "insufficient_explicit_storm_loss_or_unit_evidence": 1
+      },
+      "candidates": [],
+      "status": "review"
+    },
+    {
+      "id": "LP02",
+      "before_url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm",
+      "after_url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm",
+      "before": "0001096343-22-000137",
+      "after": "0001096343-24-000025",
+      "issuer": "Markel",
+      "possible_pairs": 1,
+      "withheld_block_pairs": {
+        "insufficient_explicit_storm_loss_or_unit_evidence": 1
+      },
+      "candidates": [],
+      "status": "review"
+    },
+    {
+      "id": "LP03",
+      "before_url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm",
+      "after_url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm",
+      "before": "0001840776-22-000147",
+      "after": "0001840776-23-000021",
+      "issuer": "Hagerty, Inc.",
+      "possible_pairs": 0,
+      "withheld_block_pairs": {},
+      "candidates": [],
+      "status": "review"
+    },
+    {
+      "id": "LP04",
+      "before_url": "https://www.sec.gov/Archives/edgar/data/899051/000089905122000071/exhibit991newsrelease101922.htm",
+      "after_url": "https://www.sec.gov/Archives/edgar/data/899051/000089905123000020/all-20221231.htm",
+      "before": "0000899051-22-000071",
+      "after": "0000899051-23-000020",
+      "issuer": "The Allstate Corporation",
+      "possible_pairs": 1,
+      "withheld_block_pairs": {
+        "insufficient_explicit_storm_loss_or_unit_evidence": 1
+      },
+      "candidates": [],
+      "status": "review"
+    },
+    {
+      "id": "LP05",
+      "before_url": "https://www.sec.gov/Archives/edgar/data/21175/000002117522000094/cna-20220930.htm",
+      "after_url": "https://www.sec.gov/Archives/edgar/data/21175/000002117524000007/cna-20231231.htm",
+      "before": "0000021175-22-000094",
+      "after": "0000021175-24-000007",
+      "issuer": "CNA Financial Corporation",
+      "possible_pairs": 0,
+      "withheld_block_pairs": {},
+      "candidates": [],
+      "status": "review"
+    },
+    {
+      "id": "LP06",
+      "before_url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152122000120/investorpresentation-q32.htm",
+      "after_url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152123000012/uihc-20230210.htm",
+      "before": "0001401521-22-000120",
+      "after": "0001401521-23-000012",
+      "issuer": "United Insurance Holdings Corp.",
+      "possible_pairs": 0,
+      "withheld_block_pairs": {},
+      "candidates": [],
+      "status": "review"
+    },
+    {
+      "id": "LP07",
+      "before_url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916223000009/knsl-20221231.htm",
+      "after_url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916225000010/knsl-20241231.htm",
+      "before": "0001669162-23-000009",
+      "after": "0001669162-25-000010",
+      "issuer": "Kinsale Capital Group, Inc.",
+      "possible_pairs": 0,
+      "withheld_block_pairs": {},
+      "candidates": [],
+      "status": "review"
+    }
+  ]
+}

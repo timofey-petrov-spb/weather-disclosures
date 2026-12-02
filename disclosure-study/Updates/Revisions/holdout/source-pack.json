@@ -1,0 +1,135 @@
+[
+  {
+    "id": "LP01",
+    "issuer": "Markel",
+    "event": "Hurricane Ian",
+    "before": {
+      "text": "$70.0 million of net losses and loss adjustment expenses from Hurricane Ian.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/mkl-20220930.htm",
+      "accepted_at_utc": "2022-11-01T20:32:34.000Z",
+      "accession": "0001096343-22-000137"
+    },
+    "after": {
+      "text": "$46.2 million of net losses and loss adjustment expenses attributed to Hurricane Ian",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634323000033/mkl-20221231.htm",
+      "accepted_at_utc": "2023-02-17T21:33:39.000Z",
+      "accession": "0001096343-23-000033"
+    }
+  },
+  {
+    "id": "LP02",
+    "issuer": "Markel",
+    "event": "Hurricane Ian",
+    "before": {
+      "text": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634322000137/R13.htm",
+      "accepted_at_utc": "2022-11-01T20:32:34.000Z",
+      "accession": "0001096343-22-000137"
+    },
+    "after": {
+      "text": "gross losses and loss adjustment expenses of $850.0 million within its program services and other fronting operations attributed to Hurricane Ian",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634324000025/mkl-20231231.htm",
+      "accepted_at_utc": "2024-02-23T21:32:41.000Z",
+      "accession": "0001096343-24-000025"
+    }
+  },
+  {
+    "id": "LP03",
+    "issuer": "Hagerty, Inc.",
+    "event": "Hurricane Ian",
+    "before": {
+      "text": "Net income (loss) and Adjusted EBITDA include $10.0 million of estimated net losses related to Hurricane Ian.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077622000147/hgty-20220930.htm",
+      "accepted_at_utc": "2022-11-10T21:14:55.000Z",
+      "accession": "0001840776-22-000147"
+    },
+    "after": {
+      "text": "Net income (loss) and Adjusted EBITDA for the year ended December 31, 2022 include $10.0 million of estimated net losses related to Hurricane Ian.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840776/000184077623000021/hgty-20221231.htm",
+      "accepted_at_utc": "2023-03-14T20:12:25.000Z",
+      "accession": "0001840776-23-000021"
+    }
+  },
+  {
+    "id": "LP04",
+    "issuer": "The Allstate Corporation",
+    "event": "Hurricane Ian",
+    "before": {
+      "text": "Estimated gross catastrophe losses due to Hurricane Ian, excluding National Flood Insurance Program losses, totaled $671 million pre-tax",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905122000071/exhibit991newsrelease101922.htm",
+      "accepted_at_utc": "2022-10-19T20:54:45.000Z",
+      "accession": "0000899051-22-000071"
+    },
+    "after": {
+      "text": "Catastrophe losses in 2022 included gross losses of $1.13 billion and net losses of $843 million related to Hurricane Ian and Winter Storm Elliott.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905123000020/all-20221231.htm",
+      "accepted_at_utc": "2023-02-16T22:32:22.000Z",
+      "accession": "0000899051-23-000020"
+    }
+  },
+  {
+    "id": "LP05",
+    "issuer": "CNA Financial Corporation",
+    "event": "Hurricane Ian",
+    "before": {
+      "text": "Catastrophe losses for the three and nine months ended September 30, 2022 included $87 million for Hurricane Ian.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/21175/000002117522000094/cna-20220930.htm",
+      "accepted_at_utc": "2022-10-31T14:15:22.000Z",
+      "accession": "0000021175-22-000094"
+    },
+    "after": {
+      "text": "Catastrophe losses were $247 million in 2022, primarily related to Winter Storm Elliott and Hurricane Ian.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/21175/000002117524000007/cna-20231231.htm",
+      "accepted_at_utc": "2024-02-06T12:33:17.000Z",
+      "accession": "0000021175-24-000007"
+    }
+  },
+  {
+    "id": "LP06",
+    "issuer": "United Insurance Holdings Corp.",
+    "event": "Hurricane Ian",
+    "before": {
+      "text": "Gross current year CAT of over $1 billion driven by Hurricane Ian, but reinsurance reduced net retained current year CAT losses to $37.4m",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152122000120/investorpresentation-q32.htm",
+      "accepted_at_utc": "2022-11-09T21:13:42.000Z",
+      "accession": "0001401521-22-000120"
+    },
+    "after": {
+      "text": "Gross losses from Hurricane Ian increased from our preliminary estimate of $1 billion on September 30, 2022, to approximately $1.54 billion",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152123000012/uihc-20230210.htm",
+      "accepted_at_utc": "2023-02-10T22:18:13.000Z",
+      "accession": "0001401521-23-000012"
+    }
+  },
+  {
+    "id": "LP07",
+    "issuer": "Kinsale Capital Group, Inc.",
+    "event": "Hurricane Ian",
+    "before": {
+      "text": "included $26.6 million of net catastrophe losses primarily related to Hurricane Ian.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916223000009/knsl-20221231.htm",
+      "accepted_at_utc": "2023-02-24T21:07:44.000Z",
+      "accession": "0001669162-23-000009"
+    },
+    "after": {
+      "text": "included $26.6 million of catastrophe losses primarily related to Hurricane Ian.",
+      "unit_context": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1669162/000166916225000010/knsl-20241231.htm",
+      "accepted_at_utc": "2025-02-21T21:11:20.000Z",
+      "accession": "0001669162-25-000010"
+    }
+  }
+]
