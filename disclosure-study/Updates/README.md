@@ -1,6 +1,6 @@
 # What would an analyst have seen after Hurricane Ian?
 
-[Interactive timeline — download the HTML and open it locally](Viewer/index.html?raw=true). Set the date to October 12 to see Universal's first in-scope release, then to March 10 after 21:09:32 UTC to see the revised HCI estimate. [Viewer instructions](Viewer/README.md)
+[Download the interactive timeline (ZIP)](https://raw.githubusercontent.com/timofey-petrov-spb/weather-disclosures/main/disclosure-study/Updates/Viewer/ian-timeline.zip). Open the HTML inside. Set the date to October 12 to see Universal's first in-scope release, then to March 10 after 21:09:32 UTC to see the revised HCI estimate. [Viewer instructions](Viewer/README.md)
 
 Universal Insurance Holdings put its roughly **$1 billion gross ultimate loss estimate** in a press release attached to an SEC Form 8-K. The SEC accepted the filing on October 11, 2022, almost **22 days before** the company's first post-landfall 10-Q. A system waiting for the quarterly report would have missed that earlier opportunity. [October 11 release](https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm) · [November 2 quarterly report](https://www.sec.gov/Archives/edgar/data/891166/000089116622000114/uve-20220930.htm)
 

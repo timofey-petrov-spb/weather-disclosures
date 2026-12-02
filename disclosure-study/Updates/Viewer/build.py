@@ -4,6 +4,7 @@ from datetime import datetime
 import json
 from pathlib import Path
 from urllib.parse import urlsplit
+from zipfile import ZipFile, ZipInfo
 
 
 HERE = Path(__file__).resolve().parent
@@ -103,7 +104,12 @@ def build():
     if template.count("__FILING_DATA__") != 1:
         raise ValueError("The viewer data placeholder must appear exactly once")
     data = json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", r"<\/")
-    (HERE / "index.html").write_bytes(template.replace("__FILING_DATA__", data).encode("utf-8"))
+    page = template.replace("__FILING_DATA__", data).encode("utf-8")
+    (HERE / "index.html").write_bytes(page)
+    with ZipFile(HERE / "ian-timeline.zip", "w") as archive:
+        entry = ZipInfo("Hurricane-Ian.html", (2026, 12, 2, 0, 0, 0))
+        entry.create_system = 0
+        archive.writestr(entry, page)
     print(f"Built {HERE / 'index.html'} with {len(rows)} SEC acceptance events.")
 
 
