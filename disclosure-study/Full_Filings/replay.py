@@ -215,7 +215,7 @@ def main():
     parser.add_argument("--review", action="store_true", help="Print named and broad weather contexts for human review")
     parser.add_argument("--alias", action="store_true", help="Apply the exploratory PPL event dossier")
     parser.add_argument("--forward", action="store_true", help="Use the separate chronological transfer corpus")
-    parser.add_argument("--as-of", help="UTC or offset ISO-8601 acceptance threshold")
+    parser.add_argument("--as-of", type=as_time, help="UTC or offset ISO-8601 acceptance threshold")
     args = parser.parse_args()
     corpus = ROOT / "Forward" if args.forward else ROOT
     window = json.loads((corpus / "window.json").read_text(encoding="utf-8")) if args.forward else PROTOCOL
@@ -231,8 +231,8 @@ def main():
     else:
         if not args.recorded and not (corpus / TEXT_PATH.name).is_file():
             parser.error("Run with --recorded for offline scores, or --restore --user-agent followed by your contact to fetch the filings")
-        as_of = args.as_of or window["acceptance_cutoff_exclusive_utc"]
-        report(as_time(as_of), args.review, args.alias, corpus, args.recorded)
+        as_of = args.as_of or as_time(window["acceptance_cutoff_exclusive_utc"])
+        report(as_of, args.review, args.alias, corpus, args.recorded)
 
 
 if __name__ == "__main__":
