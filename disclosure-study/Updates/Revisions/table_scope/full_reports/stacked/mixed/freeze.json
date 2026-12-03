@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-12-03T20:12:24.906029+00:00",
+  "parent_version": "6e3575a3fe0014e74e8a75c375671db841cad902",
+  "environment": {
+    "python": "3.12.16",
+    "lxml": "6.1.1"
+  },
+  "sha256": {
+    "experiment.py": "cdf0545c9d7e23776cb3a0e1b5e4e8f016988c92ec128a26aa3833ccdb163f2b",
+    "narrative.py": "dc65ab35b84749693ea6563ec401ebf0fd95e7cd7b83ac2d4cc7e1de03303890",
+    "amount_columns.py": "410c776a48dce0b33228deaa79a1e63e7c85b7fd645b23d6e7e99f558544ac36",
+    "test_narrative.py": "ed4d2ddf4ebfe2a31dcae8a9f7a1403eeeac0f5e21820fa09afc349551ddfb54",
+    "test_amount_columns.py": "971bf0ec8954d290d9c95d2c8065ac381806f437b17eec8df74bfa0f6409edca",
+    "stress.py": "5fbcbfa17f045176846abe14378b5b1d302be1c7e72904fb343733596346bd24",
+    "protocol.md": "bcc5c71fcee93fc624317865ff0e42be4035db701a9e8baaa169687a6931f9de",
+    "../headings.py": "fa8adc41ef082ce048066494d98fa9c0e1c8583c3b5b47bea2f5e6bcc14a473f",
+    "../evaluate_panels.py": "b332437b1bf023cc9780fa9b38c4c9761b2c20592e21f744e4900ea5f6404881",
+    "../../locator.py": "568f78eed33447507e5a00c379bd93a36182a654660341ccf3785043b0843bfa",
+    "../../alias.py": "52e1ef84361923759041cb1d8e0c5cbc9b977d14f8f97fda3492f63e9b3bd20f",
+    "../../compare.py": "b1746725fb2ec1f2cacaf7369d2e3075d8e57cf0b0718f07c4f1ba9386fe058d",
+    "../../evaluate.py": "99888d032d457528953edcdcbbc038478085131e8c765f25688cd04f0ab5d2ea"
+  },
+  "access": "Fixed on previously scored firms and artificial controls, before the new issuer roster or labels were delivered to the method authors or evaluator."
+}
