@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-12-03T20:27:13.129475+00:00",
+  "parent": "558033965a4425f70bb57efebe3f53af4bdc77e2",
+  "sha256": {
+    "tables.py": "73d50aec17231443dc14a6e789b5f8854288723aea5373647299016e1ac5dfdc",
+    "prose.py": "98ea0159d008662ffabfc2f7a9dfb4df43d591952506a51340564dbf400034c8",
+    "test_period_tables.py": "95c3ac71990dbb20dd0dac0add8dcb011c2c22c8e6856a0c0b569662ad83c0f1",
+    "test_period_prose.py": "6e735b9970f0f810ffc5ef1e6ce91999b20ad06e16de034f95a20434a6a0171c",
+    "run.py": "a4510bc1ef9461ab00ad949a4ff74afffc0f28b9af3e68d63fd1d15340222de8",
+    "packets.py": "7f795389b7dac2adef3f995efbc4020e3f71c04292d9790953680bb9822b15e3",
+    "reading-instructions.txt": "64969426210aa73947e5d10c79606466f37a719801c22bdb075d57475d79e27b",
+    "review_score.py": "c713d7e07bcf9b7e56bf1575976414a5f6d1cfd001ddcf4d8b3f734200f2b837",
+    "local_reader.py": "0878032b5f70bec56fd27c972f470d725ce80b90a61113a4e3500ccfba756fe1",
+    "protocol.md": "3890e796e1285774273d7656520cdf8cf4bab556a073f0060f86533b9760aa56",
+    "../experiment.py": "cdf0545c9d7e23776cb3a0e1b5e4e8f016988c92ec128a26aa3833ccdb163f2b",
+    "../amount_columns.py": "410c776a48dce0b33228deaa79a1e63e7c85b7fd645b23d6e7e99f558544ac36",
+    "../narrative.py": "dc65ab35b84749693ea6563ec401ebf0fd95e7cd7b83ac2d4cc7e1de03303890",
+    "../../headings.py": "fa8adc41ef082ce048066494d98fa9c0e1c8583c3b5b47bea2f5e6bcc14a473f",
+    "../../evaluate_panels.py": "b332437b1bf023cc9780fa9b38c4c9761b2c20592e21f744e4900ea5f6404881",
+    "../../../compare.py": "b1746725fb2ec1f2cacaf7369d2e3075d8e57cf0b0718f07c4f1ba9386fe058d",
+    "../../../evaluate.py": "99888d032d457528953edcdcbbc038478085131e8c765f25688cd04f0ab5d2ea",
+    "../../../alias.py": "52e1ef84361923759041cb1d8e0c5cbc9b977d14f8f97fda3492f63e9b3bd20f",
+    "../../../locator.py": "568f78eed33447507e5a00c379bd93a36182a654660341ccf3785043b0843bfa"
+  },
+  "local_model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "environment": {
+    "python": "3.12.16",
+    "lxml": "6.1.1"
+  },
+  "access": "Neither final registrants, reference amounts nor source documents were available to the method authors. The selection researcher reported anonymized progress including that multiple loss bases might be present."
+}
