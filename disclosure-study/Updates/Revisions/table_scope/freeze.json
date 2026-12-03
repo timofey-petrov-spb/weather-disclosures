@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-12-03T19:30:52+00:00",
+  "sha256": {
+    "table_method.py": "e65e27b35b18b17dd6d6d218cca05eb7b04c718ea3ffd57a1e46b67edd6d1a7a",
+    "test_table_method.py": "c0208b92f141204e26894976f934001f3f9222186a84072c2d70b5a893d88b76",
+    "../scoped/method_v2.py": "0e25de3fdaede6c8f4a9a02955090f975111491348757df1d804e939bca3c830",
+    "../method.py": "07b61a884f69053d8ad19b168c99707d5ea9e9dfa6024de5b123c2527d2567ca",
+    "../scoped/holdout/source-pack.json": "ae73cf810007c2c451f50f5d437e970c81993e08b47e785060994e0b11c60562"
+  },
+  "input": "One previously located and transcribed cell per filing, source URL, acceptance date and local table context. Rule-only on the selected cells. Strict single named event and accounting measure. A prose pair falls back to frozen v2.",
+  "development": "Former Helene/Milton panel and synthetic counterexamples. No additional evaluation inputs inspected.",
+  "meaning": "Positive USD loss magnitude as reported over the two nested reporting windows. A change in that amount alone does not establish a revision in ultimate loss expectations."
+}
