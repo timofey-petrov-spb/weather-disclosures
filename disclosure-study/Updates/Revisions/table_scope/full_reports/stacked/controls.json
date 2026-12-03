@@ -1,0 +1,715 @@
+{
+  "panel": "previously inspected development reports; controlled edits, not independent observations",
+  "source_sha256": {
+    "0001193125-05-211253": "3794beadd506c9a2f47eb84e4655fa2311d67c7135125d05cc9c7d2876ba5006",
+    "0000950137-06-002442": "057f6388e620b6270ad9020501c630b799164f5e033b0f29d2d6db490f3c2a5d",
+    "0000950123-08-015219": "e6149807d4361d507feec574f2a1a3adcd3505884863f7181ec42ed9631d9f85",
+    "0000950123-09-003667": "ae207a01f9fb79c66aa040138c7b7c7f5490cead3eaa204c98ed78d5672e3b1f"
+  },
+  "total": 26,
+  "passed": 26,
+  "results": [
+    {
+      "case": "United Fire: original pair",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000,
+        "delta_usd": 162443000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000,
+        "delta_usd": 162443000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: parse and serialize both documents without an edit",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000,
+        "delta_usd": 162443000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000,
+        "delta_usd": 162443000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: change only the annual loss cell",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 173019000,
+        "delta_usd": 157269000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 173019000,
+        "delta_usd": 157269000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: change neighboring EPS and combined ratio",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000,
+        "delta_usd": 162443000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000,
+        "delta_usd": 162443000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: change only the annual unit from thousands to millions",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000000,
+        "delta_usd": 178177250000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000000,
+        "delta_usd": 178177250000,
+        "before_start": "2005-07-01",
+        "before_end": "2005-09-30",
+        "after_start": "2005-01-01",
+        "after_end": "2005-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: substitute euros for dollars in the annual table",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: change the annual basis from net to gross",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: replace the complete stacked loss header with a premium header",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: change net losses into a mixed loss-and-premium measure",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: label the annual row as an aggregate of two storms",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "United Fire: explicitly date the annual table one year earlier",
+      "pair_id": "NF01",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: original pair",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: parse and serialize both documents without an edit",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: change only the quarter loss, leaving the nine-month loss intact",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: break the nine-month cell's agreement with the rounded caption",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-07-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-07-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: change the nine-month exact amount within the same rounding interval",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183406000,
+        "after_usd": 260567000,
+        "delta_usd": 77161000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183406000,
+        "after_usd": 260567000,
+        "delta_usd": 77161000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: change the nine-month cell and its independent rounded amount together",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 188193000,
+        "after_usd": 260567000,
+        "delta_usd": 72374000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 188193000,
+        "after_usd": 260567000,
+        "delta_usd": 72374000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: swap storm order in the nine-month caption only",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-07-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-07-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: change the adjacent premium and income in both interim periods",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: change subsidiary-only losses and the consolidated ratio",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: change both annual consolidated losses and their rounded caption together",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 272152000,
+        "delta_usd": 88780000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 272152000,
+        "delta_usd": 88780000,
+        "before_start": "2008-01-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: introduce a contradiction between the two annual consolidated amounts",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: replace the consolidated section heading with a subsidiary in both interim periods",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: switch the consolidated section to Gustav in both interim periods",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: label the interim consolidated row as a single line of business",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "observed": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before_start": null,
+        "before_end": null,
+        "after_start": null,
+        "after_end": null
+      },
+      "passed": true
+    },
+    {
+      "case": "Validus: change the nine-month period to the prior year and change its amount",
+      "pair_id": "NF02",
+      "expected": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-07-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "observed": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000,
+        "delta_usd": 77195000,
+        "before_start": "2008-07-01",
+        "before_end": "2008-09-30",
+        "after_start": "2008-01-01",
+        "after_end": "2008-12-31"
+      },
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "cik": "101199",
+    "accession": "0000101199-08-000048",
+    "accepted_at_utc": "2008-10-30T16:03:00.000Z",
+    "report_date": "2008-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/101199/000010119908000048/form10q0908.htm",
+    "form": "10-Q",
+    "sha256": "e6e4ed2a40b2a52fe3b2c594fdb0c9700c2634781770d485c8837f846d756396"
+  },
+  {
+    "cik": "1171500",
+    "accession": "0001171500-08-000017",
+    "accepted_at_utc": "2008-10-30T20:27:44.000Z",
+    "report_date": "2008-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1171500/000117150008000017/ptp10q_08sep.htm",
+    "form": "10-Q",
+    "sha256": "44af5f594577767b74dd9fdfc2c9ca733cfc764848262ebcc8c3229d42e6e84a"
+  },
+  {
+    "cik": "1348259",
+    "accession": "0000950123-08-015219",
+    "accepted_at_utc": "2008-11-13T19:31:02.000Z",
+    "report_date": "2008-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1348259/000095012308015219/y72545e10vq.htm",
+    "form": "10-Q",
+    "sha256": "e6149807d4361d507feec574f2a1a3adcd3505884863f7181ec42ed9631d9f85"
+  },
+  {
+    "cik": "1171500",
+    "accession": "0001171500-09-000004",
+    "accepted_at_utc": "2009-02-27T16:03:14.000Z",
+    "report_date": "2008-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1171500/000117150009000004/ptp2008_10k.htm",
+    "form": "10-K",
+    "sha256": "808db8791c2ef451565e5d0c0d2418bf55304f39eadc63d412d58193880f8b11"
+  },
+  {
+    "cik": "1348259",
+    "accession": "0000950123-09-003667",
+    "accepted_at_utc": "2009-02-27T19:10:10.000Z",
+    "report_date": "2008-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1348259/000095012309003667/y74792e10vk.htm",
+    "form": "10-K",
+    "sha256": "ae207a01f9fb79c66aa040138c7b7c7f5490cead3eaa204c98ed78d5672e3b1f"
+  },
+  {
+    "cik": "101199",
+    "accession": "0001362310-09-003045",
+    "accepted_at_utc": "2009-03-02T22:18:42.000Z",
+    "report_date": "2008-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/101199/000136231009003045/c81756e10vk.htm",
+    "form": "10-K",
+    "sha256": "c5208eb15d41423588017f37b62d751a157138971d94e6857692b3d9edd77e70"
+  }
+]

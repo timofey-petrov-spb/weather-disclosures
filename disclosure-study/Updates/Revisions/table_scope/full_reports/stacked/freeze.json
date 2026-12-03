@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-12-03T19:56:50.835679+00:00",
+  "sha256": {
+    "headings.py": "fa8adc41ef082ce048066494d98fa9c0e1c8583c3b5b47bea2f5e6bcc14a473f",
+    "test_headings.py": "827f56f40e47305c0c18804ef73e45d6e8cb4ae4031e22b879d6f17d23e467c9",
+    "../locator.py": "568f78eed33447507e5a00c379bd93a36182a654660341ccf3785043b0843bfa",
+    "../alias.py": "52e1ef84361923759041cb1d8e0c5cbc9b977d14f8f97fda3492f63e9b3bd20f",
+    "../compare.py": "b1746725fb2ec1f2cacaf7369d2e3075d8e57cf0b0718f07c4f1ba9386fe058d",
+    "../evaluate.py": "99888d032d457528953edcdcbbc038478085131e8c765f25688cd04f0ab5d2ea",
+    "protocol.md": "3743baf21357d47ce150412fd6af55bb8b0d9e75c6728ec9a4c3da36e5e964f8",
+    "evaluate_panels.py": "b332437b1bf023cc9780fa9b38c4c9761b2c20592e21f744e4900ea5f6404881",
+    "perturb_headers.py": "153ccbcc3cfacd8122fff4cbc82c39a79212f085bc26dc41caf098cca4b4ba40",
+    "controls.json": "4ffe3af42f69d610e87916284adb04ac2c533fdd884f1fa46afd0a211f84ee35",
+    "watchlist/design.json": "31cb0dc7a8cf3f53072f2cd5d4054d491a312731e7f45940f7b613857500ecae",
+    "watchlist/reference.json": "852a54937ed3a550f6e58bbb62bdbd1c448d2bc362fc837f4f9566804d1503c1",
+    "watchlist/filings.json": "c28e24197ac497aa97af9c8faf2ee887bb0ca2386a63875e640e0ed1795824d3",
+    "watchlist/as_of.py": "45ccca5a99870991a7ce99a67e3f7d3a2b47781145af661e8831643c1cfb6317",
+    "watchlist/inventory.py": "dffcf545518b2d73d3d7af4af8845de7b7f6b4f9252c0c932063e693419a6973"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "lxml": "6.1.1"
+  },
+  "design": "Method, comparisons and fixed watchlist locked before the new issuer roster or labels were delivered to the evaluator and before running either method on the new panel."
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "IKE101199-1",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The interim discussion combines Gustav and Ike ($23.7m). The annual discussion identifies $20.2m for Ike, $15.8m for Gustav, and a $2.4m Ike reinsurance recoverable. The standalone annual figure has no comparable standalone interim observation in these periodic reports."
+  },
+  {
+    "id": "IKE1171500-1",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The quarterly $124.287m after-tax adverse impact covers Gustav and Ike together. The annual 36% paid and 47% reported for Ike describe reserve development as proportions; the annual $197.982m net adverse impact includes multiple events. These cannot define two standalone dollar endpoints."
+  },
+  {
+    "id": "IKE1348259-1",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 183372000,
+    "after_usd": 260567000,
+    "reason": "The two full reports disclose consolidated incurred losses and loss expenses for Ike, net of reinsurance before net reinstatement premiums. The quarters, annual amount and separate earnings-impact measure are distinguished in the earlier Validus source audit. The same two documents were used in development."
+  }
+]
