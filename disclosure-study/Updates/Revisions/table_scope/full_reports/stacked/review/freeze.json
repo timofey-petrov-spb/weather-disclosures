@@ -1,0 +1,10 @@
+{
+  "at_utc": "2026-12-03T19:59:29.516076+00:00",
+  "sha256": {
+    "retrieve.py": "e7d7c171d2051956052fd4b15bd19cfdf8e2a5ffe30694729555f97dd5e2bacb",
+    "test_retrieve.py": "fe0a5397256b4d065aa44534070a032f51c9efa29fda3af66da3a9a5c2714baf",
+    "protocol.md": "40f6efed7fa23c90fb3a28a60d465813b8663c77f759a07592b9ec7ed63540b1"
+  },
+  "k": 3,
+  "max_chars_per_passage": 540
+}
