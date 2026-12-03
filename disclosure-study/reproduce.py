@@ -195,6 +195,12 @@ def main():
             laura = json.loads(run(tables / "transfer.py", "--check"))["guarded_table"]["counts"]
             print(f"Laura selected cells: {laura['exact']} exact, {laura['missed']} supported changes "
                   f"withheld and {laura['withheld_noncomparable']} unsupported comparisons withheld.")
+            for name in ("development", "new_insurers"):
+                replayed = json.loads(run(tables / "full_reports" / "evaluate.py", name, "--check"))
+                counts = replayed["counts"]
+                print(f"Archived full-filing decisions ({name}): {counts['exact']} exact, "
+                      f"{counts['wrong']} wrong, {counts['missed']} supported changes withheld. "
+                      f"Review queue: {replayed['review_queue']}/{replayed['pairs']}.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

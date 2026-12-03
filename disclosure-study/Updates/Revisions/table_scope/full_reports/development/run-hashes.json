@@ -1,0 +1,7 @@
+{
+  "manifest.json": "89fff95a9a0ef524771f3be13b4c3039227fd4239dd538dfcd551e6a0876e9e9",
+  "results.json": "e5470aa6715528f81a45195ec4241258414bf254af9acbe988ec37c022cb846d",
+  "perturbations.json": "3a7e6953c534413a6a8cd650b5eeeb9faf0c755c8312b7052a5336b0bd053e8f",
+  "../../laura/reference.json": "6cece102d9618214c6fd86a457643b24e89afcce039feceafd7c5edac1959491",
+  "../../laura/source-proof.json": "3a12ebbc321206988ab147718970523f8ae1e03c3fba6f8bb187f4829c6d6b84"
+}

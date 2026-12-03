@@ -1,0 +1,38 @@
+[
+  {
+    "test": "Rename the event code in row and definition on both dates",
+    "status": "revised",
+    "before_usd": 11476000,
+    "after_usd": 18000000
+  },
+  {
+    "test": "Disconnect the annual definition from the unchanged row",
+    "status": "review",
+    "before_usd": null,
+    "after_usd": null
+  },
+  {
+    "test": "Change only the annual National Security claim count",
+    "status": "revised",
+    "before_usd": 11476000,
+    "after_usd": 18000000
+  },
+  {
+    "test": "Change only the annual National Security loss in thousands",
+    "status": "revised",
+    "before_usd": 11476000,
+    "after_usd": 19321000
+  },
+  {
+    "test": "Change Cincinnati's short-quarter total and the nine-month Other column",
+    "status": "revised",
+    "before_usd": 46000000,
+    "after_usd": 45000000
+  },
+  {
+    "test": "Change only Cincinnati's nine-month Total cell",
+    "status": "revised",
+    "before_usd": 52000000,
+    "after_usd": 45000000
+  }
+]

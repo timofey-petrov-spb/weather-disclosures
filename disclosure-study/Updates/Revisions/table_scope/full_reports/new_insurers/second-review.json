@@ -1,0 +1,29 @@
+{
+  "input_sha256": "122e39074ac98093a8fecc0959e69e53fc1311b724699f8ce052a2fd8f88efd3",
+  "items": [
+    {
+      "id": "NF01",
+      "status": "revised",
+      "basis": "net",
+      "before_usd": 15750000,
+      "after_usd": 178193000,
+      "reason": "United Fire and subsidiaries, Katrina alone, Q3 ended 2005-09-30 (10-Q p. 13) and year ended 2005-12-31 (10-K p. 17). Both Catastrophe Losses tables use the Katrina row under Losses and Loss Settlement Expenses, Net of Reinsurance, in thousands, before tax and excluding the separately shown reinstatement premium. The storm occurred in Q3, so these are cumulative recorded event costs through each date. The 10-Q describes estimates using known claims and modeled additional claims, and the 10-K says its recorded incurred cost adequately estimates the ultimate impact. The increase was $162.443m, not a change in cash paid or a separately reported outstanding reserve."
+    },
+    {
+      "id": "NF02",
+      "status": "revised",
+      "basis": "net",
+      "before_usd": 183372000,
+      "after_usd": 260567000,
+      "reason": "Validus Holdings consolidated, Ike alone, all lines, Q3 and nine months ended 2008-09-30 (10-Q pp. 47, 68) and year ended 2008-12-31 (10-K p. 91). Total - Hurricane Ike, All lines, first column Net Losses and Loss Expenses, USD thousands, footnote 1 net of reinsurance. The 10-K p. 69 independently identifies Q4 $77.195m as development of previously announced Ike reserves, which bridges the two cumulative incurred figures exactly. This supports a revision in the estimate as well as a calendar-period increase. Another internally comparable, differently defined series is net effect on net income including reinstatement premiums ($165.015m and $235.113m). The standalone change in Q4 is not the closing estimate."
+    },
+    {
+      "id": "NF03",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "reason": "Platinum Underwriters consolidated, 2005-09-30 to 2005-12-31. The 10-Q note 3 Hurricane Losses (p. 9) reports Katrina plus Rita, gross $396.923m and net $340.840m. The 10-K note 3 Unpaid Losses and LAE (p. F-16) reports Katrina, Rita and Wilma, gross $654.090m and net $580.290m. The same groups recur in MD&A. Checked named-storm references, narrative, segment data and notes in both complete filings: the Katrina-specific material gives industry context or qualitative flood/coverage uncertainty. No separately quantified consolidated Katrina loss on either date and no separate deductible amounts for other storms that would permit reconstruction."
+    }
+  ]
+}

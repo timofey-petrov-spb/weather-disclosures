@@ -1,0 +1,21 @@
+# Six source filings from three additional registrants
+
+The selector wrote the [selection plan](selection.md) before opening candidate filings. The six SEC accession numbers and the three historical registrant CIKs do not occur in the earlier loss-comparison panels. These are deliberately selected disclosures about two US storms. This sample does not estimate accuracy across insurers.
+
+| Registrant and event | Interim filing | Annual filing | Source judgment, USD millions |
+|---|---|---|---|
+| United Fire & Casualty Company · Hurricane Katrina | [2005-09-30 10-Q](https://www.sec.gov/Archives/edgar/data/101199/000119312505211253/d10q.htm) | [2005-12-31 10-K](https://www.sec.gov/Archives/edgar/data/101199/000095013706002442/c02845e10vk.htm) | Net losses and loss settlement expenses 15.750 to 178.193 |
+| Validus Holdings, Ltd. · Hurricane Ike | [2008-09-30 10-Q](https://www.sec.gov/Archives/edgar/data/1348259/000095012308015219/y72545e10vq.htm) | [2008-12-31 10-K](https://www.sec.gov/Archives/edgar/data/1348259/000095012309003667/y74792e10vk.htm) | Net losses and loss expenses 183.372 to 260.567 |
+| Platinum Underwriters Holdings, Ltd. · Hurricane Katrina | [2005-09-30 10-Q](https://www.sec.gov/Archives/edgar/data/1171500/000095012305012859/y14025e10vq.htm) | [2005-12-31 10-K](https://www.sec.gov/Archives/edgar/data/1171500/000095012306002417/y17915e10vk.htm) | Review. Only pooled company losses established. |
+
+United Fire’s table separates loss and settlement expenses after reinsurance from reinstatement premiums, EPS, the combined ratio and losses from Rita. The interim paragraph introduces the September quarter. The annual table follows a page break and specifies thousands in the line directly above it. The amounts represent the issuer’s disclosed losses for those reporting periods.
+
+Validus’s quarter-end document repeats the all-lines total for the quarter and year to date, because Ike occurred in September. The annual report gives the amount both in the notable-event table and in the consolidated all-lines block. Individual segments, reinstatement premium, net earnings effect and fourth-quarter incremental development are separate measures. The exact cells for each duplicate are documented. An output that reports gross losses or a single segment would answer a different question.
+
+Platinum groups Katrina and Rita for the September-quarter loss calculation, and adds Wilma to the calendar-year group. The resulting net losses and loss adjustment expenses are $340.840 million and $580.290 million for those different baskets. The passages naming Katrina and tables describing the hurricane losses were inspected in both complete filings. They did not supply a comparable Katrina-only amount for the two dates. A source-cited alternate Katrina-only disclosure, if independently located, should be assessed on its own merits.
+
+The source pack uses EDGAR submissions metadata for acceptance times, form, period end and original filenames. The proof file holds exact physical cell paths, short source spans and original byte fingerprints. Reads are original HTML parsed with lxml. Text checks normalize whitespace in the element value. The evidence positions belong to the reference audit and are excluded from predictor inputs.
+
+The wider repository screened a United Fire candidate name and previously mentioned Platinum and Validus as potential corporate-family overlaps. The three historical registrants were separately reporting at the dates in the panel. RenaissanceRe subsequently acquired Platinum in 2015 and acquired the Validus Re treaty reinsurance business from AIG in 2023. A claim of independent present-day corporate families would be unsupported. [Platinum transaction](https://www.sec.gov/Archives/edgar/data/1171500/000119312515072419/d884695dex991.htm) · [Validus Re transaction](https://www.sec.gov/Archives/edgar/data/913144/000119312523268293/d519873dex991.htm)
+
+To recheck, save the six documents linked in the pack as `<accession>.htm` without altering their bytes, and run `python verify_reference_sources.py --archive path/to/originals` with lxml installed. The verifier locates the cells and cited context and reconciles the supported figures to the units. The decision to withhold on pooled losses is a source interpretation.

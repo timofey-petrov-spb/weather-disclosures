@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-12-03T19:45:57.549301+00:00",
+  "sha256": {
+    "selection.md": "a07ad680a0e84a2a5627f3f9dae3015341c69ff6ed64cc103d368050edf2ec2d",
+    "source-pack.json": "122e39074ac98093a8fecc0959e69e53fc1311b724699f8ce052a2fd8f88efd3",
+    "reference.json": "1f498e9095486ed31b5399f2a3eb5dfecfc531d1777f1ddd9479b789e32e3b87",
+    "source-proof.json": "7cc548277363b9103fb9e93c4bd60fbf628514c2038e4d03e4ca3108641c345b",
+    "source-notes.md": "ee31603b2da083e9d514e7a23d36af1525aaee64aaba39f9762d92aca62cea20",
+    "verify_reference_sources.py": "8059a3d51964a8a9fc50751bc79ebab46ed5a5443edd7ab5be1dbce2fbd77711"
+  },
+  "separation": "Source selector did not inspect the predictor or its outputs while selecting and labeling the panel. The separate method author had no access to the panel content before freezing the method."
+}

@@ -16,6 +16,8 @@ The versions each produced zero exact comparisons out of the two supported chang
 
 The next experiment would keep the reporting period, business scope and event-code definition together when identifying a table cell. The six Laura filings can then serve as regression cases. A different event and previously unused filings are needed to measure transfer after that change.
 
+That [full-filing experiment](../full_reports/README.md) has since been run. It starts with the original HTML and identifies both the catastrophe code and the dated money column. The three pairs on this page became development cases for that experiment.
+
 ```sh
 python disclosure-study/Updates/Revisions/table_scope/transfer.py --check
 ```

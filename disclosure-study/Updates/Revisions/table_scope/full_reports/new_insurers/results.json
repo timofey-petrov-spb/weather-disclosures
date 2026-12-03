@@ -1,0 +1,88 @@
+{
+  "pairs": 3,
+  "issuers": 3,
+  "counts": {
+    "exact": 0,
+    "wrong": 0,
+    "missed": 2,
+    "correctly_withheld": 1
+  },
+  "review_queue": 3,
+  "cases": [
+    {
+      "id": "NF01",
+      "issuer": "United Fire & Casualty Company",
+      "event": "Hurricane Katrina",
+      "outcome": "missed",
+      "reference": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 15750000,
+        "after_usd": 178193000
+      },
+      "prediction": {
+        "id": "NF01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    },
+    {
+      "id": "NF02",
+      "issuer": "Validus Holdings, Ltd.",
+      "event": "Hurricane Ike",
+      "outcome": "missed",
+      "reference": {
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 183372000,
+        "after_usd": 260567000
+      },
+      "prediction": {
+        "id": "NF02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    },
+    {
+      "id": "NF03",
+      "issuer": "Platinum Underwriters Holdings, Ltd.",
+      "event": "Hurricane Katrina",
+      "outcome": "correctly_withheld",
+      "reference": {
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null
+      },
+      "prediction": {
+        "id": "NF03",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    }
+  ]
+}

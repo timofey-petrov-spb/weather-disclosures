@@ -1,0 +1,26 @@
+[
+  {
+    "id": "NF01",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 15750000,
+    "after_usd": 178193000,
+    "reason": "Net catastrophe losses and loss settlement expenses. The quarterly and annual reports show the same Katrina-only row and loss column in USD thousands. Reinstatement premiums have a separate line and EPS is a different column."
+  },
+  {
+    "id": "NF02",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 183372000,
+    "after_usd": 260567000,
+    "reason": "Net incurred losses and loss expenses across Validus Re and Talbot, all lines. The quarter and nine-month columns agree because Ike occurred in September. The annual 10-K also shows a separate fourth-quarter change. Use the full-year value, before adjusting for reinstatement premiums."
+  },
+  {
+    "id": "NF03",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The two storms aggregated in the interim become a basket of three in the annual report. All Katrina mentions and the associated tables were checked in both primary documents; no separately attributed Katrina-only comparable insurance loss figure was identified in both reports."
+  }
+]

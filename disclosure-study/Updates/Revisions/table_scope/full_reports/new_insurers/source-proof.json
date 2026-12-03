@@ -1,0 +1,300 @@
+[
+  {
+    "id": "NF01",
+    "side": "before",
+    "accession": "0001193125-05-211253",
+    "sha256": "3794beadd506c9a2f47eb84e4655fa2311d67c7135125d05cc9c7d2876ba5006",
+    "url": "https://www.sec.gov/Archives/edgar/data/101199/000119312505211253/d10q.htm",
+    "amount_display": "15,750",
+    "amount_role": "target loss",
+    "amount_cell_xpaths": [
+      "/html/body/document/type/sequence/filename/description/text/table[13]/tr[6]/td[4]"
+    ],
+    "context_spans": [
+      {
+        "role": "event row",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[13]/tr[6]/td[1]",
+        "start": 0,
+        "end": 17,
+        "quote": "Hurricane Katrina"
+      },
+      {
+        "role": "loss column basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[13]/tr[5]/td[3]",
+        "start": 35,
+        "end": 53,
+        "quote": "Net of Reinsurance"
+      },
+      {
+        "role": "scale",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[13]/tr[2]/td[1]",
+        "start": 1,
+        "end": 21,
+        "quote": "Dollars in thousands"
+      },
+      {
+        "role": "reporting period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[244]",
+        "start": 65,
+        "end": 94,
+        "quote": "for the third quarter of 2005"
+      }
+    ]
+  },
+  {
+    "id": "NF01",
+    "side": "after",
+    "accession": "0000950137-06-002442",
+    "sha256": "057f6388e620b6270ad9020501c630b799164f5e033b0f29d2d6db490f3c2a5d",
+    "url": "https://www.sec.gov/Archives/edgar/data/101199/000095013706002442/c02845e10vk.htm",
+    "amount_display": "178,193",
+    "amount_role": "target loss",
+    "amount_cell_xpaths": [
+      "/html/body/document/type/sequence/filename/description/text/div[19]/div[2]/table/tr[7]/td[4]"
+    ],
+    "context_spans": [
+      {
+        "role": "event row",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[19]/div[2]/table/tr[7]/td[1]",
+        "start": 0,
+        "end": 17,
+        "quote": "Hurricane Katrina"
+      },
+      {
+        "role": "loss column basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[19]/div[2]/table/tr[5]/td[3]",
+        "start": 0,
+        "end": 18,
+        "quote": "Net of Reinsurance"
+      },
+      {
+        "role": "scale",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[19]/div[1]",
+        "start": 1,
+        "end": 21,
+        "quote": "Dollars In Thousands"
+      },
+      {
+        "role": "reporting period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[18]/div[9]",
+        "start": 159,
+        "end": 196,
+        "quote": "on our financial results for the year"
+      }
+    ]
+  },
+  {
+    "id": "NF02",
+    "side": "before",
+    "accession": "0000950123-08-015219",
+    "sha256": "e6149807d4361d507feec574f2a1a3adcd3505884863f7181ec42ed9631d9f85",
+    "url": "https://www.sec.gov/Archives/edgar/data/1348259/000095012308015219/y72545e10vq.htm",
+    "amount_display": "183,372",
+    "amount_role": "target loss",
+    "amount_cell_xpaths": [
+      "/html/body/document/type/sequence/filename/description/text/div[48]/div[2]/table/tr[26]/td[4]",
+      "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[26]/td[4]"
+    ],
+    "context_spans": [
+      {
+        "role": "Total group storm",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[2]/table/tr[21]/td[1]",
+        "start": 8,
+        "end": 21,
+        "quote": "Hurricane Ike"
+      },
+      {
+        "role": "consolidated business scope",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[2]/table/tr[21]/td[1]",
+        "start": 0,
+        "end": 5,
+        "quote": "Total"
+      },
+      {
+        "role": "loss row scope",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[2]/table/tr[26]/td[1]",
+        "start": 0,
+        "end": 9,
+        "quote": "All lines"
+      },
+      {
+        "role": "loss column basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[2]/table/tr[3]/td[3]",
+        "start": 0,
+        "end": 14,
+        "quote": "Net Losses and"
+      },
+      {
+        "role": "loss column",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[2]/table/tr[4]/td[3]",
+        "start": 0,
+        "end": 13,
+        "quote": "Loss Expenses"
+      },
+      {
+        "role": "scale",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[2]/table/tr[5]/td[3]",
+        "start": 1,
+        "end": 21,
+        "quote": "Dollars in thousands"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[1]",
+        "start": 11,
+        "end": 48,
+        "quote": "three months ended September 30, 2008"
+      },
+      {
+        "role": "duplicate period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[1]",
+        "start": 11,
+        "end": 47,
+        "quote": "nine months ended September 30, 2008"
+      }
+    ]
+  },
+  {
+    "id": "NF02",
+    "side": "after",
+    "accession": "0000950123-09-003667",
+    "sha256": "ae207a01f9fb79c66aa040138c7b7c7f5490cead3eaa204c98ed78d5672e3b1f",
+    "url": "https://www.sec.gov/Archives/edgar/data/1348259/000095012309003667/y74792e10vk.htm",
+    "amount_display": "260,567",
+    "amount_role": "target loss",
+    "amount_cell_xpaths": [
+      "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[10]/td[22]",
+      "/html/body/document/type/sequence/filename/description/text/div[95]/table[2]/tr[21]/td[4]"
+    ],
+    "context_spans": [
+      {
+        "role": "event row",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[10]/td[1]",
+        "start": 0,
+        "end": 13,
+        "quote": "Hurricane Ike"
+      },
+      {
+        "role": "business column",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[3]/td[11]",
+        "start": 0,
+        "end": 5,
+        "quote": "Total"
+      },
+      {
+        "role": "loss column",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[4]/td[17]",
+        "start": 0,
+        "end": 15,
+        "quote": "Losses and Loss"
+      },
+      {
+        "role": "loss column",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[5]/td[17]",
+        "start": 0,
+        "end": 8,
+        "quote": "Expenses"
+      },
+      {
+        "role": "scale",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[6]/td[1]",
+        "start": 1,
+        "end": 21,
+        "quote": "Dollars in thousands"
+      },
+      {
+        "role": "loss basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/div[4]",
+        "start": 401,
+        "end": 419,
+        "quote": "net of reinsurance"
+      },
+      {
+        "role": "period group",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[9]/td[1]",
+        "start": 0,
+        "end": 24,
+        "quote": "2008 notable loss events"
+      }
+    ]
+  },
+  {
+    "id": "NF03",
+    "side": "before",
+    "accession": "0000950123-05-012859",
+    "sha256": "4a06a8ef23e025dcbdfd8b1d1f34b4675757d86c7661eb99e8a75ee23a4cd628",
+    "url": "https://www.sec.gov/Archives/edgar/data/1171500/000095012305012859/y14025e10vq.htm",
+    "amount_display": "340,840",
+    "amount_role": "pooled loss only; not a target",
+    "amount_cell_xpaths": [
+      "/html/body/document/type/sequence/filename/description/text/div[11]/div[6]/table/tr[6]/td[4]",
+      "/html/body/document/type/sequence/filename/description/text/div[29]/div[2]/table/tr[6]/td[4]"
+    ],
+    "context_spans": [
+      {
+        "role": "pooled events",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[11]/div[4]",
+        "start": 43,
+        "end": 59,
+        "quote": "Katrina and Rita"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[11]/div[5]",
+        "start": 70,
+        "end": 107,
+        "quote": "three months ended September 30, 2005"
+      },
+      {
+        "role": "scale",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[11]/div[5]",
+        "start": 179,
+        "end": 193,
+        "quote": "$ in thousands"
+      },
+      {
+        "role": "row",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[11]/div[6]/table/tr[6]/td[1]",
+        "start": 0,
+        "end": 18,
+        "quote": "Net losses and LAE"
+      }
+    ]
+  },
+  {
+    "id": "NF03",
+    "side": "after",
+    "accession": "0000950123-06-002417",
+    "sha256": "12683066da0bff3bbe0c420be87d52460f77c13a9e0a998b7dccc3d4625c00a5",
+    "url": "https://www.sec.gov/Archives/edgar/data/1171500/000095012306002417/y17915e10vk.htm",
+    "amount_display": "580,290",
+    "amount_role": "pooled loss only; not a target",
+    "amount_cell_xpaths": [
+      "/html/body/document/type/sequence/filename/description/text/center[18]/table/tr[7]/td[5]",
+      "/html/body/document/type/sequence/filename/description/text/center[68]/table/tr[7]/td[5]"
+    ],
+    "context_spans": [
+      {
+        "role": "pooled events",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[158]",
+        "start": 104,
+        "end": 127,
+        "quote": "Katrina, Rita and Wilma"
+      },
+      {
+        "role": "alternative pooled gross measure",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[260]",
+        "start": 91,
+        "end": 119,
+        "quote": "gross losses of $654,090,000"
+      },
+      {
+        "role": "row",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/center[18]/table/tr[7]/td[2]",
+        "start": 0,
+        "end": 18,
+        "quote": "Net losses and LAE"
+      }
+    ]
+  }
+]
