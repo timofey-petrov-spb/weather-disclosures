@@ -1,0 +1,190 @@
+{
+  "proof_blocks": {
+    "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm": [
+      6
+    ],
+    "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/a3q22uveex-991xearningspre.htm": [
+      314,
+      326
+    ],
+    "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm": [
+      13,
+      23
+    ]
+  },
+  "policies": {
+    "primary_only": {
+      "html_documents": 3,
+      "html_bytes": 149242,
+      "filings_flagged": 1,
+      "filings_with_selected_evidence_read": 0,
+      "filings_with_evidence_in_matching_block": 0,
+      "cases": [
+        {
+          "accession": "0000891166-22-000107",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/uve-20221011.htm"
+          ],
+          "html_bytes": 43771,
+          "flag": true,
+          "proof_document_read": false,
+          "nearest_hit_to_proof_in_same_document": null
+        },
+        {
+          "accession": "0000891166-22-000109",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/uve-20221027.htm"
+          ],
+          "html_bytes": 44013,
+          "flag": false,
+          "proof_document_read": false,
+          "nearest_hit_to_proof_in_same_document": null
+        },
+        {
+          "accession": "0000950170-22-023268",
+          "issuer": "HCI",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-20221108.htm"
+          ],
+          "html_bytes": 61458,
+          "flag": false,
+          "proof_document_read": false,
+          "nearest_hit_to_proof_in_same_document": null
+        }
+      ]
+    },
+    "stop_on_primary_hit": {
+      "html_documents": 5,
+      "html_bytes": 1898341,
+      "filings_flagged": 3,
+      "filings_with_selected_evidence_read": 2,
+      "filings_with_evidence_in_matching_block": 2,
+      "cases": [
+        {
+          "accession": "0000891166-22-000107",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/uve-20221011.htm"
+          ],
+          "html_bytes": 43771,
+          "flag": true,
+          "proof_document_read": false,
+          "nearest_hit_to_proof_in_same_document": null
+        },
+        {
+          "accession": "0000891166-22-000109",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/uve-20221027.htm",
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/a3q22uveex-991xearningspre.htm"
+          ],
+          "html_bytes": 595563,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 0
+        },
+        {
+          "accession": "0000950170-22-023268",
+          "issuer": "HCI",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-20221108.htm",
+            "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm"
+          ],
+          "html_bytes": 1259007,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 0
+        }
+      ]
+    },
+    "exhibits_first": {
+      "html_documents": 3,
+      "html_bytes": 1759145,
+      "filings_flagged": 3,
+      "filings_with_selected_evidence_read": 3,
+      "filings_with_evidence_in_matching_block": 2,
+      "cases": [
+        {
+          "accession": "0000891166-22-000107",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm"
+          ],
+          "html_bytes": 10046,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 1
+        },
+        {
+          "accession": "0000891166-22-000109",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/a3q22uveex-991xearningspre.htm"
+          ],
+          "html_bytes": 551550,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 0
+        },
+        {
+          "accession": "0000950170-22-023268",
+          "issuer": "HCI",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm"
+          ],
+          "html_bytes": 1197549,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 0
+        }
+      ]
+    },
+    "primary_and_exhibits": {
+      "html_documents": 6,
+      "html_bytes": 1908387,
+      "filings_flagged": 3,
+      "filings_with_selected_evidence_read": 3,
+      "filings_with_evidence_in_matching_block": 2,
+      "cases": [
+        {
+          "accession": "0000891166-22-000107",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/uve-20221011.htm",
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm"
+          ],
+          "html_bytes": 53817,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 1
+        },
+        {
+          "accession": "0000891166-22-000109",
+          "issuer": "UVE",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/uve-20221027.htm",
+            "https://www.sec.gov/Archives/edgar/data/891166/000089116622000109/a3q22uveex-991xearningspre.htm"
+          ],
+          "html_bytes": 595563,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 0
+        },
+        {
+          "accession": "0000950170-22-023268",
+          "issuer": "HCI",
+          "urls_read": [
+            "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-20221108.htm",
+            "https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm"
+          ],
+          "html_bytes": 1259007,
+          "flag": true,
+          "proof_document_read": true,
+          "nearest_hit_to_proof_in_same_document": 0
+        }
+      ]
+    }
+  }
+}

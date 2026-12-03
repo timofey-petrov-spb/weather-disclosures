@@ -1,0 +1,708 @@
+{
+  "earlier_version_original_input": {
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 3,
+      "withheld_noncomparable": 2
+    },
+    "rows": [
+      {
+        "id": "NX01",
+        "outcome": "missed",
+        "prediction": {
+          "id": "NX01",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000913144-24-000125",
+          "after_accession": "0000913144-25-000009",
+          "before_accepted_at_utc": "2024-11-07T21:33:34.000Z",
+          "after_accepted_at_utc": "2025-02-12T21:18:21.000Z"
+        }
+      },
+      {
+        "id": "NX02",
+        "outcome": "missed",
+        "prediction": {
+          "id": "NX02",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000020286-24-000063",
+          "after_accession": "0000020286-25-000009",
+          "before_accepted_at_utc": "2024-10-24T20:10:03.000Z",
+          "after_accepted_at_utc": "2025-02-24T19:41:13.000Z"
+        }
+      },
+      {
+        "id": "NX03",
+        "outcome": "missed",
+        "prediction": {
+          "id": "NX03",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000950170-24-124033",
+          "after_accession": "0000950170-25-029999",
+          "before_accepted_at_utc": "2024-11-08T21:00:39.000Z",
+          "after_accepted_at_utc": "2025-02-28T21:09:02.000Z"
+        }
+      },
+      {
+        "id": "NX04",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX04",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0001193125-24-241445",
+          "after_accession": "0001193125-25-052029",
+          "before_accepted_at_utc": "2024-10-23T11:31:27.000Z",
+          "after_accepted_at_utc": "2025-03-11T21:03:57.000Z"
+        }
+      },
+      {
+        "id": "NX05",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX05",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000947484-24-000144",
+          "after_accession": "0000947484-25-000008",
+          "before_accepted_at_utc": "2024-11-07T21:30:33.000Z",
+          "after_accepted_at_utc": "2025-02-10T21:07:44.000Z"
+        }
+      }
+    ]
+  },
+  "table_version_original_input": {
+    "counts": {
+      "exact": 1,
+      "wrong": 0,
+      "missed": 2,
+      "withheld_noncomparable": 2
+    },
+    "rows": [
+      {
+        "id": "NX01",
+        "outcome": "exact",
+        "prediction": {
+          "id": "NX01",
+          "status": "revised",
+          "basis": "net",
+          "delta_usd": 36702000,
+          "before_accession": "0000913144-24-000125",
+          "before_accepted_at_utc": "2024-11-07T21:33:34.000Z",
+          "after_accession": "0000913144-25-000009",
+          "after_accepted_at_utc": "2025-02-12T21:18:21.000Z",
+          "before_usd": 181065000,
+          "after_usd": 217767000,
+          "before_evidence": {
+            "start": 0,
+            "end": 9,
+            "quote": "(181,065)",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm",
+            "unit_context": {
+              "start": 0,
+              "end": 14,
+              "quote": "(in thousands)",
+              "within": "unit_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "scope_context": {
+              "start": 0,
+              "end": 39,
+              "quote": "Net claims and claims expenses incurred",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "column_context": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "column_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "event_anchor": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "period_context": {
+              "start": 0,
+              "end": 37,
+              "quote": "Three months ended September 30, 2024",
+              "within": "period_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "entity_scope_context": {
+              "start": 0,
+              "end": 33,
+              "quote": "consolidated financial statements",
+              "within": "entity_scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "currency_context": {
+              "start": 0,
+              "end": 1,
+              "quote": "$",
+              "within": "currency_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "measure": "signed_net_incurred_claims_expense",
+            "scale": 1000,
+            "net_definition": "as_reported_net",
+            "reported_window": [
+              "2024-07-01",
+              "2024-09-30"
+            ]
+          },
+          "after_evidence": {
+            "start": 0,
+            "end": 9,
+            "quote": "(217,767)",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm",
+            "unit_context": {
+              "start": 0,
+              "end": 14,
+              "quote": "(in thousands)",
+              "within": "unit_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "scope_context": {
+              "start": 0,
+              "end": 38,
+              "quote": "Net claims and claim expenses incurred",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "column_context": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "column_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "event_anchor": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "period_context": {
+              "start": 0,
+              "end": 28,
+              "quote": "Year ended December 31, 2024",
+              "within": "period_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "entity_scope_context": {
+              "start": 0,
+              "end": 33,
+              "quote": "consolidated financial statements",
+              "within": "entity_scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "currency_context": {
+              "start": 0,
+              "end": 1,
+              "quote": "$",
+              "within": "currency_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "measure": "signed_net_incurred_claims_expense",
+            "scale": 1000,
+            "net_definition": "as_reported_net",
+            "reported_window": [
+              "2024-01-01",
+              "2024-12-31"
+            ]
+          },
+          "reason": "single_storm_reported_loss_in_nested_windows"
+        }
+      },
+      {
+        "id": "NX02",
+        "outcome": "missed",
+        "prediction": {
+          "id": "NX02",
+          "status": "review",
+          "basis": null,
+          "delta_usd": null,
+          "before_accession": "0000020286-24-000063",
+          "before_accepted_at_utc": "2024-10-24T20:10:03.000Z",
+          "after_accession": "0000020286-25-000009",
+          "after_accepted_at_utc": "2025-02-24T19:41:13.000Z",
+          "before_usd": null,
+          "after_usd": null,
+          "before_evidence": null,
+          "after_evidence": null,
+          "reason": "before_missing_reporting_period"
+        }
+      },
+      {
+        "id": "NX03",
+        "outcome": "missed",
+        "prediction": {
+          "id": "NX03",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000950170-24-124033",
+          "after_accession": "0000950170-25-029999",
+          "before_accepted_at_utc": "2024-11-08T21:00:39.000Z",
+          "after_accepted_at_utc": "2025-02-28T21:09:02.000Z"
+        }
+      },
+      {
+        "id": "NX04",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX04",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0001193125-24-241445",
+          "after_accession": "0001193125-25-052029",
+          "before_accepted_at_utc": "2024-10-23T11:31:27.000Z",
+          "after_accepted_at_utc": "2025-03-11T21:03:57.000Z"
+        }
+      },
+      {
+        "id": "NX05",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX05",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000947484-24-000144",
+          "after_accession": "0000947484-25-000008",
+          "before_accepted_at_utc": "2024-11-07T21:30:33.000Z",
+          "after_accepted_at_utc": "2025-02-10T21:07:44.000Z"
+        }
+      }
+    ]
+  },
+  "table_version_with_four_analyst_selected_fields": {
+    "counts": {
+      "exact": 2,
+      "wrong": 0,
+      "missed": 1,
+      "withheld_noncomparable": 2
+    },
+    "rows": [
+      {
+        "id": "NX01",
+        "outcome": "exact",
+        "prediction": {
+          "id": "NX01",
+          "status": "revised",
+          "basis": "net",
+          "delta_usd": 36702000,
+          "before_accession": "0000913144-24-000125",
+          "before_accepted_at_utc": "2024-11-07T21:33:34.000Z",
+          "after_accession": "0000913144-25-000009",
+          "after_accepted_at_utc": "2025-02-12T21:18:21.000Z",
+          "before_usd": 181065000,
+          "after_usd": 217767000,
+          "before_evidence": {
+            "start": 0,
+            "end": 9,
+            "quote": "(181,065)",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm",
+            "unit_context": {
+              "start": 0,
+              "end": 14,
+              "quote": "(in thousands)",
+              "within": "unit_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "scope_context": {
+              "start": 0,
+              "end": 39,
+              "quote": "Net claims and claims expenses incurred",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "column_context": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "column_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "event_anchor": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "period_context": {
+              "start": 0,
+              "end": 37,
+              "quote": "Three months ended September 30, 2024",
+              "within": "period_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "entity_scope_context": {
+              "start": 0,
+              "end": 33,
+              "quote": "consolidated financial statements",
+              "within": "entity_scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "currency_context": {
+              "start": 0,
+              "end": 1,
+              "quote": "$",
+              "within": "currency_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314424000125/rnr-20240930.htm"
+            },
+            "measure": "signed_net_incurred_claims_expense",
+            "scale": 1000,
+            "net_definition": "as_reported_net",
+            "reported_window": [
+              "2024-07-01",
+              "2024-09-30"
+            ]
+          },
+          "after_evidence": {
+            "start": 0,
+            "end": 9,
+            "quote": "(217,767)",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm",
+            "unit_context": {
+              "start": 0,
+              "end": 14,
+              "quote": "(in thousands)",
+              "within": "unit_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "scope_context": {
+              "start": 0,
+              "end": 38,
+              "quote": "Net claims and claim expenses incurred",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "column_context": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "column_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "event_anchor": {
+              "start": 0,
+              "end": 16,
+              "quote": "Hurricane Helene",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "period_context": {
+              "start": 0,
+              "end": 28,
+              "quote": "Year ended December 31, 2024",
+              "within": "period_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "entity_scope_context": {
+              "start": 0,
+              "end": 33,
+              "quote": "consolidated financial statements",
+              "within": "entity_scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "currency_context": {
+              "start": 0,
+              "end": 1,
+              "quote": "$",
+              "within": "currency_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314425000009/rnr-20241231.htm"
+            },
+            "measure": "signed_net_incurred_claims_expense",
+            "scale": 1000,
+            "net_definition": "as_reported_net",
+            "reported_window": [
+              "2024-01-01",
+              "2024-12-31"
+            ]
+          },
+          "reason": "single_storm_reported_loss_in_nested_windows"
+        }
+      },
+      {
+        "id": "NX02",
+        "outcome": "exact",
+        "prediction": {
+          "id": "NX02",
+          "status": "revised",
+          "basis": "net",
+          "delta_usd": 55000000,
+          "before_accession": "0000020286-24-000063",
+          "before_accepted_at_utc": "2024-10-24T20:10:03.000Z",
+          "after_accession": "0000020286-25-000009",
+          "after_accepted_at_utc": "2025-02-24T19:41:13.000Z",
+          "before_usd": 178000000,
+          "after_usd": 233000000,
+          "before_evidence": {
+            "start": 0,
+            "end": 3,
+            "quote": "178",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm",
+            "unit_context": {
+              "start": 0,
+              "end": 41,
+              "quote": "(Dollars in millions, net of reinsurance)",
+              "within": "unit_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm"
+            },
+            "scope_context": {
+              "start": 0,
+              "end": 86,
+              "quote": "Consolidated Property Casualty Insurance Catastrophe Losses and Loss Expenses Incurred",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm"
+            },
+            "column_context": {
+              "start": 0,
+              "end": 5,
+              "quote": "Total",
+              "within": "column_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm"
+            },
+            "event_anchor": {
+              "start": 0,
+              "end": 23,
+              "quote": "Midwest, South (Helene)",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm"
+            },
+            "period_context": {
+              "start": 0,
+              "end": 32,
+              "quote": "Three months ended September 30,",
+              "within": "period_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm"
+            },
+            "year_context": {
+              "start": 0,
+              "end": 4,
+              "quote": "2024",
+              "within": "year_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028624000063/cinf-20240930.htm"
+            },
+            "measure": "consolidated_property_casualty_incurred_loss_total",
+            "scale": 1000000,
+            "net_definition": "net_of_reinsurance",
+            "reported_window": [
+              "2024-07-01",
+              "2024-09-30"
+            ]
+          },
+          "after_evidence": {
+            "start": 0,
+            "end": 3,
+            "quote": "233",
+            "within": "text",
+            "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm",
+            "unit_context": {
+              "start": 0,
+              "end": 41,
+              "quote": "(Dollars in millions, net of reinsurance)",
+              "within": "unit_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm"
+            },
+            "scope_context": {
+              "start": 0,
+              "end": 27,
+              "quote": "Catastrophe Losses Incurred",
+              "within": "scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm"
+            },
+            "column_context": {
+              "start": 0,
+              "end": 5,
+              "quote": "Total",
+              "within": "column_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm"
+            },
+            "event_anchor": {
+              "start": 0,
+              "end": 23,
+              "quote": "Midwest, South (Helene)",
+              "within": "event_anchor",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm"
+            },
+            "year_context": {
+              "start": 0,
+              "end": 4,
+              "quote": "2024",
+              "within": "year_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm"
+            },
+            "period_definition": {
+              "start": 0,
+              "end": 23,
+              "quote": "past two calendar years",
+              "within": "period_definition",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm"
+            },
+            "entity_scope_context": {
+              "start": 0,
+              "end": 48,
+              "quote": "Consolidated Property Casualty Insurance Results",
+              "within": "entity_scope_context",
+              "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028625000009/cinf-20241231.htm"
+            },
+            "measure": "consolidated_property_casualty_incurred_loss_total",
+            "scale": 1000000,
+            "net_definition": "net_of_reinsurance",
+            "reported_window": [
+              "2024-01-01",
+              "2024-12-31"
+            ]
+          },
+          "reason": "single_storm_reported_loss_in_nested_windows"
+        }
+      },
+      {
+        "id": "NX03",
+        "outcome": "missed",
+        "prediction": {
+          "id": "NX03",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000950170-24-124033",
+          "after_accession": "0000950170-25-029999",
+          "before_accepted_at_utc": "2024-11-08T21:00:39.000Z",
+          "after_accepted_at_utc": "2025-02-28T21:09:02.000Z"
+        }
+      },
+      {
+        "id": "NX04",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX04",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0001193125-24-241445",
+          "after_accession": "0001193125-25-052029",
+          "before_accepted_at_utc": "2024-10-23T11:31:27.000Z",
+          "after_accepted_at_utc": "2025-03-11T21:03:57.000Z"
+        }
+      },
+      {
+        "id": "NX05",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "NX05",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000947484-24-000144",
+          "after_accession": "0000947484-25-000008",
+          "before_accepted_at_utc": "2024-11-07T21:30:33.000Z",
+          "after_accepted_at_utc": "2025-02-10T21:07:44.000Z"
+        }
+      }
+    ]
+  },
+  "guarded_original_input": {
+    "counts": {
+      "exact": 1,
+      "wrong": 0,
+      "missed": 2,
+      "withheld_noncomparable": 2
+    },
+    "identical_to_first_table_rule": 5
+  },
+  "guarded_with_four_analyst_selected_fields": {
+    "counts": {
+      "exact": 2,
+      "wrong": 0,
+      "missed": 1,
+      "withheld_noncomparable": 2
+    },
+    "identical_to_first_table_rule": 5
+  },
+  "ian_development": {
+    "pairs": 2,
+    "identical_to_v2": 2
+  },
+  "ian_holdout": {
+    "pairs": 7,
+    "identical_to_v2": 7
+  }
+}

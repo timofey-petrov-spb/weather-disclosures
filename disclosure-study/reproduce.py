@@ -163,6 +163,11 @@ def main():
             releases = compare(json.loads(run(updates / "early_hits.py")), updates / "release-score.json")
             with_exhibits = sum(row["primary_and_exhibits"]["hit_filings"] for row in releases)
             primary_only = sum(row["primary_only"]["hit_filings"] for row in releases)
+            routes = json.loads(run(updates / "Early" / "coverage.py", "--check"))["policies"]
+            stop, exhibits = routes["stop_on_primary_hit"], routes["exhibits_first"]
+            print(f"Early 8-K routing: {stop['filings_flagged']} primary-first and {exhibits['filings_flagged']} exhibits-first alerts. "
+                  f"Stopping on a primary hit reached {stop['filings_with_selected_evidence_read']} evidence documents; "
+                  f"reading exhibits first reached {exhibits['filings_with_selected_evidence_read']}.")
             print(f"\nIan archived replay: {score['true_leads']}/{score['relevant']} relevant periodic filings; "
                   f"{score['within_named_block']}/{score['observations']} selected proofs in named blocks. "
                   f"Early 8-K leads: {primary_only} primary-only, {with_exhibits} including exhibits.")
@@ -180,6 +185,16 @@ def main():
                 print(f"Helene/Milton prospective pairs: {new['exact_assertions']} exact, "
                       f"{new['withheld_comparable']} comparable revisions sent to review, "
                       f"{new['wrong_assertions']} incorrect automatic comparisons.")
+            reliability = revision_dir / "reliability"
+            stability = json.loads(run(reliability / "audit.py", "--check"))
+            run(reliability / "benchmark.py", "--check-archive")
+            print(f"Helene/Milton pairs left for review by v2: "
+                  f"{stability['prospective_helene_milton']['counts']['v2']['queue']}.")
+            tables = revision_dir / "table_scope"
+            run(tables / "replay.py", "--check")
+            laura = json.loads(run(tables / "transfer.py", "--check"))["guarded_table"]["counts"]
+            print(f"Laura selected cells: {laura['exact']} exact, {laura['missed']} supported changes "
+                  f"withheld and {laura['withheld_noncomparable']} unsupported comparisons withheld.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

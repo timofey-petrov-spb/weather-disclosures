@@ -1,0 +1,26 @@
+[
+  {
+    "id": "FT01",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 46000000,
+    "after_usd": 45000000,
+    "reason": "The same August 26–28 event named South (Laura) is reported in the total column for all property-casualty lines, net of reinsurance, in millions of dollars. The interim nine-month total is 46. The full-year total is 45. The 42 and 41 values in the nearby Other column cover only part of the business."
+  },
+  {
+    "id": "FT02",
+    "status": "revised",
+    "basis": "gross",
+    "before_usd": 11476000,
+    "after_usd": 18000000,
+    "reason": "Both calendar-year-to-date tables explicitly report the property and casualty segment’s gross reported losses and loss adjustment expenses, in thousands of dollars. The catastrophe code 2050 is identified as Hurricane Laura in nearby prose on each date. The code row shows 11,476 and later 18,000. The separate claim-count figures on the same row are 758 and 798."
+  },
+  {
+    "id": "FT03",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The interim column is solely Hurricane Laura and shows net claims and claims expenses as an expense. The annual column covers aggregated third-quarter weather events, including Laura, Sally, wildfires and others, in the same metric. No Laura-only revision follows from the selected annual column."
+  }
+]

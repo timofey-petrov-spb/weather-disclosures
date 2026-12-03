@@ -1,0 +1,392 @@
+{
+  "initial_examples": {
+    "counts": {
+      "pairs": 2,
+      "comparable": 2,
+      "v1": {
+        "exact_automatic": 2,
+        "incorrect_automatic": 0,
+        "queue": 0,
+        "comparable_in_queue": 0,
+        "incomparable_in_queue": 0
+      },
+      "v2": {
+        "exact_automatic": 2,
+        "incorrect_automatic": 0,
+        "queue": 0,
+        "comparable_in_queue": 0,
+        "incomparable_in_queue": 0
+      },
+      "all_review": {
+        "exact_automatic": 0,
+        "incorrect_automatic": 0,
+        "queue": 2,
+        "comparable_in_queue": 2,
+        "incomparable_in_queue": 0
+      }
+    },
+    "paired_exact_gains": [],
+    "paired_exact_losses": [],
+    "leave_one_issuer_out": {
+      "HCI Group, Inc.": {
+        "remaining_pairs": 1,
+        "remaining_comparable": 1,
+        "v1_exact": 1,
+        "v2_exact": 1,
+        "v1_review": 0,
+        "v2_review": 0
+      },
+      "Universal Insurance Holdings, Inc.": {
+        "remaining_pairs": 1,
+        "remaining_comparable": 1,
+        "v1_exact": 1,
+        "v2_exact": 1,
+        "v1_review": 0,
+        "v2_review": 0
+      }
+    },
+    "leave_one_storm_out": {},
+    "orders_executed": 2,
+    "full_output_order_check": {
+      "v1": {
+        "different_results": 0,
+        "affected_ids": [],
+        "all_predictions_sha256": "a1687a854d602541c419759920a2124ef763b21f2cfef3d63a1752bfcd8c3131"
+      },
+      "v2": {
+        "different_results": 0,
+        "affected_ids": [],
+        "all_predictions_sha256": "3ec54bbd681f0cb510c07ee0052b2c4fd558d6aa82b663cf9949fc1e44a2ac49"
+      }
+    },
+    "pairs": [
+      {
+        "id": "ian-hci-gross",
+        "issuer": "HCI Group, Inc.",
+        "event": "Hurricane Ian",
+        "reference": "revised",
+        "v1": "exact",
+        "v2": "exact",
+        "all_review": "miss"
+      },
+      {
+        "id": "ian-uve-gross",
+        "issuer": "Universal Insurance Holdings, Inc.",
+        "event": "Hurricane Ian",
+        "reference": "repeated",
+        "v1": "exact",
+        "v2": "exact",
+        "all_review": "miss"
+      }
+    ]
+  },
+  "previously_scored_ian": {
+    "counts": {
+      "pairs": 7,
+      "comparable": 3,
+      "v1": {
+        "exact_automatic": 1,
+        "incorrect_automatic": 0,
+        "queue": 6,
+        "comparable_in_queue": 2,
+        "incomparable_in_queue": 4
+      },
+      "v2": {
+        "exact_automatic": 2,
+        "incorrect_automatic": 0,
+        "queue": 5,
+        "comparable_in_queue": 1,
+        "incomparable_in_queue": 4
+      },
+      "all_review": {
+        "exact_automatic": 0,
+        "incorrect_automatic": 0,
+        "queue": 7,
+        "comparable_in_queue": 3,
+        "incomparable_in_queue": 4
+      }
+    },
+    "paired_exact_gains": [
+      "LP03"
+    ],
+    "paired_exact_losses": [],
+    "leave_one_issuer_out": {
+      "CNA Financial Corporation": {
+        "remaining_pairs": 6,
+        "remaining_comparable": 3,
+        "v1_exact": 1,
+        "v2_exact": 2,
+        "v1_review": 5,
+        "v2_review": 4
+      },
+      "Hagerty, Inc.": {
+        "remaining_pairs": 6,
+        "remaining_comparable": 2,
+        "v1_exact": 1,
+        "v2_exact": 1,
+        "v1_review": 5,
+        "v2_review": 5
+      },
+      "Kinsale Capital Group, Inc.": {
+        "remaining_pairs": 6,
+        "remaining_comparable": 3,
+        "v1_exact": 1,
+        "v2_exact": 2,
+        "v1_review": 5,
+        "v2_review": 4
+      },
+      "Markel": {
+        "remaining_pairs": 5,
+        "remaining_comparable": 1,
+        "v1_exact": 0,
+        "v2_exact": 1,
+        "v1_review": 5,
+        "v2_review": 4
+      },
+      "The Allstate Corporation": {
+        "remaining_pairs": 6,
+        "remaining_comparable": 3,
+        "v1_exact": 1,
+        "v2_exact": 2,
+        "v1_review": 5,
+        "v2_review": 4
+      },
+      "United Insurance Holdings Corp.": {
+        "remaining_pairs": 6,
+        "remaining_comparable": 3,
+        "v1_exact": 1,
+        "v2_exact": 2,
+        "v1_review": 5,
+        "v2_review": 4
+      }
+    },
+    "leave_one_storm_out": {},
+    "orders_executed": 12,
+    "full_output_order_check": {
+      "v1": {
+        "different_results": 0,
+        "affected_ids": [],
+        "all_predictions_sha256": "31aa73700af7e4881930c2e58be6ab3c097fdfc578f7747584c778467fddddcb"
+      },
+      "v2": {
+        "different_results": 0,
+        "affected_ids": [],
+        "all_predictions_sha256": "6238236a59b74a082013c63a997361ed0278c7fd85a779c3346af8d515c0654c"
+      }
+    },
+    "pairs": [
+      {
+        "id": "LP01",
+        "issuer": "Markel",
+        "event": "Hurricane Ian",
+        "reference": "revised",
+        "v1": "miss",
+        "v2": "miss",
+        "all_review": "miss"
+      },
+      {
+        "id": "LP02",
+        "issuer": "Markel",
+        "event": "Hurricane Ian",
+        "reference": "repeated",
+        "v1": "exact",
+        "v2": "exact",
+        "all_review": "miss"
+      },
+      {
+        "id": "LP03",
+        "issuer": "Hagerty, Inc.",
+        "event": "Hurricane Ian",
+        "reference": "repeated",
+        "v1": "miss",
+        "v2": "exact",
+        "all_review": "miss"
+      },
+      {
+        "id": "LP04",
+        "issuer": "The Allstate Corporation",
+        "event": "Hurricane Ian",
+        "reference": "review",
+        "v1": "appropriate_review",
+        "v2": "appropriate_review",
+        "all_review": "appropriate_review"
+      },
+      {
+        "id": "LP05",
+        "issuer": "CNA Financial Corporation",
+        "event": "Hurricane Ian",
+        "reference": "review",
+        "v1": "appropriate_review",
+        "v2": "appropriate_review",
+        "all_review": "appropriate_review"
+      },
+      {
+        "id": "LP06",
+        "issuer": "United Insurance Holdings Corp.",
+        "event": "Hurricane Ian",
+        "reference": "review",
+        "v1": "appropriate_review",
+        "v2": "appropriate_review",
+        "all_review": "appropriate_review"
+      },
+      {
+        "id": "LP07",
+        "issuer": "Kinsale Capital Group, Inc.",
+        "event": "Hurricane Ian",
+        "reference": "review",
+        "v1": "appropriate_review",
+        "v2": "appropriate_review",
+        "all_review": "appropriate_review"
+      }
+    ]
+  },
+  "prospective_helene_milton": {
+    "counts": {
+      "pairs": 5,
+      "comparable": 3,
+      "v1": {
+        "exact_automatic": 0,
+        "incorrect_automatic": 0,
+        "queue": 5,
+        "comparable_in_queue": 3,
+        "incomparable_in_queue": 2
+      },
+      "v2": {
+        "exact_automatic": 0,
+        "incorrect_automatic": 0,
+        "queue": 5,
+        "comparable_in_queue": 3,
+        "incomparable_in_queue": 2
+      },
+      "all_review": {
+        "exact_automatic": 0,
+        "incorrect_automatic": 0,
+        "queue": 5,
+        "comparable_in_queue": 3,
+        "incomparable_in_queue": 2
+      }
+    },
+    "paired_exact_gains": [],
+    "paired_exact_losses": [],
+    "leave_one_issuer_out": {
+      "Arch Capital Group Ltd.": {
+        "remaining_pairs": 4,
+        "remaining_comparable": 3,
+        "v1_exact": 0,
+        "v2_exact": 0,
+        "v1_review": 4,
+        "v2_review": 4
+      },
+      "Cincinnati Financial Corporation": {
+        "remaining_pairs": 4,
+        "remaining_comparable": 2,
+        "v1_exact": 0,
+        "v2_exact": 0,
+        "v1_review": 4,
+        "v2_review": 4
+      },
+      "HCI Group, Inc.": {
+        "remaining_pairs": 4,
+        "remaining_comparable": 2,
+        "v1_exact": 0,
+        "v2_exact": 0,
+        "v1_review": 4,
+        "v2_review": 4
+      },
+      "Heritage Insurance Holdings, Inc.": {
+        "remaining_pairs": 4,
+        "remaining_comparable": 3,
+        "v1_exact": 0,
+        "v2_exact": 0,
+        "v1_review": 4,
+        "v2_review": 4
+      },
+      "RenaissanceRe Holdings Ltd.": {
+        "remaining_pairs": 4,
+        "remaining_comparable": 2,
+        "v1_exact": 0,
+        "v2_exact": 0,
+        "v1_review": 4,
+        "v2_review": 4
+      }
+    },
+    "leave_one_storm_out": {
+      "Hurricane Helene": {
+        "remaining_pairs": 2,
+        "remaining_comparable": 0,
+        "v1_exact": 0,
+        "v2_exact": 0,
+        "v1_review": 2,
+        "v2_review": 2
+      },
+      "Hurricane Milton": {
+        "remaining_pairs": 3,
+        "remaining_comparable": 3,
+        "v1_exact": 0,
+        "v2_exact": 0,
+        "v1_review": 3,
+        "v2_review": 3
+      }
+    },
+    "orders_executed": 11,
+    "full_output_order_check": {
+      "v1": {
+        "different_results": 0,
+        "affected_ids": [],
+        "all_predictions_sha256": "21145a7c91948d32efedf5e80e4de4858b02a4c7d31e7462d9e9ae85b303a88f"
+      },
+      "v2": {
+        "different_results": 0,
+        "affected_ids": [],
+        "all_predictions_sha256": "21145a7c91948d32efedf5e80e4de4858b02a4c7d31e7462d9e9ae85b303a88f"
+      }
+    },
+    "pairs": [
+      {
+        "id": "NX01",
+        "issuer": "RenaissanceRe Holdings Ltd.",
+        "event": "Hurricane Helene",
+        "reference": "revised",
+        "v1": "miss",
+        "v2": "miss",
+        "all_review": "miss"
+      },
+      {
+        "id": "NX02",
+        "issuer": "Cincinnati Financial Corporation",
+        "event": "Hurricane Helene",
+        "reference": "revised",
+        "v1": "miss",
+        "v2": "miss",
+        "all_review": "miss"
+      },
+      {
+        "id": "NX03",
+        "issuer": "HCI Group, Inc.",
+        "event": "Hurricane Helene",
+        "reference": "revised",
+        "v1": "miss",
+        "v2": "miss",
+        "all_review": "miss"
+      },
+      {
+        "id": "NX04",
+        "issuer": "Heritage Insurance Holdings, Inc.",
+        "event": "Hurricane Milton",
+        "reference": "review",
+        "v1": "appropriate_review",
+        "v2": "appropriate_review",
+        "all_review": "appropriate_review"
+      },
+      {
+        "id": "NX05",
+        "issuer": "Arch Capital Group Ltd.",
+        "event": "Hurricane Milton",
+        "reference": "review",
+        "v1": "appropriate_review",
+        "v2": "appropriate_review",
+        "all_review": "appropriate_review"
+      }
+    ]
+  }
+}

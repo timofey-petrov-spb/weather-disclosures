@@ -1,0 +1,30 @@
+[
+  {
+    "accession": "0000020286-24-000063",
+    "field": "year_context",
+    "text": "2024",
+    "xpath": "/html/body/div[368]/table/tr[5]/td[1]",
+    "relation": "nearest preceding year row"
+  },
+  {
+    "accession": "0000020286-25-000009",
+    "field": "year_context",
+    "text": "2024",
+    "xpath": "/html/body/div[1027]/table/tr[5]/td[1]",
+    "relation": "nearest preceding year row"
+  },
+  {
+    "accession": "0000020286-25-000009",
+    "field": "period_definition",
+    "text": "past two calendar years",
+    "xpath": "/html/body/div[1025]",
+    "relation": "preceding description of this table"
+  },
+  {
+    "accession": "0000020286-25-000009",
+    "field": "entity_scope_context",
+    "text": "Consolidated Property Casualty Insurance Results",
+    "xpath": "/html/body/div[999]",
+    "relation": "analyst-selected enclosing business section"
+  }
+]

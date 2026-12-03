@@ -1,0 +1,208 @@
+{
+  "earlier_prose": {
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 2,
+      "withheld_noncomparable": 1
+    },
+    "rows": [
+      {
+        "id": "FT01",
+        "outcome": "missed",
+        "prediction": {
+          "id": "FT01",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000020286-20-000082",
+          "after_accession": "0000020286-21-000013",
+          "before_accepted_at_utc": "2020-10-26T20:11:21.000Z",
+          "after_accepted_at_utc": "2021-02-25T14:20:12.000Z"
+        }
+      },
+      {
+        "id": "FT02",
+        "outcome": "missed",
+        "prediction": {
+          "id": "FT02",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000865058-20-000051",
+          "after_accession": "0000865058-21-000010",
+          "before_accepted_at_utc": "2020-11-13T22:02:51.000Z",
+          "after_accepted_at_utc": "2021-03-19T20:16:24.000Z"
+        }
+      },
+      {
+        "id": "FT03",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "FT03",
+          "status": "review",
+          "before_usd": null,
+          "after_usd": null,
+          "basis": null,
+          "delta_usd": null,
+          "reason": "insufficient_explicit_storm_loss_or_unit_evidence",
+          "before_evidence": null,
+          "after_evidence": null,
+          "before_accession": "0000913144-20-000117",
+          "after_accession": "0000913144-21-000029",
+          "before_accepted_at_utc": "2020-10-28T20:23:51.000Z",
+          "after_accepted_at_utc": "2021-02-05T21:23:28.000Z"
+        }
+      }
+    ]
+  },
+  "table": {
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 2,
+      "withheld_noncomparable": 1
+    },
+    "rows": [
+      {
+        "id": "FT01",
+        "outcome": "missed",
+        "prediction": {
+          "id": "FT01",
+          "status": "review",
+          "basis": null,
+          "delta_usd": null,
+          "before_accession": "0000020286-20-000082",
+          "before_accepted_at_utc": "2020-10-26T20:11:21.000Z",
+          "after_accession": "0000020286-21-000013",
+          "after_accepted_at_utc": "2021-02-25T14:20:12.000Z",
+          "before_usd": null,
+          "after_usd": null,
+          "before_evidence": null,
+          "after_evidence": null,
+          "reason": "before_conflicting_business_scope"
+        }
+      },
+      {
+        "id": "FT02",
+        "outcome": "missed",
+        "prediction": {
+          "id": "FT02",
+          "status": "review",
+          "basis": null,
+          "delta_usd": null,
+          "before_accession": "0000865058-20-000051",
+          "before_accepted_at_utc": "2020-11-13T22:02:51.000Z",
+          "after_accession": "0000865058-21-000010",
+          "after_accepted_at_utc": "2021-03-19T20:16:24.000Z",
+          "before_usd": null,
+          "after_usd": null,
+          "before_evidence": null,
+          "after_evidence": null,
+          "reason": "before_missing_single_cell_or_scale"
+        }
+      },
+      {
+        "id": "FT03",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "FT03",
+          "status": "review",
+          "basis": null,
+          "delta_usd": null,
+          "before_accession": "0000913144-20-000117",
+          "before_accepted_at_utc": "2020-10-28T20:23:51.000Z",
+          "after_accession": "0000913144-21-000029",
+          "after_accepted_at_utc": "2021-02-05T21:23:28.000Z",
+          "before_usd": null,
+          "after_usd": null,
+          "before_evidence": null,
+          "after_evidence": null,
+          "reason": "after_unconfirmed_event_column_or_loss_measure"
+        }
+      }
+    ]
+  },
+  "guarded_table": {
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 2,
+      "withheld_noncomparable": 1
+    },
+    "rows": [
+      {
+        "id": "FT01",
+        "outcome": "missed",
+        "prediction": {
+          "id": "FT01",
+          "status": "review",
+          "basis": null,
+          "delta_usd": null,
+          "before_accession": "0000020286-20-000082",
+          "before_accepted_at_utc": "2020-10-26T20:11:21.000Z",
+          "after_accession": "0000020286-21-000013",
+          "after_accepted_at_utc": "2021-02-25T14:20:12.000Z",
+          "before_usd": null,
+          "after_usd": null,
+          "before_evidence": null,
+          "after_evidence": null,
+          "reason": "before_conflicting_business_scope"
+        }
+      },
+      {
+        "id": "FT02",
+        "outcome": "missed",
+        "prediction": {
+          "id": "FT02",
+          "status": "review",
+          "basis": null,
+          "delta_usd": null,
+          "before_accession": "0000865058-20-000051",
+          "before_accepted_at_utc": "2020-11-13T22:02:51.000Z",
+          "after_accession": "0000865058-21-000010",
+          "after_accepted_at_utc": "2021-03-19T20:16:24.000Z",
+          "before_usd": null,
+          "after_usd": null,
+          "before_evidence": null,
+          "after_evidence": null,
+          "reason": "before_missing_single_cell_or_scale"
+        }
+      },
+      {
+        "id": "FT03",
+        "outcome": "withheld_noncomparable",
+        "prediction": {
+          "id": "FT03",
+          "status": "review",
+          "basis": null,
+          "delta_usd": null,
+          "before_accession": "0000913144-20-000117",
+          "before_accepted_at_utc": "2020-10-28T20:23:51.000Z",
+          "after_accession": "0000913144-21-000029",
+          "after_accepted_at_utc": "2021-02-05T21:23:28.000Z",
+          "before_usd": null,
+          "after_usd": null,
+          "before_evidence": null,
+          "after_evidence": null,
+          "reason": "after_unconfirmed_event_column_or_loss_measure"
+        }
+      }
+    ]
+  },
+  "source_readings": {
+    "pairs": 3,
+    "matching": 3,
+    "differing_fields": {}
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "FT01",
+    "issuer": "Cincinnati Financial Corporation",
+    "event": "Hurricane Laura",
+    "before": {
+      "accession": "0000020286-20-000082",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028620000082/cinf-20200930.htm",
+      "accepted_at_utc": "2020-10-26T20:11:21.000Z",
+      "text": "46",
+      "event_anchor": "South (Laura)",
+      "scope_context": "Consolidated Property Casualty Insurance Catastrophe Losses and Loss Expenses Incurred",
+      "unit_context": "(Dollars in millions, net of reinsurance)",
+      "entity_scope_context": "Consolidated Property Casualty Insurance",
+      "column_context": "Total",
+      "period_context": "Nine months ended September 30,",
+      "year_context": "2020",
+      "date_context": "Aug. 26-28"
+    },
+    "after": {
+      "accession": "0000020286-21-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028621000013/cinf-20201231.htm",
+      "accepted_at_utc": "2021-02-25T14:20:12.000Z",
+      "text": "45",
+      "event_anchor": "South (Laura)",
+      "scope_context": "Catastrophe Losses Incurred",
+      "unit_context": "(Dollars in millions, net of reinsurance)",
+      "entity_scope_context": "Consolidated Property Casualty Insurance",
+      "column_context": "Total",
+      "period_context": "2020",
+      "date_context": "Aug. 26-28"
+    }
+  },
+  {
+    "id": "FT02",
+    "issuer": "The National Security Group, Inc.",
+    "event": "Hurricane Laura",
+    "before": {
+      "accession": "0000865058-20-000051",
+      "url": "https://www.sec.gov/Archives/edgar/data/865058/000086505820000051/nsec-20200930.htm",
+      "accepted_at_utc": "2020-11-13T22:02:51.000Z",
+      "text": "11,476",
+      "event_anchor": "Cat 2050 (Aug 26-28)",
+      "event_definition": "Hurricane Laura (Cat 2050)",
+      "scope_context": "P&C segment gross reported losses and LAE by catastrophe event",
+      "unit_context": "($ in thousands)",
+      "entity_scope_context": "P&C segment",
+      "column_context": "Reported Losses & LAE",
+      "period_context": "For the nine months ended September 30, 2020"
+    },
+    "after": {
+      "accession": "0000865058-21-000010",
+      "url": "https://www.sec.gov/Archives/edgar/data/865058/000086505821000010/nsec-20201231.htm",
+      "accepted_at_utc": "2021-03-19T20:16:24.000Z",
+      "text": "18,000",
+      "event_anchor": "Cat 2050 (Aug 26-28)",
+      "event_definition": "Hurricane Laura (Cat 2050)",
+      "scope_context": "P&C segment gross reported losses and LAE by catastrophe event",
+      "unit_context": "($ in thousands)",
+      "entity_scope_context": "P&C segment",
+      "column_context": "Reported Losses & LAE",
+      "period_context": "For the year ended December 31, 2020"
+    }
+  },
+  {
+    "id": "FT03",
+    "issuer": "RenaissanceRe Holdings Ltd.",
+    "event": "Hurricane Laura",
+    "before": {
+      "accession": "0000913144-20-000117",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314420000117/rnr-20200930.htm",
+      "accepted_at_utc": "2020-10-28T20:23:51.000Z",
+      "text": "(123,076)",
+      "event_anchor": "Hurricane Laura",
+      "scope_context": "Net claims and claims expenses incurred",
+      "unit_context": "(in thousands)",
+      "currency_context": "$",
+      "entity_scope_context": "consolidated financial statements",
+      "column_context": "Hurricane Laura",
+      "period_context": "Three months ended September 30, 2020"
+    },
+    "after": {
+      "accession": "0000913144-21-000029",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314421000029/rnr-20201231.htm",
+      "accepted_at_utc": "2021-02-05T21:23:28.000Z",
+      "text": "(456,425)",
+      "event_anchor": "Q3 2020 Weather-Related Catastrophe Events (1)",
+      "scope_context": "Net claims and claims expenses incurred",
+      "unit_context": "(in thousands)",
+      "currency_context": "$",
+      "entity_scope_context": "consolidated financial statements",
+      "column_context": "Q3 2020 Weather-Related Catastrophe Events (1)",
+      "period_context": "Year ended December 31, 2020",
+      "event_definition": "“Q3 2020 Weather-Related Catastrophe Events” includes Hurricane Laura, Hurricane Sally"
+    }
+  }
+]

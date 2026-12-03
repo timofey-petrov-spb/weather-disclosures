@@ -1,0 +1,30 @@
+{
+  "input_sha256": "597c0bd439b55f2328a37665ce80f0045325e0d47b55ef7ad3b7859759675bee",
+  "procedure": "A second source reading used the selected inputs and original SEC HTML without seeing the reference, predictions or selection notes. Both readings here were research-assisted.",
+  "items": [
+    {
+      "id": "FT01",
+      "status": "revised",
+      "basis": "net",
+      "before_usd": 46000000,
+      "after_usd": 45000000,
+      "reason": "Consolidated property and casualty insurance, storm-specific incurred losses and expenses, net of reinsurance. The Aug. 26-28 South (Laura) row falls from 46 to 45 in the Total column, millions of dollars, from nine months through September to the full 2020 calendar year."
+    },
+    {
+      "id": "FT02",
+      "status": "revised",
+      "basis": "gross",
+      "before_usd": 11476000,
+      "after_usd": 18000000,
+      "reason": "Cat 2050 is Hurricane Laura. The P&C segment gross Reported Losses & LAE column, in thousands of dollars, increases from 11,476 for nine months to 18,000 for the full calendar year. Both figures are positive losses. The claim counts are distinct adjacent cells (758 and 798)."
+    },
+    {
+      "id": "FT03",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "reason": "The quarter discloses consolidated net claims and claims expenses incurred in the Hurricane Laura column as (123,076) thousand, or 123,076,000 positive loss magnitude. The annual column shows (456,425) thousand for multiple Q3 weather-related catastrophe events, including Laura, Sally, wildfires and other events. These negative income impacts fail the storm-specific comparison."
+    }
+  ]
+}

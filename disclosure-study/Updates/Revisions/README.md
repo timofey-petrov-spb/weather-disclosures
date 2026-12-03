@@ -4,6 +4,8 @@ HCI's quarterly report put gross Hurricane Ian losses at **$970,000,000**. Its a
 
 **Follow-up on a second set of storms.** A scope-aware version recovered a second repeat on the known Ian pairs. It missed all three actual revisions in five new pairs from Helene and Milton. See the table cells behind the misses and the reason two identical $57m figures at Heritage cover different costs. [Five-pair test and filing links](scoped/README.md)
 
+The [reliability audit](reliability/README.md) shows how the result changes when an issuer is removed and measures comparison time and the queue for manual review separately. The [table follow-up](table_scope/README.md) revisits two of the misses and [tests the frozen method on Hurricane Laura](table_scope/laura/README.md).
+
 ### What happened on other insurers?
 
 A separate source-selection pass fixed seven passage pairs from six insurers. Each received the same question about comparable gross or net loss estimates. The original screen issued **one exact comparison**. Markel repeated **$850m of gross losses and adjustment expenses in its program services and fronting operations**. The result belongs to those operations. The rule withheld two other comparable pairs and all four pairs requiring review. The one revision in this test was missed. [Cases and SEC links](holdout/source-pack.json) · [All seven decisions](holdout/score.json) · [Method freeze](freeze.json)

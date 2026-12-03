@@ -1,0 +1,366 @@
+{
+  "0000020286-20-000082": {
+    "filing": {
+      "form": "10-Q",
+      "reportDate": "2020-09-30",
+      "filingDate": "2020-10-26",
+      "accessionNumber": "0000020286-20-000082",
+      "primaryDocument": "cinf-20200930.htm",
+      "acceptanceDateTime": "2020-10-26T20:11:21.000Z",
+      "cik": 20286,
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028620000082/cinf-20200930.htm"
+    },
+    "submissions_url": "https://data.sec.gov/submissions/CIK0000020286.json",
+    "sha256": "2f67173a73d8272785f7f4cdc0b31629b719038102bcd931d13933c90bd2ecff",
+    "table_xpath": "/html/body/div[382]/table",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/div[382]/table/tr[18]/td[31]",
+        "start": 0,
+        "end": 2
+      },
+      "event_anchor": {
+        "xpath": "/html/body/div[382]/table/tr[18]/td[3]",
+        "start": 0,
+        "end": 13
+      },
+      "scope_context": {
+        "xpath": "/html/body/div[381]",
+        "start": 0,
+        "end": 86
+      },
+      "unit_context": {
+        "xpath": "/html/body/div[382]/table/tr[2]/td[1]",
+        "start": 0,
+        "end": 41
+      },
+      "entity_scope_context": {
+        "xpath": "/html/body/div[381]",
+        "start": 0,
+        "end": 40
+      },
+      "column_context": {
+        "xpath": "/html/body/div[382]/table/tr[4]/td[22]",
+        "start": 0,
+        "end": 5
+      },
+      "period_context": {
+        "xpath": "/html/body/div[382]/table/tr[2]/td[14]",
+        "start": 0,
+        "end": 31
+      },
+      "year_context": {
+        "xpath": "/html/body/div[382]/table/tr[5]/td[1]",
+        "start": 0,
+        "end": 4
+      },
+      "date_context": {
+        "xpath": "/html/body/div[382]/table/tr[18]/td[1]",
+        "start": 0,
+        "end": 10
+      }
+    },
+    "same_row_field": "event_anchor",
+    "period_column_group": true
+  },
+  "0000020286-21-000013": {
+    "filing": {
+      "form": "10-K",
+      "reportDate": "2020-12-31",
+      "filingDate": "2021-02-25",
+      "accessionNumber": "0000020286-21-000013",
+      "primaryDocument": "cinf-20201231.htm",
+      "acceptanceDateTime": "2021-02-25T14:20:12.000Z",
+      "cik": 20286,
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028621000013/cinf-20201231.htm"
+    },
+    "submissions_url": "https://data.sec.gov/submissions/CIK0000020286.json",
+    "sha256": "9683c6f43728b100e39ad645754fe197e22205fc3c2f12039db66c751cfc950e",
+    "table_xpath": "/html/body/div[1114]/table",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/div[1114]/table/tr[18]/td[17]",
+        "start": 0,
+        "end": 2
+      },
+      "event_anchor": {
+        "xpath": "/html/body/div[1114]/table/tr[18]/td[3]",
+        "start": 0,
+        "end": 13
+      },
+      "scope_context": {
+        "xpath": "/html/body/div[1113]",
+        "start": 0,
+        "end": 27
+      },
+      "unit_context": {
+        "xpath": "/html/body/div[1114]/table/tr[2]/td[1]",
+        "start": 0,
+        "end": 41
+      },
+      "entity_scope_context": {
+        "xpath": "/html/body/div[1073]",
+        "start": 0,
+        "end": 40
+      },
+      "column_context": {
+        "xpath": "/html/body/div[1114]/table/tr[4]/td[10]",
+        "start": 0,
+        "end": 5
+      },
+      "period_context": {
+        "xpath": "/html/body/div[1114]/table/tr[5]/td[1]",
+        "start": 0,
+        "end": 4
+      },
+      "date_context": {
+        "xpath": "/html/body/div[1114]/table/tr[18]/td[1]",
+        "start": 0,
+        "end": 10
+      }
+    },
+    "same_row_field": "event_anchor",
+    "period_column_group": false
+  },
+  "0000865058-20-000051": {
+    "filing": {
+      "form": "10-Q",
+      "reportDate": "2020-09-30",
+      "filingDate": "2020-11-13",
+      "accessionNumber": "0000865058-20-000051",
+      "primaryDocument": "nsec-20200930.htm",
+      "acceptanceDateTime": "2020-11-13T22:02:51.000Z",
+      "cik": 865058,
+      "url": "https://www.sec.gov/Archives/edgar/data/865058/000086505820000051/nsec-20200930.htm"
+    },
+    "submissions_url": "https://data.sec.gov/submissions/CIK0000865058.json",
+    "sha256": "3e2db04a5f84c9d840015318cc52579b1c89e5906d9b9cb94fee223f9854a93d",
+    "table_xpath": "/html/body/div[585]/table",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/div[585]/table/tr[21]/td[3]",
+        "start": 0,
+        "end": 6
+      },
+      "event_anchor": {
+        "xpath": "/html/body/div[585]/table/tr[21]/td[1]",
+        "start": 0,
+        "end": 20
+      },
+      "event_definition": {
+        "xpath": "/html/body/div[586]",
+        "start": 617,
+        "end": 643
+      },
+      "scope_context": {
+        "xpath": "/html/body/div[584]",
+        "start": 203,
+        "end": 265
+      },
+      "unit_context": {
+        "xpath": "/html/body/div[585]/table/tr[3]/td[1]",
+        "start": 0,
+        "end": 16
+      },
+      "entity_scope_context": {
+        "xpath": "/html/body/div[584]",
+        "start": 150,
+        "end": 161
+      },
+      "column_context": {
+        "xpath": "/html/body/div[585]/table/tr[3]/td[3]",
+        "start": 0,
+        "end": 21
+      },
+      "period_context": {
+        "xpath": "/html/body/div[585]/table/tr[2]/td[1]",
+        "start": 0,
+        "end": 44
+      }
+    },
+    "same_row_field": "event_anchor",
+    "period_column_group": true
+  },
+  "0000865058-21-000010": {
+    "filing": {
+      "form": "10-K",
+      "reportDate": "2020-12-31",
+      "filingDate": "2021-03-19",
+      "accessionNumber": "0000865058-21-000010",
+      "primaryDocument": "nsec-20201231.htm",
+      "acceptanceDateTime": "2021-03-19T20:16:24.000Z",
+      "cik": 865058,
+      "url": "https://www.sec.gov/Archives/edgar/data/865058/000086505821000010/nsec-20201231.htm"
+    },
+    "submissions_url": "https://data.sec.gov/submissions/CIK0000865058.json",
+    "sha256": "ea061a2ba4cc4777d82baf603782fd8debc0da52bcc29ab121232a5e315326e2",
+    "table_xpath": "/html/body/div[607]/table",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/div[607]/table/tr[21]/td[3]",
+        "start": 0,
+        "end": 6
+      },
+      "event_anchor": {
+        "xpath": "/html/body/div[607]/table/tr[21]/td[1]",
+        "start": 0,
+        "end": 20
+      },
+      "event_definition": {
+        "xpath": "/html/body/div[608]",
+        "start": 614,
+        "end": 640
+      },
+      "scope_context": {
+        "xpath": "/html/body/div[606]",
+        "start": 190,
+        "end": 252
+      },
+      "unit_context": {
+        "xpath": "/html/body/div[607]/table/tr[3]/td[1]",
+        "start": 0,
+        "end": 16
+      },
+      "entity_scope_context": {
+        "xpath": "/html/body/div[606]",
+        "start": 137,
+        "end": 148
+      },
+      "column_context": {
+        "xpath": "/html/body/div[607]/table/tr[3]/td[3]",
+        "start": 0,
+        "end": 21
+      },
+      "period_context": {
+        "xpath": "/html/body/div[607]/table/tr[2]/td[1]",
+        "start": 0,
+        "end": 36
+      }
+    },
+    "same_row_field": "event_anchor",
+    "period_column_group": true
+  },
+  "0000913144-20-000117": {
+    "filing": {
+      "form": "10-Q",
+      "reportDate": "2020-09-30",
+      "filingDate": "2020-10-28",
+      "accessionNumber": "0000913144-20-000117",
+      "primaryDocument": "rnr-20200930.htm",
+      "acceptanceDateTime": "2020-10-28T20:23:51.000Z",
+      "cik": 913144,
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314420000117/rnr-20200930.htm"
+    },
+    "submissions_url": "https://data.sec.gov/submissions/CIK0000913144.json",
+    "sha256": "8ab7391c29ebdc52abfce272f61b194dc4d1ca41f266e87972c805dd6f00d612",
+    "table_xpath": "/html/body/div[423]/table",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/div[423]/table/tr[5]/td[4]",
+        "start": 0,
+        "end": 9
+      },
+      "event_anchor": {
+        "xpath": "/html/body/div[423]/table/tr[3]/td[3]",
+        "start": 0,
+        "end": 15
+      },
+      "scope_context": {
+        "xpath": "/html/body/div[423]/table/tr[5]/td[2]",
+        "start": 0,
+        "end": 39
+      },
+      "unit_context": {
+        "xpath": "/html/body/div[423]/table/tr[4]/td[2]",
+        "start": 0,
+        "end": 14
+      },
+      "currency_context": {
+        "xpath": "/html/body/div[423]/table/tr[5]/td[3]",
+        "start": 0,
+        "end": 1
+      },
+      "entity_scope_context": {
+        "xpath": "/html/body/div[422]",
+        "start": 144,
+        "end": 177
+      },
+      "column_context": {
+        "xpath": "/html/body/div[423]/table/tr[3]/td[3]",
+        "start": 0,
+        "end": 15
+      },
+      "period_context": {
+        "xpath": "/html/body/div[423]/table/tr[3]/td[2]",
+        "start": 0,
+        "end": 37
+      }
+    },
+    "same_row_field": "scope_context",
+    "period_column_group": false
+  },
+  "0000913144-21-000029": {
+    "filing": {
+      "form": "10-K",
+      "reportDate": "2020-12-31",
+      "filingDate": "2021-02-05",
+      "accessionNumber": "0000913144-21-000029",
+      "primaryDocument": "rnr-20201231.htm",
+      "acceptanceDateTime": "2021-02-05T21:23:28.000Z",
+      "cik": 913144,
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314421000029/rnr-20201231.htm"
+    },
+    "submissions_url": "https://data.sec.gov/submissions/CIK0000913144.json",
+    "sha256": "01695cee256e0b4014e2de0d8495e3df9e06038622b86c0f302cf4c6cd2850b0",
+    "table_xpath": "/html/body/div[1059]/table",
+    "spans": {
+      "text": {
+        "xpath": "/html/body/div[1059]/table/tr[5]/td[4]",
+        "start": 0,
+        "end": 9
+      },
+      "event_anchor": {
+        "xpath": "/html/body/div[1059]/table/tr[3]/td[3]",
+        "start": 0,
+        "end": 46
+      },
+      "scope_context": {
+        "xpath": "/html/body/div[1059]/table/tr[5]/td[2]",
+        "start": 0,
+        "end": 39
+      },
+      "unit_context": {
+        "xpath": "/html/body/div[1059]/table/tr[4]/td[2]",
+        "start": 0,
+        "end": 14
+      },
+      "currency_context": {
+        "xpath": "/html/body/div[1059]/table/tr[5]/td[3]",
+        "start": 0,
+        "end": 1
+      },
+      "entity_scope_context": {
+        "xpath": "/html/body/div[1058]",
+        "start": 157,
+        "end": 190
+      },
+      "column_context": {
+        "xpath": "/html/body/div[1059]/table/tr[3]/td[3]",
+        "start": 0,
+        "end": 46
+      },
+      "period_context": {
+        "xpath": "/html/body/div[1059]/table/tr[3]/td[2]",
+        "start": 0,
+        "end": 28
+      },
+      "event_definition": {
+        "xpath": "/html/body/div[1064]",
+        "start": 3,
+        "end": 89
+      }
+    },
+    "same_row_field": "scope_context",
+    "period_column_group": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-12-03T19:33:37.904887+00:00",
+  "sha256": {
+    "selection.md": "ae80916fcee2254640c0c6a50151dcee7fe67f5e5b63d8476203b5cb55bf60d9",
+    "source-pack.json": "597c0bd439b55f2328a37665ce80f0045325e0d47b55ef7ad3b7859759675bee",
+    "source-proof.json": "3a12ebbc321206988ab147718970523f8ae1e03c3fba6f8bb187f4829c6d6b84",
+    "reference.json": "6cece102d9618214c6fd86a457643b24e89afcce039feceafd7c5edac1959491",
+    "verify_sources.py": "226f0ec3ef7321a6461938f29ca8fc3c856eef5178bb7cee8e9a8ba5e89f8ca0",
+    "source-notes.md": "588f1b53c215257194d650b4b9693b2cc99ca5130a6ebd2cb64c0ed50db1f0cc"
+  },
+  "method_access": "Source selector did not inspect the method, its author, predictions or scores while selecting, assembling or labeling."
+}

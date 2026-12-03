@@ -21,6 +21,23 @@ The audit starts at the NHC's 2022-09-28 19:10 UTC public update and stops befor
 
 An attached release uses the acceptance time of its 8-K for this replay. The lead is the difference between SEC acceptance timestamps. Other publication channels and delivery delay fall outside the measurement. HCI's November exhibit expressly refers to views disclosed in October, before the earliest qualifying HCI accession in this inventory. [HCI earnings release](https://www.sec.gov/Archives/edgar/data/1400810/000095017022023268/hci-ex99_1.htm)
 
+## When three alerts hide a missing estimate
+
+We replayed four ways to read the same three filings. Each 8-K had a primary form and one press release. An alert required the storm name. A separate source check identified the document and text block containing one financial observation for each filing. Routing used document roles and the name search. The source judgments were used only to score what the reader could reach. [Decisions for each 8-K](coverage.json)
+
+| Order of reading | HTML documents read | Original HTML bytes | Filings flagged | Filings where the selected evidence document was read |
+|---|---:|---:|---:|---:|
+| Primary form only | 3 | 149,242 | 1 | 0 |
+| Primary first, stop if it names Ian | 5 | 1,898,341 | 3 | 2 |
+| Press releases first, read the primary if none names Ian | 3 | 1,759,145 | 3 | 3 |
+| Read the primary and every press release | 6 | 1,908,387 | 3 | 3 |
+
+Stopping at the first event mention skipped the October 11 release with Universal’s roughly $1bn estimate. Reading the releases first retained all three selected evidence documents while reading **7.8% fewer HTML bytes** than reading everything. The largest release accounts for most of the bytes. A reduction from six documents to three therefore says little about elapsed time. The byte counts exclude index pages, compression, caches and connection overhead.
+
+Even when all six documents were read, only two of the three selected observations lay inside a block matched by the name search. Universal’s October 11 estimate appeared one paragraph after a match. This retrospective test covers three relevant filings from two insurers during Ian. It measures access to evidence. Identifying which number in a paragraph is an attributable loss still requires a separate check. [October 11 primary form](https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/uve-20221011.htm) · [Press release and estimate](https://www.sec.gov/Archives/edgar/data/891166/000089116622000107/hurricaneianupdate.htm)
+
+Run `python coverage.py --check` from this directory to reproduce the table. Add `--raw-dir PATH_TO_ARCHIVE` to recheck the six document fingerprints, search every original HTML block and locate the selected quotations.
+
 ## Reproduce the inventory
 
 [Inventory](inventory.json) preserves the scoped accession list and original submission hashes. [Source review](source-review.json) records the retrieved index and document hashes, the item-level decisions, and the supporting quotes. To reselect accession membership, run `inventory.py` with the original SEC submission JSON files in a directory, or supply an identifying SEC User-Agent with contact information to retrieve a fresh copy. The fresh source bytes can change when newer filings enter the submission history.
