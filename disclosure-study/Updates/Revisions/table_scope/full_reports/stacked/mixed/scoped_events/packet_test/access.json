@@ -1,0 +1,61 @@
+{
+  "total_cards": 57,
+  "positive_filing_dates": 8,
+  "definition": "First card containing the annotated dollar string in the original paragraph or table row. A row can contain several identically valued cells. The count measures access to a source location, not the identity of the financial measure.",
+  "hit_counts_within_shown_order": {
+    "1": 3,
+    "3": 6,
+    "5": 7,
+    "8": 8
+  },
+  "filings": [
+    {
+      "id": "EV01",
+      "side": "before",
+      "accession": "0000230557-21-000033",
+      "first_card": 2
+    },
+    {
+      "id": "EV01",
+      "side": "after",
+      "accession": "0000230557-22-000006",
+      "first_card": 6
+    },
+    {
+      "id": "EV04",
+      "side": "before",
+      "accession": "0000086312-21-000042",
+      "first_card": 2
+    },
+    {
+      "id": "EV04",
+      "side": "after",
+      "accession": "0000086312-22-000013",
+      "first_card": 2
+    },
+    {
+      "id": "EV05",
+      "side": "before",
+      "accession": "0001095073-21-000035",
+      "first_card": 1
+    },
+    {
+      "id": "EV05",
+      "side": "after",
+      "accession": "0001095073-22-000005",
+      "first_card": 1
+    },
+    {
+      "id": "EV06",
+      "side": "before",
+      "accession": "0000080661-22-000080",
+      "first_card": 5
+    },
+    {
+      "id": "EV06",
+      "side": "after",
+      "accession": "0000080661-23-000006",
+      "first_card": 1
+    }
+  ]
+}

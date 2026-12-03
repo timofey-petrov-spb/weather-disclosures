@@ -1,0 +1,92 @@
+{
+  "model": {
+    "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "runtime": "llama.cpp b12969",
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 630,
+    "context": 16384
+  },
+  "readings": [
+    {
+      "id": "EV01",
+      "model_reply": "{\n  \"status\": \"review\",\n  \"before\": null,\n  \"after\": null,\n  \"reason\": \"The provided packet does not contain any loss figures or amounts for the given insurer and hurricane. The packet only contains financial statements and explanations of catastrophe losses, but no standalone loss figures.\"\n}",
+      "finish_reason": "stop",
+      "validation_error": null,
+      "decision": {
+        "status": "review",
+        "before": null,
+        "after": null,
+        "reason": "The provided packet does not contain any loss figures or amounts for the given insurer and hurricane. The packet only contains financial statements and explanations of catastrophe losses, but no standalone loss figures.",
+        "id": "EV01"
+      }
+    },
+    {
+      "id": "EV02",
+      "model_reply": "{\n  \"status\": \"review\",\n  \"before\": {\n    \"card\": 1,\n    \"amount\": \"$104 million\",\n    \"scale\": 1000000000,\n    \"basis\": \"gross\",\n    \"quote\": \"The Company recorded catastrophe losses net of reinsurance of approximately $104 million, $64 million, and $53 million in 2021, 2020, and 2019, respectively. Catastrophe losses due to events that occurred in 2021 totaled approximately $109 million, with no reinsurance benefits used for these losses, resulting primarily from the deep freeze and other extreme weather events in Texas and Oklahoma, rainstorms, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. These losses were partially offset by favorable development of approximately $5 million on prior years' catastrophe losses.\"\n  },\n  \"after\": {\n    \"card\": 1,\n    \"amount\": \"$104 million\",\n    \"scale\": 1000000000,\n    \"basis\": \"gross\",\n    \"quote\": \"The Company recorded catastrophe losses net of reinsurance of approximately $104 million, $64 million, and $53 million in 2021, 2020, and 2019, respectively. Catastrophe losses due to events that occurred in 2021 totaled approximately $109 million, with no reinsurance benefits used for these losses, resulting primarily from the deep freeze and other extreme weather events in Texas and Oklahoma, rainstorms, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. These losses were partially offset by favorable development of approximately $5 million on prior years' catastrophe losses.\"\n  },\n  \"reason\": \"The amount and basis remain the same, indicating no change in the reported figures.\"\n}",
+      "finish_reason": "stop",
+      "validation_error": "abstention with numerical fields",
+      "decision": {
+        "id": "EV02",
+        "status": "review",
+        "before": null,
+        "after": null,
+        "reason": "Literal evidence gate failed."
+      }
+    },
+    {
+      "id": "EV03",
+      "model_reply": "{\n  \"status\": \"review\",\n  \"before\": null,\n  \"after\": null,\n  \"reason\": \"The provided packet does not contain any loss figures or amounts for the given insurer and event.\"\n}",
+      "finish_reason": "stop",
+      "validation_error": null,
+      "decision": {
+        "status": "review",
+        "before": null,
+        "after": null,
+        "reason": "The provided packet does not contain any loss figures or amounts for the given insurer and event.",
+        "id": "EV03"
+      }
+    },
+    {
+      "id": "EV04",
+      "model_reply": "{\n  \"status\": \"review\",\n  \"before\": {\n    \"card\": 1,\n    \"amount\": \"425\",\n    \"scale\": 1000,\n    \"basis\": \"gross\",\n    \"quote\": \"60 \u2014 Hurricane Ida | 425 | n/a | 425 | n/a | 425 | n/a\"\n  },\n  \"after\": {\n    \"card\": 1,\n    \"amount\": \"417\",\n    \"scale\": 1000,\n    \"basis\": \"gross\",\n    \"quote\": \"60 \u2014 Hurricane Ida | 417 | n/a | n/a | 417 | n/a | n/a\"\n  },\n  \"reason\": \"The amount of Hurricane Ida losses has decreased from $425 million in the 2021 quarter to $417 million in the 2021 quarter.\"\n}",
+      "finish_reason": "stop",
+      "validation_error": "abstention with numerical fields",
+      "decision": {
+        "id": "EV04",
+        "status": "review",
+        "before": null,
+        "after": null,
+        "reason": "Literal evidence gate failed."
+      }
+    },
+    {
+      "id": "EV05",
+      "model_reply": "{\n  \"status\": \"review\",\n  \"before\": null,\n  \"after\": null,\n  \"reason\": \"The provided data does not contain the required information for a valid observation pair.\"\n}",
+      "finish_reason": "stop",
+      "validation_error": null,
+      "decision": {
+        "status": "review",
+        "before": null,
+        "after": null,
+        "reason": "The provided data does not contain the required information for a valid observation pair.",
+        "id": "EV05"
+      }
+    },
+    {
+      "id": "EV06",
+      "model_reply": "{\n  \"status\": \"review\",\n  \"before\": {\n    \"card\": 1,\n    \"amount\": \"$785,000,000\",\n    \"scale\": 1000000000,\n    \"basis\": \"gross\",\n    \"quote\": \"The comprehensive loss for the third quarter 2022 was $785 million greater than the comprehensive loss incurred in the third quarter 2021, due to the significant decline in the market value of our fixed-maturity securities, reflecting higher interest rates and wider credit spreads over the last 1\"\n  },\n  \"after\": {\n    \"card\": 1,\n    \"amount\": \"$785,000,000\",\n    \"scale\": 1000000000,\n    \"basis\": \"gross\",\n    \"quote\": \"The comprehensive loss for the third quarter 2022 was $785 million greater than the comprehensive loss incurred in the third quarter 2021, due to the significant decline in the market value of our fixed-maturity securities, reflecting higher interest rates and wider credit spreads over the last 1\"\n  },\n  \"reason\": \"The comprehensive loss for the third quarter 2022 was $785 million greater than the comprehensive loss incurred in the third quarter 2021, due to the significant decline in the market value of our fixed-maturity securities, reflecting higher interest rates and wider credit spreads over the last 1\"\n}",
+      "finish_reason": "stop",
+      "validation_error": "abstention with numerical fields",
+      "decision": {
+        "id": "EV06",
+        "status": "review",
+        "before": null,
+        "after": null,
+        "reason": "Literal evidence gate failed."
+      }
+    }
+  ]
+}

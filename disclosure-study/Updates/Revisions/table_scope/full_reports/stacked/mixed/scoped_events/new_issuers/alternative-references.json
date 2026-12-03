@@ -1,0 +1,25 @@
+[
+  {
+    "id": "EV01",
+    "alternatives": [
+      {
+        "basis": "net",
+        "before_usd": 43000000,
+        "after_usd": 41000000,
+        "precision": "explicitly approximate annual narrative; same series as table"
+      },
+      {
+        "basis": "gross",
+        "before_usd": 54000000,
+        "after_usd": 53400000,
+        "precision": "annual table; separate gross measure"
+      },
+      {
+        "basis": "gross",
+        "before_usd": 54000000,
+        "after_usd": 53000000,
+        "precision": "annual narrative; separate gross measure"
+      }
+    ]
+  }
+]

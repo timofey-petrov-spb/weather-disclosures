@@ -1,0 +1,114 @@
+{
+  "local_proposal_with_quote_check": {
+    "pairs": 6,
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 4,
+      "correctly_withheld": 2
+    },
+    "cases": [
+      {
+        "id": "EV01",
+        "issuer": "Selective Insurance Group, Inc.",
+        "outcome": "missed",
+        "claim": null
+      },
+      {
+        "id": "EV02",
+        "issuer": "Mercury General Corporation",
+        "outcome": "correctly_withheld",
+        "claim": null
+      },
+      {
+        "id": "EV03",
+        "issuer": "Greenlight Capital Re, Ltd.",
+        "outcome": "correctly_withheld",
+        "claim": null
+      },
+      {
+        "id": "EV04",
+        "issuer": "The Travelers Companies, Inc.",
+        "outcome": "missed",
+        "claim": null
+      },
+      {
+        "id": "EV05",
+        "issuer": "Everest Re Group, Ltd.",
+        "outcome": "missed",
+        "claim": null
+      },
+      {
+        "id": "EV06",
+        "issuer": "The Progressive Corporation",
+        "outcome": "missed",
+        "claim": null
+      }
+    ]
+  },
+  "assisted_packet_reading": {
+    "pairs": 6,
+    "counts": {
+      "exact": 3,
+      "wrong": 0,
+      "missed": 1,
+      "correctly_withheld": 2
+    },
+    "cases": [
+      {
+        "id": "EV01",
+        "issuer": "Selective Insurance Group, Inc.",
+        "outcome": "exact",
+        "claim": {
+          "basis": "net",
+          "before_usd": 43000000,
+          "after_usd": 41500000,
+          "delta_usd": -1500000,
+          "status": "revised"
+        }
+      },
+      {
+        "id": "EV02",
+        "issuer": "Mercury General Corporation",
+        "outcome": "correctly_withheld",
+        "claim": null
+      },
+      {
+        "id": "EV03",
+        "issuer": "Greenlight Capital Re, Ltd.",
+        "outcome": "correctly_withheld",
+        "claim": null
+      },
+      {
+        "id": "EV04",
+        "issuer": "The Travelers Companies, Inc.",
+        "outcome": "exact",
+        "claim": {
+          "basis": "net",
+          "before_usd": 425000000,
+          "after_usd": 417000000,
+          "delta_usd": -8000000,
+          "status": "revised"
+        }
+      },
+      {
+        "id": "EV05",
+        "issuer": "Everest Re Group, Ltd.",
+        "outcome": "missed",
+        "claim": null
+      },
+      {
+        "id": "EV06",
+        "issuer": "The Progressive Corporation",
+        "outcome": "exact",
+        "claim": {
+          "basis": "net",
+          "before_usd": 200000000,
+          "after_usd": 200000000,
+          "delta_usd": 0,
+          "status": "repeated"
+        }
+      }
+    ]
+  }
+}

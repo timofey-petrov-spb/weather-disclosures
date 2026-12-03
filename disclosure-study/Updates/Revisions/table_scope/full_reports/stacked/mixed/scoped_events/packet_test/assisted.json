@@ -1,0 +1,80 @@
+[
+  {
+    "id": "EV01",
+    "status": "revised",
+    "reason": "Selective reported $43 million of third-quarter 2021 Ida losses after its Property Catastrophe Excess of Loss Treaty. Its year-end company hurricane table lists the 2021 Ida net loss as $41.5 million. The annual narrative confirms the same treaty and gives an approximate figure.",
+    "before": {
+      "card": 2,
+      "amount": "43",
+      "scale": 1000000,
+      "basis": "net",
+      "quote": "$54 million of gross losses from Hurricane Ida, and $43 million of net losses, after factoring in the retention benefit from our Property Catastrophe Excess of Loss Treaty"
+    },
+    "after": {
+      "card": 6,
+      "amount": "41.5",
+      "scale": 1000000,
+      "basis": "net",
+      "quote": "Hurricane Ida | 53.4 | 41.5 | 2021"
+    }
+  },
+  {
+    "id": "EV02",
+    "status": "review",
+    "reason": "Mercury includes Ida with wildfires and other weather events in both the September and December 2021 company totals. Both reports disclose that the losses drew no treaty benefits, but neither gives Ida's individual loss.",
+    "before": null,
+    "after": null
+  },
+  {
+    "id": "EV03",
+    "status": "review",
+    "reason": "Greenlight combines Ida with other events in both the third-quarter and full-year 2021 catastrophe figures. Its net incurred-loss tables give changes by line of business that include other causes. Neither report isolates an Ida loss on a matching basis.",
+    "before": null,
+    "after": null
+  },
+  {
+    "id": "EV04",
+    "status": "revised",
+    "reason": "Travelers reports estimated ultimate company losses for Ida of $425 million at September 30, 2021 and $417 million at December 31, 2021. Both tables label the dollar amounts in millions, before tax and net of reinsurance.",
+    "before": {
+      "card": 2,
+      "amount": "425",
+      "scale": 1000000,
+      "basis": "net",
+      "quote": "60 — Hurricane Ida | 425 | n/a | 425 | n/a | 425 | n/a"
+    },
+    "after": {
+      "card": 2,
+      "amount": "417",
+      "scale": 1000000,
+      "basis": "net",
+      "quote": "60 — Hurricane Ida | 417 | n/a | n/a | 417 | n/a | n/a"
+    }
+  },
+  {
+    "id": "EV05",
+    "status": "review",
+    "reason": "Everest separately identifies Ida in the September and December 2021 amounts. The September $463.0 million and December $460.0 million are consistent with the sum of the smaller figures in each report, but the cards do not establish whether these losses are gross or net of reinsurance.",
+    "before": null,
+    "after": null
+  },
+  {
+    "id": "EV06",
+    "status": "repeated",
+    "reason": "Progressive's Property business retained $200 million of Ian losses including allocated loss adjustment expenses in the third quarter of 2022. The quarter identifies $175 million of losses and $25 million of expenses retained after its occurrence excess of loss coverage. The 2022 annual report confirms $200 million retained on that same program, all attributable to Ian.",
+    "before": {
+      "card": 5,
+      "amount": "200",
+      "scale": 1000000,
+      "basis": "net",
+      "quote": "Hurricane Ian and our Property business retained $200 million of losses and allocated loss adjustment expenses."
+    },
+    "after": {
+      "card": 1,
+      "amount": "200",
+      "scale": 1000000,
+      "basis": "net",
+      "quote": "During 2022, we retained $200 million, and ceded $800 million, of losses and ALAE under the occurrence excess of loss reinsurance program, all related to Hurricane Ian."
+    }
+  }
+]

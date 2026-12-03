@@ -1,0 +1,50 @@
+[
+  {
+    "id": "EV01",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 43000000,
+    "after_usd": 41500000,
+    "reason": "Ida losses after the same Property Catastrophe Excess of Loss Treaty. The annual table gives net $41.5m as of Dec. 31; MD&A separately rounds it to approximately $41m. Gross is reported separately ($54m in Q3, $53.4m in the annual table); it is not the selected net measure."
+  },
+  {
+    "id": "EV02",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The two current-event catastrophe totals pool Ida, freezes and other weather losses. The company separately gives net all-event losses after prior-year development and does not isolate a comparable Ida-only loss."
+  },
+  {
+    "id": "EV03",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "Third-quarter catastrophe losses and annual contribution to underwriting loss both include multiple events. The property line also pools Ida with other losses. The separate issuer-wide net underwriting result is not the Ida loss."
+  },
+  {
+    "id": "EV04",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 425000000,
+    "after_usd": 417000000,
+    "reason": "2021 accident-year Hurricane Ida losses incurred, nine months through September and year through December. The matched columns report millions before tax and after reinsurance excluding the unallocated underlying aggregate treaties. Estimated ultimate and prior-period columns are separate."
+  },
+  {
+    "id": "EV05",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 463000000,
+    "after_usd": 460000000,
+    "reason": "Consolidated current-year catastrophe losses within incurred losses and loss-adjustment expenses. Interim $5,571.9m all-event incurred agrees to the net reserve roll-forward, and annual total to the consolidated net incurred note. Individual Insurance and Reinsurance segment storm figures are subsets."
+  },
+  {
+    "id": "EV06",
+    "status": "repeated",
+    "basis": "net",
+    "before_usd": 200000000,
+    "after_usd": 200000000,
+    "reason": "Property business retained losses plus allocated loss-adjustment expenses under its per-occurrence excess-of-loss reinsurance program. The quarter separately reconciles the $200m to $175m loss and $25m allocated expenses. The annual statement explicitly repeats the retained figure and gives the ceded amount separately; it does not give a comparable consolidated loss across vehicle and property businesses."
+  }
+]

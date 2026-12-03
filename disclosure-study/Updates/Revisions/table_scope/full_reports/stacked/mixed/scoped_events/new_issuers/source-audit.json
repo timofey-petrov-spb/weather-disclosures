@@ -1,0 +1,530 @@
+[
+  {
+    "id": "EV01",
+    "side": "before",
+    "cik": 230557,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000230557.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[315]",
+        "start": 382,
+        "stop": 393,
+        "text": "$43 million"
+      },
+      {
+        "role": "attribution and gross contrast",
+        "xpath": "/html/body/div[315]",
+        "start": 330,
+        "stop": 407,
+        "text": "$54 million of gross losses from Hurricane Ida, and $43 million of net losses"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/div[315]",
+        "start": 432,
+        "stop": 501,
+        "text": "retention benefit from our Property Catastrophe Excess of Loss Treaty"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[315]",
+        "start": 281,
+        "stop": 321,
+        "text": "Catastrophe losses in Third Quarter 2021"
+      }
+    ],
+    "display_value": "43",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "EV01",
+    "side": "after",
+    "cik": 230557,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000230557.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table and rounded narrative",
+    "support": [
+      {
+        "role": "rounded narrative",
+        "xpath": "/html/body/div[1131]",
+        "start": 247,
+        "stop": 258,
+        "text": "$41 million"
+      },
+      {
+        "role": "attribution and gross contrast",
+        "xpath": "/html/body/div[1131]",
+        "start": 184,
+        "stop": 258,
+        "text": "$53 million from Hurricane Ida, or net losses of approximately $41 million"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/div[1131]",
+        "start": 298,
+        "stop": 357,
+        "text": "benefit from our Property Catastrophe Excess of Loss Treaty"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[1131]",
+        "start": 132,
+        "stop": 158,
+        "text": "Catastrophe losses in 2021"
+      },
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[1334]/table/tr[5]/td[5]",
+        "start": 0,
+        "stop": 4,
+        "text": "41.5"
+      },
+      {
+        "role": "event",
+        "xpath": "/html/body/div[1334]/table/tr[5]/td[1]",
+        "start": 0,
+        "stop": 13,
+        "text": "Hurricane Ida"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/div[1334]/table/tr[2]/td[5]",
+        "start": 0,
+        "stop": 8,
+        "text": "Net Loss"
+      },
+      {
+        "role": "unit",
+        "xpath": "/html/body/div[1334]/table/tr[2]/td[1]",
+        "start": 3,
+        "stop": 14,
+        "text": "in millions"
+      },
+      {
+        "role": "year",
+        "xpath": "/html/body/div[1334]/table/tr[5]/td[7]",
+        "start": 0,
+        "stop": 4,
+        "text": "2021"
+      },
+      {
+        "role": "as of",
+        "xpath": "/html/body/div[1335]",
+        "start": 71,
+        "stop": 94,
+        "text": "as of December 31, 2021"
+      },
+      {
+        "role": "net exclusions",
+        "xpath": "/html/body/div[1336]",
+        "start": 1,
+        "stop": 87,
+        "text": "Net loss does not include reinstatement premiums, taxes, or flood claims handling fees"
+      },
+      {
+        "role": "gross alternative",
+        "xpath": "/html/body/div[1334]/table/tr[5]/td[3]",
+        "start": 0,
+        "stop": 4,
+        "text": "53.4"
+      }
+    ],
+    "display_value": "41.5",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "EV02",
+    "side": "before",
+    "cik": 64996,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000064996.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "current-year basket",
+        "xpath": "/html/body/div[249]",
+        "start": 281,
+        "stop": 306,
+        "text": "approximately $91 million"
+      },
+      {
+        "role": "storm and footprint",
+        "xpath": "/html/body/div[249]",
+        "start": 504,
+        "stop": 558,
+        "text": "the impact of Hurricane Ida in New Jersey and New York"
+      },
+      {
+        "role": "scope",
+        "xpath": "/html/body/div[249]",
+        "start": 389,
+        "stop": 455,
+        "text": "deep freeze and other extreme weather events in Texas and Oklahoma"
+      }
+    ]
+  },
+  {
+    "id": "EV02",
+    "side": "after",
+    "cik": 64996,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000064996.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "current-year basket",
+        "xpath": "/html/body/div[191]",
+        "start": 221,
+        "stop": 247,
+        "text": "approximately $109 million"
+      },
+      {
+        "role": "storm and footprint",
+        "xpath": "/html/body/div[191]",
+        "start": 457,
+        "stop": 511,
+        "text": "the impact of Hurricane Ida in New Jersey and New York"
+      },
+      {
+        "role": "other losses",
+        "xpath": "/html/body/div[191]",
+        "start": 398,
+        "stop": 451,
+        "text": "rainstorms, wildfires and winter storms in California"
+      }
+    ]
+  },
+  {
+    "id": "EV03",
+    "side": "before",
+    "cik": 1385613,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001385613.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "basket",
+        "xpath": "/html/body/div[382]",
+        "start": 157,
+        "stop": 263,
+        "text": "$25.9 million, principally from Hurricane Ida, the European floods and hailstorms, and South African riots"
+      },
+      {
+        "role": "business metric",
+        "xpath": "/html/body/div[382]",
+        "start": 19,
+        "stop": 82,
+        "text": "underwriting loss for the three months ended September 30, 2021"
+      }
+    ]
+  },
+  {
+    "id": "EV03",
+    "side": "after",
+    "cik": 1385613,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001385613.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "basket",
+        "xpath": "/html/body/div[1315]",
+        "start": 60,
+        "stop": 180,
+        "text": "including Hurricane Ida, winter storm Uri, the European floods and hailstorms, U.S.tornados, and the South African riots"
+      },
+      {
+        "role": "business metric",
+        "xpath": "/html/body/div[1315]",
+        "start": 193,
+        "stop": 231,
+        "text": "$32.7 million to the underwriting loss"
+      }
+    ]
+  },
+  {
+    "id": "EV04",
+    "side": "before",
+    "cik": 86312,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000086312.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[387]/table/tr[46]/td[8]",
+        "start": 0,
+        "stop": 3,
+        "text": "425"
+      },
+      {
+        "role": "event",
+        "xpath": "/html/body/div[387]/table/tr[46]/td[1]",
+        "start": 5,
+        "stop": 18,
+        "text": "Hurricane Ida"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[387]/table/tr[3]",
+        "start": 31,
+        "stop": 61,
+        "text": "Nine Months EndedSeptember 30,"
+      },
+      {
+        "role": "quantity",
+        "xpath": "/html/body/div[387]/table/tr[2]",
+        "start": 0,
+        "stop": 15,
+        "text": "Losses Incurred"
+      },
+      {
+        "role": "unit and basis",
+        "xpath": "/html/body/div[387]/table/tr[5]",
+        "start": 1,
+        "stop": 44,
+        "text": "in millions, pre-tax and net of reinsurance"
+      },
+      {
+        "role": "exception",
+        "xpath": "/html/body/div[389]",
+        "start": 143,
+        "stop": 208,
+        "text": "Underlying Property Aggregate Catastrophe Excess-of-Loss Treaties"
+      }
+    ],
+    "display_value": "425",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "EV04",
+    "side": "after",
+    "cik": 86312,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000086312.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[1077]/table/tr[41]/td[3]",
+        "start": 0,
+        "stop": 3,
+        "text": "417"
+      },
+      {
+        "role": "event",
+        "xpath": "/html/body/div[1077]/table/tr[41]/td[1]",
+        "start": 5,
+        "stop": 18,
+        "text": "Hurricane Ida"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[1077]/table/tr[2]",
+        "start": 80,
+        "stop": 103,
+        "text": "Year Ended December 31,"
+      },
+      {
+        "role": "quantity",
+        "xpath": "/html/body/div[1077]/table/tr[2]",
+        "start": 0,
+        "stop": 15,
+        "text": "Losses Incurred"
+      },
+      {
+        "role": "unit and basis",
+        "xpath": "/html/body/div[1077]/table/tr[3]",
+        "start": 1,
+        "stop": 44,
+        "text": "in millions, pre-tax and net of reinsurance"
+      },
+      {
+        "role": "exception",
+        "xpath": "/html/body/div[1079]",
+        "start": 143,
+        "stop": 208,
+        "text": "Underlying Property Aggregate Catastrophe Excess-of-Loss Treaties"
+      }
+    ],
+    "display_value": "417",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "EV05",
+    "side": "before",
+    "cik": 1095073,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001095073.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[2]/div[110]/p[3]",
+        "start": 662,
+        "stop": 692,
+        "text": "Hurricane Ida ($463.0 million)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[2]/div[110]/p[3]",
+        "start": 71,
+        "stop": 107,
+        "text": "nine months ended September 30, 2021"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/div[2]/div[44]/*[name()='ix:continuation']/*[name()='ix:nonnumeric']/table",
+        "start": 191,
+        "stop": 223,
+        "text": "Net reserves beginning of period"
+      },
+      {
+        "role": "amount reconciliation",
+        "xpath": "/html/body/div[2]/div[44]/*[name()='ix:continuation']/*[name()='ix:nonnumeric']/table",
+        "start": 326,
+        "stop": 365,
+        "text": "Total incurred losses and LAE 5,571,861"
+      },
+      {
+        "role": "loss accounting",
+        "xpath": "/html/body/div[2]/div[110]/p[3]",
+        "start": 0,
+        "stop": 62,
+        "text": "Incurred losses and LAE increased by 21.8% to $5,571.9 million"
+      }
+    ],
+    "display_value": "463.0",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "EV05",
+    "side": "after",
+    "cik": 1095073,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001095073.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[2]/div[143]/p[1]",
+        "start": 493,
+        "stop": 523,
+        "text": "Hurricane Ida ($460.0 million)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[2]/div[143]/p[1]",
+        "start": 416,
+        "stop": 471,
+        "text": "current year catastrophe losses of $1.1 billion in 2021"
+      },
+      {
+        "role": "net consolidated loss note",
+        "xpath": "/html/body/div[2]/div[388]/*[name()='ix:nonnumeric']/*[name()='ix:continuation']/table/tr[19]",
+        "start": 0,
+        "stop": 37,
+        "text": "Net incurred losses and LAE$7,391,253"
+      },
+      {
+        "role": "consolidated operating table",
+        "xpath": "/html/body/div[2]/div[137]/table/tr[14]",
+        "start": 0,
+        "stop": 52,
+        "text": "Incurred losses and loss adjustment expenses 7,391.3"
+      }
+    ],
+    "display_value": "460.0",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "EV06",
+    "side": "before",
+    "cik": 80661,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000080661.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[297]",
+        "start": 317,
+        "stop": 329,
+        "text": "$200 million"
+      },
+      {
+        "role": "segment and components",
+        "xpath": "/html/body/div[297]",
+        "start": 286,
+        "stop": 378,
+        "text": "our Property business retained $200 million of losses and allocated loss adjustment expenses"
+      },
+      {
+        "role": "reconciliation and event",
+        "xpath": "/html/body/div[325]",
+        "start": 73,
+        "stop": 153,
+        "text": "$175 million of losses and $25 million of ALAE incurred related to Hurricane Ian"
+      },
+      {
+        "role": "program",
+        "xpath": "/html/body/div[325]",
+        "start": 196,
+        "stop": 243,
+        "text": "under our per occurrence excess of loss program"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[325]",
+        "start": 20,
+        "stop": 45,
+        "text": "in the third quarter 2022"
+      }
+    ],
+    "display_value": "200",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "EV06",
+    "side": "after",
+    "cik": 80661,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000080661.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[121]",
+        "start": 574,
+        "stop": 586,
+        "text": "$200 million"
+      },
+      {
+        "role": "scope",
+        "xpath": "/html/body/div[121]",
+        "start": 562,
+        "stop": 610,
+        "text": "we retained $200 million, and ceded $800 million"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[121]",
+        "start": 549,
+        "stop": 560,
+        "text": "During 2022"
+      },
+      {
+        "role": "program and event",
+        "xpath": "/html/body/div[121]",
+        "start": 615,
+        "stop": 716,
+        "text": "losses and ALAE under the occurrence excess of loss reinsurance program, all related to Hurricane Ian"
+      }
+    ],
+    "display_value": "200",
+    "factor_to_usd": 1000000
+  }
+]

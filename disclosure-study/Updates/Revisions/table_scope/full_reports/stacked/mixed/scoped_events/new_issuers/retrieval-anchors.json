@@ -1,0 +1,112 @@
+[
+  {
+    "id": "EV01",
+    "side": "before",
+    "accession": "0000230557-21-000033",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[315]",
+        "needle": "$43 million",
+        "start": 382,
+        "end": 393
+      }
+    ]
+  },
+  {
+    "id": "EV01",
+    "side": "after",
+    "accession": "0000230557-22-000006",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[1334]/table/tr[5]",
+        "needle": "41.5",
+        "start": 17,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "id": "EV04",
+    "side": "before",
+    "accession": "0000086312-21-000042",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[387]/table/tr[46]",
+        "needle": "425",
+        "start": 25,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "id": "EV04",
+    "side": "after",
+    "accession": "0000086312-22-000013",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[1077]/table/tr[41]",
+        "needle": "417",
+        "start": 18,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "id": "EV05",
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[2]/div[107]/p[10]",
+        "needle": "$463.0 million",
+        "start": 675,
+        "end": 689
+      },
+      {
+        "unit_xpath": "/html/body/div[2]/div[110]/p[3]",
+        "needle": "$463.0 million",
+        "start": 677,
+        "end": 691
+      }
+    ]
+  },
+  {
+    "id": "EV05",
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[2]/div[143]/p[1]",
+        "needle": "$460.0 million",
+        "start": 508,
+        "end": 522
+      }
+    ]
+  },
+  {
+    "id": "EV06",
+    "side": "before",
+    "accession": "0000080661-22-000080",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[297]",
+        "needle": "$200 million",
+        "start": 317,
+        "end": 329
+      }
+    ]
+  },
+  {
+    "id": "EV06",
+    "side": "after",
+    "accession": "0000080661-23-000006",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[121]",
+        "needle": "$200 million",
+        "start": 574,
+        "end": 586
+      }
+    ]
+  }
+]

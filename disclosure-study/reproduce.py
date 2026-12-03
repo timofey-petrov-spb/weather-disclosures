@@ -233,6 +233,23 @@ def main():
                         print(f"Text and grouped dollar columns ({panel}): {scores['counts']['exact']} exact, "
                               f"{scores['counts']['wrong']} wrong, {scores['counts']['missed']} missed, "
                               f"{scores['review_queue']}/{scores['pairs']} in review.")
+                    event_scope = mixed / "scoped_events"
+                    if event_scope.is_dir():
+                        for rel, digest in load(event_scope / "archive-hashes.json").items():
+                            if hashlib.sha256((event_scope / rel).read_bytes()).hexdigest() != digest:
+                                raise ValueError(f"Different event-period experiment file: {rel}")
+                        for panel in ("laura", "reopened", "ipc_odyssey", "blue_james", "new_issuers"):
+                            scores = json.loads(run(event_scope / "run.py", panel, "--check"))["new"]
+                            c = scores["counts"]
+                            print(f"Event-period reader ({panel}): {c['exact']} exact, {c['wrong']} wrong, "
+                                  f"{c['missed']} missed, {scores['review_queue']}/{scores['pairs']} in review.")
+                        run(event_scope / "audit_readers.py", "--check")
+                        run(event_scope / "audit_readers.py", "--access", "--check")
+                        measures = json.loads(run(event_scope / "audit_measure.py", "--check"))["summary"]
+                        print(f"Separate packet reading: {measures['numerical_matches']}/{measures['eligible_pairs']} "
+                              f"matched the numbers; {measures['full_measure_matches']}/{measures['eligible_pairs']} "
+                              f"also matched the financial measure, and {measures['controls_correctly_withheld']}/"
+                              f"{measures['controls']} pooled pairs were withheld.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "selection.md": "8ca3ed1a9afcb9c764f1f480159ce18b2a3eddb6750bb2e2bb4fd367c2c8cde6",
+    "source-pack.json": "e63049faa5a5960c0ee178f03acfe85894368adff25f09432de2064714e896f6",
+    "reference.json": "623296a1608d7f0d07a6a8dcf8cf3eefe8e257678181caaa2bb137e3e5f66bdc",
+    "source-audit.json": "1fff6a70b5443e98bf23b839bae6c17caba97c56a6a8f3bc207ee7eace8c7cc6",
+    "alternative-references.json": "1a6b354142e7bb959f47b470c042018ec4d0b3d63e2e23ac06b95dcb0379970a",
+    "screening-log.json": "dd3db0cd4ff745573277859c568863159fe19aaa01a70b47dc041b579f2374e9",
+    "prior-overlap.json": "1b293c5bcca0a6d28fadba3fe9b25cb17c1c11d146df4c3488a3cc95f7a1a316",
+    "source-notes.md": "64ade81da64c2661c552b96f0f7b22e66b946c5cd3f2d5b4894ad6010edb6803",
+    "retrieval-anchors.json": "6437c8e7cc3f2fa7a18c20db4a28cb658b74d0aa7f9d29db7463207a2d1025f6",
+    "verify_reference_sources.py": "f79d0b4943d37f0fe0e6ed52fc4c0f413e96d923db17cfe9746436cf7f076121"
+  }
+}

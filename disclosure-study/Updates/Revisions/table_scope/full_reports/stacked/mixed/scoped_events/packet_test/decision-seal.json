@@ -1,0 +1,11 @@
+{
+  "sealed_utc": "2026-12-03T20:34:10.705149+00:00",
+  "freeze_commit": "b14c3d482055e92ccefa49e24b10676991dfdc78",
+  "scope": "Automatic and local model predictions, independent packet-only responses and supplied evidence were archived before reference release. The independent reading used a separate instruction-following model session; it had no access to the labels or complete documents.",
+  "sha256": {
+    "packets.json": "00789ec131cdfa9e1c4850818fe1decdcf8abf81e8e120632e9afeb48b18b2dc",
+    "assisted.json": "d00636655e02cb4a63cf99dddf7e3a0f0c01671e5b8c2b0f8fb697f2fa1e7cc2",
+    "automatic-decisions.json": "7e9fe87724d3b4d4fbad4e434249f54cd583133cf45a0dccc0aeb9d81164bdbe",
+    "local-replies.json": "34d86e301027a8e5c08ffd0ca8e4dce24bc6efc11649bfd062557ffa9cee0180"
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "scope": "Retrospective display of original headers for one analyst-selected Travelers row in each filing. This is a source review aid.",
+  "columns": "One-based inclusive HTML grid columns; blank cells occupy their original spans.",
+  "filings": {
+    "before": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631221000042/trv-20210930.htm",
+      "accession": "0000086312-21-000042",
+      "source_sha256": "27bd14fb2f8eefa96a033a3a962cf53f77f46154420cc9ac7808ff714c474df7",
+      "row_xpath": "/html/body/div[387]/table/tr[46]",
+      "header_selection": "inferred initial header rows",
+      "row_labels": [
+        {
+          "text": "60 — Hurricane Ida",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[1]",
+          "first_column": 1,
+          "last_column": 3
+        }
+      ],
+      "values": [
+        {
+          "text": "425",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[3]",
+          "first_column": 7,
+          "last_column": 8,
+          "kind": "number",
+          "headers": [
+            {
+              "text": "Losses Incurred/Unfavorable (Favorable) Prior Year Reserve Development",
+              "xpath": "/html/body/div[387]/table/tr[2]/td[3]",
+              "first_column": 7,
+              "last_column": 27,
+              "describes_measure": true,
+              "describes_period": false
+            },
+            {
+              "text": "Three Months Ended September 30,",
+              "xpath": "/html/body/div[387]/table/tr[3]/td[3]",
+              "first_column": 7,
+              "last_column": 15,
+              "describes_measure": false,
+              "describes_period": true
+            },
+            {
+              "text": "2021",
+              "xpath": "/html/body/div[387]/table/tr[5]/td[2]",
+              "first_column": 7,
+              "last_column": 9,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "n/a",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[6]",
+          "first_column": 13,
+          "last_column": 15,
+          "kind": "missing",
+          "headers": [
+            {
+              "text": "Losses Incurred/Unfavorable (Favorable) Prior Year Reserve Development",
+              "xpath": "/html/body/div[387]/table/tr[2]/td[3]",
+              "first_column": 7,
+              "last_column": 27,
+              "describes_measure": true,
+              "describes_period": false
+            },
+            {
+              "text": "Three Months Ended September 30,",
+              "xpath": "/html/body/div[387]/table/tr[3]/td[3]",
+              "first_column": 7,
+              "last_column": 15,
+              "describes_measure": false,
+              "describes_period": true
+            },
+            {
+              "text": "2020",
+              "xpath": "/html/body/div[387]/table/tr[5]/td[4]",
+              "first_column": 13,
+              "last_column": 15,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "425",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[8]",
+          "first_column": 19,
+          "last_column": 20,
+          "kind": "number",
+          "headers": [
+            {
+              "text": "Losses Incurred/Unfavorable (Favorable) Prior Year Reserve Development",
+              "xpath": "/html/body/div[387]/table/tr[2]/td[3]",
+              "first_column": 7,
+              "last_column": 27,
+              "describes_measure": true,
+              "describes_period": false
+            },
+            {
+              "text": "Nine Months Ended September 30,",
+              "xpath": "/html/body/div[387]/table/tr[3]/td[5]",
+              "first_column": 19,
+              "last_column": 27,
+              "describes_measure": false,
+              "describes_period": true
+            },
+            {
+              "text": "2021",
+              "xpath": "/html/body/div[387]/table/tr[5]/td[6]",
+              "first_column": 19,
+              "last_column": 21,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "n/a",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[11]",
+          "first_column": 25,
+          "last_column": 27,
+          "kind": "missing",
+          "headers": [
+            {
+              "text": "Losses Incurred/Unfavorable (Favorable) Prior Year Reserve Development",
+              "xpath": "/html/body/div[387]/table/tr[2]/td[3]",
+              "first_column": 7,
+              "last_column": 27,
+              "describes_measure": true,
+              "describes_period": false
+            },
+            {
+              "text": "Nine Months Ended September 30,",
+              "xpath": "/html/body/div[387]/table/tr[3]/td[5]",
+              "first_column": 19,
+              "last_column": 27,
+              "describes_measure": false,
+              "describes_period": true
+            },
+            {
+              "text": "2020",
+              "xpath": "/html/body/div[387]/table/tr[5]/td[8]",
+              "first_column": 25,
+              "last_column": 27,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "425",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[13]",
+          "first_column": 31,
+          "last_column": 32,
+          "kind": "number",
+          "headers": [
+            {
+              "text": "Estimated Ultimate Losses",
+              "xpath": "/html/body/div[387]/table/tr[4]/td[2]",
+              "first_column": 31,
+              "last_column": 39,
+              "describes_measure": true,
+              "describes_period": false
+            },
+            {
+              "text": "September 30, 2021",
+              "xpath": "/html/body/div[387]/table/tr[5]/td[9]",
+              "first_column": 31,
+              "last_column": 33,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "n/a",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[16]",
+          "first_column": 37,
+          "last_column": 39,
+          "kind": "missing",
+          "headers": [
+            {
+              "text": "Estimated Ultimate Losses",
+              "xpath": "/html/body/div[387]/table/tr[4]/td[2]",
+              "first_column": 31,
+              "last_column": 39,
+              "describes_measure": true,
+              "describes_period": false
+            },
+            {
+              "text": "December 31, 2020",
+              "xpath": "/html/body/div[387]/table/tr[5]/td[11]",
+              "first_column": 37,
+              "last_column": 39,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        }
+      ],
+      "blanks": [
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[2]",
+          "first_column": 4,
+          "last_column": 6
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[4]",
+          "first_column": 9,
+          "last_column": 9
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[5]",
+          "first_column": 10,
+          "last_column": 12
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[7]",
+          "first_column": 16,
+          "last_column": 18
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[9]",
+          "first_column": 21,
+          "last_column": 21
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[10]",
+          "first_column": 22,
+          "last_column": 24
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[12]",
+          "first_column": 28,
+          "last_column": 30
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[14]",
+          "first_column": 33,
+          "last_column": 33
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[387]/table/tr[46]/td[15]",
+          "first_column": 34,
+          "last_column": 36
+        }
+      ],
+      "unit_notes": [
+        {
+          "text": "(in millions, pre-tax and net of reinsurance) (1)",
+          "xpath": "/html/body/div[387]/table/tr[5]/td[1]",
+          "first_column": 1,
+          "last_column": 3
+        }
+      ],
+      "header_rows": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "after": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631222000013/trv-20211231.htm",
+      "accession": "0000086312-22-000013",
+      "source_sha256": "344cc77b9fb7f288b6334284d370c55ae072c0b06a5934ecbdba0830452138ef",
+      "row_xpath": "/html/body/div[1077]/table/tr[41]",
+      "header_selection": "inferred initial header rows",
+      "row_labels": [
+        {
+          "text": "60 — Hurricane Ida",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[1]",
+          "first_column": 1,
+          "last_column": 3
+        }
+      ],
+      "values": [
+        {
+          "text": "417",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[3]",
+          "first_column": 7,
+          "last_column": 8,
+          "kind": "number",
+          "headers": [
+            {
+              "text": "Losses Incurred / Unfavorable (Favorable) Prior Year Reserve Development for the Year Ended December 31,",
+              "xpath": "/html/body/div[1077]/table/tr[2]/td[3]",
+              "first_column": 7,
+              "last_column": 21,
+              "describes_measure": true,
+              "describes_period": true
+            },
+            {
+              "text": "2021",
+              "xpath": "/html/body/div[1077]/table/tr[3]/td[3]",
+              "first_column": 7,
+              "last_column": 9,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "n/a",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[6]",
+          "first_column": 13,
+          "last_column": 15,
+          "kind": "missing",
+          "headers": [
+            {
+              "text": "Losses Incurred / Unfavorable (Favorable) Prior Year Reserve Development for the Year Ended December 31,",
+              "xpath": "/html/body/div[1077]/table/tr[2]/td[3]",
+              "first_column": 7,
+              "last_column": 21,
+              "describes_measure": true,
+              "describes_period": true
+            },
+            {
+              "text": "2020",
+              "xpath": "/html/body/div[1077]/table/tr[3]/td[5]",
+              "first_column": 13,
+              "last_column": 15,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "n/a",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[8]",
+          "first_column": 19,
+          "last_column": 21,
+          "kind": "missing",
+          "headers": [
+            {
+              "text": "Losses Incurred / Unfavorable (Favorable) Prior Year Reserve Development for the Year Ended December 31,",
+              "xpath": "/html/body/div[1077]/table/tr[2]/td[3]",
+              "first_column": 7,
+              "last_column": 21,
+              "describes_measure": true,
+              "describes_period": true
+            },
+            {
+              "text": "2019",
+              "xpath": "/html/body/div[1077]/table/tr[3]/td[7]",
+              "first_column": 19,
+              "last_column": 21,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "417",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[10]",
+          "first_column": 25,
+          "last_column": 26,
+          "kind": "number",
+          "headers": [
+            {
+              "text": "Estimated Ultimate Losses at December 31,",
+              "xpath": "/html/body/div[1077]/table/tr[2]/td[5]",
+              "first_column": 25,
+              "last_column": 39,
+              "describes_measure": true,
+              "describes_period": true
+            },
+            {
+              "text": "2021",
+              "xpath": "/html/body/div[1077]/table/tr[3]/td[9]",
+              "first_column": 25,
+              "last_column": 27,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "n/a",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[13]",
+          "first_column": 31,
+          "last_column": 33,
+          "kind": "missing",
+          "headers": [
+            {
+              "text": "Estimated Ultimate Losses at December 31,",
+              "xpath": "/html/body/div[1077]/table/tr[2]/td[5]",
+              "first_column": 25,
+              "last_column": 39,
+              "describes_measure": true,
+              "describes_period": true
+            },
+            {
+              "text": "2020",
+              "xpath": "/html/body/div[1077]/table/tr[3]/td[11]",
+              "first_column": 31,
+              "last_column": 33,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        },
+        {
+          "text": "n/a",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[15]",
+          "first_column": 37,
+          "last_column": 39,
+          "kind": "missing",
+          "headers": [
+            {
+              "text": "Estimated Ultimate Losses at December 31,",
+              "xpath": "/html/body/div[1077]/table/tr[2]/td[5]",
+              "first_column": 25,
+              "last_column": 39,
+              "describes_measure": true,
+              "describes_period": true
+            },
+            {
+              "text": "2019",
+              "xpath": "/html/body/div[1077]/table/tr[3]/td[13]",
+              "first_column": 37,
+              "last_column": 39,
+              "describes_measure": false,
+              "describes_period": true
+            }
+          ]
+        }
+      ],
+      "blanks": [
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[2]",
+          "first_column": 4,
+          "last_column": 6
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[4]",
+          "first_column": 9,
+          "last_column": 9
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[5]",
+          "first_column": 10,
+          "last_column": 12
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[7]",
+          "first_column": 16,
+          "last_column": 18
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[9]",
+          "first_column": 22,
+          "last_column": 24
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[11]",
+          "first_column": 27,
+          "last_column": 27
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[12]",
+          "first_column": 28,
+          "last_column": 30
+        },
+        {
+          "text": "",
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[14]",
+          "first_column": 34,
+          "last_column": 36
+        }
+      ],
+      "unit_notes": [
+        {
+          "text": "(in millions, pre-tax and net of reinsurance)(1)",
+          "xpath": "/html/body/div[1077]/table/tr[3]/td[1]",
+          "first_column": 1,
+          "last_column": 3
+        }
+      ],
+      "header_rows": [
+        2,
+        3
+      ]
+    }
+  }
+}

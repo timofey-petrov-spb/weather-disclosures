@@ -1,0 +1,44 @@
+[
+  {
+    "trial": "original",
+    "status": "revised",
+    "after_usd": 36600000,
+    "delta_usd": 900000
+  },
+  {
+    "trial": "adjust current Irma cell",
+    "status": "revised",
+    "after_usd": 31600000,
+    "delta_usd": -4100000
+  },
+  {
+    "trial": "replace adjacent Matthew amount",
+    "status": "revised",
+    "after_usd": 36600000,
+    "delta_usd": 900000
+  },
+  {
+    "trial": "replace current event name",
+    "status": "review",
+    "after_usd": null,
+    "delta_usd": null
+  },
+  {
+    "trial": "annual column reports previous year",
+    "status": "review",
+    "after_usd": null,
+    "delta_usd": null
+  },
+  {
+    "trial": "different retrocession agreement",
+    "status": "review",
+    "after_usd": null,
+    "delta_usd": null
+  },
+  {
+    "trial": "foreign currency",
+    "status": "review",
+    "after_usd": null,
+    "delta_usd": null
+  }
+]

@@ -1,0 +1,1011 @@
+{
+  "ordered_positions_through_stop": 47,
+  "decisions": [
+    {
+      "name": "Horace",
+      "cik": 850141,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001628280-22-003979",
+          "url": "https://www.sec.gov/Archives/edgar/data/850141/000162828022003979/hmn-20211231.htm",
+          "sha256": "6932a5b7b0c3aea6a0532e20037b3da2b85ccf9068024168be81424a2ce443aa"
+        },
+        "10-Q": {
+          "accession": "0001628280-21-021919",
+          "url": "https://www.sec.gov/Archives/edgar/data/850141/000162828021021919/hmn-20210930.htm",
+          "sha256": "a2dd22a67a0d07e0f14264594bd1d4277dbd7db3d81cf9895c8a4dfcca8328db"
+        }
+      },
+      "decision": "No event-specific value in September primary report; annual event discussion alone is insufficient."
+    },
+    {
+      "name": "RLI",
+      "cik": 84246,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001564590-22-005648",
+          "url": "https://www.sec.gov/Archives/edgar/data/84246/000156459022005648/rli-10k_20211231.htm",
+          "sha256": "296d097faa72d047d78dc7b48fb1255c09f278329188cd4dbe76c807af67a654"
+        },
+        "10-Q": {
+          "accession": "0001564590-21-051509",
+          "url": "https://www.sec.gov/Archives/edgar/data/84246/000156459021051509/rli-10q_20210930.htm",
+          "sha256": "fde579666902adab873cd6d73f40d5f0f5e0c9adbfa31436152268586f600bcf"
+        }
+      },
+      "decision": "No explicit named storm-specific loss for the defined period on both sides; no further control enrolled after quota."
+    },
+    {
+      "name": "StateAuto",
+      "cik": 874977,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-Q": {
+          "accession": "0000874977-21-000092",
+          "url": "https://www.sec.gov/Archives/edgar/data/874977/000087497721000092/stfc-20210930.htm",
+          "sha256": "a3d62b87d04444236a1d875713c8b72ba9f33b174bc3cf37ceeb413bbeac0115"
+        }
+      },
+      "decision": "Missing original form in SEC submissions for exact nine-month or year-end report date. Available sources listed."
+    },
+    {
+      "name": "Selective",
+      "cik": 230557,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000230557-22-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055722000006/sigi-20211231.htm",
+          "sha256": "2524804dc50ee3ae8bf1d1706188e5fb585bc9450ead2bc846e1878de6b010a5"
+        },
+        "10-Q": {
+          "accession": "0000230557-21-000033",
+          "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055721000033/sigi-20210930.htm",
+          "sha256": "686b9c745e9ded442fc4d2d9db817c622ea67ecf8a88e16a3196210a472aa4a9"
+        }
+      },
+      "decision": "Enrolled EV01"
+    },
+    {
+      "name": "Safety",
+      "cik": 1172052,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001172052-22-000011",
+          "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205222000011/saft-20211231x10k.htm",
+          "sha256": "93938085de1252a36360970e9460bddc1a41f743f542331df921cd3a34dd8c65"
+        },
+        "10-Q": {
+          "accession": "0001172052-21-000037",
+          "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205221000037/saft-20210930x10q.htm",
+          "sha256": "b8c7159814380f6e5a6191ccc8cce6ad976e6dda0ab915b507099911cecb8d69"
+        }
+      },
+      "decision": "No explicit named storm-specific loss for the defined period on both sides; no further control enrolled after quota."
+    },
+    {
+      "name": "Mercury",
+      "cik": 64996,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000064996-22-000004",
+          "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499622000004/mcy-20211231.htm",
+          "sha256": "25f46f4bbc98f10aed75dfb86842417c10aac8e6c3e035024c60ff637bcd8d8b"
+        },
+        "10-Q": {
+          "accession": "0000064996-21-000031",
+          "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499621000031/mcy-20210930.htm",
+          "sha256": "b7a567d0a3b874595dba6b6a04c3b23561eb3f8c2e1c83e5a218f90e12c90f33"
+        }
+      },
+      "decision": "Enrolled EV02"
+    },
+    {
+      "name": "Berkley",
+      "cik": 11544,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000011544-22-000007",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154422000007/wrb-20211231.htm",
+          "sha256": "63efd16953efefce5846a8e27b3948f88803b3caa5d44d5e964940c2c9c07816"
+        },
+        "10-Q": {
+          "accession": "0000011544-21-000078",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154421000078/wrb-20210930.htm",
+          "sha256": "6a20238391bb5ff2562d4f2dee086af0831be44bdfe7b25755ecfc89c3affdbe"
+        }
+      },
+      "decision": "No explicit named storm-specific loss for the defined period on both sides; no further control enrolled after quota."
+    },
+    {
+      "name": "Greenlight",
+      "cik": 1385613,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001385613-22-000026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561322000026/glre-20211231.htm",
+          "sha256": "d752d3c126f65686f3d93b795e1584192679f2cc9bdb82d451eccd227a0931a3"
+        },
+        "10-Q": {
+          "accession": "0001385613-21-000120",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561321000120/glre-20210930.htm",
+          "sha256": "d8f090849f03dd38b55a34e62963864b862a8441f5e70c85d59626b3fa0cdb06"
+        }
+      },
+      "decision": "Enrolled EV03"
+    },
+    {
+      "name": "Global",
+      "cik": 1494904,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001564590-22-010614",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000156459022010614/gbli-10k_20211231.htm",
+          "sha256": "4b97ad10fa58ec5d6be7394c47963ed9a612221b9da8956f334f10a178f94170"
+        },
+        "10-Q": {
+          "accession": "0001564590-21-055519",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000156459021055519/gbli-10q_20210930.htm",
+          "sha256": "5efddb3de3fe930f56e6d015a3cdf4b27de3b6d5b6d9d8605bcc187ebb1a8403"
+        }
+      },
+      "decision": "September mentions Ida; year-end original provides no corresponding named event estimate."
+    },
+    {
+      "name": "Hanover",
+      "cik": 944695,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001564590-22-006789",
+          "url": "https://www.sec.gov/Archives/edgar/data/944695/000156459022006789/thg-10k_20211231.htm",
+          "sha256": "9bcee154e34b251440650fe9a1e5758517f9d325ec32d6f26a7b1fdda801c9f6"
+        },
+        "10-Q": {
+          "accession": "0001564590-21-052708",
+          "url": "https://www.sec.gov/Archives/edgar/data/944695/000156459021052708/thg-10q_20210930.htm",
+          "sha256": "db83571cafbcf0820beeb5c30d082da700030094a6d8eda74c21d30bc35d23e4"
+        }
+      },
+      "decision": "Both filings pool Ida alongside other storms; annual data include Texas freeze and wind and hail."
+    },
+    {
+      "name": "AFG",
+      "cik": 1042046,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001042046-22-000010",
+          "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204622000010/afg-20211231.htm",
+          "sha256": "0a145f208a3f4465e219789f2f2baac8266330ffea31f6a5702a0e1507711f0c"
+        },
+        "10-Q": {
+          "accession": "0001042046-21-000042",
+          "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204621000042/afg-20210930.htm",
+          "sha256": "a98f481f40444c3d3d25ff4e37d7e7ab306249034adc2b68ffe8750ebb183a5b"
+        }
+      },
+      "decision": "September catastrophe amount primarily, not solely, Ida. Annual disclosures pool storms, including winter events."
+    },
+    {
+      "name": "Assurant",
+      "cik": 1267238,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001267238-22-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1267238/000126723822000006/aiz-20211231.htm",
+          "sha256": "fd4ee27c716bddc309ad574da1f83e0b2ac5fa649d952dff855f3c9caff1e0fc"
+        },
+        "10-Q": {
+          "accession": "0001267238-21-000045",
+          "url": "https://www.sec.gov/Archives/edgar/data/1267238/000126723821000045/aiz-20210930.htm",
+          "sha256": "d7d8d2ddc667f4b58ca6085de81131737b2a2f07d6a30220983c51ed2ea7bed0"
+        }
+      },
+      "decision": "Primarily after-tax multi-event catastrophe disclosures; distinct premiums and reimbursements do not supply gross matching loss."
+    },
+    {
+      "name": "Progressive",
+      "cik": 80661,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000080661-22-000046",
+          "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066122000046/pgr-20211231.htm",
+          "sha256": "bc0271ca76ad54b74bf1b7463727f220cc94118130d9b1c11f49654e8aa5083d"
+        },
+        "10-Q": {
+          "accession": "0000080661-21-000053",
+          "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066121000053/pgr-20210930.htm",
+          "sha256": "338e96cfb5f98fcbc0e9be477affed152eb105be5bbb1c7976ece5c22a46639f"
+        }
+      },
+      "decision": "Quarter gives Property retained losses/ALAE. Annual report explicitly identifies only the ceded program losses/ALAE from Ida and discusses handling. An amount equal to the Q3 retention is not comparable."
+    },
+    {
+      "name": "AIG",
+      "cik": 5272,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001104659-22-024701",
+          "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465922024701/aig-20211231.htm",
+          "sha256": "ba011ea7d1ed165912ae78b7b3e54e21f0634250eebcee3c535bc85d03d7bb15"
+        },
+        "10-Q": {
+          "accession": "0001104659-21-134956",
+          "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921134956/aig-20210930.htm",
+          "sha256": "415b3200cb4391321382a16804c805aada3599b3469e137d57c06a87aadbaaae"
+        }
+      },
+      "decision": "No explicit named storm-specific loss for the defined period on both sides; no further control enrolled after quota."
+    },
+    {
+      "name": "Travelers",
+      "cik": 86312,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000086312-22-000013",
+          "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631222000013/trv-20211231.htm",
+          "sha256": "344cc77b9fb7f288b6334284d370c55ae072c0b06a5934ecbdba0830452138ef"
+        },
+        "10-Q": {
+          "accession": "0000086312-21-000042",
+          "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631221000042/trv-20210930.htm",
+          "sha256": "27bd14fb2f8eefa96a033a3a962cf53f77f46154420cc9ac7808ff714c474df7"
+        }
+      },
+      "decision": "Enrolled EV04"
+    },
+    {
+      "name": "Everest",
+      "cik": 1095073,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001095073-22-000005",
+          "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507322000005/re-20211231.htm",
+          "sha256": "ac48f1d3a64ce64adcb1a7deb46c3fefb451d4dd84939c529d99e8b8e666489d"
+        },
+        "10-Q": {
+          "accession": "0001095073-21-000035",
+          "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507321000035/re-20210930.htm",
+          "sha256": "9f8c0f792f95d7a37948082cd044268e92bdd5c8d25e49c1a19e81202899e5dc"
+        }
+      },
+      "decision": "Enrolled EV05"
+    },
+    {
+      "name": "AXIS",
+      "cik": 1214816,
+      "year": 2021,
+      "events": [
+        "Ida"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001214816-22-000011",
+          "url": "https://www.sec.gov/Archives/edgar/data/1214816/000121481622000011/axs-20211231.htm",
+          "sha256": "a8c652ab70c113760aac73a5b7d753b580996923fe6de1bd74028b4e9da64cb4"
+        },
+        "10-Q": {
+          "accession": "0001214816-21-000064",
+          "url": "https://www.sec.gov/Archives/edgar/data/1214816/000121481621000064/axs-20210930.htm",
+          "sha256": "80b27f8da2da35620b1f0decb196cd36ede6f82ddda08bcc38c1cb2f34568de9"
+        }
+      },
+      "decision": "Names Ida among other events; insurance/reinsurance losses are pooled and include reinstatement premiums."
+    },
+    {
+      "name": "Horace",
+      "cik": 850141,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001628280-18-002567",
+          "url": "https://www.sec.gov/Archives/edgar/data/850141/000162828018002567/a201710k.htm",
+          "sha256": "828f1d232dfc69e0729c628cdea3708c789edc2fe6e0db29e6c0be3397f4633c"
+        },
+        "10-Q": {
+          "accession": "0001628280-17-011154",
+          "url": "https://www.sec.gov/Archives/edgar/data/850141/000162828017011154/hm10-q93017.htm",
+          "sha256": "6de8b60ff1203673ef0b32791472b34d0c24c647cf8b2cc65c1cc8cc57f77b09"
+        }
+      },
+      "decision": "Harvey and Irma individual amounts are printed in both sources, but the annual definition in /html/body/table[7]/tr[2] explicitly includes reinsurance reinstatement premiums. Fails the prespecified loss definition."
+    },
+    {
+      "name": "RLI",
+      "cik": 84246,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000084246-18-000011",
+          "url": "https://www.sec.gov/Archives/edgar/data/84246/000008424618000011/rli-20171231x10k.htm",
+          "sha256": "679f2215eb52061f4738acafbd0269467b6db55e75d41b49f276b020b8b8917a"
+        },
+        "10-Q": {
+          "accession": "0000084246-17-000039",
+          "url": "https://www.sec.gov/Archives/edgar/data/84246/000008424617000039/rli-20170930x10q.htm",
+          "sha256": "5e99145b5e1df065f30b6c0a8e5aba04d3231fe878d6e05e1e13857d2ff9a41c"
+        }
+      },
+      "decision": "Reports three-hurricane basket and effects on underwriting including expense offsets, without both comparable single-storm endpoints."
+    },
+    {
+      "name": "StateAuto",
+      "cik": 874977,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000874977-18-000012",
+          "url": "https://www.sec.gov/Archives/edgar/data/874977/000087497718000012/stfc1231201710k.htm",
+          "sha256": "e8057deedf5b23d3933850b65ffca7b090fb0d404ab20b34b950a7dac5c5b60c"
+        },
+        "10-Q": {
+          "accession": "0000874977-17-000102",
+          "url": "https://www.sec.gov/Archives/edgar/data/874977/000087497717000102/stfc201793010q.htm",
+          "sha256": "89f94fc44cb01ee4cf959da1746a7e13db336ff6950d947a77e20448051c633d"
+        }
+      },
+      "decision": "Interim separates Harvey and Irma; annual $50.6m and ratios aggregate both events."
+    },
+    {
+      "name": "Selective",
+      "cik": 230557,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000230557-18-000009",
+          "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055718000009/sigi-12312017x10k.htm",
+          "sha256": "121edfe2a31aaa06fd3dbad4c89f74c690a9cbc50b236a60aa890abb4ddf0b33"
+        },
+        "10-Q": {
+          "accession": "0000230557-17-000019",
+          "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055717000019/sigi-9302017x10q.htm",
+          "sha256": "33acffc5412b611d77bff04f9cc24f7b6e7ec0eba95597511f804efad5ffcfd6"
+        }
+      },
+      "decision": "Already represented in EV01; fixed one-pair limit."
+    },
+    {
+      "name": "Safety",
+      "cik": 1172052,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001172052-18-000007",
+          "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205218000007/c052-20171231x10k.htm",
+          "sha256": "6b4171b55092d5008fc3476da098f6418298051254bd44773b8215cd60ee14ba"
+        },
+        "10-Q": {
+          "accession": "0001558370-17-008141",
+          "url": "https://www.sec.gov/Archives/edgar/data/1172052/000155837017008141/saft-20170930x10q.htm",
+          "sha256": "a37f08adef7f8559f2b44a0ae852ee08ba45572ca2a1ebd1a7148b7f2739bb2b"
+        }
+      },
+      "decision": "No explicit named storm-specific loss for the defined period on both sides; no further control enrolled after quota."
+    },
+    {
+      "name": "Mercury",
+      "cik": 64996,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000064996-18-000010",
+          "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499618000010/mcy-20171231x10k.htm",
+          "sha256": "a31abd84eb3afc05e760d8138c63632e80aa3d9496559c41d7e07b3c28dc2eaa"
+        },
+        "10-Q": {
+          "accession": "0000064996-17-000026",
+          "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499617000026/mcy-2017930xq3.htm",
+          "sha256": "03b7dee7b35a68b0ac70f1e9ed0df277e3b02bb6879e655f11895a55ee0d14d1"
+        }
+      },
+      "decision": "Already represented in EV02; fixed one-pair limit."
+    },
+    {
+      "name": "Berkley",
+      "cik": 11544,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000011544-18-000012",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154418000012/wrb1231201710k.htm",
+          "sha256": "56c0ab108909e09d8160d4c5aa71f88eea87cb6a6f35b9d747454d3c0adf22bd"
+        },
+        "10-Q": {
+          "accession": "0000011544-17-000088",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154417000088/wrb930201710q.htm",
+          "sha256": "c20fbd5eece941926f8cf044fa44d694916bc7fc8fceb0dcebc2521003c02d4e"
+        }
+      },
+      "decision": "Annual $184m includes three hurricanes, Mexican earthquakes and California wildfires."
+    },
+    {
+      "name": "Greenlight",
+      "cik": 1385613,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001385613-18-000013",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561318000013/glre-20171231x10kdocument.htm",
+          "sha256": "b1655e1f28f21a329b0ca200cc309b1f1b6672e80d8dfce1f5ca9518249204c6"
+        },
+        "10-Q": {
+          "accession": "0001385613-17-000090",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561317000090/glre-sep201710qforq3.htm",
+          "sha256": "cbd625cd8f5229af7f55f74ef250b0c40688f7e88cfe9e986317f6c8102b60c8"
+        }
+      },
+      "decision": "Already represented in EV03; fixed one-pair limit."
+    },
+    {
+      "name": "Global",
+      "cik": 1494904,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001193125-18-076967",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000119312518076967/d509228d10k.htm",
+          "sha256": "65ab237c0cafc58b0dee31b658c8f5e671608d9c09bdaba0d4f8aa9bb73641bf"
+        },
+        "10-Q": {
+          "accession": "0001193125-17-338751",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000119312517338751/d442692d10q.htm",
+          "sha256": "e12cbf230b039159db55c933199f1b3b09fcc1dfb2a40c0540d7684bc2226b35"
+        }
+      },
+      "decision": "Interim $30.6m is three storms and year-end $58.7m includes California wildfires."
+    },
+    {
+      "name": "Hanover",
+      "cik": 944695,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001564590-18-003531",
+          "url": "https://www.sec.gov/Archives/edgar/data/944695/000156459018003531/thg-10k_20171231.htm",
+          "sha256": "0bfe0059c260ccd46a155d1852ee65718acc1c89ab7baedc3b614aa24c87154f"
+        },
+        "10-Q": {
+          "accession": "0001564590-17-021095",
+          "url": "https://www.sec.gov/Archives/edgar/data/944695/000156459017021095/thg-10q_20170930.htm",
+          "sha256": "902f49670856e5eb008f60be1a3aa99f32efc6f2b0f624cd5f2aed2a32e3351d"
+        }
+      },
+      "decision": "Year-end combines storm losses, segments, and hypothetical reserve movements. The joint estimate and lower bound per storm cannot give an exact individual value."
+    },
+    {
+      "name": "AFG",
+      "cik": 1042046,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001042046-18-000014",
+          "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204618000014/afg-2017123110k.htm",
+          "sha256": "3cf6908731523a2d428c419aa377a88018dfd06d6c0227f5ed6dd8da7e84c898"
+        },
+        "10-Q": {
+          "accession": "0001042046-17-000061",
+          "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204617000061/afg-201793010q.htm",
+          "sha256": "94e78365f0b702f4a871f4652e3952a6f7322847d3f041d103c4cdc86328e599"
+        }
+      },
+      "decision": "Hurricanes and earthquakes pooled; reinsurance terms do not identify incurred losses for one named storm in both filings."
+    },
+    {
+      "name": "Assurant",
+      "cik": 1267238,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001628280-18-001695",
+          "url": "https://www.sec.gov/Archives/edgar/data/1267238/000162828018001695/aiz1231201710k.htm",
+          "sha256": "4861304a6034f868422f3ee3d2fcf6c711b1e1bcfc12a8dcf066807b6d0c4f27"
+        },
+        "10-Q": {
+          "accession": "0001628280-17-010870",
+          "url": "https://www.sec.gov/Archives/edgar/data/1267238/000162828017010870/aiz-2017093010q.htm",
+          "sha256": "96fc0849659a91abbd092d7001244abba723d9e9c6b050807ff9761be40955e1"
+        }
+      },
+      "decision": "Reported catastrophe measure includes client profit sharing and other adjustments across events; no matched single-storm loss."
+    },
+    {
+      "name": "Progressive",
+      "cik": 80661,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000080661-18-000011",
+          "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066118000011/pgr-20171231x10k.htm",
+          "sha256": "7f2c8aa37b26db43a7fe6d69888a7c629ea0cfbfd56299c69d6c5c57435a2ffa"
+        },
+        "10-Q": {
+          "accession": "0000080661-17-000066",
+          "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066117000066/pgr-201793010q3rdquarter.htm",
+          "sha256": "71d562bb677e2a811a5a086d00f12ff96028dc9d797deae33baf0bec4065e090"
+        }
+      },
+      "decision": "No matching named-storm annual evidence for September quarter loss."
+    },
+    {
+      "name": "AIG",
+      "cik": 5272,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000005272-18-000022",
+          "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527218000022/maindocument001.htm",
+          "sha256": "c620c7d3bfccf0c184f9bafe32b02a50dcff4ad4511945acafe17dae04b62f42"
+        },
+        "10-Q": {
+          "accession": "0000005272-17-000044",
+          "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527217000044/maindocument001.htm",
+          "sha256": "e57c7c74a10ac4c13b9926390b3939b19bb23bbf4b6de8f5b4e1fdf19f5e4f96"
+        }
+      },
+      "decision": "Q3 and annual reports pool Harvey, Irma, Maria and other disasters. The Houston business exposure and annual segment baskets are insufficient."
+    },
+    {
+      "name": "Travelers",
+      "cik": 86312,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001047469-18-000812",
+          "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746918000812/a2234469z10-k.htm",
+          "sha256": "2509586b270eed59a5cf224e195d5d53dc92d6829f433a853324a8620a877026"
+        },
+        "10-Q": {
+          "accession": "0001104659-17-062842",
+          "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465917062842/a17-20597_110q.htm",
+          "sha256": "be11e07c452c4fa1e21037c2836965e5fdca5389c99533e352b88da5f3f9b7cf"
+        }
+      },
+      "decision": "Already represented in EV04; fixed one-pair limit."
+    },
+    {
+      "name": "Everest",
+      "cik": 1095073,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001095073-18-000008",
+          "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507318000008/group10k2017.htm",
+          "sha256": "588b49d24ba62e73403d5aaf7b46c51364932c464c8847767d347c093000e4fa"
+        },
+        "10-Q": {
+          "accession": "0001095073-17-000050",
+          "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507317000050/group10q3q2017.htm",
+          "sha256": "8102366d02cfe809f7be1dc4246b5bee807deffbd47776eb68aaf67b97272cff"
+        }
+      },
+      "decision": "Already represented in EV05; fixed one-pair limit."
+    },
+    {
+      "name": "AXIS",
+      "cik": 1214816,
+      "year": 2017,
+      "events": [
+        "Harvey",
+        "Irma",
+        "Maria"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001214816-18-000019",
+          "url": "https://www.sec.gov/Archives/edgar/data/1214816/000121481618000019/a201710-k.htm",
+          "sha256": "3a63a15a5ce4d54b49954f3c05c220d8b3ba28384aa4abdfc7e35124ff7747e2"
+        },
+        "10-Q": {
+          "accession": "0001214816-17-000056",
+          "url": "https://www.sec.gov/Archives/edgar/data/1214816/000121481617000056/q3201710-q.htm",
+          "sha256": "5662f3d7a24db752f70f35b090ae1b83854efc46f434b8f557cee556caadb308"
+        }
+      },
+      "decision": "Aggregated hurricanes with other events and measures net of reinstatement premium."
+    },
+    {
+      "name": "Horace",
+      "cik": 850141,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001628280-23-005501",
+          "url": "https://www.sec.gov/Archives/edgar/data/850141/000162828023005501/hmn-20221231.htm",
+          "sha256": "c94312082e037b31362a66a9fb0c087d598c1ddfedaaed6796fecc992d4fd392"
+        },
+        "10-Q": {
+          "accession": "0001628280-22-028834",
+          "url": "https://www.sec.gov/Archives/edgar/data/850141/000162828022028834/hmn-20220930.htm",
+          "sha256": "ff62788e785b7a9e7d477131bede00b90f48f3695eceab635f410d9a661c4104"
+        }
+      },
+      "decision": "No explicit named storm-specific loss for the defined period on both sides; no further control enrolled after quota."
+    },
+    {
+      "name": "RLI",
+      "cik": 84246,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001558370-23-002011",
+          "url": "https://www.sec.gov/Archives/edgar/data/84246/000155837023002011/rli-20221231x10k.htm",
+          "sha256": "94f0468c4b6314c0a7549dc36d282c3d76ae03029137015b91b2d7756d0a022c"
+        },
+        "10-Q": {
+          "accession": "0001558370-22-015172",
+          "url": "https://www.sec.gov/Archives/edgar/data/84246/000155837022015172/rli-20220930x10q.htm",
+          "sha256": "ad22dadc1b7f698735a93115c198e15404dd59b853af1d3d8c625afee4ee9226"
+        }
+      },
+      "decision": "Annual $38m pretax Ian result; September report has no named Ian amount in primary HTML."
+    },
+    {
+      "name": "StateAuto",
+      "cik": 874977,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {},
+      "decision": "Missing original form in SEC submissions for exact nine-month or year-end report date. Available sources listed."
+    },
+    {
+      "name": "Selective",
+      "cik": 230557,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000230557-23-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055723000006/sigi-20221231.htm",
+          "sha256": "0ad35b60afece0bd3cf8be5d9d9925e68ece9292587f0666af38c8aed28a0216"
+        },
+        "10-Q": {
+          "accession": "0000230557-22-000025",
+          "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055722000025/sigi-20220930.htm",
+          "sha256": "851e6c20e23a7b34df016f477b6eeadff06a289d1c1d028ba3c49ce3c72baebd"
+        }
+      },
+      "decision": "Already represented in EV01; fixed one-pair limit."
+    },
+    {
+      "name": "Safety",
+      "cik": 1172052,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001172052-23-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205223000006/saft-20221231x10k.htm",
+          "sha256": "7bce66d78cf02b4f7229d8052e28d5249881ac693af1dec4430d1f35d2eb6f2b"
+        },
+        "10-Q": {
+          "accession": "0001172052-22-000047",
+          "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205222000047/saft-20220930x10q.htm",
+          "sha256": "e75131ced1a5ff9d3044ff6a560b96d2ed2f16b6d089aa74326f194a1ecfa33d"
+        }
+      },
+      "decision": "No explicit named storm-specific loss for the defined period on both sides; no further control enrolled after quota."
+    },
+    {
+      "name": "Mercury",
+      "cik": 64996,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000064996-23-000004",
+          "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499623000004/mcy-20221231.htm",
+          "sha256": "093db03c841a145edcc62e3294618fa3914ccdf9a512da81bdb80bd0faaf7039"
+        },
+        "10-Q": {
+          "accession": "0000064996-22-000023",
+          "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499622000023/mcy-20220930.htm",
+          "sha256": "f23a51e40a66ef9871483358a42e7919534d882b277a2e1d89cb923d68e939cb"
+        }
+      },
+      "decision": "Already represented in EV02; fixed one-pair limit."
+    },
+    {
+      "name": "Berkley",
+      "cik": 11544,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000011544-23-000004",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154423000004/wrb-20221231.htm",
+          "sha256": "a694a6422c463f582da7dca814c98a908c7fed14406b912ad9654ca273d8132b"
+        },
+        "10-Q": {
+          "accession": "0000011544-22-000032",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000001154422000032/wrb-20220930.htm",
+          "sha256": "437bf6271570f54ef347e8c0e67e4c6b23730f79991fd8092aa4dc8265342c4a"
+        }
+      },
+      "decision": "Only September report identifies the storm; no comparable annual endpoint."
+    },
+    {
+      "name": "Greenlight",
+      "cik": 1385613,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001385613-23-000012",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561323000012/glre-20221231.htm",
+          "sha256": "360f9b11507c4225d27ce8b7e22bf6f50005816b1132485705e32c1e52014e66"
+        },
+        "10-Q": {
+          "accession": "0001385613-22-000120",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561322000120/glre-20220930.htm",
+          "sha256": "0510f6ad3ef5d9af1aede17109ca033c8831f2d36cf6e4f3267d2e5a58448c1f"
+        }
+      },
+      "decision": "Already represented in EV03; fixed one-pair limit."
+    },
+    {
+      "name": "Global",
+      "cik": 1494904,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000950170-23-008195",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000095017023008195/gbli-20221231.htm",
+          "sha256": "bea63d1ea55c59d02a53786b2517d86d5da48fd7df67036406bd4e4d6a3d8aca"
+        },
+        "10-Q": {
+          "accession": "0000950170-22-023720",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000095017022023720/gbli-20220930.htm",
+          "sha256": "010e6b269d88686929e86ac009f222c2f3c7878875c70566da010b702f758572"
+        }
+      },
+      "decision": "September estimates $1.5m for Ian; annual report has no named matching endpoint."
+    },
+    {
+      "name": "Hanover",
+      "cik": 944695,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000950170-23-004178",
+          "url": "https://www.sec.gov/Archives/edgar/data/944695/000095017023004178/thg-20221231.htm",
+          "sha256": "05c25a0c467a6e5a451a46a399ffa5cb0435a58a9861f171f07483ddc5159e84"
+        },
+        "10-Q": {
+          "accession": "0000950170-22-021284",
+          "url": "https://www.sec.gov/Archives/edgar/data/944695/000095017022021284/thg-20220930.htm",
+          "sha256": "0d5240f5594e222fcefc92448f196cb5c6b7374173e9241ebe5b1ff9eb7bc639"
+        }
+      },
+      "decision": "September contains Ian; no corresponding annual storm-specific result."
+    },
+    {
+      "name": "AFG",
+      "cik": 1042046,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001042046-23-000009",
+          "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204623000009/afg-20221231.htm",
+          "sha256": "6992785211bb0792ff78bbfd30dbfa4605b6c95537f80e0a0107e7d5832a0888"
+        },
+        "10-Q": {
+          "accession": "0001042046-22-000032",
+          "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204622000032/afg-20220930.htm",
+          "sha256": "b2331a57b611cc7c104dc8087ac301ed40c55ba5d6db0a02aab81591b8024abc"
+        }
+      },
+      "decision": "September losses principally due to Ian and reinstatement premiums. Annual $88m pools storms; $13m favorable and $10m relate to premiums."
+    },
+    {
+      "name": "Assurant",
+      "cik": 1267238,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0001267238-23-000007",
+          "url": "https://www.sec.gov/Archives/edgar/data/1267238/000126723823000007/aiz-20221231.htm",
+          "sha256": "a4dc39b9e7305435fea34a098367f5579b95f0f31eed1c37b84e59b9eac41e26"
+        },
+        "10-Q": {
+          "accession": "0001267238-22-000040",
+          "url": "https://www.sec.gov/Archives/edgar/data/1267238/000126723822000040/aiz-20220930.htm",
+          "sha256": "3c2ab5727f78349c3b8a98566fd7336c8e45331d9a856336507181041ba81a8c"
+        }
+      },
+      "decision": "Both use primarily attributable or after-tax catastrophe definitions; annual $172.7m covers multiple events."
+    },
+    {
+      "name": "Progressive",
+      "cik": 80661,
+      "year": 2022,
+      "events": [
+        "Ian"
+      ],
+      "sources": {
+        "10-K": {
+          "accession": "0000080661-23-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000006/pgr-20221231.htm",
+          "sha256": "026c2dacd6e29c2a4fe86da9d66307f00888c6e58065a9aa978ae2161e0a24bf"
+        },
+        "10-Q": {
+          "accession": "0000080661-22-000080",
+          "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066122000080/pgr-20220930.htm",
+          "sha256": "3c699ab23dba4f31084e9dfed984a9f222d90371ea6eba6b5efd3f328c7898e6"
+        }
+      },
+      "decision": "Enrolled EV06"
+    }
+  ],
+  "prefetch": "Files for other dates/issuers were also retrieved in batches but did not change the ordered roster or stopping point."
+}

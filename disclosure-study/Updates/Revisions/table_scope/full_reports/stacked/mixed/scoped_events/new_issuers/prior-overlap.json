@@ -1,0 +1,94 @@
+{
+  "prior_commit": "b14c3d482055e92ccefa49e24b10676991dfdc78",
+  "scope": "Checked tracked filing lists, issuer/corpus/source/metadata/manifest JSON, CSV and TSV, and earlier screening and selection files with the SEC CIK, accession or issuer name. A filing in a discovery or screening list does not imply it was scored in a model evaluation. These six CIKs do not occur in the prior paired-revision and passage-access source packs. Single-report work may have used the same issuer, or even a source document.",
+  "matches": [
+    {
+      "id": "EV03",
+      "path": "disclosure-study/Updates/Revisions/table_scope/full_reports/stacked/mixed/transfer/screening-log.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV02",
+      "path": "insurer-transfer/event-accounting/main-screen.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV02",
+      "path": "insurer-transfer/event-accounting/selection.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV04",
+      "path": "insurer-transfer/panel/filings.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV06",
+      "path": "insurer-transfer/panel/filings.json",
+      "equal_accessions": [
+        "before",
+        "after"
+      ]
+    },
+    {
+      "id": "EV04",
+      "path": "insurer-transfer/panel/selection.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV06",
+      "path": "insurer-transfer/panel/selection.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV03",
+      "path": "insurer-transfer/table-context/screen.json",
+      "equal_accessions": [
+        "after"
+      ]
+    },
+    {
+      "id": "EV03",
+      "path": "insurer-transfer/table-context/selection.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV04",
+      "path": "insurer-transfer/table-study/filings.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV05",
+      "path": "insurer-transfer/table-study/filings.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV06",
+      "path": "insurer-transfer/table-study/filings.json",
+      "equal_accessions": [
+        "before",
+        "after"
+      ]
+    },
+    {
+      "id": "EV04",
+      "path": "insurer-transfer/table-study/selection.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV05",
+      "path": "insurer-transfer/table-study/selection.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV06",
+      "path": "insurer-transfer/table-study/selection.json",
+      "equal_accessions": []
+    },
+    {
+      "id": "EV01",
+      "path": "insurer-transfer/table-study/supplement-selection.json",
+      "equal_accessions": []
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "scope": "Post-unblinding adjudication of the six frozen evidence-packet readings. A numerical match requires endpoints, net/gross basis and status. A full match additionally requires the same financial measure as the source reference. The reader’s stated explanation resolves ambiguous row quotes. This is a scored audit, not a second set of predictions.",
+  "inputs_sha256": {
+    "packet_test/assisted.json": "d00636655e02cb4a63cf99dddf7e3a0f0c01671e5b8c2b0f8fb697f2fa1e7cc2",
+    "packet_test/packets.json": "00789ec131cdfa9e1c4850818fe1decdcf8abf81e8e120632e9afeb48b18b2dc",
+    "new_issuers/reference.json": "623296a1608d7f0d07a6a8dcf8cf3eefe8e257678181caaa2bb137e3e5f66bdc",
+    "new_issuers/source-pack.json": "e63049faa5a5960c0ee178f03acfe85894368adff25f09432de2064714e896f6",
+    "new_issuers/source-audit.json": "1fff6a70b5443e98bf23b839bae6c17caba97c56a6a8f3bc207ee7eace8c7cc6"
+  },
+  "cases": [
+    {
+      "id": "EV01",
+      "assessed_measure": "same",
+      "source_definition": "Ida losses after the same Property Catastrophe Excess of Loss Treaty. The annual table gives net $41.5m as of Dec. 31; MD&A separately rounds it to approximately $41m. Gross is reported separately ($54m in Q3, $53.4m in the annual table); it is not the selected net measure.",
+      "reader_statement": "Selective reported $43 million of third-quarter 2021 Ida losses after its Property Catastrophe Excess of Loss Treaty. Its year-end company hurricane table lists the 2021 Ida net loss as $41.5 million. The annual narrative confirms the same treaty and gives an approximate figure.",
+      "explanation": "The interim sentence ties the net 43 to the named treaty. The annual 41.5 is the net cell of the Ida row, supported by the same treaty in the annual narrative.",
+      "outcome": "full_match"
+    },
+    {
+      "id": "EV02",
+      "assessed_measure": "no_claim",
+      "source_definition": "The two current-event catastrophe totals pool Ida, freezes and other weather losses. The company separately gives net all-event losses after prior-year development and does not isolate a comparable Ida-only loss.",
+      "reader_statement": "Mercury includes Ida with wildfires and other weather events in both the September and December 2021 company totals. Both reports disclose that the losses drew no treaty benefits, but neither gives Ida's individual loss.",
+      "explanation": "The two totals mix storms; the reader gives no Ida-only value.",
+      "outcome": "correctly_withheld"
+    },
+    {
+      "id": "EV03",
+      "assessed_measure": "no_claim",
+      "source_definition": "Third-quarter catastrophe losses and annual contribution to underwriting loss both include multiple events. The property line also pools Ida with other losses. The separate issuer-wide net underwriting result is not the Ida loss.",
+      "reader_statement": "Greenlight combines Ida with other events in both the third-quarter and full-year 2021 catastrophe figures. Its net incurred-loss tables give changes by line of business that include other causes. Neither report isolates an Ida loss on a matching basis.",
+      "explanation": "The losses pool Ida with other events; the reader gives no Ida-only value.",
+      "outcome": "correctly_withheld"
+    },
+    {
+      "id": "EV04",
+      "assessed_measure": "different",
+      "source_definition": "2021 accident-year Hurricane Ida losses incurred, nine months through September and year through December. The matched columns report millions before tax and after reinsurance excluding the unallocated underlying aggregate treaties. Estimated ultimate and prior-period columns are separate.",
+      "reader_statement": "Travelers reports estimated ultimate company losses for Ida of $425 million at September 30, 2021 and $417 million at December 31, 2021. Both tables label the dollar amounts in millions, before tax and net of reinsurance.",
+      "explanation": "Both quoted rows contain identical figures across distinct column families. The reading explicitly selects estimated ultimate losses at each date. The reference selects current-year losses incurred through each date. September also repeats 425 as three-month incurred losses.",
+      "outcome": "different_measure"
+    },
+    {
+      "id": "EV05",
+      "assessed_measure": "no_claim",
+      "source_definition": "Consolidated current-year catastrophe losses within incurred losses and loss-adjustment expenses. Interim $5,571.9m all-event incurred agrees to the net reserve roll-forward, and annual total to the consolidated net incurred note. Individual Insurance and Reinsurance segment storm figures are subsets.",
+      "reader_statement": "Everest separately identifies Ida in the September and December 2021 amounts. The September $463.0 million and December $460.0 million are consistent with the sum of the smaller figures in each report, but the cards do not establish whether these losses are gross or net of reinsurance.",
+      "explanation": "The reader flags a missing basis despite noticing both numbers. The original reports establish a consolidated net basis via the incurred-loss and loss-adjustment-expense reconciliations.",
+      "outcome": "missed"
+    },
+    {
+      "id": "EV06",
+      "assessed_measure": "same",
+      "source_definition": "Property business retained losses plus allocated loss-adjustment expenses under its per-occurrence excess-of-loss reinsurance program. The quarter separately reconciles the $200m to $175m loss and $25m allocated expenses. The annual statement explicitly repeats the retained figure and gives the ceded amount separately; it does not give a comparable consolidated loss across vehicle and property businesses.",
+      "reader_statement": "Progressive's Property business retained $200 million of Ian losses including allocated loss adjustment expenses in the third quarter of 2022. The quarter identifies $175 million of losses and $25 million of expenses retained after its occurrence excess of loss coverage. The 2022 annual report confirms $200 million retained on that same program, all attributable to Ian.",
+      "explanation": "The answer selects the retained Property amount including allocated loss adjustment expenses, under the same occurrence cover, and excludes the separate ceded amount.",
+      "outcome": "full_match"
+    }
+  ],
+  "column_collision": {
+    "before": {
+      "accession": "0000086312-21-000042",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631221000042/trv-20210930.htm",
+      "row_label": {
+        "xpath": "/html/body/div[387]/table/tr[46]/td[1]",
+        "text": "60 — Hurricane Ida"
+      },
+      "incurred": {
+        "value": {
+          "xpath": "/html/body/div[387]/table/tr[46]/td[8]",
+          "text": "425"
+        },
+        "headers": [
+          {
+            "xpath": "/html/body/div[387]/table/tr[2]/td[3]",
+            "text": "Losses Incurred/Unfavorable (Favorable)Prior Year Reserve Development"
+          },
+          {
+            "xpath": "/html/body/div[387]/table/tr[3]/td[5]",
+            "text": "Nine Months EndedSeptember 30,"
+          },
+          {
+            "xpath": "/html/body/div[387]/table/tr[5]/td[6]",
+            "text": "2021"
+          }
+        ]
+      },
+      "estimated_ultimate": {
+        "value": {
+          "xpath": "/html/body/div[387]/table/tr[46]/td[13]",
+          "text": "425"
+        },
+        "headers": [
+          {
+            "xpath": "/html/body/div[387]/table/tr[4]/td[2]",
+            "text": "Estimated Ultimate Losses"
+          },
+          {
+            "xpath": "/html/body/div[387]/table/tr[5]/td[9]",
+            "text": "September 30,2021"
+          }
+        ]
+      },
+      "other_period_incurred": {
+        "value": {
+          "xpath": "/html/body/div[387]/table/tr[46]/td[3]",
+          "text": "425"
+        },
+        "headers": [
+          {
+            "xpath": "/html/body/div[387]/table/tr[2]/td[3]",
+            "text": "Losses Incurred/Unfavorable (Favorable)Prior Year Reserve Development"
+          },
+          {
+            "xpath": "/html/body/div[387]/table/tr[3]/td[3]",
+            "text": "Three Months EndedSeptember 30,"
+          },
+          {
+            "xpath": "/html/body/div[387]/table/tr[5]/td[2]",
+            "text": "2021"
+          }
+        ]
+      }
+    },
+    "after": {
+      "accession": "0000086312-22-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631222000013/trv-20211231.htm",
+      "row_label": {
+        "xpath": "/html/body/div[1077]/table/tr[41]/td[1]",
+        "text": "60 — Hurricane Ida"
+      },
+      "incurred": {
+        "value": {
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[3]",
+          "text": "417"
+        },
+        "headers": [
+          {
+            "xpath": "/html/body/div[1077]/table/tr[2]/td[3]",
+            "text": "Losses Incurred / Unfavorable (Favorable)Prior Year Reserve Development for the Year Ended December 31,"
+          },
+          {
+            "xpath": "/html/body/div[1077]/table/tr[3]/td[3]",
+            "text": "2021"
+          }
+        ]
+      },
+      "estimated_ultimate": {
+        "value": {
+          "xpath": "/html/body/div[1077]/table/tr[41]/td[10]",
+          "text": "417"
+        },
+        "headers": [
+          {
+            "xpath": "/html/body/div[1077]/table/tr[2]/td[5]",
+            "text": "Estimated Ultimate Losses atDecember 31,"
+          },
+          {
+            "xpath": "/html/body/div[1077]/table/tr[3]/td[9]",
+            "text": "2021"
+          }
+        ]
+      }
+    },
+    "case_id": "EV04"
+  },
+  "summary": {
+    "eligible_pairs": 4,
+    "full_measure_matches": 2,
+    "numerical_matches": 3,
+    "different_measure_same_numbers": 1,
+    "missed_pairs": 1,
+    "controls": 2,
+    "controls_correctly_withheld": 2
+  }
+}

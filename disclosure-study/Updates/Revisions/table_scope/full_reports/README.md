@@ -1,6 +1,6 @@
 # Finding a storm loss in the complete filing
 
-The later [narrative and grouped-column study](stacked/mixed/README.md) follows the two Ike losses that the preceding method missed. It includes a separately selected insurer test and links to the original reports.
+The [event-year and recovery-basis study](stacked/mixed/scoped_events/README.md) follows the Blue Capital Re and James River misses, with a separate, blinded test on more registrants. The [preceding narrative and grouped-column study](stacked/mixed/README.md) documents the two Ike comparisons.
 
 National Security Group put **2050** in its catastrophe table and named Hurricane Laura in the paragraph underneath it. Its 10-Q placed **11,476** in the loss column and **758** in the adjacent claims-count column. The loss is $11.476 million because the table is in thousands of dollars. Its 10-K later reported **$18 million** in the same segment and on the same gross basis. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/865058/000086505820000051/nsec-20200930.htm) · [Annual filing](https://www.sec.gov/Archives/edgar/data/865058/000086505821000010/nsec-20201231.htm)
 

@@ -1,0 +1,390 @@
+{
+  "sources": {
+    "EV01": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      }
+    },
+    "EV02": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      }
+    },
+    "EV03": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      }
+    },
+    "EV04": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      }
+    },
+    "EV05": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      }
+    },
+    "EV06": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": []
+      }
+    }
+  },
+  "policies": {
+    "previous": {
+      "pairs": 6,
+      "counts": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 4,
+        "correctly_withheld": 2
+      },
+      "review_queue": 6,
+      "cases": [
+        {
+          "id": "EV01",
+          "issuer": "Selective Insurance Group, Inc.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 43000000,
+            "after_usd": 41500000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV02",
+          "issuer": "Mercury General Corporation",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "outcome": "correctly_withheld",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV03",
+          "issuer": "Greenlight Capital Re, Ltd.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "outcome": "correctly_withheld",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV04",
+          "issuer": "The Travelers Companies, Inc.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 425000000,
+            "after_usd": 417000000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV05",
+          "issuer": "Everest Re Group, Ltd.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 463000000,
+            "after_usd": 460000000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV06",
+          "issuer": "The Progressive Corporation",
+          "event": "Hurricane Ian",
+          "reference": {
+            "status": "repeated",
+            "basis": "net",
+            "before_usd": 200000000,
+            "after_usd": 200000000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "new": {
+      "pairs": 6,
+      "counts": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 4,
+        "correctly_withheld": 2
+      },
+      "review_queue": 6,
+      "cases": [
+        {
+          "id": "EV01",
+          "issuer": "Selective Insurance Group, Inc.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 43000000,
+            "after_usd": 41500000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV02",
+          "issuer": "Mercury General Corporation",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "outcome": "correctly_withheld",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV03",
+          "issuer": "Greenlight Capital Re, Ltd.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "outcome": "correctly_withheld",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV04",
+          "issuer": "The Travelers Companies, Inc.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 425000000,
+            "after_usd": 417000000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV05",
+          "issuer": "Everest Re Group, Ltd.",
+          "event": "Hurricane Ida",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 463000000,
+            "after_usd": 460000000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "EV06",
+          "issuer": "The Progressive Corporation",
+          "event": "Hurricane Ian",
+          "reference": {
+            "status": "repeated",
+            "basis": "net",
+            "before_usd": 200000000,
+            "after_usd": 200000000
+          },
+          "outcome": "missed",
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    }
+  }
+}

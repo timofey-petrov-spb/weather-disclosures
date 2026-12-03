@@ -1,0 +1,128 @@
+[
+  {
+    "id": "EV01",
+    "issuer": "Selective Insurance Group, Inc.",
+    "event": "Hurricane Ida",
+    "before": {
+      "accession": "0000230557-21-000033",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055721000033/sigi-20210930.htm",
+      "accepted_at_utc": "2021-10-28T20:15:23.000Z",
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "sha256": "686b9c745e9ded442fc4d2d9db817c622ea67ecf8a88e16a3196210a472aa4a9"
+    },
+    "after": {
+      "accession": "0000230557-22-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/230557/000023055722000006/sigi-20211231.htm",
+      "accepted_at_utc": "2022-02-11T20:45:37.000Z",
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "sha256": "2524804dc50ee3ae8bf1d1706188e5fb585bc9450ead2bc846e1878de6b010a5"
+    }
+  },
+  {
+    "id": "EV02",
+    "issuer": "Mercury General Corporation",
+    "event": "Hurricane Ida",
+    "before": {
+      "accession": "0000064996-21-000031",
+      "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499621000031/mcy-20210930.htm",
+      "accepted_at_utc": "2021-11-02T20:33:44.000Z",
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "sha256": "b7a567d0a3b874595dba6b6a04c3b23561eb3f8c2e1c83e5a218f90e12c90f33"
+    },
+    "after": {
+      "accession": "0000064996-22-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499622000004/mcy-20211231.htm",
+      "accepted_at_utc": "2022-02-15T21:08:13.000Z",
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "sha256": "25f46f4bbc98f10aed75dfb86842417c10aac8e6c3e035024c60ff637bcd8d8b"
+    }
+  },
+  {
+    "id": "EV03",
+    "issuer": "Greenlight Capital Re, Ltd.",
+    "event": "Hurricane Ida",
+    "before": {
+      "accession": "0001385613-21-000120",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561321000120/glre-20210930.htm",
+      "accepted_at_utc": "2021-11-03T20:39:59.000Z",
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "sha256": "d8f090849f03dd38b55a34e62963864b862a8441f5e70c85d59626b3fa0cdb06"
+    },
+    "after": {
+      "accession": "0001385613-22-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561322000026/glre-20211231.htm",
+      "accepted_at_utc": "2022-03-08T22:01:15.000Z",
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "sha256": "d752d3c126f65686f3d93b795e1584192679f2cc9bdb82d451eccd227a0931a3"
+    }
+  },
+  {
+    "id": "EV04",
+    "issuer": "The Travelers Companies, Inc.",
+    "event": "Hurricane Ida",
+    "before": {
+      "accession": "0000086312-21-000042",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631221000042/trv-20210930.htm",
+      "accepted_at_utc": "2021-10-19T11:01:23.000Z",
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "sha256": "27bd14fb2f8eefa96a033a3a962cf53f77f46154420cc9ac7808ff714c474df7"
+    },
+    "after": {
+      "accession": "0000086312-22-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631222000013/trv-20211231.htm",
+      "accepted_at_utc": "2022-02-17T11:48:48.000Z",
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "sha256": "344cc77b9fb7f288b6334284d370c55ae072c0b06a5934ecbdba0830452138ef"
+    }
+  },
+  {
+    "id": "EV05",
+    "issuer": "Everest Re Group, Ltd.",
+    "event": "Hurricane Ida",
+    "before": {
+      "accession": "0001095073-21-000035",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507321000035/re-20210930.htm",
+      "accepted_at_utc": "2021-11-04T20:51:39.000Z",
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "sha256": "9f8c0f792f95d7a37948082cd044268e92bdd5c8d25e49c1a19e81202899e5dc"
+    },
+    "after": {
+      "accession": "0001095073-22-000005",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507322000005/re-20211231.htm",
+      "accepted_at_utc": "2022-02-28T21:53:10.000Z",
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "sha256": "ac48f1d3a64ce64adcb1a7deb46c3fefb451d4dd84939c529d99e8b8e666489d"
+    }
+  },
+  {
+    "id": "EV06",
+    "issuer": "The Progressive Corporation",
+    "event": "Hurricane Ian",
+    "before": {
+      "accession": "0000080661-22-000080",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066122000080/pgr-20220930.htm",
+      "accepted_at_utc": "2022-11-01T13:50:29.000Z",
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "sha256": "3c699ab23dba4f31084e9dfed984a9f222d90371ea6eba6b5efd3f328c7898e6"
+    },
+    "after": {
+      "accession": "0000080661-23-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000006/pgr-20221231.htm",
+      "accepted_at_utc": "2023-02-27T15:13:46.000Z",
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "sha256": "026c2dacd6e29c2a4fe86da9d66307f00888c6e58065a9aa978ae2161e0a24bf"
+    }
+  }
+]

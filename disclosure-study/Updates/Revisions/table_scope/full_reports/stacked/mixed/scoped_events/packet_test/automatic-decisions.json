@@ -1,0 +1,56 @@
+[
+  {
+    "id": "EV01",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "delta_usd": null,
+    "reason": "no_matching_loss_measure_in_current_reporting_periods"
+  },
+  {
+    "id": "EV02",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "delta_usd": null,
+    "reason": "no_matching_loss_measure_in_current_reporting_periods"
+  },
+  {
+    "id": "EV03",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "delta_usd": null,
+    "reason": "no_matching_loss_measure_in_current_reporting_periods"
+  },
+  {
+    "id": "EV04",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "delta_usd": null,
+    "reason": "no_matching_loss_measure_in_current_reporting_periods"
+  },
+  {
+    "id": "EV05",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "delta_usd": null,
+    "reason": "no_matching_loss_measure_in_current_reporting_periods"
+  },
+  {
+    "id": "EV06",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "delta_usd": null,
+    "reason": "no_matching_loss_measure_in_current_reporting_periods"
+  }
+]

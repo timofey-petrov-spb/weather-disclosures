@@ -1,0 +1,732 @@
+[
+  {
+    "id": "EV01",
+    "issuer": "Selective Insurance Group, Inc.",
+    "event": "Hurricane Ida",
+    "before": {
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "accession": "0000230557-21-000033",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/ix:continuation[12]/div[4]",
+          "body": "The $98.7 million increase in \"Total reinsurance recoverable, net,\" was primarily driven by losses ceded to the NFIP due to seasonal catastrophic storms, mainly Hurricane Ida, and subsequent flooding. See below for further discussion on ceded premiums written, ceded premiums earned, and ceded loss and loss expenses incurred related to our participation in the NFIP.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[315]",
+          "body": "Third Quarter 2021 and Third Quarter 2020 included elevated levels of net catastrophe losses with 10.0 points this year, including 5.6 percentage points from Hurricane Ida, and 11.4 points last year. Both years compare unfavorably to our longer-term net catastrophe loss averages. Catastrophe losses in Third Quarter 2021 include $54 million of gross losses from Hurricane Ida, and $43 million of net losses, after factoring in the retention benefit from our Property Catastrophe Excess of Loss Treaty, which attaches at $40 million. The structure of our Property Catastrophe Excess of Loss Treaty is detailed in the \u201cReinsurance\u201d section of Item 7. \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" of our 2020 Annual Report. The majority of the loss was attributable to property losses, including personal and commercial automobiles, in New Jersey and the surrounding states. Losses in Third Quarter 2020 were driven by the derecho in the Midwestern states of ",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[378]",
+          "body": "Third Quarter and Nine Months 2021 experienced significant net catastrophe losses, predominately due to Hurricane Ida.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[424]",
+          "body": "Our Third Quarter 2021 losses were impacted by 18 events that were designated as catastrophes by Property Claims Services (\"PCS\"), a statistical reporting company, including Hurricane Ida in late August 2021 and early September 2021, which had the most significant impact on results. Partially offsetting these losses were $1.5 million of increased claims handling fee reimbursement, which is a benefit to loss and loss expenses incurred, on our flood book of business in Third Quarter 2021 compared to Third Quarter 2020, predominately related to Hurricane Ida. Nine Months 2021 results were also impacted by two severe thunderstorms, accompanied by wind and hail, occurring in March and June 2021. Third Quarter 2020 was impacted by 13 events that were designated as catastrophes by PCS, which included the derecho in the Midwestern states of our footprint, and Hurricane Isaias. Nine Months 2020 was affected by a March tornado in Tennessee and two severe April storms with damaging winds and torn",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/div[424]",
+          "body": "hat were designated as catastrophes by Property Claims Services (\"PCS\"), a statistical reporting company, including Hurricane Ida in late August 2021 and early September 2021, which had the most significant impact on results. Partially offsetting these losses were $1.5 million of increased claims handling fee reimbursement, which is a benefit to loss and loss expenses incurred, on our flood book of business in Third Quarter 2021 compared to Third Quarter 2020, predominately related to Hurricane Ida. Nine Months 2021 results were also impacted by two severe thunderstorms, accompanied by wind and hail, occurring in March and June 2021. Third Quarter 2020 was impacted by 13 events that were designated as catastrophes by PCS, which included the derecho in the Midwestern states of our footprint, and Hurricane Isaias. Nine Months 2020 was affected by a March tornado in Tennessee and two severe April storms with damaging winds and tornadoes that impacted parts of the Midwestern and Eastern Un",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/div[441]",
+          "body": "Both Third Quarter 2021, driven by Hurricane Ida, and Third Quarter 2020, driven by Hurricane Laura, experienced elevated net catastrophe losses that exceeded our longer-term historical average. Nine Months 2021 was also impacted by a series of large storms that significantly impacted Texas and other Southern and Midwestern states. Nine Months 2020 included losses related to the civil unrest that occurred throughout the country in June of that year.",
+          "context": [
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    "after": {
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "accession": "0000230557-22-000006",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[381]",
+          "body": "\u2022Timely and adequate claims reserving and resolution. As an example, despite the magnitude of the catastrophic weather events during 2021 (including Hurricane Ida), 76% of reported claims had their initial payments made within the first 30 days.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[518]",
+          "body": "tive storms, severe winter weather, derechos, floods, and fires, some related to climate change, and criminal and terrorist acts, including cyber-attacks, civil unrest, and explosions. The frequency and severity of these catastrophes are inherently unpredictable, and the frequency and severity of catastrophe losses have increased globally in recent years. Although we use sophisticated catastrophe modeling techniques to manage our catastrophe exposure, catastrophe models provide estimates, and actual exposure and loss experience may materially differ. For example, catastrophe models did not fully estimate the potential for some recent catastrophe loss activity (such as the Texas freeze in March of 2021 and Hurricane Ida-related severe flooding in the Mid-Atlantic and Northeast) and the concurrent recent economic inflation on construction costs. Unmodeled or under-modeled catastrophe risks could result in understated catastrophe exposure and our actual catastrophe losses could be higher.",
+          "context": [
+            "We are subject to losses from catastrophic events.",
+            ""
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[1131]",
+          "body": "Net catastrophe losses of 5.4 points in 2021 and 8.0 points in 2020 were higher than our longer-term net catastrophe loss averages. Catastrophe losses in 2021 included gross losses of $53 million from Hurricane Ida, or net losses of approximately $41 million, or 1.4 points, after factoring in the benefit from our Property Catastrophe Excess of Loss Treaty, which attaches at $40 million. The structure of our Property Catastrophe Excess of Loss Treaty is detailed in the \"Reinsurance\" section in \"Results of Operations and Related Information by Segment\" of this MD&A. The majority of the Hurricane Ida losses, which included meaningful property losses from damage to personal and commercial automobiles, occurred in New Jersey and the",
+          "context": [
+            "",
+            "46"
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[1257]",
+          "body": "Our 2021 losses were impacted by 44 events that were designated as catastrophes by Property Claims Services (\"PCS\"), an internationally recognized authority on insured catastrophe property losses, including two severe thunderstorms accompanied by wind and hail occurring in March and June, Hurricane Ida in late August and early September, and a series of severe tornadoes that swept the Midwest in December. Our 2020 losses were impacted by 38 events that PCS designated as catastrophes, including a tornado affecting Tennessee in March, two severe April storms with damaging winds and tornadoes affecting the Midwestern states, Hurricane Isaias in late July and early August, and the August derecho in the Midwest.",
+          "context": [
+            "The loss and loss expense ratio decreased 5.8 points in 2021 compared to 2020, the primary drivers of which were as follows:",
+            ""
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/div[1282]",
+          "body": "Our 2021 losses were impacted by 50 events that PCS designated as catastrophes, including Winter Storm Uri affecting Texas in February, a series of large storms affecting the Southern and Midwestern states in May, and Hurricane Ida in late August and early September. Our 2020 losses were impacted by 49 events that PCS designated as catastrophes, including the civil unrest throughout the country in June and Hurricane Laura in August.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "row",
+          "xpath": "/html/body/div[1334]/table/tr[5]",
+          "body": "Hurricane Ida | 53.4 | 41.5 | 2021",
+          "context": [
+            "We model various catastrophic perils, and hurricane risk continues to be our portfolio's most significant natural catastrophe peril because of the geographic location of the risks we insure. The table below illustrates the impact of the five largest hurricane losses we have experienced in the last 35 years:",
+            "($ in millions) | Actual Gross Loss1 | Net Loss2 | Accident Year",
+            "Hurricane Name",
+            "Superstorm Sandy | $125.5 | 45.6 | 2012",
+            "Hurricane Irene | 44.8 | 40.2 | 2011",
+            "Hurricane Hugo | 26.4 | 3.0 | 1989"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "EV02",
+    "issuer": "Mercury General Corporation",
+    "event": "Hurricane Ida",
+    "before": {
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "accession": "0000064996-21-000031",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[249]",
+          "body": "ptember 30, 2021 and 2020, the Company recorded catastrophe losses net of reinsurance of approximately $85 million and $43 million, respectively. Catastrophe losses due to the events that occurred during the nine months ended September 30, 2021 totaled approximately $91 million, with no reinsurance benefits used for these losses, resulting primarily from the deep freeze and other extreme weather events in Texas and Oklahoma, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. These losses were partially offset by favorable development of approximately $6 million on prior years' catastrophe losses. Catastrophe losses due to the events that occurred during the nine months ended September 30, 2020 totaled approximately $48 million, with no reinsurance benefits used for these losses, resulting primarily from wildfires and windstorms in California and extreme weather events outside of California. These losses were partially offset by favora",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[431]",
+          "body": "In addition, the 2021 loss ratio was negatively impacted by approximately $27 million of catastrophe losses, excluding favorable development of approximately $2 million on prior years' catastrophe losses, primarily due to wildfires in California and the impact of Hurricane Ida in New Jersey and New York. The 2020 loss ratio was negatively impacted by approximately $30 million of catastrophe losses, excluding favorable development of approximately $1 million on prior years' catastrophe losses, primarily due to wildfires in California and storms in the Eastern Seaboard and Midwest.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[488]",
+          "body": "In addition, the 2021 loss ratio was negatively impacted by approximately $91 million of catastrophe losses, excluding favorable development of approximately $6 million on prior years' catastrophe losses, primarily due to the deep freeze and other extreme weather events in Texas and Oklahoma, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. The 2020 loss ratio was negatively impacted by approximately $48 million of catastrophe losses, excluding favorable development of approximately $5 million on prior years' catastrophe losses, primarily due to wildfires and windstorms in California and extreme weather events outside of California.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[582]",
+          "body": "The catastrophe events that occurred in 2021 caused approximately $91 million in losses to the Company, resulting primarily from the deep freeze and other extreme weather events in Texas and Oklahoma, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. No reinsurance benefits were available under the Treaty for these losses as none of the 2021 catastrophe events individually resulted in losses in excess of the Company\u2019s per-occurrence retention limit of $40 million under the Treaty for each of the 12 months ended June 30, 2021 and 2022.",
+          "context": [
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    "after": {
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "accession": "0000064996-22-000004",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[191]",
+          "body": "The Company recorded catastrophe losses net of reinsurance of approximately $104 million, $64 million, and $53 million in 2021, 2020, and 2019, respectively. Catastrophe losses due to events that occurred in 2021 totaled approximately $109 million, with no reinsurance benefits used for these losses, resulting primarily from the deep freeze and other extreme weather events in Texas and Oklahoma, rainstorms, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. These losses were partially offset by favorable development of approximately $5 million on prior years' catastrophe losses. Catastrophe losses due to the events that occurred in 2020 totaled approximately $69 million, with no reinsurance benefits used for these losses, resulting primarily from wildfires and windstorms in California and extreme weather events outside of California. These losses were partially offset by favorable development of approximately $5 million on prior years'",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[312]",
+          "body": "The catastrophe events that occurred in 2021 caused approximately $109 million in losses to the Company, resulting primarily from the deep freeze and other extreme weather events in Texas and Oklahoma, rainstorms, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. No reinsurance benefits were available under the Treaty for these losses as none of the 2021 catastrophe events individually resulted in losses in excess of the Company\u2019s per-occurrence retention limit of $40 million under the Treaty for each of the 12 months ended June 30, 2021 and 2022.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[923]",
+          "body": "The Company recorded catastrophe losses net of reinsurance of approximately $104 million in 2021. Catastrophe losses due to the events that occurred during 2021 totaled approximately $109 million, with no reinsurance benefits used for these losses. The majority of the 2021 catastrophe losses resulted from the deep freeze and other extreme weather events in Texas and Oklahoma, rainstorms, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. These losses were partially offset by favorable development of approximately $5 million on prior years' catastrophe losses.",
+          "context": [
+            "",
+            "40"
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[951]",
+          "body": "The 2021 loss ratio was negatively impacted by a total of approximately $109 million of catastrophe losses, excluding favorable development of approximately $5 million on prior years' catastrophe losses, primarily due to the deep freeze and other extreme weather events in Texas and Oklahoma, rainstorms, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. The 2020 loss ratio was negatively impacted by a total of approximately $69 million of catastrophe losses, excluding favorable development of approximately $5 million on prior years' catastrophe losses, primarily due to wildfires and windstorms in California and extreme weather events outside of California.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/ix:continuation[32]/div[3]",
+          "body": "The Company recorded catastrophe losses net of reinsurance of approximately $104 million, $64 million, and $53 million in 2021, 2020, and 2019, respectively. Catastrophe losses due to the events that occurred in 2021 totaled approximately $109 million, with no reinsurance benefits used for these losses, resulting primarily from the deep freeze and other extreme weather events in Texas and Oklahoma, rainstorms, wildfires and winter storms in California, and the impact of Hurricane Ida in New Jersey and New York. These losses were partially offset by favorable development of approximately $5 million on prior years' catastrophe losses. Catastrophe losses due to the events that occurred in 2020 totaled approximately $69 million, with no reinsurance benefits used for these losses, resulting primarily from wildfires and windstorms in California and extreme weather events outside of California. These losses were partially offset by favorable development of approximately $5 million on prior ye",
+          "context": [
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "EV03",
+    "issuer": "Greenlight Capital Re, Ltd.",
+    "event": "Hurricane Ida",
+    "before": {
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "accession": "0001385613-21-000120",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[382]",
+          "body": "\u2022Underwriting: The underwriting loss for the three months ended September 30, 2021, was $12.6 million. This underwriting loss included catastrophe losses of $25.9 million, principally from Hurricane Ida, the European floods and hailstorms, and South African riots. By comparison, the equivalent period in 2020 reported an underwriting loss of $0.4 million. Natural catastrophe losses from hurricanes Laura, Isaias and Sally, the Midwest derecho storm, and North American wildfires, in aggregate contributed $8.1 million to the underwriting loss during the third quarter of 2020.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[396]",
+          "body": "\u2022Underwriting: The underwriting loss for the nine months ended September 30, 2021, was $10.0 million, driven primarily by Hurricane Ida, winter storm Uri, the European floods and hailstorms, and the South African riots. Losses from deposit-accounted contracts also contributed to the underwriting loss for the nine months ended September 30, 2021. By comparison, the underwriting loss for the same period in 2020 was $0.5 million.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "row",
+          "xpath": "/html/body/div[459]/table/tr[5]",
+          "body": "Property | $0.1 | 9.0 | The property losses incurred during the three months ended September 30, 2021, included approximately $7.3 million of estimated losses relating to the 2021 European floods and hailstorms and Hurricane Ida. The comparable 2020 period included losses from hurricanes Isaias, Laura, and Sally, the Midwest derecho storm, and the North American wildfires. Despite the small increase in losses incurred during the three months ended September 30, 2021, the property loss ratio increased 9.0 percentage points due to lower earned premiums on property contracts during the third quarter of 2021.",
+          "context": [
+            "The changes in net losses incurred for the three months ended September 30, 2021, as compared to the equivalent 2020 period, were attributable to the following:",
+            "Return to table of contents",
+            "Net Losses Incurred",
+            "Three months ended September 30, 2021",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Casualty | $15.1 | 9.0 | The increase in losses incurred during the three months ended September 30, 2021, over the comparable 2020 period was due primarily to: \u2022losses relating to Hurricane Ida;\u2022increased workers' compensation and Lloyd's syndicate losses due to increased exposure in these lines of business; and\u2022favorable loss development recorded",
+            "Other | $7.1 | (6.5) | The increase in \u201cother\u201d losses incurred during the three months ended September 30, 2021, over the comparable 2020 period was due primarily to: \u2022losses on marine and energy contracts relating to Hurricane Ida; and\u2022losses on certain terrorism contracts relating to the South African riots. Despite the increase in losses incurre"
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "row",
+          "xpath": "/html/body/div[459]/table/tr[6]",
+          "body": "Casualty | $15.1 | 9.0 | The increase in losses incurred during the three months ended September 30, 2021, over the comparable 2020 period was due primarily to: \u2022losses relating to Hurricane Ida;\u2022increased workers' compensation and Lloyd's syndicate losses due to increased exposure in these lines of business; and\u2022favorable loss development recorded in the comparable 2020 period on professional liability contracts. The casualty loss ratio increased 9.0 percentage points during the three months ended September 30, 2021 over the comparable 2020 period due to (i) losses from Hurricane Ida and (ii) favorable loss development recognized in the comparable 2020 period.",
+          "context": [
+            "The changes in net losses incurred for the three months ended September 30, 2021, as compared to the equivalent 2020 period, were attributable to the following:",
+            "Return to table of contents",
+            "Net Losses Incurred",
+            "Three months ended September 30, 2021",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Property | $0.1 | 9.0 | The property losses incurred during the three months ended September 30, 2021, included approximately $7.3 million of estimated losses relating to the 2021 European floods and hailstorms and Hurricane Ida. The comparable 2020 period included losses from hurricanes Isaias, Laura, and Sally, the Midwest derecho storm, and the ",
+            "Other | $7.1 | (6.5) | The increase in \u201cother\u201d losses incurred during the three months ended September 30, 2021, over the comparable 2020 period was due primarily to: \u2022losses on marine and energy contracts relating to Hurricane Ida; and\u2022losses on certain terrorism contracts relating to the South African riots. Despite the increase in losses incurre"
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "row",
+          "xpath": "/html/body/div[459]/table/tr[7]",
+          "body": "Other | $7.1 | (6.5) | The increase in \u201cother\u201d losses incurred during the three months ended September 30, 2021, over the comparable 2020 period was due primarily to: \u2022losses on marine and energy contracts relating to Hurricane Ida; and\u2022losses on certain terrorism contracts relating to the South African riots. Despite the increase in losses incurred during the three months ended September 30, 2021, the property loss ratio decreased 6.5 percentage points due to higher earned premiums on other contracts during the third quarter of 2021.",
+          "context": [
+            "The changes in net losses incurred for the three months ended September 30, 2021, as compared to the equivalent 2020 period, were attributable to the following:",
+            "Return to table of contents",
+            "Net Losses Incurred",
+            "Three months ended September 30, 2021",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Property | $0.1 | 9.0 | The property losses incurred during the three months ended September 30, 2021, included approximately $7.3 million of estimated losses relating to the 2021 European floods and hailstorms and Hurricane Ida. The comparable 2020 period included losses from hurricanes Isaias, Laura, and Sally, the Midwest derecho storm, and the ",
+            "Casualty | $15.1 | 9.0 | The increase in losses incurred during the three months ended September 30, 2021, over the comparable 2020 period was due primarily to: \u2022losses relating to Hurricane Ida;\u2022increased workers' compensation and Lloyd's syndicate losses due to increased exposure in these lines of business; and\u2022favorable loss development recorded"
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "row",
+          "xpath": "/html/body/div[464]/table/tr[5]",
+          "body": "Property | $(1.0) | 0.2 | The decrease in property losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to favorable development on prior catastrophe events. The decrease was partially offset by losses relating to the winter storm Uri, Hurricane Ida, and the 2021 European floods and hailstorms. During the first nine months of 2021, the property loss ratio increased 0.2 percentage points due to the decrease in earned premiums, which outweighed the impact of the reduction in property losses incurred.",
+          "context": [
+            "The changes in net losses incurred and loss ratios during the nine months ended September 30, 2021, were attributable to the following:",
+            "Net Losses Incurred",
+            "Nine months ended September 30, 2021",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Casualty | $48.4 | 5.3 | The increase in casualty losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to: \u2022losses from the winter storm Uri and Hurricane Ida on certain multi-line contracts; and\u2022increased workers' compensation and Lloyd's syndicate losses due to increased exposure in these lines ",
+            "Other | $(5.2) | (23.9) | The decrease in other losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to: \u2022favorable development on a mortgage contract relating to the COVID-19 pandemic losses; and\u2022the prior period included losses relating to the COVID-19 pandemic. The decrease in losses incurred w"
+          ]
+        },
+        {
+          "card": 7,
+          "kind": "row",
+          "xpath": "/html/body/div[464]/table/tr[6]",
+          "body": "Casualty | $48.4 | 5.3 | The increase in casualty losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to: \u2022losses from the winter storm Uri and Hurricane Ida on certain multi-line contracts; and\u2022increased workers' compensation and Lloyd's syndicate losses due to increased exposure in these lines of business. During the first nine months of 2021, the casualty loss ratio increased 5.3 percentage points over the comparable 2020 period for reasons consistent with those driving the increase in losses incurred noted above.",
+          "context": [
+            "The changes in net losses incurred and loss ratios during the nine months ended September 30, 2021, were attributable to the following:",
+            "Net Losses Incurred",
+            "Nine months ended September 30, 2021",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Property | $(1.0) | 0.2 | The decrease in property losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to favorable development on prior catastrophe events. The decrease was partially offset by losses relating to the winter storm Uri, Hurricane Ida, and the 2021 European floods and hailstorms. Du",
+            "Other | $(5.2) | (23.9) | The decrease in other losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to: \u2022favorable development on a mortgage contract relating to the COVID-19 pandemic losses; and\u2022the prior period included losses relating to the COVID-19 pandemic. The decrease in losses incurred w"
+          ]
+        },
+        {
+          "card": 8,
+          "kind": "row",
+          "xpath": "/html/body/div[464]/table/tr[7]",
+          "body": "Other | $(5.2) | (23.9) | The decrease in other losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to: \u2022favorable development on a mortgage contract relating to the COVID-19 pandemic losses; and\u2022the prior period included losses relating to the COVID-19 pandemic. The decrease in losses incurred was partially offset by increases related primarily to:\u2022losses on marine and energy contracts relating to Hurricane Ida; \u2022losses relating to the South African riots on certain terrorism contracts; \u2022a satellite loss occurring during 2021; and\u2022an increase in the volume of marine, energy, and other specialty business. The reasons for the 23.9 percentage point decrease in the \u201cother\u201d loss ratio are consistent with those driving the reduction in losses incurred.",
+          "context": [
+            "The changes in net losses incurred and loss ratios during the nine months ended September 30, 2021, were attributable to the following:",
+            "Net Losses Incurred",
+            "Nine months ended September 30, 2021",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Property | $(1.0) | 0.2 | The decrease in property losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to favorable development on prior catastrophe events. The decrease was partially offset by losses relating to the winter storm Uri, Hurricane Ida, and the 2021 European floods and hailstorms. Du",
+            "Casualty | $48.4 | 5.3 | The increase in casualty losses incurred during the first nine months of 2021, over the comparable 2020 period, was due primarily to: \u2022losses from the winter storm Uri and Hurricane Ida on certain multi-line contracts; and\u2022increased workers' compensation and Lloyd's syndicate losses due to increased exposure in these lines "
+          ]
+        }
+      ]
+    },
+    "after": {
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "accession": "0001385613-22-000026",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[1315]",
+          "body": "Catastrophe events during the year ended December 31, 2021, including Hurricane Ida, winter storm Uri, the European floods and hailstorms, U.S.tornados, and the South African riots contributed $32.7 million to the underwriting loss. By comparison, the catastrophe events during the year ended December 31, 2020, including hurricanes Laura, Isaias, and Sally, the Midwest derecho storms, and North American wildfires, contributed $9.0 million to the underwriting loss. Additionally, COVID-19 contributed $7.1 million to the underwriting loss for the year ended December 31, 2020.",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "row",
+          "xpath": "/html/body/div[1367]/table/tr[5]",
+          "body": "Property | $4.8 | 12.3% | The increase in property losses incurred during the year ended December 31, 2021, as compared to the equivalent 2020 period, related primarily to losses relating to winter storm Uri, Hurricane Ida, the 2021 European floods and hailstorms, and the U.S. tornados during the year ended December 31, 2021. The property loss ratio increased 12.3 percentage points during the year ended December 31, 2021, over the equivalent 2020 period, primarily due to the events mentioned above.",
+          "context": [
+            "The changes in net losses incurred and loss ratios during the year ended December 31, 2021, compared to the year ended December 31, 2020, were attributable to the following:",
+            "Link to Table of Contents",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Casualty | $49.3 | 1.4% | The increase in casualty losses incurred during the year ended December 31, 2021, as compared to the equivalent 2020 period related primarily to: \u2022losses from the winter storm Uri and Hurricane Ida on certain multi-line contracts;\u2022increased workers' compensation, multi-line and Lloyd's syndicate losses due to increased exp",
+            "Other | $(16.9) | (28.7)% | The decrease in \u201cother\u201d losses incurred during the year ended December 31, 2021, over the comparable 2020 period was related primarily to:\u2022favorable development on mortgage contracts as loss estimates recorded in 2020 relating to the impact of COVID-19 were reduced in 2021;\u2022decrease in losses on health contracts resultin"
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "row",
+          "xpath": "/html/body/div[1367]/table/tr[6]",
+          "body": "Casualty | $49.3 | 1.4% | The increase in casualty losses incurred during the year ended December 31, 2021, as compared to the equivalent 2020 period related primarily to: \u2022losses from the winter storm Uri and Hurricane Ida on certain multi-line contracts;\u2022increased workers' compensation, multi-line and Lloyd's syndicate losses due to increased exposure in these lines of business; and\u2022increased losses on in-force motor contracts impacted by supply-chain shortages and other inflationary pressures. These increases in casualty losses incurred were partially offset by favorable loss development on motor liability contracts written prior to 2017. The casualty loss ratio increased 1.4 percentage points during the year ended December 31, 2021, over the equivalent 2020 period, primarily due to the reasons described above.",
+          "context": [
+            "The changes in net losses incurred and loss ratios during the year ended December 31, 2021, compared to the year ended December 31, 2020, were attributable to the following:",
+            "Link to Table of Contents",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Property | $4.8 | 12.3% | The increase in property losses incurred during the year ended December 31, 2021, as compared to the equivalent 2020 period, related primarily to losses relating to winter storm Uri, Hurricane Ida, the 2021 European floods and hailstorms, and the U.S. tornados during the year ended December 31, 2021. The property loss rati",
+            "Other | $(16.9) | (28.7)% | The decrease in \u201cother\u201d losses incurred during the year ended December 31, 2021, over the comparable 2020 period was related primarily to:\u2022favorable development on mortgage contracts as loss estimates recorded in 2020 relating to the impact of COVID-19 were reduced in 2021;\u2022decrease in losses on health contracts resultin"
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "row",
+          "xpath": "/html/body/div[1367]/table/tr[7]",
+          "body": " incurred during the year ended December 31, 2021, over the comparable 2020 period was related primarily to:\u2022favorable development on mortgage contracts as loss estimates recorded in 2020 relating to the impact of COVID-19 were reduced in 2021;\u2022decrease in losses on health contracts resulting partially from favorable development on legacy contracts, and partly from shifting some of our health exposure from a quota share basis to an excess of loss basis; and\u2022the prior year included losses on crop contracts that we elected not to renew in 2021. The decrease in losses incurred was partially offset by increases related primarily to:\u2022losses on marine and energy contracts relating to Hurricane Ida; \u2022losses relating to the South African riots on certain terrorism contracts; and\u2022an increase in the volume of marine, energy, and other specialty business. The reasons for the28.7 percentage point decrease in the \u201cother\u201d loss ratio are consistent with those driving the reduction in losses incurred.",
+          "context": [
+            "The changes in net losses incurred and loss ratios during the year ended December 31, 2021, compared to the year ended December 31, 2020, were attributable to the following:",
+            "Link to Table of Contents",
+            "Increase (decrease) ($ in millions) | Increase / (decrease) in loss ratio points | Explanation",
+            "Property | $4.8 | 12.3% | The increase in property losses incurred during the year ended December 31, 2021, as compared to the equivalent 2020 period, related primarily to losses relating to winter storm Uri, Hurricane Ida, the 2021 European floods and hailstorms, and the U.S. tornados during the year ended December 31, 2021. The property loss rati",
+            "Casualty | $49.3 | 1.4% | The increase in casualty losses incurred during the year ended December 31, 2021, as compared to the equivalent 2020 period related primarily to: \u2022losses from the winter storm Uri and Hurricane Ida on certain multi-line contracts;\u2022increased workers' compensation, multi-line and Lloyd's syndicate losses due to increased exp"
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/div[1517]",
+          "body": "At December 31, 2021, we believe we have sufficient cash flow from operating and investing activities to meet our foreseeable liquidity requirements. We do not expect that the recent catastrophic events, including Hurricane Ida, the European floods and hailstorm, U.S. tornados, and the COVID-19 pandemic, will materially impact our operational liquidity needs, which",
+          "context": [
+            "",
+            "69"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "EV04",
+    "issuer": "The Travelers Companies, Inc.",
+    "event": "Hurricane Ida",
+    "before": {
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "accession": "0000086312-21-000042",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[377]",
+          "body": "e product line in Personal Insurance due to a comparison to a low level of loss activity in the prior year quarter as a result of the pandemic and (v) higher business volumes, partially offset by (vi) lower losses in the homeowners and other product line in Personal Insurance due to a comparison to a high level of loss activity in the prior year quarter and (vii) a lower level of property losses in Business Insurance. Catastrophe losses in the third quarter of 2021 primarily resulted from Hurricane Ida and severe storms in several regions of the United States. Catastrophe losses in the third quarter of 2020 primarily resulted from the derecho windstorm in the midwestern region of the United States, the Glass wildfire in California, Tropical Storm Isaias, Hurricane Laura and additional wildfires in the western United States. The impacts of COVID-19 and related economic conditions on claims and claim adjustment expenses are discussed in more detail in the segment discussions that follow.",
+          "context": [
+            "Claims and Claim Adjustment Expenses",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "row",
+          "xpath": "/html/body/div[387]/table/tr[46]",
+          "body": "60 \u2014 Hurricane Ida | 425 | n/a | 425 | n/a | 425 | n/a",
+          "context": [
+            "MANAGEMENT'S DISCUSSION AND ANALYSIS, Continued",
+            "Losses Incurred/Unfavorable (Favorable) Prior Year Reserve Development",
+            "Three Months Ended September 30, | Nine Months Ended September 30,",
+            "Estimated Ultimate Losses",
+            "(in millions, pre-tax and net of reinsurance) (1) | 2021 | 2020 | 2021 | 2020 | September 30, 2021 | December 31, 2020",
+            "'"
+          ]
+        }
+      ]
+    },
+    "after": {
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "accession": "0000086312-22-000013",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[1065]",
+          "body": "a result of the pandemic and, to a lesser extent, elevated severity in the current year and (v) higher losses in the homeowners and other product line in Personal Insurance, partially offset by (vi) higher net favorable prior year reserve development and (vii) a net favorable impact associated with COVID-19 and related economic conditions in Business Insurance and Bond & Specialty Insurance in the aggregate compared to a net charge in 2020. Catastrophes in 2021 primarily resulted from Hurricane Ida, tornado activity in Kentucky, winter storms and severe wind and hail storms in several regions of the United States, as well as a wildfire in Colorado. Catastrophes in 2020 primarily resulted from the derecho windstorm in the midwestern region of the United States, the Glass wildfire in California, Tropical Storm Isaias, Hurricanes Zeta and Laura, additional wildfires in the western United States, tornado activity in Tennessee, other severe wind storms and winter storms in several regions o",
+          "context": [
+            "Claims and Claim Adjustment Expenses",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "row",
+          "xpath": "/html/body/div[1077]/table/tr[41]",
+          "body": "60 \u2014 Hurricane Ida | 417 | n/a | n/a | 417 | n/a | n/a",
+          "context": [
+            "unt of net unfavorable (favorable) prior year reserve development recognized in 2021 and 2020 for catastrophes that occurred in 2020 and 2019, and the estimate of ultimate losses for those catastrophes at December 31, 2021, 2020 and 2019. For purposes of the table, a significant catastrophe is an event for which the Company estimates its ultimate losses will be $100 million or more after reinsurance and before taxes.",
+            "s exceeded and the other segments have losses from the same event, losses from the event are identified as catastrophe losses in the segment results and for the consolidated results of the Company. Additionally, an aggregate threshold is applied for International business across all reportable segments. The threshold for 2021 ranged from approximately $20 million to $30 million of losses before reinsurance and taxes.",
+            "Losses Incurred / Unfavorable (Favorable) Prior Year Reserve Development for the Year Ended December 31, | Estimated Ultimate Losses at December 31,",
+            "(in millions, pre-tax and net of reinsurance)(1) | 2021 | 2020 | 2019 | 2021 | 2020 | 2019"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "EV05",
+    "issuer": "Everest Re Group, Ltd.",
+    "event": "Hurricane Ida",
+    "before": {
+      "form": "10-Q",
+      "report_date": "2021-09-30",
+      "accession": "0001095073-21-000035",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[107]/p[10]",
+          "body": "Incurred losses and LAE increased by 31.0% to $2,274.3 million for the three months ended September 30, 2021, compared to $1,736.2 million for the three months ended September 30, 2020, primarily due to an increase of $385.0 million in current year catastrophe losses and a rise of $153.4 million in current year attritional losses, mainly due to the impact of the increase in premiums earned. The increase in attritional losses was partially offset by $124.9 million of COVID-19 Pandemic losses incurred in 2020 which did not recur in 2021. The current year catastrophe losses of $695.0 million for the three months ended September 30, 2021 mainly related to Hurricane Ida ($463.0 million) and the European floods ($232.0 million). The $310.0 million of current year catastrophe losses for the three months ended September 30, 2020 related to Hurricane Laura ($131.0 million), the Northern California wildfires ($52.0 million), the California Glass wildfire ($30.0 million), Hurricane Sally",
+          "context": [
+            "",
+            "34"
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[110]/p[3]",
+          "body": "r 30, 2020, primarily due to an increase of $655.0 million in current year catastrophe losses and a rise of $350.3 million in current year attritional losses, mainly due to the impact of the increase in premiums earned. The increase in attritional losses was partially offset by $434.9 million of COVID-19 Pandemic losses incurred in 2020 which did not recur in 2021. The current year catastrophe losses of $1,010.0 million for the nine months ended September 30, 2021 related primarily to Hurricane Ida ($463.0 million), the Texas winter storms ($285.0 million) and the European floods ($242.0 million) with the rest of the losses emanating from the 2021 Australia floods and Victoria Australia flooding. The $355.0 million of current year catastrophe losses for the nine months ended September 30, 2020 related to Hurricane Laura ($131.0 million), the Northern California wildfires ($52.0 million), the California Glass wildfire ($30.0 million), Hurricane Sally ($26.0 million), the Oregon wildfire",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[128]/p[5]",
+          "body": "mber 30, 2020. The increase was primarily due to an increase of $342.5 million in current year catastrophe losses, as well as an increase of $89.0 million in current year attritional losses, mainly related to the impact of the increase in premiums earned, and partially offset by $109.9 million of COVID-19 Pandemic losses incurred in 2020 which did not recur in 2021. The current year catastrophe losses of $615.0 million for the three months ended September 30, 2021 related primarily to Hurricane Ida ($383.0 million) and the European floods ($232.0 million). The $272.5 million of current year catastrophe losses for the three months ended September 30, 2020 related primarily to Hurricane Laura ($116.0 million), the Northern California wildfires ($52.0 million), the California Glass wildfire ($30.0 million), the Oregon wildfires ($21.0 million), Hurricane Isaias ($17.9 million), the Derecho storms ($13.1 million), the Calgary storms in Canada ($12.5 million) and Hurricane Sally ($10.0 mill",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[128]/p[7]",
+          "body": "Incurred losses increased by 25.1% to $4,206.2 million for the nine months ended September 30, 2021, compared to $3,361.4 million for the nine months ended September 30, 2020. The increase was primarily due to an increase of $575.5 million in current year catastrophe losses and an increase of $271.1 million in current year attritional losses, mainly related to the impact of the increase in premiums earned. The increase in attritional losses was partially offset by $351.0 million of COVID-19 Pandemic losses incurred in 2020 which did not re-cur in 2021. The current year catastrophe losses of $872.5 million for the nine months ended September 30, 2021 related primarily to Hurricane Ida ($383.0 million), the European floods ($242.0 million) and the Texas winter storms ($227.5 million) with the rest of the losses emanating from the 2021 Australia floods and the Victoria Australia flooding. The $297.0 million of current year catastrophe losses for the nine months ended September",
+          "context": [
+            "",
+            "41"
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[134]/p[7]",
+          "body": "Incurred losses and LAE increased by 26.7% to $508.1 million for the three months ended September 30, 2021 compared to $401.2 million for the three months ended September 30, 2020. The increase was mainly due to an increase in current year attritional losses of $64.4 million primarily related to the impact of the increase in premiums earned, as well as an increase of $42.5 million in current year catastrophe losses. The increase in attritional losses was partially offset by $15.0 million of COVID-19 Pandemic losses incurred in 2020 which did not recur in 2021. The current year catastrophe losses of $80.0 million for the three months ended September 30, 2021 related to Hurricane Ida. The $37.5 million of current year catastrophe losses for the three months ended September 30, 2020 related to Hurricane Sally ($16.0 million), Hurricane Laura ($15.0 million), the Calgary storms in Canada ($2.5 million), the Derecho storms ($2.0 million) and Hurricane Isaias ($2.0 million).",
+          "context": [
+            "",
+            "43"
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[137]/p[2]",
+          "body": "$1,212.7 million for the nine months ended September 30, 2020. The increase was mainly due to an increase in current year catastrophe losses of $79.5 million and an increase of $79.2 million in current year attritional losses primarily related to the impact of the increase in premiums earned. The increase in attritional losses was partially offset by $84.0 million of COVID-19 Pandemic losses incurred in 2020 which did not recur in 2021. The current year catastrophe losses of $137.5 million for the nine months ended September 30, 2021 related to Hurricane Ida ($80.0 million) and the Texas winter storms ($57.5 million). The $58.0 million of current year catastrophe losses for the nine months ended September 30, 2020 related to Hurricane Sally ($16.0 million), Hurricane Laura ($15.0 million), the 2020 U.S. Civil Unrest ($15.0 million), the Nashville tornadoes ($5.5 million), the Calgary storms in Canada ($2.5 million), the Derecho storms ($2.0 million) and Hurricane Isaias ($2.0 million).",
+          "context": [
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    "after": {
+      "form": "10-K",
+      "report_date": "2021-12-31",
+      "accession": "0001095073-22-000005",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[143]/p[1]",
+          "body": "ritional losses, partially offset by more favorable development on prior years attritional losses mainly related to $400.0 million of reserve strengthening in the 4th quarter of 2020 which did not recur in 2021. The increase in current year attritional losses was mainly due to the impact of the increase in premiums earned, partially mitigated by $511.1 million of COVID-19 Pandemic losses incurred in 2020. The current year catastrophe losses of $1.1 billion in 2021 related primarily to Hurricane Ida ($460.0 million), the Texas winter storms ($294.4 million) the European floods ($242.1 million) , the Canada drought loss ($80.0 million) and the Quad state tornadoes ($45.0 million) with the rest of the losses emanating from the South Africa riots and the 2021 Australia floods. The $425.0 million of current year catastrophe losses in 2020 related to Hurricane Laura ($124.0 million), the Northern California wildfires ($44.1 million), Hurricane Zeta ($40.0 million), Hurricane Sally ($32.8 mil",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[158]/p[4]",
+          "body": "y more favorable development on prior years attritional losses mainly related to $400.0 million of reserve strengthening in the 4th quarter of 2020 which did not recur in 2021. The increase in current year attritional losses was mainly related to the impact of the increase in premiums earned, partially mitigated by $407.1 million of COVID-19 Pandemic losses incurred in 2020 which did not re-cur in 2021. The current year catastrophe losses of $982.5 million in 2021 related primarily to Hurricane Ida ($380.0 million), the Texas winter storms ($236.9 million), the European floods ($242.1 million), the Canada drought loss ($80.0 million and the Quad state tornadoes ($30.0 million, with the rest of the losses emanating from the 2021 South Africa riots and the 2021 Australia floods. The $357.0 million of current year catastrophe losses in 2020 related primarily to Hurricane Laura ($105.5 million), the Northern California wildfires ($44.1 million), Hurricane Zeta ($32.0 million), the Californ",
+          "context": [
+            "",
+            ""
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[2]/div[164]/p[4]",
+          "body": "mpared to $1.6 billion in 2020. The increase was mainly due to an increase of $138.6 million in current year attritional losses and an increase in current year catastrophe losses of $84.5 million. The increase in current year attritional losses was primarily due to the impact of the increase in premiums earned, partially mitigated by $104.0 million of COVID-19 Pandemic losses incurred in 2020 which did not recur in 2021. The current year catastrophe losses of $152.5 million related to Hurricane Ida ($80.0 million), the Texas winter storms ($57.5 million) and the Quad State tornadoes ($15.0 million). The $68.0 million of current year catastrophe losses in 2020 related to Hurricane Laura ($18.5 million), Hurricane Sally ($15.9 million), the 2020 U.S. Civil Unrest ($10.4 million), Hurricane Zeta ($8.0 million), the Nashville tornadoes ($5.5 million), the Derecho storms ($3.0 million), the Calgary storms in Canada ($2.5 million), Hurricane Isaias ($2.2 million) and Hurricane Delta ($2.0 mi",
+          "context": [
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "EV06",
+    "issuer": "The Progressive Corporation",
+    "event": "Hurricane Ian",
+    "before": {
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "accession": "0000080661-22-000080",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[227]",
+          "body": "The Progressive Corporation\u2019s insurance subsidiaries recognized growth in both premiums written and policies in force during the third quarter 2022, compared to the same period last year. For the third quarter 2022, our underwriting profit margin of 0.8% fell short of our targets in large part due to the impact from Hurricane Ian and was better than the underwriting loss margin of 0.4% recognized during the same period last year. For the third quarter 2022, our underwriting profit was $94.3 million, compared to an underwriting loss of $46.9 million for the third quarter last year. The increase in underwriting profitability contributed to the 5% increase in net income on a year-over-year basis. Our comprehensive loss for the third quarter 2022 was $785 million greater than the comprehensive loss incurred in the third quarter 2021, due to the significant decline in the market value of our fixed-maturity securities, reflecting higher interest rates and wider credit spreads over the last 1",
+          "context": [
+            "I. OVERVIEW",
+            "During the third quarter, we generated $13.0 billion of net premiums written, which is an increase of $0.6 billion, or 5%, compared to third quarter 2021, primarily reflecting rate increases taken during 2021 and the first nine months of 2022. We ended the third quarter 2022 with 26.9 million companywide policies in force, which is 300,000 more policies than were in force at September 30, 2021. Personal auto policies in force decreased "
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[229]",
+          "body": "During the third quarter 2022, we generated an underwriting profit margin of 0.8%, which was below our 4.0% underwriting target profit goal. Catastrophe losses reduced our profit margin by about seven loss ratio points for the third quarter with Hurricane Ian, which mostly impacted Florida, accounting for 86% of catastrophe losses during the period. Excluding loss adjustment expenses, we incurred $585 million of vehicle losses and $175 million of net Property losses after reflecting the catastrophe reinsurance coverage we have on our Property business. Special Lines catastrophe losses, primarily boat losses, accounted for nearly $290 million of the total vehicle losses and personal auto accounted for about $285 million. The balance of the vehicle losses from the storm were minimal and were incurred in our commercial auto products. On the Property side, we retained $25 million of allocated loss adjustment expenses. Under our excess of loss reinsurance program, our total retention for co",
+          "context": [
+            "rd quarter and were down the first nine months of 2022. During the quarter, we believe targeted advertising spend and competitor rate increases spurred the new personal auto application growth, which partially offset the decreases in renewal applications during the quarter and the decreases in new auto applications experienced during the first half of 2022 that reflected rate increases and decreased advertising spend during that period.",
+            "A. Insurance Operations"
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[232]",
+          "body": "During the third quarter 2022, Commercial Lines was our only profitable operating segment, generating an underwriting profit margin of 10.3%, while our Personal Lines business broke even and our Property operating segment generated a 25.1% underwriting loss margin due to the significant losses incurred from Hurricane Ian during the quarter. Special lines products contributed about 3 points of underwriting loss to the Personal Lines results for the third quarter. In total for the third quarter, catastrophe losses were up 0.7 points on a year-over-year basis with catastrophe losses up nearly 60% in Personal Lines and down about 35% in our Property business. Our Commercial Lines business represented less than 2% of our total catastrophe losses given the nature of the business and that most commercial auto customers move their vehicles out of the path of the storms to protect their businesses. For the third quarter 2022, our personal auto incurred accident frequency was down about 9%, comp",
+          "context": [
+            "profit margin of 4% and an underwriting loss margin of 0.4% for the same period last year. Net premiums written grew 5% over the third quarter last year, reflecting rate increases that began in the second quarter of 2021 and continued through the third quarter 2022, while policies in force increased 1% on a companywide basis. The distribution of profitability and growth varied by segment during the third quarter 2022 as discussed below.",
+            "In the aggregate, we raised our personal auto rates during 2021 by about 8% and for the first half of 2022 by 9%. During the third quarter, in addition to raising personal auto rates about 2% in the aggregate countrywide, we shifted our focus to evaluating underwriting restrictions, bill plans, and media spend to identify growth opportunities. During the quarter, quotes increased more than 20% in both the Agent and Direct auto channels "
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[239]",
+          "body": " announced plans to non-renew about 60,000 policies in Florida, which we started doing in the second quarter 2022. This effort to non-renew Florida policies was curtailed, in part, as new legislation was introduced in Florida potentially prohibiting the non-renewal of certain policies based on the age of the roof of the insured structure. We believe there is a potential we may non-renew less of the policies than previously intended. While the extent to which the legislation will impact our intentions to non-renew policies is not fully known, we are identifying other opportunities to reduce weather-related volatility in Property underwriting results, including actively managing the new business we will write. In addition, in response to Hurricane Ian, a moratorium suspending non-renewals and cancellations of policies for nonpayment was put into place in Florida, which will also have a temporary impact on our plans to limit our growth in the coastal states until the moratorium is lifted.",
+          "context": [
+            "During the third quarter 2022, we remained focused on taking rate and non-rate actions in our Property business to reduce volatility in our underwriting results, as discussed below. We increased rates in our Property businesses about 2% and 9% during the third quarter and first nine months of 2022, respectively, and 9% during the last 12 months. These targeted rate increases are continuing to be earned into the book of business.",
+            "We evaluate growth in terms of both net premiums written and policies in force growth. The rate and non-rate actions that began in 2021, and continued into the third quarter 2022, impacted premium and volume growth on a year-over-year basis. For the third quarter 2022, our companywide net premiums written grew 5%, with Personal Lines growing 9% and Property 3%, primarily reflecting higher average written premium per policy, on a year-ov"
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/div[297]",
+          "body": "For the three months ended September 30, 2022 and 2021, the pretax underwriting profit (loss) reflects the significant amount of catastrophe losses incurred. During the third quarter 2022, our Personal Lines business recognized about $570 million of losses related to Hurricane Ian and our Property business retained $200 million of losses and allocated loss adjustment expenses. About 50% of the Personal Lines catastrophe losses from Hurricane Ian were incurred on our special lines products, mainly boats. Since the majority of our boat policies are written through independent agents, the Agency Personal Lines channel recognized an underwriting loss during the quarter, compared to an underwriting profit in the Direct channel. During the third quarter 2021, the Direct channel was more significantly impacted by the personal auto catastrophe losses that we incurred, mainly from Hurricane Ida.",
+          "context": [
+            "2 Underwriting margins for our other indemnity business are not meaningful (NM) due to the low level of premiums earned by, and the variability of loss costs in, such business.",
+            "We have taken significant rate increases since the first quarter of 2021 and through the third quarter 2022. In spite of the rate increases, on a year-over-year basis for the first nine months of 2022, our underwriting profitability decreased, primarily driven by higher accident severity and catastrophe losses."
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/div[319]",
+          "body": "We incurred $760 million of catastrophe losses, or 6.1 loss ratio points, during the third quarter 2022 as a result of Hurricane Ian, compared to $510 million, or 4.5 loss ratio points, for the same period last year from Hurricane Ida. About 38% of the incurred catastrophe losses from Hurricane Ian during the three months ended September 30, 2022, were from losses on our special lines products, with boats making up nearly 60% of the special lines losses. In our boat product, we mitigate our hurricane/coastal exposure with underwriting restrictions limiting the insured valued and the length of boats compared to non-hurricane exposed areas, and increased deductibles for named storms. Additionally, we segment and price our hurricane risk by territory, to set rate levels with a catastrophe load based on historical losses to reduce volatile results over a longer time period. Personal and commercial auto losses accounted for 38% and 1%, respectively, while our Property business incurred 23% ",
+          "context": [
+            "1 Represents catastrophe losses incurred during the period, including the impact of reinsurance, as a percent of net premiums earned for each segment.",
+            "Changes in our estimate of our ultimate losses on current catastrophes along with potential future catastrophes could have a material impact on our financial condition, cash flows, or results of operations. We reinsure various risks including, but not limited to, catastrophic losses. We do not have catastrophe-specific reinsurance for our Personal Lines or commercial auto businesses, but we reinsure portions of our Property business. Th"
+          ]
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/div[319]",
+          "body": "y, to set rate levels with a catastrophe load based on historical losses to reduce volatile results over a longer time period. Personal and commercial auto losses accounted for 38% and 1%, respectively, while our Property business incurred 23% of the losses, net of reinsurance. Since the vehicle losses get paid fairly quickly, the additional loss adjustment expenses incurred from the storm is relatively small. For our Property business, we retained $25 million of allocated loss adjustment expenses (ALAE), net of reinsurance. On a gross basis, prior to giving effect to our excess of loss reinsurance contract, we estimate our Property catastrophe losses and ALAE from Hurricane Ian would be $1.4 billion. To assist our customers impacted by Hurricane Ian, we have deployed over 1,500 claim representative and independent adjusters. We have responded, and plan to continue to respond, promptly to catastrophic events when they occur in order to provide exemplary claims service to our customers.",
+          "context": [
+            "1 Represents catastrophe losses incurred during the period, including the impact of reinsurance, as a percent of net premiums earned for each segment.",
+            "Changes in our estimate of our ultimate losses on current catastrophes along with potential future catastrophes could have a material impact on our financial condition, cash flows, or results of operations. We reinsure various risks including, but not limited to, catastrophic losses. We do not have catastrophe-specific reinsurance for our Personal Lines or commercial auto businesses, but we reinsure portions of our Property business. Th"
+          ]
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/div[325]",
+          "body": "As discussed above, in the third quarter 2022, we retained approximately $175 million of losses and $25 million of ALAE incurred related to Hurricane Ian and ceded $1.2 billion of losses and ALAE under our per occurrence excess of loss program. Under this program, we may be responsible for additional losses if we experience more than two such events or if claims incurred exceed the maximum coverage limits. Coverage for a second event (and, potentially, for subsequent covered events) depends on several factors, including the location and the extent of the losses covered for Hurricane Ian. Based on the estimated impact of Hurricane Ian, we anticipate we would be covered for up to approximately $2.1 billion of losses exceeding the retention threshold related to a second event.",
+          "context": [
+            "hich is unchanged from the prior contracts, with a retention threshold for a second catastrophic event of $100 million. Portions of our reinsurance programs include reinstatement limits providing coverage for subsequent events, with some portions having an obligatory reinstatement of coverage. Reinstatement premiums would have no effect on our results of operations since, per our contracts, we have reinsurance to cover these situations.",
+            "During 2022, we also entered into a new aggregate excess of loss reinsurance contract that increased our retention from $475 million to $575 million and reduced aggregate potential coverage by $50 million, to a total of $175 million, compared to our 2021 program. In our view, our capital position and growing balance sheet enabled us to assume more of these risks via higher retention levels. While the total coverage limit and per-event r"
+          ]
+        }
+      ]
+    },
+    "after": {
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "accession": "0000080661-23-000006",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[121]",
+          "body": "Coverage for a second event (and, potentially, for subsequent covered events) would depend on several factors, including the location and the extent of covered losses of the earlier events in the contract period. Portions of our program include reinstatement limits providing coverage for subsequent events. Some portions of our occurrence program have an obligatory reinstatement of coverage. Reinstatement premiums would have no effect on our results of operations since, per our contracts, we have separate reinsurance to cover these situations. During 2022, we retained $200 million, and ceded $800 million, of losses and ALAE under the occurrence excess of loss reinsurance program, all related to Hurricane Ian.",
+          "context": [
+            "",
+            "In addition, from June 1, 2022, through December 31, 2022, we had shared limit coverage in our reinsurance program that provided $100 million of coverage for named storms (hurricanes and tropical storms as designated by the U.S. National Weather Service). This reinsurance arrangement can, depending on the circumstances, provide additional coverage for a significant covered event, or provide coverage for aggregate losses under our occurr"
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[138]",
+          "body": "Our employees handle nearly all of our Personal and Commercial Lines claims from either physical claims offices throughout the United States or through a virtual environment, and are supported by centralized functions at our corporate offices and a nationwide network of nearly 2,600 third-party repair shops. During 2022, we used independent claim adjusters opportunistically in our vehicle businesses to help support our claim employees manage claims inventory, and to timely respond to our customers impacted by Hurricane Ian. We do not intend to use independent adjusters as an ongoing significant part of our claims handling model.",
+          "context": [
+            "Claims",
+            "For our Property business, we manage claims through a network of independent claim field adjusters and internal claim representatives managing the overall claims process. As of December 31, 2022, we had about 880 claim employees to handle our Property claims; we plan to continue to increase our internal claims staff in 2023."
+          ]
+        }
+      ]
+    }
+  }
+]

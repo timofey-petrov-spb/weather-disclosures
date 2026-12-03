@@ -1,0 +1,11 @@
+{
+  "frozen_at_utc": "2026-12-03T20:32:08.837986+00:00",
+  "sha256": {
+    "selection.md": "8ca3ed1a9afcb9c764f1f480159ce18b2a3eddb6750bb2e2bb4fd367c2c8cde6",
+    "source-pack.json": "e63049faa5a5960c0ee178f03acfe85894368adff25f09432de2064714e896f6",
+    "reference.json": "623296a1608d7f0d07a6a8dcf8cf3eefe8e257678181caaa2bb137e3e5f66bdc",
+    "source-audit.json": "1fff6a70b5443e98bf23b839bae6c17caba97c56a6a8f3bc207ee7eace8c7cc6",
+    "alternative-references.json": "1a6b354142e7bb959f47b470c042018ec4d0b3d63e2e23ac06b95dcb0379970a"
+  },
+  "scope": "Source panel, preferred exact references, cited alternate representations and supporting anchors were sealed before release of any source identities or predictions. Screening follows a fixed ordered, positive-enriched historical roster."
+}
