@@ -1,0 +1,280 @@
+[
+  {
+    "id": "MX01",
+    "side": "before",
+    "cik": 1582086,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001582086.json",
+    "format": "SEC primary HTML",
+    "support": [
+      {
+        "role": "event",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[2]",
+        "start": 0,
+        "stop": 14,
+        "text": "Hurricane Irma"
+      },
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[8]",
+        "start": 0,
+        "stop": 4,
+        "text": "35.7"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[5]",
+        "start": 0,
+        "stop": 36,
+        "text": "Nine Months Ended September 30, 2017"
+      },
+      {
+        "role": "units",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[2]",
+        "start": 0,
+        "stop": 26,
+        "text": "(U.S. dollars in millions)"
+      },
+      {
+        "role": "loss measure",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+        "start": 0,
+        "stop": 33,
+        "text": "Loss and Loss Adjustment Expenses"
+      },
+      {
+        "role": "same-row quarter value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[4]",
+        "start": 0,
+        "stop": 4,
+        "text": "35.7"
+      },
+      {
+        "role": "quarter",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[3]",
+        "start": 0,
+        "stop": 37,
+        "text": "Three Months Ended September 30, 2017"
+      },
+      {
+        "role": "net basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+        "start": 271,
+        "stop": 402,
+        "text": "The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma"
+      }
+    ],
+    "display_value": "35.7",
+    "factor_to_usd": 1000000,
+    "source_type": "table and linked accounting paragraph"
+  },
+  {
+    "id": "MX01",
+    "side": "after",
+    "cik": 1582086,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001582086.json",
+    "format": "SEC primary HTML",
+    "support": [
+      {
+        "role": "event",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[3]",
+        "start": 0,
+        "stop": 14,
+        "text": "Hurricane Irma"
+      },
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[5]",
+        "start": 0,
+        "stop": 4,
+        "text": "36.6"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[5]",
+        "start": 0,
+        "stop": 28,
+        "text": "Year Ended December 31, 2017"
+      },
+      {
+        "role": "units",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[3]",
+        "start": 0,
+        "stop": 26,
+        "text": "(U.S. dollars in millions)"
+      },
+      {
+        "role": "loss measure",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+        "start": 0,
+        "stop": 33,
+        "text": "Loss and loss adjustment expenses"
+      },
+      {
+        "role": "same-row adjacent prior-year event",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[10]",
+        "start": 0,
+        "stop": 17,
+        "text": "Hurricane Matthew"
+      },
+      {
+        "role": "prior-year value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[12]",
+        "start": 0,
+        "stop": 3,
+        "text": "3.3"
+      },
+      {
+        "role": "net basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+        "start": 280,
+        "stop": 424,
+        "text": "The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma"
+      }
+    ],
+    "display_value": "36.6",
+    "factor_to_usd": 1000000,
+    "source_type": "table and linked accounting paragraph"
+  },
+  {
+    "id": "MX02",
+    "side": "before",
+    "cik": 1576018,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001576018.json",
+    "format": "SEC primary HTML",
+    "support": [
+      {
+        "role": "industry basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[250]/div[12]",
+        "start": 809,
+        "stop": 872,
+        "text": "hurricanes Harvey, Irma and Maria and two earthquakes in Mexico"
+      },
+      {
+        "role": "industry estimate",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[250]/div[12]",
+        "start": 1111,
+        "stop": 1185,
+        "text": "the amount of insured catastrophe losses for 2017 will exceed $100 billion"
+      },
+      {
+        "role": "own catastrophe basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[270]/div[7]",
+        "start": 68,
+        "stop": 169,
+        "text": "$5.3 million of net loss and loss adjustment expenses as a result of third quarter catastrophe losses"
+      }
+    ],
+    "source_type": "industry benchmark and separate issuer catastrophe basket"
+  },
+  {
+    "id": "MX02",
+    "side": "after",
+    "cik": 1576018,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001576018.json",
+    "format": "SEC primary HTML",
+    "support": [
+      {
+        "role": "industry basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[241]/div[2]",
+        "start": 809,
+        "stop": 872,
+        "text": "hurricanes Harvey, Irma and Maria and two earthquakes in Mexico"
+      },
+      {
+        "role": "industry estimate",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[241]/div[2]",
+        "start": 1156,
+        "stop": 1230,
+        "text": "the amount of insured catastrophe losses for 2017 will exceed $100 billion"
+      },
+      {
+        "role": "own catastrophe basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[253]/table[1]/tr[2]/td[2]/div",
+        "start": 300,
+        "stop": 375,
+        "text": "$5.3 million of net underwriting losses in 2017 as a result of catastrophes"
+      }
+    ],
+    "source_type": "industry benchmark and separate issuer catastrophe basket"
+  },
+  {
+    "id": "MX03",
+    "side": "before",
+    "cik": 1620459,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001620459.json",
+    "format": "SEC primary HTML",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[283]",
+        "start": 38,
+        "stop": 155,
+        "text": "$5.0 million of net catastrophe losses related to Hurricane Ian in the three and nine months ended September 30, 2022"
+      },
+      {
+        "role": "prior-year storm",
+        "xpath": "/html/body/div[283]",
+        "start": 160,
+        "stop": 223,
+        "text": "$5.0 million of net catastrophe losses related to Hurricane Ida"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[283]",
+        "start": 119,
+        "stop": 155,
+        "text": "nine months ended September 30, 2022"
+      },
+      {
+        "role": "consolidated narrative cross-check",
+        "xpath": "/html/body/*[name()='ix:continuation'][11]/div[1]",
+        "start": 727,
+        "stop": 894,
+        "text": "The Company also experienced $5.0 million of net catastrophe losses in the current accident year for the nine months ended September 30, 2022 related to Hurricane Ian."
+      }
+    ],
+    "display_value": "5.0",
+    "factor_to_usd": 1000000,
+    "source_type": "narrative and footnote to consolidated accident-year loss ratio"
+  },
+  {
+    "id": "MX03",
+    "side": "after",
+    "cik": 1620459,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001620459.json",
+    "format": "SEC primary HTML",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[1112]",
+        "start": 39,
+        "stop": 138,
+        "text": "$5.0 million of net catastrophe losses related to Hurricane Ian in the year ended December 31, 2022"
+      },
+      {
+        "role": "prior-year storm",
+        "xpath": "/html/body/div[1112]",
+        "start": 143,
+        "stop": 206,
+        "text": "$5.0 million of net catastrophe losses related to Hurricane Ida"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[1112]",
+        "start": 110,
+        "stop": 138,
+        "text": "year ended December 31, 2022"
+      },
+      {
+        "role": "narrative cross-check",
+        "xpath": "/html/body/div[1119]",
+        "start": 0,
+        "stop": 139,
+        "text": "Current accident year losses in both years include $5.0 million of net catastrophe losses (Hurricane Ian in 2022 and Hurricane Ida in 2021)"
+      }
+    ],
+    "display_value": "5.0",
+    "factor_to_usd": 1000000,
+    "source_type": "narrative and footnote to consolidated accident-year loss ratio"
+  }
+]

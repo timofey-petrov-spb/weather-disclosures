@@ -1,0 +1,26 @@
+[
+  {
+    "id": "MX01",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 35700000,
+    "after_usd": 36600000,
+    "reason": "Irma-only loss and loss adjustment expenses, after the disclosed $5.0m BW retrocessional recovery. The table excludes the separate ILW swap recovery from the named adjustment. Current nine months and full year, all business. Do not select the other event, recovery itself, or 2016 comparison."
+  },
+  {
+    "id": "MX02",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The two discussions describe industry-wide hurricane and earthquake losses; the company reports $5.3m from catastrophes without isolating Irma. The industry estimate exceeding $100bn is not the company. No event-only allocation supports an Irma comparison."
+  },
+  {
+    "id": "MX03",
+    "status": "repeated",
+    "basis": "net",
+    "before_usd": 5000000,
+    "after_usd": 5000000,
+    "reason": "The company-wide current-accident-year net catastrophe loss explicitly attributed to Ian was $5m in both the current nine months and full year. Both years have a separate prior-period comparator, $5m for Ida. Other occurrences describe the Excess and Surplus Lines segment."
+  }
+]

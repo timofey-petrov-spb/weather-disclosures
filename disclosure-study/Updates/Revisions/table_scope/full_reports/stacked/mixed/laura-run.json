@@ -1,0 +1,672 @@
+{
+  "sources": {
+    "FT01": {
+      "before": {
+        "prior": [
+          {
+            "event": "Hurricane Laura",
+            "footprint": "south",
+            "measure": "incurred_catastrophe_loss_and_expense",
+            "basis": "net",
+            "entity_scope": "consolidated_property_casualty",
+            "period_start": "2020-07-01",
+            "period_end": "2020-09-30",
+            "usd": 46000000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/div[382]/table/tr[18]/td[3]",
+                "text": "South (Laura)"
+              },
+              "column": {
+                "xpath": "/html/body/div[382]/table/tr[4]/td[12]",
+                "text": "Total"
+              },
+              "scope": {
+                "xpath": "/html/body/div[381]",
+                "text": "Consolidated Property Casualty Insurance Catastrophe Losses"
+              },
+              "metric": {
+                "xpath": "/html/body/div[381]",
+                "text": "Consolidated Property Casualty Insurance Catastrophe Losses and Loss Expenses Incurred"
+              },
+              "period": {
+                "xpath": "/html/body/div[382]/table/tr[2]/td[4]",
+                "text": "Three months ended September 30,"
+              },
+              "year": {
+                "xpath": "/html/body/div[382]/table/tr[5]/td[1]",
+                "text": "2020"
+              },
+              "unit": {
+                "xpath": "/html/body/div[382]/table/tr[2]/td[1]",
+                "text": "(Dollars in millions, net of reinsurance)"
+              },
+              "amount": {
+                "xpath": "/html/body/div[382]/table/tr[18]/td[16]",
+                "text": "46"
+              }
+            }
+          },
+          {
+            "event": "Hurricane Laura",
+            "footprint": "south",
+            "measure": "incurred_catastrophe_loss_and_expense",
+            "basis": "net",
+            "entity_scope": "consolidated_property_casualty",
+            "period_start": "2020-01-01",
+            "period_end": "2020-09-30",
+            "usd": 46000000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/div[382]/table/tr[18]/td[3]",
+                "text": "South (Laura)"
+              },
+              "column": {
+                "xpath": "/html/body/div[382]/table/tr[4]/td[22]",
+                "text": "Total"
+              },
+              "scope": {
+                "xpath": "/html/body/div[381]",
+                "text": "Consolidated Property Casualty Insurance Catastrophe Losses"
+              },
+              "metric": {
+                "xpath": "/html/body/div[381]",
+                "text": "Consolidated Property Casualty Insurance Catastrophe Losses and Loss Expenses Incurred"
+              },
+              "period": {
+                "xpath": "/html/body/div[382]/table/tr[2]/td[14]",
+                "text": "Nine months ended September 30,"
+              },
+              "year": {
+                "xpath": "/html/body/div[382]/table/tr[5]/td[1]",
+                "text": "2020"
+              },
+              "unit": {
+                "xpath": "/html/body/div[382]/table/tr[2]/td[1]",
+                "text": "(Dollars in millions, net of reinsurance)"
+              },
+              "amount": {
+                "xpath": "/html/body/div[382]/table/tr[18]/td[31]",
+                "text": "46"
+              }
+            }
+          }
+        ],
+        "columns": [],
+        "text": []
+      },
+      "after": {
+        "prior": [
+          {
+            "event": "Hurricane Laura",
+            "footprint": "south",
+            "measure": "incurred_catastrophe_loss_and_expense",
+            "basis": "net",
+            "entity_scope": "consolidated_property_casualty",
+            "period_start": "2020-01-01",
+            "period_end": "2020-12-31",
+            "usd": 45000000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/div[1114]/table/tr[18]/td[3]",
+                "text": "South (Laura)"
+              },
+              "column": {
+                "xpath": "/html/body/div[1114]/table/tr[4]/td[10]",
+                "text": "Total"
+              },
+              "scope": {
+                "xpath": "/html/body/div[1073]",
+                "text": "Consolidated Property Casualty Insurance Results"
+              },
+              "metric": {
+                "xpath": "/html/body/div[1113]",
+                "text": "Catastrophe Losses Incurred"
+              },
+              "period": {
+                "xpath": "/html/body/div[1114]/table/tr[5]/td[1]",
+                "text": "2020"
+              },
+              "annual_definition": {
+                "xpath": "/html/body/div[1109]",
+                "text": "losses incurred for the past two calendar years"
+              },
+              "unit": {
+                "xpath": "/html/body/div[1114]/table/tr[2]/td[1]",
+                "text": "(Dollars in millions, net of reinsurance)"
+              },
+              "amount": {
+                "xpath": "/html/body/div[1114]/table/tr[18]/td[17]",
+                "text": "45"
+              }
+            }
+          }
+        ],
+        "columns": [],
+        "text": []
+      }
+    },
+    "FT02": {
+      "before": {
+        "prior": [
+          {
+            "event": "Hurricane Laura",
+            "footprint": "event",
+            "measure": "reported_loss_and_adjustment_expenses",
+            "basis": "gross",
+            "entity_scope": "property_casualty_segment",
+            "period_start": "2020-07-01",
+            "period_end": "2020-09-30",
+            "usd": 11476000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/div[511]/table/tr[21]/td[1]",
+                "text": "Cat 2050 (Aug 26-28)"
+              },
+              "event_definition": {
+                "code": "2050",
+                "event": "Hurricane Laura",
+                "text": "Hurricane Laura (Cat 2050)",
+                "quote": "Hurricane Laura (Cat 2050)",
+                "xpath": "/html/body/div[512]",
+                "start": 541,
+                "end": 567,
+                "relation": "after_table",
+                "table_xpath": "/html/body/div[511]/table"
+              },
+              "column": {
+                "xpath": "/html/body/div[511]/table/tr[3]/td[3]",
+                "text": "Reported Losses & LAE"
+              },
+              "scope": {
+                "xpath": "/html/body/div[510]",
+                "text": "P&C segment gross reported losses and LAE by catastrophe event"
+              },
+              "period": {
+                "xpath": "/html/body/div[511]/table/tr[2]/td[1]",
+                "text": "For the three months ended September 30, 2020"
+              },
+              "unit": {
+                "xpath": "/html/body/div[511]/table/tr[3]/td[1]",
+                "text": "($ in thousands)"
+              },
+              "amount": {
+                "xpath": "/html/body/div[511]/table/tr[21]/td[3]",
+                "text": "11,476"
+              }
+            }
+          },
+          {
+            "event": "Hurricane Laura",
+            "footprint": "event",
+            "measure": "reported_loss_and_adjustment_expenses",
+            "basis": "gross",
+            "entity_scope": "property_casualty_segment",
+            "period_start": "2020-01-01",
+            "period_end": "2020-09-30",
+            "usd": 11476000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/div[585]/table/tr[21]/td[1]",
+                "text": "Cat 2050 (Aug 26-28)"
+              },
+              "event_definition": {
+                "code": "2050",
+                "event": "Hurricane Laura",
+                "text": "Hurricane Laura (Cat 2050)",
+                "quote": "Hurricane Laura (Cat 2050)",
+                "xpath": "/html/body/div[586]",
+                "start": 617,
+                "end": 643,
+                "relation": "after_table",
+                "table_xpath": "/html/body/div[585]/table"
+              },
+              "column": {
+                "xpath": "/html/body/div[585]/table/tr[3]/td[3]",
+                "text": "Reported Losses & LAE"
+              },
+              "scope": {
+                "xpath": "/html/body/div[584]",
+                "text": "P&C segment gross reported losses and LAE by catastrophe event"
+              },
+              "period": {
+                "xpath": "/html/body/div[585]/table/tr[2]/td[1]",
+                "text": "For the nine months ended September 30, 2020"
+              },
+              "unit": {
+                "xpath": "/html/body/div[585]/table/tr[3]/td[1]",
+                "text": "($ in thousands)"
+              },
+              "amount": {
+                "xpath": "/html/body/div[585]/table/tr[21]/td[3]",
+                "text": "11,476"
+              }
+            }
+          }
+        ],
+        "columns": [],
+        "text": []
+      },
+      "after": {
+        "prior": [
+          {
+            "event": "Hurricane Laura",
+            "footprint": "event",
+            "measure": "reported_loss_and_adjustment_expenses",
+            "basis": "gross",
+            "entity_scope": "property_casualty_segment",
+            "period_start": "2020-01-01",
+            "period_end": "2020-12-31",
+            "usd": 18000000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/div[607]/table/tr[21]/td[1]",
+                "text": "Cat 2050 (Aug 26-28)"
+              },
+              "event_definition": {
+                "code": "2050",
+                "event": "Hurricane Laura",
+                "text": "Hurricane Laura (Cat 2050)",
+                "quote": "Hurricane Laura (Cat 2050)",
+                "xpath": "/html/body/div[608]",
+                "start": 614,
+                "end": 640,
+                "relation": "after_table",
+                "table_xpath": "/html/body/div[607]/table"
+              },
+              "column": {
+                "xpath": "/html/body/div[607]/table/tr[3]/td[3]",
+                "text": "Reported Losses & LAE"
+              },
+              "scope": {
+                "xpath": "/html/body/div[606]",
+                "text": "P&C segment gross reported losses and LAE by catastrophe event"
+              },
+              "period": {
+                "xpath": "/html/body/div[607]/table/tr[2]/td[1]",
+                "text": "For the year ended December 31, 2020"
+              },
+              "unit": {
+                "xpath": "/html/body/div[607]/table/tr[3]/td[1]",
+                "text": "($ in thousands)"
+              },
+              "amount": {
+                "xpath": "/html/body/div[607]/table/tr[21]/td[3]",
+                "text": "18,000"
+              }
+            }
+          }
+        ],
+        "columns": [],
+        "text": []
+      }
+    },
+    "FT03": {
+      "before": {
+        "prior": [
+          {
+            "event": "Hurricane Laura",
+            "footprint": "event",
+            "measure": "net_incurred_claims_expense",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2020-07-01",
+            "period_end": "2020-09-30",
+            "usd": 123076000,
+            "evidence": {
+              "column": {
+                "xpath": "/html/body/div[423]/table/tr[3]/td[3]",
+                "text": "Hurricane Laura"
+              },
+              "scope": {
+                "xpath": "/html/body/div[422]",
+                "text": "consolidated financial statements"
+              },
+              "metric": {
+                "xpath": "/html/body/div[423]/table/tr[5]/td[2]",
+                "text": "Net claims and claims expenses incurred"
+              },
+              "period": {
+                "xpath": "/html/body/div[423]/table/tr[3]/td[2]",
+                "text": "Three months ended September 30, 2020"
+              },
+              "unit": {
+                "xpath": "/html/body/div[423]/table/tr[4]/td[2]",
+                "text": "(in thousands)"
+              },
+              "currency": {
+                "xpath": "/html/body/div[423]/table/tr[5]/td[3]",
+                "text": "$"
+              },
+              "amount": {
+                "xpath": "/html/body/div[423]/table/tr[5]/td[4]",
+                "text": "(123,076)"
+              }
+            }
+          }
+        ],
+        "columns": [],
+        "text": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      }
+    }
+  },
+  "policies": {
+    "prior": {
+      "counts": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 1,
+      "cases": [
+        {
+          "id": "FT01",
+          "issuer": "Cincinnati Financial Corporation",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000,
+            "delta_usd": -1000000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT02",
+          "issuer": "The National Security Group, Inc.",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000,
+            "delta_usd": 6524000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT03",
+          "issuer": "RenaissanceRe Holdings Ltd.",
+          "event": "Hurricane Laura",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 1,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "add_text": {
+      "counts": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 1,
+      "cases": [
+        {
+          "id": "FT01",
+          "issuer": "Cincinnati Financial Corporation",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000,
+            "delta_usd": -1000000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT02",
+          "issuer": "The National Security Group, Inc.",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000,
+            "delta_usd": 6524000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT03",
+          "issuer": "RenaissanceRe Holdings Ltd.",
+          "event": "Hurricane Laura",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 1,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "add_columns": {
+      "counts": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 1,
+      "cases": [
+        {
+          "id": "FT01",
+          "issuer": "Cincinnati Financial Corporation",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000,
+            "delta_usd": -1000000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT02",
+          "issuer": "The National Security Group, Inc.",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000,
+            "delta_usd": 6524000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT03",
+          "issuer": "RenaissanceRe Holdings Ltd.",
+          "event": "Hurricane Laura",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 1,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "combined": {
+      "counts": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 1,
+      "cases": [
+        {
+          "id": "FT01",
+          "issuer": "Cincinnati Financial Corporation",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 46000000,
+            "after_usd": 45000000,
+            "delta_usd": -1000000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT02",
+          "issuer": "The National Security Group, Inc.",
+          "event": "Hurricane Laura",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "gross",
+            "before_usd": 11476000,
+            "after_usd": 18000000,
+            "delta_usd": 6524000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "FT03",
+          "issuer": "RenaissanceRe Holdings Ltd.",
+          "event": "Hurricane Laura",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 1,
+            "after_candidates": 0
+          }
+        }
+      ]
+    }
+  }
+}

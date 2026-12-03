@@ -1,0 +1,744 @@
+{
+  "sources": {
+    "NT01": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      }
+    },
+    "NT02": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [
+          {
+            "event": "Hurricane Ike",
+            "footprint": "event",
+            "entity_scope": "consolidated",
+            "measure": "reported_loss_and_loss_expenses",
+            "basis": "net",
+            "period_start": "2008-07-01",
+            "period_end": "2008-09-30",
+            "usd": 106000000,
+            "source_kind": "narrative",
+            "evidence": {
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]",
+                "start": 212,
+                "end": 226,
+                "text": "$106.0 million"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]",
+                "start": 212,
+                "end": 226,
+                "text": "$106.0 million"
+              },
+              "event": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]",
+                "start": 232,
+                "end": 245,
+                "text": "hurricane Ike"
+              },
+              "basis": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]",
+                "start": 53,
+                "end": 63,
+                "text": "net losses"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]",
+                "start": 57,
+                "end": 92,
+                "text": "losses and loss adjustment expenses"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[171]",
+                "start": 104,
+                "end": 216,
+                "text": "References to \u0093we\u0094, \u0093our\u0094, \u0093IPC\u0094, or \u0093the Company\u0094 mean IPC Holdings together with its wholly-owned subsidiaries"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]",
+                "start": 181,
+                "end": 202,
+                "text": "third quarter of 2008"
+              },
+              "reporting_currency": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[31]",
+                "start": 1,
+                "end": 48,
+                "text": "Expressed in thousands of United States dollars"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [
+          {
+            "event": "Hurricane Ike",
+            "footprint": "event",
+            "entity_scope": "consolidated",
+            "measure": "reported_loss_and_loss_expenses",
+            "basis": "net",
+            "period_start": "2008-01-01",
+            "period_end": "2008-12-31",
+            "usd": 160000000,
+            "source_kind": "narrative",
+            "evidence": {
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]",
+                "start": 328,
+                "end": 340,
+                "text": "$160 million"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]",
+                "start": 328,
+                "end": 340,
+                "text": "$160 million"
+              },
+              "event": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]",
+                "start": 310,
+                "end": 323,
+                "text": "hurricane Ike"
+              },
+              "basis": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]",
+                "start": 286,
+                "end": 289,
+                "text": "net"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[246]",
+                "start": 70,
+                "end": 105,
+                "text": "losses and loss adjustment expenses"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[128]",
+                "start": 0,
+                "end": 152,
+                "text": "References in this report to the \u0093Company\u0094, \u0093IPC\u0094, \u0093we\u0094, \u0093us\u0094 or \u0093our\u0094 refer to IPC Holdings, Ltd. and its direct and indirect wholly-owned subsidiaries"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]",
+                "start": 23,
+                "end": 51,
+                "text": "year ended December 31, 2008"
+              },
+              "reporting_currency": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/p[128]",
+                "start": 369,
+                "end": 424,
+                "text": "All currency amounts in this report are in U.S. dollars"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "NT03": {
+      "before": {
+        "prior": [],
+        "columns": [
+          {
+            "event": "Hurricane Ike",
+            "footprint": "event",
+            "measure": "reported_loss_and_loss_expenses",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2008-01-01",
+            "period_end": "2008-09-30",
+            "usd": 123200000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[14]/td[1]",
+                "text": "Hurricane Ike"
+              },
+              "business_group": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[2]/td[15]",
+                "text": "Total"
+              },
+              "column": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[4]/td[27]",
+                "text": "$"
+              },
+              "percentage_header": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[3]/td[30]",
+                "text": "% of"
+              },
+              "aggregate": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[6]/td[36]",
+                "text": "1,181.4"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[6]/td[1]",
+                "text": "Total losses and LAE"
+              },
+              "event_section": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[8]/td[1]",
+                "text": "2008 Events:"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/div[1]",
+                "text": "The following tables reflect total losses and LAE as reported for each division and include the impact of catastrophe losses and prior period reserve development, expressed as a percentage of net premiums earned (\u0093NPE\u0094), for the nine months ended September 30, 2008 and 2007 (in millions):"
+              },
+              "basis_open": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[9]/td[1]",
+                "text": "Net unpaid losses and loss adjustment expenses, beginning of period"
+              },
+              "basis_close": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[25]/td[1]",
+                "text": "Net unpaid losses and loss adjustment expenses, end of period"
+              },
+              "basis_incurred": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[15]/td[1]",
+                "text": "Total losses and loss adjustment expenses incurred"
+              },
+              "basis_amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[15]/td[4]",
+                "text": "1,181,388"
+              },
+              "basis_year": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[4]/td[3]",
+                "text": "2008"
+              },
+              "basis_window": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[2]/td[3]",
+                "text": "Nine Months Ended"
+              },
+              "basis_unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/div[7]",
+                "text": "in thousands"
+              },
+              "consolidated_notes": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/div[4]",
+                "text": "NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) \u0097 (Continued)"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/div[3]",
+                "text": "Nine Months Ended September 30, 2008"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/div[1]",
+                "text": "in millions"
+              },
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[14]/td[36]",
+                "text": "123.2"
+              }
+            }
+          },
+          {
+            "event": "Hurricane Ike",
+            "footprint": "event",
+            "measure": "reported_loss_and_loss_expenses",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2008-07-01",
+            "period_end": "2008-09-30",
+            "usd": 123200000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[14]/td[1]",
+                "text": "Hurricane Ike"
+              },
+              "business_group": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[2]/td[15]",
+                "text": "Total"
+              },
+              "column": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[4]/td[27]",
+                "text": "$"
+              },
+              "percentage_header": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[3]/td[30]",
+                "text": "% of"
+              },
+              "aggregate": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[6]/td[36]",
+                "text": "469.1"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[6]/td[1]",
+                "text": "Total losses and LAE"
+              },
+              "event_section": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[8]/td[1]",
+                "text": "2008 Events:"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/div[1]",
+                "text": "The following tables reflect total losses and LAE as reported for each division and include the impact of catastrophe losses and prior period reserve development, expressed as a percentage of net premiums earned (\u0093NPE\u0094), for the three months ended September 30, 2008 and 2007 (in millions):"
+              },
+              "basis_open": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[9]/td[1]",
+                "text": "Net unpaid losses and loss adjustment expenses, beginning of period"
+              },
+              "basis_close": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[25]/td[1]",
+                "text": "Net unpaid losses and loss adjustment expenses, end of period"
+              },
+              "basis_incurred": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[15]/td[1]",
+                "text": "Total losses and loss adjustment expenses incurred"
+              },
+              "basis_amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[15]/td[12]",
+                "text": "469,084"
+              },
+              "basis_year": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[4]/td[9]",
+                "text": "2008"
+              },
+              "basis_window": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[2]/td[6]",
+                "text": "Three Months Ended"
+              },
+              "basis_unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/div[7]",
+                "text": "in thousands"
+              },
+              "consolidated_notes": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/div[4]",
+                "text": "NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) \u0097 (Continued)"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/div[3]",
+                "text": "Three Months Ended September 30, 2008"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/div[1]",
+                "text": "in millions"
+              },
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[14]/td[36]",
+                "text": "123.2"
+              }
+            }
+          }
+        ],
+        "text": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [
+          {
+            "event": "Hurricane Ike",
+            "footprint": "event",
+            "measure": "reported_loss_and_loss_expenses",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2008-01-01",
+            "period_end": "2008-12-31",
+            "usd": 143800000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[10]/td[1]",
+                "text": "Hurricane Ike"
+              },
+              "business_group": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[2]/td[15]",
+                "text": "Total"
+              },
+              "column": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[4]/td[27]",
+                "text": "$"
+              },
+              "percentage_header": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[3]/td[30]",
+                "text": "% of"
+              },
+              "aggregate": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[6]/td[36]",
+                "text": "1,508.7"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[6]/td[1]",
+                "text": "Total losses and LAE"
+              },
+              "event_section": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[9]/td[1]",
+                "text": "2008 Events:"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/div[1]",
+                "text": "The following tables reflect total losses and LAE as reported for each division and include the impact of catastrophe losses and prior period reserve development, expressed as a percentage of net premiums earned (\u0093NPE\u0094), for the years ended December 31, 2008 and 2007 (in millions):"
+              },
+              "basis_open": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/table[2]/tr[7]/td[1]",
+                "text": "Net unpaid losses and loss adjustment expenses, beginning of year"
+              },
+              "basis_close": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/table[2]/tr[23]/td[1]",
+                "text": "Net unpaid losses and loss adjustment expenses, end of year"
+              },
+              "basis_incurred": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/table[2]/tr[13]/td[1]",
+                "text": "Total losses and loss adjustment expenses incurred"
+              },
+              "basis_amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/table[2]/tr[13]/td[4]",
+                "text": "1,508,725"
+              },
+              "basis_year": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/table[2]/tr[2]/td[3]",
+                "text": "2008"
+              },
+              "basis_window": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/div[7]",
+                "text": "The following table sets forth the activity in the liability for unpaid losses and loss adjustment expenses for the years ended December 31, 2008, 2007 and 2006 (in thousands):"
+              },
+              "basis_unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/div[7]",
+                "text": "in thousands"
+              },
+              "consolidated_notes": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/div[4]",
+                "text": "NOTES TO CONSOLIDATED FINANCIAL STATEMENTS \u0097 (Continued)"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/div[3]",
+                "text": "Year Ended December 31, 2008"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/div[1]",
+                "text": "in millions"
+              },
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[10]/td[36]",
+                "text": "143.8"
+              }
+            }
+          }
+        ],
+        "text": []
+      }
+    }
+  },
+  "policies": {
+    "prior": {
+      "counts": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 2,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 3,
+      "cases": [
+        {
+          "id": "NT01",
+          "issuer": "Transatlantic Holdings, Inc.",
+          "event": "Hurricane Ivan",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "NT02",
+          "issuer": "IPC Holdings, Ltd.",
+          "event": "Hurricane Ike",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 106000000,
+            "after_usd": 160000000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "NT03",
+          "issuer": "Odyssey Re Holdings Corp.",
+          "event": "Hurricane Ike",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 123200000,
+            "after_usd": 143800000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "add_text": {
+      "counts": {
+        "exact": 1,
+        "wrong": 0,
+        "missed": 1,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 2,
+      "cases": [
+        {
+          "id": "NT01",
+          "issuer": "Transatlantic Holdings, Inc.",
+          "event": "Hurricane Ivan",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "NT02",
+          "issuer": "IPC Holdings, Ltd.",
+          "event": "Hurricane Ike",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 106000000,
+            "after_usd": 160000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 106000000,
+            "after_usd": 160000000,
+            "delta_usd": 54000000,
+            "before_candidates": 1,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "NT03",
+          "issuer": "Odyssey Re Holdings Corp.",
+          "event": "Hurricane Ike",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 123200000,
+            "after_usd": 143800000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "add_columns": {
+      "counts": {
+        "exact": 1,
+        "wrong": 0,
+        "missed": 1,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 2,
+      "cases": [
+        {
+          "id": "NT01",
+          "issuer": "Transatlantic Holdings, Inc.",
+          "event": "Hurricane Ivan",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "NT02",
+          "issuer": "IPC Holdings, Ltd.",
+          "event": "Hurricane Ike",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 106000000,
+            "after_usd": 160000000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "NT03",
+          "issuer": "Odyssey Re Holdings Corp.",
+          "event": "Hurricane Ike",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 123200000,
+            "after_usd": 143800000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 123200000,
+            "after_usd": 143800000,
+            "delta_usd": 20600000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        }
+      ]
+    },
+    "combined": {
+      "counts": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 1,
+      "cases": [
+        {
+          "id": "NT01",
+          "issuer": "Transatlantic Holdings, Inc.",
+          "event": "Hurricane Ivan",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "NT02",
+          "issuer": "IPC Holdings, Ltd.",
+          "event": "Hurricane Ike",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 106000000,
+            "after_usd": 160000000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 106000000,
+            "after_usd": 160000000,
+            "delta_usd": 54000000,
+            "before_candidates": 1,
+            "after_candidates": 1
+          }
+        },
+        {
+          "id": "NT03",
+          "issuer": "Odyssey Re Holdings Corp.",
+          "event": "Hurricane Ike",
+          "outcome": "exact",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 123200000,
+            "after_usd": 143800000
+          },
+          "decision": {
+            "status": "revised",
+            "reason": "same_storm_loss_measure_in_dated_reports",
+            "basis": "net",
+            "before_usd": 123200000,
+            "after_usd": 143800000,
+            "delta_usd": 20600000,
+            "before_candidates": 2,
+            "after_candidates": 1
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "MX01",
+    "issuer": "Blue Capital Reinsurance Holdings Ltd.",
+    "event": "Hurricane Irma",
+    "before": {
+      "accession": "0001582086-17-000038",
+      "url": "https://www.sec.gov/Archives/edgar/data/1582086/000158208617000038/bcrh10-qq39x30x2017.htm",
+      "accepted_at_utc": "2017-11-07T14:22:03.000Z",
+      "sha256": "0f4f6016a462166767872d303f280d9222e7e421141baba24fb73084330d4c12",
+      "form": "10-Q",
+      "report_date": "2017-09-30"
+    },
+    "after": {
+      "accession": "0001582086-18-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1582086/000158208618000007/bcrh10-k12312017.htm",
+      "accepted_at_utc": "2018-02-23T20:34:12.000Z",
+      "sha256": "44ccb9e43934e571f42e36fe7f36529b30dd29718b525c6929eb536c78687abe",
+      "form": "10-K",
+      "report_date": "2017-12-31"
+    }
+  },
+  {
+    "id": "MX02",
+    "issuer": "Third Point Reinsurance Ltd.",
+    "event": "Hurricane Irma",
+    "before": {
+      "accession": "0001576018-17-000080",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576018/000157601817000080/tpre-20170930x10q.htm",
+      "accepted_at_utc": "2017-11-09T21:04:30.000Z",
+      "sha256": "4c96600d42488a8a57d3a666bfe42f907742caa3edc9ab4f7a31b018715f4eb6",
+      "form": "10-Q",
+      "report_date": "2017-09-30"
+    },
+    "after": {
+      "accession": "0001576018-18-000012",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576018/000157601818000012/tpre-20171231x10k.htm",
+      "accepted_at_utc": "2018-03-01T21:50:39.000Z",
+      "sha256": "2694a266b7d663d4dffc066e9ae1dd38d468a7643c16d962fbba2803c8dd3107",
+      "form": "10-K",
+      "report_date": "2017-12-31"
+    }
+  },
+  {
+    "id": "MX03",
+    "issuer": "James River Group Holdings, Ltd.",
+    "event": "Hurricane Ian",
+    "before": {
+      "accession": "0001620459-22-000118",
+      "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162045922000118/jrvr-20220930.htm",
+      "accepted_at_utc": "2022-11-02T20:08:36.000Z",
+      "sha256": "e87fcb763893f7efc39746069875bc0ea1180f1fa903258526e932d7fad85b76",
+      "form": "10-Q",
+      "report_date": "2022-09-30"
+    },
+    "after": {
+      "accession": "0001620459-23-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162045923000026/jrvr-20221231.htm",
+      "accepted_at_utc": "2023-02-28T21:17:08.000Z",
+      "sha256": "1d0126e8741d349444465fb6fbcd5e382fa4aaab0f5c9b2da2c3213f3897a969",
+      "form": "10-K",
+      "report_date": "2022-12-31"
+    }
+  }
+]

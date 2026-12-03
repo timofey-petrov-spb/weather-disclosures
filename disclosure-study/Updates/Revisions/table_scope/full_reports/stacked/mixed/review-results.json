@@ -1,0 +1,242 @@
+[
+  {
+    "issuer": "Blue Capital Reinsurance Holdings Ltd.",
+    "id": "MX01",
+    "side": "before",
+    "accession": "0001582086-17-000038",
+    "reference_spans": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]",
+        "needle": "35.7",
+        "start": 35,
+        "end": 39
+      }
+    ],
+    "first_three_in_document_order": [
+      {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[412]",
+        "start": 0,
+        "end": 540,
+        "text": "We experienced significant losses in the third quarter of 2017, primarily from property damage caused by Hurricanes Harvey, Irma and Maria making landfall in the United States and Puerto Rico. The financial impact to the insurance industry from these catastrophe events is estimated to collectively be above $100 billion and these catastrophe events had a meaningful impact on our results. Through our risk management practices, active portfolio management and the leveraging of our partnership with Sompo International our losses from thes",
+        "kind": "paragraph",
+        "score": 5
+      },
+      {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+        "start": 0,
+        "end": 475,
+        "text": "During the three and nine months ended September 30, 2017, we established $67.8 million and $70.4 million of loss and LAE reserves, respectively, driven primarily by the catastrophe events summarized in the following table, nearly all of which constituted IBNR reserves. The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement.",
+        "kind": "paragraph",
+        "score": 8
+      },
+      {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]",
+        "start": 0,
+        "end": 39,
+        "text": "September 2017Hurricane Irma$35.7 $35.7",
+        "kind": "row",
+        "score": 6
+      }
+    ],
+    "policies": {
+      "document_order": {
+        "passages": 3,
+        "first_hit": 3
+      },
+      "ranked": {
+        "passages": 3,
+        "first_hit": 2
+      },
+      "all_mentions": {
+        "passages": 3,
+        "first_hit": 3
+      }
+    }
+  },
+  {
+    "issuer": "Blue Capital Reinsurance Holdings Ltd.",
+    "id": "MX01",
+    "side": "after",
+    "accession": "0001582086-18-000007",
+    "reference_spans": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]",
+        "needle": "36.6",
+        "start": 30,
+        "end": 34
+      }
+    ],
+    "first_three_in_document_order": [
+      {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1352]",
+        "start": 0,
+        "end": 540,
+        "text": "We experienced significant losses in the latter half of 2017, primarily from property damage caused by Hurricanes Harvey, Irma and Maria making landfall in the United States and Puerto Rico in the third quarter. The financial impact to the insurance industry from these catastrophe events is estimated to collectively be above $100 billion and these catastrophe events had a meaningful impact on our results. Through our active portfolio construction and leveraging our partnership with Sompo International, our actual losses from these eve",
+        "kind": "paragraph",
+        "score": 5
+      },
+      {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+        "start": 240,
+        "end": 780,
+        "text": "red but not reported (\"IBNR\") reserves. The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement. In addition, during the year ended December 31, 2017, we recognized $1.1 million of net adverse loss and LAE reserve development for estimated losses incurred primarily during 2016. The prior year loss and LAE development we recognized during 2017 was the result of new or revised l",
+        "kind": "paragraph",
+        "score": 8
+      },
+      {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]",
+        "start": 0,
+        "end": 69,
+        "text": "September 2017 Hurricane Irma 36.6 October 2016 Hurricane Matthew 3.3",
+        "kind": "row",
+        "score": 3
+      }
+    ],
+    "policies": {
+      "document_order": {
+        "passages": 3,
+        "first_hit": 3
+      },
+      "ranked": {
+        "passages": 3,
+        "first_hit": 3
+      },
+      "all_mentions": {
+        "passages": 3,
+        "first_hit": 3
+      }
+    }
+  },
+  {
+    "issuer": "James River Group Holdings, Ltd.",
+    "id": "MX03",
+    "side": "before",
+    "accession": "0001620459-22-000118",
+    "reference_spans": [
+      {
+        "unit_xpath": "/html/body/div[283]",
+        "needle": "$5.0 million",
+        "start": 38,
+        "end": 50
+      },
+      {
+        "unit_xpath": "/html/body/ix:continuation[11]/div[1]",
+        "needle": "$5.0 million",
+        "start": 756,
+        "end": 768
+      },
+      {
+        "unit_xpath": "/html/body/div[300]",
+        "needle": "$5.0 million",
+        "start": 541,
+        "end": 553
+      }
+    ],
+    "first_three_in_document_order": [
+      {
+        "xpath": "/html/body/ix:continuation[10]/div[2]",
+        "start": 358,
+        "end": 898,
+        "text": "folio Transfer below). This reserve development included $139,000 of net adverse development in the Excess and Surplus Lines segment, $1.3 million of net favorable development in the Specialty Admitted Insurance segment, and no development in the Casualty Reinsurance segment. The Company also experienced $5.0 million of net catastrophe losses in the current accident year for the three months ended September 30, 2022 related to Hurricane Ian. The losses were primarily in the Excess Property book in the Excess and Surplus Lines segment.",
+        "kind": "paragraph",
+        "score": 8
+      },
+      {
+        "xpath": "/html/body/ix:continuation[11]/div[1]",
+        "start": 449,
+        "end": 989,
+        "text": " the Excess and Surplus Lines segment, $2.8 million of net favorable development in the Specialty Admitted Insurance segment, and $6.8 million of net adverse development in the Casualty Reinsurance segment that was associated with the Retrocession Agreement (as defined below). The Company also experienced $5.0 million of net catastrophe losses in the current accident year for the nine months ended September 30, 2022 related to Hurricane Ian. The losses were primarily in the Excess Property book in the Excess and Surplus Lines segment.",
+        "kind": "paragraph",
+        "score": 8
+      },
+      {
+        "xpath": "/html/body/div[283]",
+        "start": 0,
+        "end": 278,
+        "text": "(3)Accident year loss ratio excluding $5.0 million of net catastrophe losses related to Hurricane Ian in the three and nine months ended September 30, 2022 and $5.0 million of net catastrophe losses related to Hurricane Ida in the three and nine months ended September 30, 2021.",
+        "kind": "paragraph",
+        "score": 6
+      }
+    ],
+    "policies": {
+      "document_order": {
+        "passages": 3,
+        "first_hit": 2
+      },
+      "ranked": {
+        "passages": 3,
+        "first_hit": 2
+      },
+      "all_mentions": {
+        "passages": 7,
+        "first_hit": 2
+      }
+    }
+  },
+  {
+    "issuer": "James River Group Holdings, Ltd.",
+    "id": "MX03",
+    "side": "after",
+    "accession": "0001620459-23-000026",
+    "reference_spans": [
+      {
+        "unit_xpath": "/html/body/div[1112]",
+        "needle": "$5.0 million",
+        "start": 39,
+        "end": 51
+      },
+      {
+        "unit_xpath": "/html/body/ix:continuation[22]/div[2]",
+        "needle": "$5.0 million",
+        "start": 783,
+        "end": 795
+      },
+      {
+        "unit_xpath": "/html/body/div[1119]",
+        "needle": "$5.0 million",
+        "start": 51,
+        "end": 63
+      }
+    ],
+    "first_three_in_document_order": [
+      {
+        "xpath": "/html/body/div[190]",
+        "start": 0,
+        "end": 532,
+        "text": "The calendar year loss ratios for 2017 through 2021 were impacted by adverse reserve development of $38.7 million, $20.7 million, $57.4 million, $91.4 million and $200.1 million, respectively, in the commercial auto line of business that was primarily related to a former insured, Rasier LLC and its affiliates (\u201cRasier\u201d). The loss ratios for 2022 and 2021 also include net catastrophe losses in the Excess Property line of business of $5.0 million related to Hurricane Ian in 2022 and $5.0 million related to Hurricane Ida in 2021.",
+        "kind": "paragraph",
+        "score": 6
+      },
+      {
+        "xpath": "/html/body/div[665]",
+        "start": 231,
+        "end": 771,
+        "text": "insured exposure in the area affected by each event and the severity of the events. Claims from catastrophic events could exceed our amount of reinsurance purchased to protect us from such events, cause us to pay reinstatement premiums, reduce our earnings and cash flows, cause volatility in our results of operations and cash flows for any fiscal period or materially impact our financial condition. For example, for the third quarter ending September 30, 2022, we incurred $5.0 million in net catastrophe losses related to Hurricane Ian.",
+        "kind": "paragraph",
+        "score": 8
+      },
+      {
+        "xpath": "/html/body/div[1112]",
+        "start": 0,
+        "end": 243,
+        "text": "(3) Accident year loss ratio excluding $5.0 million of net catastrophe losses related to Hurricane Ian in the year ended December 31, 2022 and $5.0 million of net catastrophe losses related to Hurricane Ida in the year ended December 31, 2021.",
+        "kind": "paragraph",
+        "score": 6
+      }
+    ],
+    "policies": {
+      "document_order": {
+        "passages": 3,
+        "first_hit": 3
+      },
+      "ranked": {
+        "passages": 3,
+        "first_hit": 2
+      },
+      "all_mentions": {
+        "passages": 7,
+        "first_hit": 3
+      }
+    }
+  }
+]

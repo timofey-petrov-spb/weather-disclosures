@@ -1,5 +1,7 @@
 # Finding a storm loss in the complete filing
 
+The later [narrative and grouped-column study](stacked/mixed/README.md) follows the two Ike losses that the preceding method missed. It includes a separately selected insurer test and links to the original reports.
+
 National Security Group put **2050** in its catastrophe table and named Hurricane Laura in the paragraph underneath it. Its 10-Q placed **11,476** in the loss column and **758** in the adjacent claims-count column. The loss is $11.476 million because the table is in thousands of dollars. Its 10-K later reported **$18 million** in the same segment and on the same gross basis. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/865058/000086505820000051/nsec-20200930.htm) · [Annual filing](https://www.sec.gov/Archives/edgar/data/865058/000086505821000010/nsec-20201231.htm)
 
 The method starts from two complete SEC HTML filings, their metadata and a storm name. It searches the tables, follows an explicit definition of a catastrophe code in nearby text, and locates the monetary cell under its dated column. It records the row label, unit, business scope, reporting period and source locations. It sends a pair to review when it cannot identify a common loss measure in comparable periods. The caller supplies the filings. This experiment measures the work from those documents to a cited comparison. [Evaluation protocol](protocol.md) · [Frozen source and tests](freeze.json)

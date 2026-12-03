@@ -1,0 +1,261 @@
+{
+  "n": 15,
+  "passed": 15,
+  "checks": [
+    {
+      "check": "IPC paragraph channel on originals",
+      "pass": true,
+      "expected": [
+        "net",
+        106000000,
+        160000000,
+        54000000
+      ],
+      "observed": [
+        "net",
+        106000000,
+        160000000,
+        54000000
+      ],
+      "status": "revised"
+    },
+    {
+      "check": "Change only Gustav's neighboring loss",
+      "pass": true,
+      "expected": [
+        "net",
+        106000000,
+        160000000,
+        54000000
+      ],
+      "observed": [
+        "net",
+        106000000,
+        160000000,
+        54000000
+      ],
+      "status": "revised"
+    },
+    {
+      "check": "Change only the quarterly Ike estimate",
+      "pass": true,
+      "expected": [
+        "net",
+        109500000,
+        160000000,
+        50500000
+      ],
+      "observed": [
+        "net",
+        109500000,
+        160000000,
+        50500000
+      ],
+      "status": "revised"
+    },
+    {
+      "check": "Move the quarterly amount to Gustav",
+      "pass": true,
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "review"
+    },
+    {
+      "check": "Pool the quarterly estimate across storms",
+      "pass": true,
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "review"
+    },
+    {
+      "check": "Flat annual estimate",
+      "pass": true,
+      "expected": [
+        "net",
+        106000000,
+        106000000,
+        0
+      ],
+      "observed": [
+        "net",
+        106000000,
+        106000000,
+        0
+      ],
+      "status": "repeated"
+    },
+    {
+      "check": "Declining annual estimate",
+      "pass": true,
+      "expected": [
+        "net",
+        106000000,
+        90000000,
+        -16000000
+      ],
+      "observed": [
+        "net",
+        106000000,
+        90000000,
+        -16000000
+      ],
+      "status": "revised"
+    },
+    {
+      "check": "Gross annual value against net interim",
+      "pass": true,
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "review"
+    },
+    {
+      "check": "Annual value is explicitly in Canadian dollars",
+      "pass": true,
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "review"
+    },
+    {
+      "check": "Odyssey grouped table channel on originals",
+      "pass": true,
+      "expected": [
+        "net",
+        123200000,
+        143800000,
+        20600000
+      ],
+      "observed": [
+        "net",
+        123200000,
+        143800000,
+        20600000
+      ],
+      "status": "revised"
+    },
+    {
+      "check": "Parsing and reserializing both full reports",
+      "pass": true,
+      "expected": [
+        "net",
+        123200000,
+        143800000,
+        20600000
+      ],
+      "observed": [
+        "net",
+        123200000,
+        143800000,
+        20600000
+      ],
+      "status": "revised"
+    },
+    {
+      "check": "Raise adjacent percentage with dollars unchanged",
+      "pass": true,
+      "expected": [
+        "net",
+        123200000,
+        143800000,
+        20600000
+      ],
+      "observed": [
+        "net",
+        123200000,
+        143800000,
+        20600000
+      ],
+      "status": "revised"
+    },
+    {
+      "check": "Two percentage values in the group header",
+      "pass": true,
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "review"
+    },
+    {
+      "check": "Total dollars disagree with the four components",
+      "pass": true,
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "review"
+    },
+    {
+      "check": "Swap consolidated dollars and percentage",
+      "pass": true,
+      "expected": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "observed": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "status": "review"
+    }
+  ]
+}

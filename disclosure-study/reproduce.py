@@ -222,6 +222,17 @@ def main():
                 ranked = access["metrics"]["ranked"]
                 print(f"Ranked evidence access: {ranked['hits_at_3']}/{access['filings']} marked "
                       f"amounts visible in up to three passages per filing.")
+                mixed = stacked / "mixed"
+                if mixed.is_dir():
+                    for relative, digest in load(mixed / "archive-hashes.json").items():
+                        if hashlib.sha256((mixed / relative).read_bytes()).hexdigest() != digest:
+                            raise ValueError(f"Different mixed-channel study file: {relative}")
+                    for panel in ("laura", "reopened", "ipc_odyssey", "transfer"):
+                        policies = json.loads(run(mixed / "experiment.py", panel, "--check"))
+                        scores = policies["combined"]
+                        print(f"Text and grouped dollar columns ({panel}): {scores['counts']['exact']} exact, "
+                              f"{scores['counts']['wrong']} wrong, {scores['counts']['missed']} missed, "
+                              f"{scores['review_queue']}/{scores['pairs']} in review.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

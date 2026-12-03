@@ -1,0 +1,78 @@
+[
+  {
+    "id": "MX01",
+    "side": "before",
+    "accession": "0001582086-17-000038",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]",
+        "needle": "35.7",
+        "start": 35,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "id": "MX01",
+    "side": "after",
+    "accession": "0001582086-18-000007",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]",
+        "needle": "36.6",
+        "start": 30,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "id": "MX03",
+    "side": "before",
+    "accession": "0001620459-22-000118",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[283]",
+        "needle": "$5.0 million",
+        "start": 38,
+        "end": 50
+      },
+      {
+        "unit_xpath": "/html/body/ix:continuation[11]/div[1]",
+        "needle": "$5.0 million",
+        "start": 756,
+        "end": 768
+      },
+      {
+        "unit_xpath": "/html/body/div[300]",
+        "needle": "$5.0 million",
+        "start": 541,
+        "end": 553
+      }
+    ]
+  },
+  {
+    "id": "MX03",
+    "side": "after",
+    "accession": "0001620459-23-000026",
+    "targets": [
+      {
+        "unit_xpath": "/html/body/div[1112]",
+        "needle": "$5.0 million",
+        "start": 39,
+        "end": 51
+      },
+      {
+        "unit_xpath": "/html/body/ix:continuation[22]/div[2]",
+        "needle": "$5.0 million",
+        "start": 783,
+        "end": 795
+      },
+      {
+        "unit_xpath": "/html/body/div[1119]",
+        "needle": "$5.0 million",
+        "start": 51,
+        "end": 63
+      }
+    ]
+  }
+]

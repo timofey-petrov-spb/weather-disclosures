@@ -1,0 +1,354 @@
+{
+  "sources": {
+    "MX01": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      }
+    },
+    "MX02": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      }
+    },
+    "MX03": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": []
+      }
+    }
+  },
+  "policies": {
+    "prior": {
+      "counts": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 2,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 3,
+      "cases": [
+        {
+          "id": "MX01",
+          "issuer": "Blue Capital Reinsurance Holdings Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 35700000,
+            "after_usd": 36600000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX02",
+          "issuer": "Third Point Reinsurance Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX03",
+          "issuer": "James River Group Holdings, Ltd.",
+          "event": "Hurricane Ian",
+          "outcome": "missed",
+          "reference": {
+            "status": "repeated",
+            "basis": "net",
+            "before_usd": 5000000,
+            "after_usd": 5000000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "add_text": {
+      "counts": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 2,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 3,
+      "cases": [
+        {
+          "id": "MX01",
+          "issuer": "Blue Capital Reinsurance Holdings Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 35700000,
+            "after_usd": 36600000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX02",
+          "issuer": "Third Point Reinsurance Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX03",
+          "issuer": "James River Group Holdings, Ltd.",
+          "event": "Hurricane Ian",
+          "outcome": "missed",
+          "reference": {
+            "status": "repeated",
+            "basis": "net",
+            "before_usd": 5000000,
+            "after_usd": 5000000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "add_columns": {
+      "counts": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 2,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 3,
+      "cases": [
+        {
+          "id": "MX01",
+          "issuer": "Blue Capital Reinsurance Holdings Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 35700000,
+            "after_usd": 36600000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX02",
+          "issuer": "Third Point Reinsurance Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX03",
+          "issuer": "James River Group Holdings, Ltd.",
+          "event": "Hurricane Ian",
+          "outcome": "missed",
+          "reference": {
+            "status": "repeated",
+            "basis": "net",
+            "before_usd": 5000000,
+            "after_usd": 5000000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    },
+    "combined": {
+      "counts": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 2,
+        "correctly_withheld": 1
+      },
+      "pairs": 3,
+      "review_queue": 3,
+      "cases": [
+        {
+          "id": "MX01",
+          "issuer": "Blue Capital Reinsurance Holdings Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "missed",
+          "reference": {
+            "status": "revised",
+            "basis": "net",
+            "before_usd": 35700000,
+            "after_usd": 36600000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX02",
+          "issuer": "Third Point Reinsurance Ltd.",
+          "event": "Hurricane Irma",
+          "outcome": "correctly_withheld",
+          "reference": {
+            "status": "review",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        },
+        {
+          "id": "MX03",
+          "issuer": "James River Group Holdings, Ltd.",
+          "event": "Hurricane Ian",
+          "outcome": "missed",
+          "reference": {
+            "status": "repeated",
+            "basis": "net",
+            "before_usd": 5000000,
+            "after_usd": 5000000
+          },
+          "decision": {
+            "status": "review",
+            "reason": "no_matching_loss_measure_in_current_reporting_periods",
+            "basis": null,
+            "before_usd": null,
+            "after_usd": null,
+            "delta_usd": null,
+            "before_candidates": 0,
+            "after_candidates": 0
+          }
+        }
+      ]
+    }
+  }
+}

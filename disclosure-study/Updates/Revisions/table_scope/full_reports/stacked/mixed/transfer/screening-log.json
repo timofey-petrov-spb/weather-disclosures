@@ -1,0 +1,867 @@
+{
+  "positions_through_stopping": 51,
+  "issuer_years_read_for_selection": 32,
+  "prefetch": "Concurrent retrieval also downloaded some already excluded firms and later 2022/2004 candidates. They were not enrolled. Source-only names in prior screening ledgers are not prior scored peers. Counts use whitespace-normalized primary HTML (e.g. Ian can match a personal name); each retained judgment used the original financial context.",
+  "roster": [
+    {
+      "issuer": "Blue Capital Reinsurance Holdings",
+      "year": 2017,
+      "cik": 1582086,
+      "filings": {
+        "10-Q": {
+          "accession": "0001582086-17-000038",
+          "url": "https://www.sec.gov/Archives/edgar/data/1582086/000158208617000038/bcrh10-qq39x30x2017.htm",
+          "literal_name_counts": {
+            "Irma": 3,
+            "Harvey": 2,
+            "Maria": 2
+          }
+        },
+        "10-K": {
+          "accession": "0001582086-18-000007",
+          "url": "https://www.sec.gov/Archives/edgar/data/1582086/000158208618000007/bcrh10-k12312017.htm",
+          "literal_name_counts": {
+            "Irma": 3,
+            "Harvey": 4,
+            "Maria": 4
+          }
+        }
+      },
+      "decision": "Enrolled MX01, Irma allocated loss and LAE after the disclosed retrocessional recovery."
+    },
+    {
+      "issuer": "Third Point Reinsurance",
+      "year": 2017,
+      "cik": 1576018,
+      "filings": {
+        "10-Q": {
+          "accession": "0001576018-17-000080",
+          "url": "https://www.sec.gov/Archives/edgar/data/1576018/000157601817000080/tpre-20170930x10q.htm",
+          "literal_name_counts": {
+            "Irma": 1,
+            "Harvey": 1,
+            "Maria": 1
+          }
+        },
+        "10-K": {
+          "accession": "0001576018-18-000012",
+          "url": "https://www.sec.gov/Archives/edgar/data/1576018/000157601818000012/tpre-20171231x10k.htm",
+          "literal_name_counts": {
+            "Irma": 1,
+            "Harvey": 1,
+            "Maria": 1
+          }
+        }
+      },
+      "decision": "Enrolled MX02, company catastrophe basket and larger industry estimate are not an Irma-only loss."
+    },
+    {
+      "issuer": "Greenlight Capital Re",
+      "year": 2017,
+      "cik": 1385613,
+      "filings": {
+        "10-Q": {
+          "accession": "0001385613-17-000090",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561317000090/glre-sep201710qforq3.htm",
+          "literal_name_counts": {
+            "Irma": 12,
+            "Harvey": 12,
+            "Maria": 12
+          }
+        },
+        "10-K": {
+          "accession": "0001385613-18-000013",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561318000013/glre-20171231x10kdocument.htm",
+          "literal_name_counts": {
+            "Irma": 6,
+            "Harvey": 6,
+            "Maria": 6
+          }
+        }
+      },
+      "decision": "Named hurricanes and Mexico earthquakes are pooled; year also includes fires."
+    },
+    {
+      "issuer": "Global Indemnity",
+      "year": 2017,
+      "cik": 1494904,
+      "filings": {
+        "10-Q": {
+          "accession": "0001193125-17-338751",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000119312517338751/d442692d10q.htm",
+          "literal_name_counts": {
+            "Irma": 6,
+            "Harvey": 6,
+            "Maria": 4
+          }
+        },
+        "10-K": {
+          "accession": "0001193125-18-076967",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000119312518076967/d509228d10k.htm",
+          "literal_name_counts": {
+            "Irma": 4,
+            "Harvey": 4,
+            "Maria": 4
+          }
+        }
+      },
+      "decision": "Interim $30.6m net estimate is for three hurricanes; full-year $58.7m includes California fires."
+    },
+    {
+      "issuer": "Kingstone Companies",
+      "year": 2017,
+      "cik": 33992,
+      "filings": {
+        "10-Q": {
+          "accession": "0001654954-17-010308",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495417010308/kins_10-q.htm",
+          "literal_name_counts": {
+            "Irma": 0,
+            "Harvey": 0,
+            "Maria": 2
+          }
+        },
+        "10-K": {
+          "accession": "0001654954-18-002619",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495418002619/kins_10-k.htm",
+          "literal_name_counts": {
+            "Irma": 0,
+            "Harvey": 0,
+            "Maria": 2
+          }
+        }
+      },
+      "decision": "Maria affects a Puerto Rico investment credit impairment, not hurricane underwriting losses."
+    },
+    {
+      "issuer": "James River Group Holdings",
+      "year": 2017,
+      "cik": 1620459,
+      "filings": {
+        "10-Q": {
+          "accession": "0001628280-17-010868",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162828017010868/jrvr0930201710q.htm",
+          "literal_name_counts": {
+            "Irma": 6,
+            "Harvey": 6,
+            "Maria": 7
+          }
+        },
+        "10-K": {
+          "accession": "0001628280-18-002654",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162828018002654/jrvr10k12312017.htm",
+          "literal_name_counts": {
+            "Irma": 5,
+            "Harvey": 5,
+            "Maria": 5
+          }
+        }
+      },
+      "decision": "The group and business-line figures cover multiple hurricanes. Florida property and Texas automobile descriptions give no storm-only calculation."
+    },
+    {
+      "issuer": "Essent Group",
+      "year": 2017,
+      "cik": 1448893,
+      "filings": {
+        "10-Q": {
+          "accession": "0001448893-17-000011",
+          "url": "https://www.sec.gov/Archives/edgar/data/1448893/000144889317000011/a9301710q.htm",
+          "literal_name_counts": {
+            "Irma": 2,
+            "Harvey": 2,
+            "Maria": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001448893-18-000023",
+          "url": "https://www.sec.gov/Archives/edgar/data/1448893/000144889318000023/a12311710k.htm",
+          "literal_name_counts": {
+            "Irma": 4,
+            "Harvey": 4,
+            "Maria": 0
+          }
+        }
+      },
+      "decision": "Mortgage default and reserve discussion for areas struck by Harvey and Irma together; no separate storm-loss series."
+    },
+    {
+      "issuer": "Tiptree",
+      "year": 2017,
+      "cik": 1393726,
+      "filings": {
+        "10-Q": {
+          "accession": "0001393726-17-000065",
+          "url": "https://www.sec.gov/Archives/edgar/data/1393726/000139372617000065/tfi2017q3-10q.htm",
+          "literal_name_counts": {
+            "Irma": 0,
+            "Harvey": 0,
+            "Maria": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001393726-18-000013",
+          "url": "https://www.sec.gov/Archives/edgar/data/1393726/000139372618000013/tfi201710-k.htm",
+          "literal_name_counts": {
+            "Irma": 0,
+            "Harvey": 0,
+            "Maria": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Federated National",
+      "year": 2017,
+      "cik": 1069996,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Universal Insurance Holdings",
+      "year": 2017,
+      "cik": 891166,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Heritage Insurance Holdings",
+      "year": 2017,
+      "cik": 1598665,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "XL Capital",
+      "year": 2017,
+      "cik": 875159,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Blue Capital Reinsurance Holdings",
+      "year": 2018,
+      "decision": "already enrolled in this panel; excluded"
+    },
+    {
+      "issuer": "Third Point Reinsurance",
+      "year": 2018,
+      "decision": "already enrolled in this panel; excluded"
+    },
+    {
+      "issuer": "Greenlight Capital Re",
+      "year": 2018,
+      "cik": 1385613,
+      "filings": {
+        "10-Q": {
+          "accession": "0001385613-18-000141",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561318000141/glre-2018093010qdocument.htm",
+          "literal_name_counts": {
+            "Florence": 2
+          }
+        },
+        "10-K": {
+          "accession": "0001385613-19-000016",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561319000016/glre-20181231x10kdocumentq4.htm",
+          "literal_name_counts": {
+            "Florence": 1
+          }
+        }
+      },
+      "decision": "Interim Florence appears in ratio points. Full-year impact aggregates Florence, Michael, wildfires and Jebi."
+    },
+    {
+      "issuer": "Global Indemnity",
+      "year": 2018,
+      "cik": 1494904,
+      "filings": {
+        "10-Q": {
+          "accession": "0001564590-18-028809",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000156459018028809/gbli-10q_20180930.htm",
+          "literal_name_counts": {
+            "Florence": 1
+          }
+        },
+        "10-K": {
+          "accession": "0001564590-19-007822",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000156459019007822/gbli-10k_20181231.htm",
+          "literal_name_counts": {
+            "Florence": 1
+          }
+        }
+      },
+      "decision": "Catastrophe loss ratios describe Florence with other disasters; no matched dollars."
+    },
+    {
+      "issuer": "Kingstone Companies",
+      "year": 2018,
+      "cik": 33992,
+      "filings": {
+        "10-Q": {
+          "accession": "0001654954-18-012230",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495418012230/kins_10-q.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001654954-19-002863",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495419002863/kins_10k.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "James River Group Holdings",
+      "year": 2018,
+      "cik": 1620459,
+      "filings": {
+        "10-Q": {
+          "accession": "0001628280-18-013981",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162828018013981/jrvr0930201810q.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001620459-19-000052",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162045919000052/jrvr10k12312018.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Essent Group",
+      "year": 2018,
+      "cik": 1448893,
+      "filings": {
+        "10-Q": {
+          "accession": "0001448893-18-000074",
+          "url": "https://www.sec.gov/Archives/edgar/data/1448893/000144889318000074/a9301810q.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001448893-19-000015",
+          "url": "https://www.sec.gov/Archives/edgar/data/1448893/000144889319000015/a12311810k.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Tiptree",
+      "year": 2018,
+      "cik": 1393726,
+      "filings": {
+        "10-Q": {
+          "accession": "0001393726-18-000063",
+          "url": "https://www.sec.gov/Archives/edgar/data/1393726/000139372618000063/tfi2018q3-10q.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001393726-19-000036",
+          "url": "https://www.sec.gov/Archives/edgar/data/1393726/000139372619000036/tfi201810-k.htm",
+          "literal_name_counts": {
+            "Florence": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Federated National",
+      "year": 2018,
+      "cik": 1069996,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Universal Insurance Holdings",
+      "year": 2018,
+      "cik": 891166,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Heritage Insurance Holdings",
+      "year": 2018,
+      "cik": 1598665,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "XL Capital",
+      "year": 2018,
+      "cik": 875159,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Blue Capital Reinsurance Holdings",
+      "year": 2020,
+      "decision": "already enrolled in this panel; excluded"
+    },
+    {
+      "issuer": "Third Point Reinsurance",
+      "year": 2020,
+      "decision": "already enrolled in this panel; excluded"
+    },
+    {
+      "issuer": "Greenlight Capital Re",
+      "year": 2020,
+      "cik": 1385613,
+      "filings": {
+        "10-Q": {
+          "accession": "0001385613-20-000083",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561320000083/glre-20200930.htm",
+          "literal_name_counts": {
+            "Laura": 3
+          }
+        },
+        "10-K": {
+          "accession": "0001385613-21-000016",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561321000016/glre-20201231.htm",
+          "literal_name_counts": {
+            "Laura": 6
+          }
+        }
+      },
+      "decision": "Hurricane losses are aggregated with other storms, derecho and wildfire."
+    },
+    {
+      "issuer": "Global Indemnity",
+      "year": 2020,
+      "cik": 1494904,
+      "filings": {
+        "10-Q": {
+          "accession": "0001564590-20-052402",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000156459020052402/gbli-10q_20200930.htm",
+          "literal_name_counts": {
+            "Laura": 2
+          }
+        },
+        "10-K": {
+          "accession": "0001564590-21-012923",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000156459021012923/gbli-10k_20201231.htm",
+          "literal_name_counts": {
+            "Laura": 1
+          }
+        }
+      },
+      "decision": "Interim reports Laura loss-ratio points. Annual combines Laura and Delta."
+    },
+    {
+      "issuer": "Kingstone Companies",
+      "year": 2020,
+      "cik": 33992,
+      "filings": {
+        "10-Q": {
+          "accession": "0001654954-20-012038",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495420012038/kins_10q.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001654954-21-003658",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495421003658/kins_10k.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "James River Group Holdings",
+      "year": 2020,
+      "cik": 1620459,
+      "filings": {
+        "10-Q": {
+          "accession": "0001620459-20-000089",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162045920000089/jrvr-20200930.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001620459-21-000053",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162045921000053/jrvr-20201231.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Essent Group",
+      "year": 2020,
+      "cik": 1448893,
+      "filings": {
+        "10-Q": {
+          "accession": "0001448893-20-000111",
+          "url": "https://www.sec.gov/Archives/edgar/data/1448893/000144889320000111/esnt-20200930.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001448893-21-000021",
+          "url": "https://www.sec.gov/Archives/edgar/data/1448893/000144889321000021/esnt-20201231.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Tiptree",
+      "year": 2020,
+      "cik": 1393726,
+      "filings": {
+        "10-Q": {
+          "accession": "0001393726-20-000275",
+          "url": "https://www.sec.gov/Archives/edgar/data/1393726/000139372620000275/tipt-20200930.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001393726-21-000014",
+          "url": "https://www.sec.gov/Archives/edgar/data/1393726/000139372621000014/tipt-20201231.htm",
+          "literal_name_counts": {
+            "Laura": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Federated National",
+      "year": 2020,
+      "cik": 1069996,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Universal Insurance Holdings",
+      "year": 2020,
+      "cik": 891166,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Heritage Insurance Holdings",
+      "year": 2020,
+      "cik": 1598665,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "XL Capital",
+      "year": 2020,
+      "cik": 875159,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Quanta Capital Holdings",
+      "year": 2005,
+      "cik": 1264242,
+      "filings": {
+        "10-Q": {
+          "accession": "0000950136-05-007245",
+          "url": "https://www.sec.gov/Archives/edgar/data/1264242/000095013605007245/file001.htm",
+          "literal_name_counts": {
+            "Katrina": 27,
+            "Rita": 18
+          }
+        },
+        "10-K": {
+          "accession": "0000950136-06-002636",
+          "url": "https://www.sec.gov/Archives/edgar/data/1264242/000095013606002636/file001.htm",
+          "literal_name_counts": {
+            "Katrina": 32,
+            "Rita": 33
+          }
+        }
+      },
+      "decision": "The quarterly joint Katrina/Rita estimates remain grouped in the annual event display, with Wilma separate."
+    },
+    {
+      "issuer": "Max Re Capital",
+      "year": 2005,
+      "cik": 1141719,
+      "filings": {
+        "10-Q": {
+          "accession": "0001193125-05-212098",
+          "url": "https://www.sec.gov/Archives/edgar/data/1141719/000119312505212098/d10q.htm",
+          "literal_name_counts": {
+            "Katrina": 11,
+            "Rita": 10
+          }
+        },
+        "10-K": {
+          "accession": "0001193125-06-032703",
+          "url": "https://www.sec.gov/Archives/edgar/data/1141719/000119312506032703/d10k.htm",
+          "literal_name_counts": {
+            "Katrina": 9,
+            "Rita": 8
+          }
+        }
+      },
+      "decision": "Property/casualty entities and investment exposure give multi-event loss totals, not a single matching event in both reports."
+    },
+    {
+      "issuer": "Endurance Specialty Holdings",
+      "year": 2005,
+      "cik": 1179755,
+      "filings": {
+        "10-Q": {
+          "accession": "0000950136-05-007027",
+          "url": "https://www.sec.gov/Archives/edgar/data/1179755/000095013605007027/file001.htm",
+          "literal_name_counts": {
+            "Katrina": 34,
+            "Rita": 32
+          }
+        },
+        "10-K": {
+          "accession": "0000950136-06-001522",
+          "url": "https://www.sec.gov/Archives/edgar/data/1179755/000095013606001522/file001.htm",
+          "literal_name_counts": {
+            "Katrina": 7,
+            "Rita": 4
+          }
+        }
+      },
+      "decision": "Endurance Specialty Holdings (CIK 1179755): the Q3 report has event and segment breakdowns; the primary annual filing reports combined losses for the 2005 hurricanes."
+    },
+    {
+      "issuer": "Montpelier Re Holdings",
+      "year": 2005,
+      "cik": 1165880,
+      "filings": {
+        "10-Q": {
+          "accession": "0000950123-05-013369",
+          "url": "https://www.sec.gov/Archives/edgar/data/1165880/000095012305013369/y14472e10vq.htm",
+          "literal_name_counts": {
+            "Katrina": 11,
+            "Rita": 7
+          }
+        },
+        "10-K": {
+          "accession": "0000950123-06-003059",
+          "url": "https://www.sec.gov/Archives/edgar/data/1165880/000095012306003059/y18501e10vk.htm",
+          "literal_name_counts": {
+            "Katrina": 18,
+            "Rita": 13
+          }
+        }
+      },
+      "decision": "Montpelier Re Holdings (CIK 1165880): annual total for US hurricanes and European floods does not allocate a standalone amount to the two target storms."
+    },
+    {
+      "issuer": "Scottish Re Group",
+      "year": 2005,
+      "cik": 1064122,
+      "filings": {
+        "10-Q": {
+          "accession": "0000898080-05-000493",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064122/000089808005000493/form10q.txt",
+          "literal_name_counts": {
+            "Katrina": 0,
+            "Rita": 0
+          }
+        },
+        "10-K": {
+          "accession": "0000898080-06-000049",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064122/000089808006000049/form10k.txt",
+          "literal_name_counts": {
+            "Katrina": 0,
+            "Rita": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "Harleysville Group",
+      "year": 2005,
+      "cik": 792013,
+      "filings": {
+        "10-Q": {
+          "accession": "0000792013-05-000137",
+          "url": "https://www.sec.gov/Archives/edgar/data/792013/000079201305000137/hgisept0510q.txt",
+          "literal_name_counts": {
+            "Katrina": 1,
+            "Rita": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001116502-06-000521",
+          "url": "https://www.sec.gov/Archives/edgar/data/792013/000111650206000521/harleysville10k.htm",
+          "literal_name_counts": {
+            "Katrina": 2,
+            "Rita": 1
+          }
+        }
+      },
+      "decision": "The amount due from the National Flood Insurance Program is primarily related to Katrina rather than the insurer\u2019s own standalone incurred loss."
+    },
+    {
+      "issuer": "Donegal Group",
+      "year": 2005,
+      "cik": 800457,
+      "filings": {
+        "10-Q": {
+          "accession": "0000893220-05-002578",
+          "url": "https://www.sec.gov/Archives/edgar/data/800457/000089322005002578/w14548e10vq.htm",
+          "literal_name_counts": {
+            "Katrina": 1,
+            "Rita": 1
+          }
+        },
+        "10-K": {
+          "accession": "0000893220-06-000518",
+          "url": "https://www.sec.gov/Archives/edgar/data/800457/000089322006000518/w18512e10vk.htm",
+          "literal_name_counts": {
+            "Katrina": 0,
+            "Rita": 0
+          }
+        }
+      },
+      "decision": "No named target in the complete annual primary."
+    },
+    {
+      "issuer": "W. R. Berkley",
+      "year": 2005,
+      "cik": 11544,
+      "filings": {
+        "10-Q": {
+          "accession": "0000950123-05-013020",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000095012305013020/y14236e10vq.htm",
+          "literal_name_counts": {
+            "Katrina": 2,
+            "Rita": 2
+          }
+        },
+        "10-K": {
+          "accession": "0000950123-06-003047",
+          "url": "https://www.sec.gov/Archives/edgar/data/11544/000095012306003047/y18323e10vk.htm",
+          "literal_name_counts": {
+            "Katrina": 0,
+            "Rita": 0
+          }
+        }
+      },
+      "decision": "Q3 includes Katrina and Rita; no named target in the annual primary."
+    },
+    {
+      "issuer": "White Mountains Insurance Group",
+      "year": 2005,
+      "cik": 776867,
+      "decision": "previously scored registrant; excluded"
+    },
+    {
+      "issuer": "Blue Capital Reinsurance Holdings",
+      "year": 2022,
+      "decision": "already enrolled in this panel; excluded"
+    },
+    {
+      "issuer": "Third Point Reinsurance",
+      "year": 2022,
+      "decision": "already enrolled in this panel; excluded"
+    },
+    {
+      "issuer": "Greenlight Capital Re",
+      "year": 2022,
+      "cik": 1385613,
+      "filings": {
+        "10-Q": {
+          "accession": "0001385613-22-000120",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561322000120/glre-20220930.htm",
+          "literal_name_counts": {
+            "Ian": 11
+          }
+        },
+        "10-K": {
+          "accession": "0001385613-23-000012",
+          "url": "https://www.sec.gov/Archives/edgar/data/1385613/000138561323000012/glre-20221231.htm",
+          "literal_name_counts": {
+            "Ian": 7
+          }
+        }
+      },
+      "decision": "Both reports mention $19.5m of Ian loss/LAE reserves. An outstanding reserve balance can change through payments. The annual text does not establish a matching event-only cumulative incurred loss under the registered rule."
+    },
+    {
+      "issuer": "Global Indemnity",
+      "year": 2022,
+      "cik": 1494904,
+      "filings": {
+        "10-Q": {
+          "accession": "0000950170-22-023720",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000095017022023720/gbli-20220930.htm",
+          "literal_name_counts": {
+            "Ian": 1
+          }
+        },
+        "10-K": {
+          "accession": "0000950170-23-008195",
+          "url": "https://www.sec.gov/Archives/edgar/data/1494904/000095017023008195/gbli-20221231.htm",
+          "literal_name_counts": {
+            "Ian": 0
+          }
+        }
+      },
+      "decision": "Quarterly estimated Ian losses of $1.5m; no Ian reference in the annual primary."
+    },
+    {
+      "issuer": "Kingstone Companies",
+      "year": 2022,
+      "cik": 33992,
+      "filings": {
+        "10-Q": {
+          "accession": "0001654954-22-015291",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495422015291/king_10q.htm",
+          "literal_name_counts": {
+            "Ian": 0
+          }
+        },
+        "10-K": {
+          "accession": "0001654954-23-004080",
+          "url": "https://www.sec.gov/Archives/edgar/data/33992/000165495423004080/king_10k.htm",
+          "literal_name_counts": {
+            "Ian": 0
+          }
+        }
+      },
+      "decision": "Neither primary contains a target storm name."
+    },
+    {
+      "issuer": "James River Group Holdings",
+      "year": 2022,
+      "cik": 1620459,
+      "filings": {
+        "10-Q": {
+          "accession": "0001620459-22-000118",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162045922000118/jrvr-20220930.htm",
+          "literal_name_counts": {
+            "Ian": 7
+          }
+        },
+        "10-K": {
+          "accession": "0001620459-23-000026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1620459/000162045923000026/jrvr-20221231.htm",
+          "literal_name_counts": {
+            "Ian": 7
+          }
+        }
+      },
+      "decision": "Enrolled MX03. Consolidated net catastrophe losses from Ian are $5.0m on both dates; the prior-year comparison is Ida."
+    }
+  ]
+}
