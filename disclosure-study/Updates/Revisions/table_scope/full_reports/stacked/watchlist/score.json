@@ -1,0 +1,28 @@
+{
+  "filings": 6,
+  "pairs": 3,
+  "counts": {
+    "exact": 1,
+    "wrong": 0,
+    "missed": 0,
+    "correctly_withheld": 2
+  },
+  "review_queue": 2,
+  "decisions": [
+    {
+      "id": "IKE1171500-1",
+      "outcome": "correctly_withheld",
+      "available_utc": "2009-02-27T16:03:14.000Z"
+    },
+    {
+      "id": "IKE1348259-1",
+      "outcome": "exact",
+      "available_utc": "2009-02-27T19:10:10.000Z"
+    },
+    {
+      "id": "IKE101199-1",
+      "outcome": "correctly_withheld",
+      "available_utc": "2009-03-02T22:18:42.000Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Ike from bulletin to a dated loss revision
+
+At 09:00 UTC on September 13, 2008, NHC advisory 49 described the eye moving inland across Galveston–Houston. In a filing accepted in February, United Fire had already disclosed a leased Galveston regional office. Its subsequent quarterly filing reported that Ike closed the office for three weeks. This is a retrospective, manually linked example of a named asset at potential risk and later observed disruption. It provides no estimate of insured claims from that office. [Pre-event property table](https://www.sec.gov/Archives/edgar/data/101199/000010119908000012/form10k2007.htm) · [NHC advisory](https://www.nhc.noaa.gov/archive/2008/al09/al092008.public.049.shtml) · [Post-event report](https://www.sec.gov/Archives/edgar/data/101199/000010119908000048/form10q0908.htm) · [Exact source locations](exposure-evidence.json)
+
+The fixed watchlist consisted of the three firms from the preceding full-report comparison. The input to this replay is the bulletin, watchlist, and SEC submissions indexes. The historical scan includes every original 10-Q and 10-K accepted from the bulletin until April 1, 2009, exclusive. It considered six eligible periodic filings and generated three consecutive pairs. Other forms and press releases could have disclosed information earlier. [Design](design.json) · [Filings, timestamps and checksums](filings.json)
+
+| Time available, UTC | Filing newly available | Observation or decision |
+|---|---|---|
+| Oct 30, 2008 · 16:03:00 | United Fire 10-Q | The report describes the office closure. Gustav and Ike together accounted for $23.7m in losses. |
+| Oct 30, 2008 · 20:27:44 | Platinum 10-Q | Gustav and Ike jointly had a $124.287m after-tax adverse impact. |
+| Nov 13, 2008 · 19:31:02 | Validus 10-Q | First endpoint for the group-wide Ike loss comparison, $183.372m. |
+| Feb 27, 2009 · 16:03:14 | Platinum 10-K | Review. Paid and reported percentages in the annual Ike table cannot be paired with the interim pooled dollar amount. |
+| Feb 27, 2009 · 19:10:10 | Validus 10-K | First supported revision in the watchlist. Net incurred losses and loss expenses reached $260.567m, up $77.195m. |
+| Mar 2, 2009 · 22:18:42 | United Fire 10-K | Review. The annual report separately states $20.2m for Ike, but the interim $23.7m combines two storms. |
+
+The first eligible periodic filing arrived 47 days and 7 hours after the bulletin. The one supported revision was observable 167 days and 10 hours after the bulletin. These are elapsed times to EDGAR acceptance within this window and roster. One second before the Validus annual acceptance the replay shows only the Platinum decision. At the second of acceptance Validus appears. Two of three pairs required review, both correctly. The reference checks were performed from the primary documents. The Validus filings had been used during development. [Timestamped program output](timeline.json) · [Reference decisions](reference.json) · [Pooled amounts and other candidate measures](reference-spans.json)
+
+Run `python as_of.py --as-of 2009-02-27T19:10:09Z --check` or `python as_of.py --as-of 2009-02-27T19:10:10Z --check`. The two invocations expose the information boundary. To verify the original SEC index, run `python inventory.py --contact "Your name your-email@example.org"`. To rebuild decisions, download the six original documents from the inventory, save each as its accession plus `.htm`, and pass their directory with `--raw-dir`. Use `python verify_sources.py --raw-dir raw` to check the reference passages. The three-source property example can be reopened with `python exposure.py --contact "Your name your-email@example.org"`.

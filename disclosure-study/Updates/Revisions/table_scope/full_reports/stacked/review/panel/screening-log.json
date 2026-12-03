@@ -1,0 +1,68 @@
+{
+  "screened_in_order": [
+    {
+      "issuer": "Flagstone Reinsurance Holdings Limited",
+      "cik": 1347815,
+      "screening_decision": "Retain the first eligible reinsurance-segment single-event numeric pair.",
+      "sec_filings": [
+        {
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1347815/000134781508000004/form10q-093008.htm",
+          "accession": "0001347815-08-000004",
+          "Ike_mentions": 12,
+          "Gustav_mentions": 11
+        },
+        {
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1347815/000134781509000013/form_10k.htm",
+          "accession": "0001347815-09-000013",
+          "Ike_mentions": 13,
+          "Gustav_mentions": 12
+        }
+      ]
+    },
+    {
+      "issuer": "Harleysville Group Inc.",
+      "cik": 792013,
+      "screening_decision": "Skip. Quarter gives approximately 60 percent of catastrophe losses, year end mentions Ike qualitatively. No reported standalone dollar sum on both sides.",
+      "sec_filings": [
+        {
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/792013/000079201308000248/hgi_sept08-10q.htm",
+          "accession": "0000792013-08-000248",
+          "Ike_mentions": 2,
+          "Gustav_mentions": 0
+        },
+        {
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/792013/000111650209000356/harley10k.htm",
+          "accession": "0001116502-09-000356",
+          "Ike_mentions": 1,
+          "Gustav_mentions": 0
+        }
+      ]
+    },
+    {
+      "issuer": "EMC Insurance Group Inc.",
+      "cik": 356130,
+      "screening_decision": "Retain first eligible segment appearing in both reports (property and casualty). Stop at second issuer.",
+      "sec_filings": [
+        {
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/356130/000114036108024738/form10q.htm",
+          "accession": "0001140361-08-024738",
+          "Ike_mentions": 5,
+          "Gustav_mentions": 3
+        },
+        {
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/356130/000114036109006898/form10k.htm",
+          "accession": "0001140361-09-006898",
+          "Ike_mentions": 5,
+          "Gustav_mentions": 3
+        }
+      ]
+    }
+  ],
+  "beyond_stop": "No later roster entry admitted. Broader batch scans of cached 2008 candidate documents are not additional scored cases."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "accession": "0001347815-08-000004",
+    "issuer": "Flagstone Reinsurance Holdings Limited",
+    "side": "before",
+    "windows": 12,
+    "first_matching_window": 9,
+    "approved_unit_in_ranked_3": false
+  },
+  {
+    "accession": "0001347815-09-000013",
+    "issuer": "Flagstone Reinsurance Holdings Limited",
+    "side": "after",
+    "windows": 13,
+    "first_matching_window": 10,
+    "approved_unit_in_ranked_3": false
+  },
+  {
+    "accession": "0001140361-08-024738",
+    "issuer": "EMC Insurance Group Inc.",
+    "side": "before",
+    "windows": 4,
+    "first_matching_window": 3,
+    "approved_unit_in_ranked_3": true
+  },
+  {
+    "accession": "0001140361-09-006898",
+    "issuer": "EMC Insurance Group Inc.",
+    "side": "after",
+    "windows": 5,
+    "first_matching_window": 3,
+    "approved_unit_in_ranked_3": true
+  }
+]

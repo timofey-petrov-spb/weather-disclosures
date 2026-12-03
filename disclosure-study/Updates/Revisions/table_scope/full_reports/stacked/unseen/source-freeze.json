@@ -1,0 +1,13 @@
+{
+  "frozen_at_utc": "2026-12-03T19:57:04.613527+00:00",
+  "sha256": {
+    "selection.md": "c4b640adf3c2903d498592448514b32ddd1cb925808db61ca8e6d6e64a1cf9b0",
+    "source-pack.json": "c45a4c4c10c6ade2285e7ee92be6f7d0e002a54c14098fba9af264378dae5cd3",
+    "reference.json": "dd01061ca12836dfa13d1061e0151ea1c162c59c96d20910e5aa1be54d90a033",
+    "source-audit.json": "2e5070be0d5bbc56b023f24d99c6349357e3646bc7f417316f6b4862779a78f7",
+    "screening-log.json": "e58885d46c73e0bdd89a4eab21f563e72cb95eb073467086634f46167a2467b9",
+    "source-notes.md": "563bb78948254a97166686fbf793f81e2cc00be31825924f444960dfc7a38551",
+    "verify_reference_sources.py": "e9fbf8107dbe4b3f422a9e80679d73d28494267e455523aeea7501bc49ba05b9"
+  },
+  "scope": "Source selection and reference only. Predictor developer had not received the selected identity, values or sources at this time."
+}

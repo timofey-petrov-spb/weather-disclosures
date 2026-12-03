@@ -1,0 +1,65 @@
+[
+  {
+    "id": "NT01",
+    "issuer": "Transatlantic Holdings, Inc.",
+    "event": "Hurricane Ivan",
+    "before": {
+      "accession": "0000950117-04-003838",
+      "url": "https://www.sec.gov/Archives/edgar/data/862510/000095011704003838/a38676.txt",
+      "accepted_at_utc": "2004-11-09T02:16:59.000Z",
+      "sha256": "0c0409e8f90841411d2a57a586aefd194aa874bb9ddfdd697afcec85fe10aa69",
+      "form": "10-Q",
+      "report_date": "2004-09-30"
+    },
+    "after": {
+      "accession": "0000950117-05-000980",
+      "url": "https://www.sec.gov/Archives/edgar/data/862510/000095011705000980/a38958.htm",
+      "accepted_at_utc": "2005-03-16T17:26:31.000Z",
+      "sha256": "b1283c273c1e3ae4e35dca013f031a10f6063292f0b5a77bb9ed45091154c983",
+      "form": "10-K",
+      "report_date": "2004-12-31"
+    }
+  },
+  {
+    "id": "NT02",
+    "issuer": "IPC Holdings, Ltd.",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0001193125-08-223011",
+      "url": "https://www.sec.gov/Archives/edgar/data/909815/000119312508223011/d10q.htm",
+      "accepted_at_utc": "2008-11-03T22:02:40.000Z",
+      "sha256": "d366853a6eaf8576c7c1f64102ce067562c701f0e4842f5703d9137e2b63004a",
+      "form": "10-Q",
+      "report_date": "2008-09-30"
+    },
+    "after": {
+      "accession": "0001193125-09-040990",
+      "url": "https://www.sec.gov/Archives/edgar/data/909815/000119312509040990/d10k.htm",
+      "accepted_at_utc": "2009-02-27T21:22:14.000Z",
+      "sha256": "d9ff6aa007b86ffc61e1f47afe86f417b7a7a9f7ea2f23ec190a458e1674e759",
+      "form": "10-K",
+      "report_date": "2008-12-31"
+    }
+  },
+  {
+    "id": "NT03",
+    "issuer": "Odyssey Re Holdings Corp.",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0000909567-08-001125",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137048/000090956708001125/o42291e10vq.htm",
+      "accepted_at_utc": "2008-11-05T22:08:57.000Z",
+      "sha256": "6b7575239611738e4982298aecf5c5f1fbba784fea94ad6b03df1a0ccdda15cf",
+      "form": "10-Q",
+      "report_date": "2008-09-30"
+    },
+    "after": {
+      "accession": "0001130319-09-000109",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137048/000113031909000109/o53536e10vk.htm",
+      "accepted_at_utc": "2009-02-27T22:06:10.000Z",
+      "sha256": "9789fd579240cc7f59bd1acb9e07cbe1ff40180f3366d55dce238c9b87615b01",
+      "form": "10-K",
+      "report_date": "2008-12-31"
+    }
+  }
+]

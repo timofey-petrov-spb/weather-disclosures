@@ -1,0 +1,266 @@
+[
+  {
+    "id": "NT01",
+    "side": "before",
+    "cik": 862510,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000862510.json",
+    "format": "legacy EDGAR SGML/text",
+    "support": [
+      {
+        "role": "pooled pre-tax magnitude",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/page/page/page/page/page/page/page/page",
+        "start": 147,
+        "stop": 211,
+        "text": "aggregate estimated pre-tax catastrophe losses of $165.0 million"
+      },
+      {
+        "role": "storm membership",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/page/page/page/page/page/page/page/page/page/page/page/page/page/page",
+        "start": 2227,
+        "stop": 2271,
+        "text": "Hurricanes Charley, Frances, Ivan and Jeanne"
+      },
+      {
+        "role": "other hazard",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/page/page/page/page/page/page/page/page/page/page/page/page/page/page",
+        "start": 2346,
+        "stop": 2374,
+        "text": "typhoons that affected Japan"
+      }
+    ],
+    "source_type": "pooled narrative"
+  },
+  {
+    "id": "NT01",
+    "side": "after",
+    "cik": 862510,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000862510.json",
+    "format": "EDGAR primary HTML",
+    "support": [
+      {
+        "role": "pooled pre-tax magnitude",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[56]/page/p[4]/font",
+        "start": 27,
+        "stop": 75,
+        "text": "net pre-tax catastrophe losses of $215.0 million"
+      },
+      {
+        "role": "storm membership",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[50]/page/p[3]/font",
+        "start": 126,
+        "stop": 170,
+        "text": "Hurricanes Charley, Frances, Ivan and Jeanne"
+      },
+      {
+        "role": "new hazard in basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[50]/page/p[3]/font",
+        "start": 273,
+        "stop": 318,
+        "text": "tsunami which principally affected South Asia"
+      }
+    ],
+    "source_type": "pooled narrative"
+  },
+  {
+    "id": "NT02",
+    "side": "before",
+    "cik": 909815,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000909815.json",
+    "format": "EDGAR primary HTML",
+    "support": [
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]/font",
+        "start": 7,
+        "stop": 39,
+        "text": "quarter ended September 30, 2008"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]/font",
+        "start": 53,
+        "stop": 92,
+        "text": "net losses and loss adjustment expenses"
+      },
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]/font",
+        "start": 212,
+        "stop": 245,
+        "text": "$106.0 million from hurricane Ike"
+      }
+    ],
+    "factor_to_usd": 1000000,
+    "source_type": "event-specific narrative",
+    "display_value": "106.0"
+  },
+  {
+    "id": "NT02",
+    "side": "after",
+    "cik": 909815,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000909815.json",
+    "format": "EDGAR primary HTML",
+    "support": [
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]/font",
+        "start": 23,
+        "stop": 51,
+        "text": "year ended December 31, 2008"
+      },
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]/font",
+        "start": 286,
+        "stop": 340,
+        "text": "net amount recorded for hurricane Ike was $160 million"
+      }
+    ],
+    "factor_to_usd": 1000000,
+    "source_type": "event-specific narrative",
+    "display_value": "160"
+  },
+  {
+    "id": "NT03",
+    "side": "before",
+    "cik": 1137048,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001137048.json",
+    "format": "EDGAR primary HTML",
+    "support": [
+      {
+        "role": "row",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[14]/td[1]",
+        "start": 0,
+        "stop": 13,
+        "text": "Hurricane Ike"
+      },
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[14]/td[36]",
+        "start": 0,
+        "stop": 5,
+        "text": "123.2"
+      },
+      {
+        "role": "consolidated header",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[2]/td[15]",
+        "start": 0,
+        "stop": 5,
+        "text": "Total"
+      },
+      {
+        "role": "USD column",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[4]/td[27]",
+        "start": 0,
+        "stop": 1,
+        "text": "$"
+      },
+      {
+        "role": "units",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/div[1]",
+        "start": 275,
+        "stop": 288,
+        "text": "(in millions)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/div[3]",
+        "start": 0,
+        "stop": 36,
+        "text": "Nine Months Ended September 30, 2008"
+      },
+      {
+        "role": "net reserve reconciliation",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]",
+        "start": 311,
+        "stop": 368,
+        "text": "Net unpaid losses and loss adjustment expenses, beginning"
+      },
+      {
+        "role": "net incurred total (USD thousands)",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[25]/table[2]/tr[15]",
+        "start": 51,
+        "stop": 60,
+        "text": "1,181,388"
+      },
+      {
+        "role": "quarter duplicate",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[62]/table[1]/tr[14]/td[36]",
+        "start": 0,
+        "stop": 5,
+        "text": "123.2"
+      }
+    ],
+    "factor_to_usd": 1000000,
+    "source_type": "numeric table",
+    "display_value": "123.2"
+  },
+  {
+    "id": "NT03",
+    "side": "after",
+    "cik": 1137048,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001137048.json",
+    "format": "EDGAR primary HTML",
+    "support": [
+      {
+        "role": "row",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[10]/td[1]",
+        "start": 0,
+        "stop": 13,
+        "text": "Hurricane Ike"
+      },
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[10]/td[36]",
+        "start": 0,
+        "stop": 5,
+        "text": "143.8"
+      },
+      {
+        "role": "consolidated header",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[2]/td[15]",
+        "start": 0,
+        "stop": 5,
+        "text": "Total"
+      },
+      {
+        "role": "USD column",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[4]/td[27]",
+        "start": 0,
+        "stop": 1,
+        "text": "$"
+      },
+      {
+        "role": "units",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/div[1]",
+        "start": 268,
+        "stop": 281,
+        "text": "(in millions)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/div[3]",
+        "start": 0,
+        "stop": 28,
+        "text": "Year Ended December 31, 2008"
+      },
+      {
+        "role": "net reserve reconciliation",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/table[2]",
+        "start": 219,
+        "stop": 276,
+        "text": "Net unpaid losses and loss adjustment expenses, beginning"
+      },
+      {
+        "role": "net incurred total (USD thousands)",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[135]/table[2]/tr[13]",
+        "start": 51,
+        "stop": 60,
+        "text": "1,508,725"
+      }
+    ],
+    "factor_to_usd": 1000000,
+    "source_type": "numeric table",
+    "display_value": "143.8"
+  }
+]

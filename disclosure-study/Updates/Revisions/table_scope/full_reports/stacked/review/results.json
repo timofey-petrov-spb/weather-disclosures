@@ -1,0 +1,278 @@
+{
+  "filings": 4,
+  "pairs": 2,
+  "metrics": {
+    "document_order": {
+      "hits_at_1": 0,
+      "hits_at_3": 0,
+      "both_endpoints_at_3": 0,
+      "passages_returned": 12
+    },
+    "ranked": {
+      "hits_at_1": 0,
+      "hits_at_3": 0,
+      "both_endpoints_at_3": 0,
+      "passages_returned": 12
+    }
+  },
+  "endpoints": [
+    {
+      "id": "RT01",
+      "side": "before",
+      "accession": "0001347815-08-000004",
+      "source_usd": 129600000,
+      "ranks": {
+        "document_order": null,
+        "ranked": null
+      }
+    },
+    {
+      "id": "RT01",
+      "side": "after",
+      "accession": "0001347815-09-000013",
+      "source_usd": 158400000,
+      "ranks": {
+        "document_order": null,
+        "ranked": null
+      }
+    },
+    {
+      "id": "RT02",
+      "side": "before",
+      "accession": "0001140361-08-024738",
+      "source_usd": 3407000,
+      "ranks": {
+        "document_order": null,
+        "ranked": null
+      }
+    },
+    {
+      "id": "RT02",
+      "side": "after",
+      "accession": "0001140361-09-006898",
+      "source_usd": 3185000,
+      "ranks": {
+        "document_order": null,
+        "ranked": null
+      }
+    }
+  ],
+  "by_accession": {
+    "0001347815-08-000004": {
+      "document_order": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[516]/div[1]",
+          "start": 168,
+          "end": 708,
+          "text": "a widening of credit spreads in fixed income sectors. This crisis has been coupled with increased hurricane activity in the United States arising from Hurricanes Dolly, Gustav and Ike. We see these investment and hurricane losses in the industry and the serious problems of some major participants as creating an excellent opportunity for the Company. We expect an increased demand for reinsurance and a reduced supply to be available. More specifically we anticipate that global catastrophe rates will improve for next year and that there ",
+          "kind": "paragraph",
+          "score": 2
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[519]/div[2]",
+          "start": 0,
+          "end": 540,
+          "text": "For our Gustav and Ike losses, we initially establish our loss reserves based on loss payments and case reserves reported by ceding companies. We then add to these case reserves our estimates for IBNR. To establish our IBNR estimates, in addition to the loss information and estimates communicated by cedents, we also use industry information, knowledge of the business written by us, management\u2019s judgment and general market trends observed from our underwriting activities. We may also use our computer-based vendor and proprietary modeli",
+          "kind": "paragraph",
+          "score": 4
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[564]",
+          "start": 0,
+          "end": 540,
+          "text": "The net underwriting (loss) income for the Reinsurance segment for the three and nine months ended September 30, 2008 amounted to $(57.6) million and $17.9 million, respectively, as compared to $52.0 million and $84.6 million, respectively, for the three and nine months ended September 30, 2007. The decrease in net underwriting results is primarily related to losses incurred on Hurricanes Gustav and Ike, which struck the Caribbean and US Gulf coast during the third quarter of 2008, partially offset by higher levels of premiums earned.",
+          "kind": "paragraph",
+          "score": 6
+        }
+      ],
+      "ranked": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[751]",
+          "start": 103,
+          "end": 643,
+          "text": " statements, with the portions of Mont Fort\u2019s net income and shareholders\u2019 equity attributable to the preferred shareholders recorded as minority interest. In relation to Mont Fort, the Company recorded a minority interest (income) expense of $(3.5) million and $7.6 million for the three and nine months ended September 30, 2008, respectively, compared to $7.9 million and $23.5 million for the same periods in 2007. The income in the third quarter of 2008 is primarily related to losses incurred by Mont Fort in relation to Hurricane Ike.",
+          "kind": "paragraph",
+          "score": 8
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[564]",
+          "start": 0,
+          "end": 540,
+          "text": "The net underwriting (loss) income for the Reinsurance segment for the three and nine months ended September 30, 2008 amounted to $(57.6) million and $17.9 million, respectively, as compared to $52.0 million and $84.6 million, respectively, for the three and nine months ended September 30, 2007. The decrease in net underwriting results is primarily related to losses incurred on Hurricanes Gustav and Ike, which struck the Caribbean and US Gulf coast during the third quarter of 2008, partially offset by higher levels of premiums earned.",
+          "kind": "paragraph",
+          "score": 6
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[574]",
+          "start": 0,
+          "end": 299,
+          "text": "During the three months ended September 30, 2008, we recorded $21.6 million of gross reinstatement premiums primarily related to Hurricanes Ike and Gustav, compared to $0.9 million recorded for the three months ended September 30, 2007, which was primarily related to losses incurred in the quarter.",
+          "kind": "paragraph",
+          "score": 6
+        }
+      ]
+    },
+    "0001347815-09-000013": {
+      "document_order": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/text/div[940]",
+          "start": 16,
+          "end": 556,
+          "text": "posure from possible global climate change is most notably associated with losses in connection with the occurrence of hurricanes and related storm surges, particularly Hurricanes Ike and Gustav in Texas and other recent hurricanes on the Gulf Coast. Atmospheric concentrations of carbon dioxide and other greenhouse gases have increased dramatically since the industrial revolution, resulting in a gradual increase in global average temperatures and an increase in the frequency and severity of natural disasters. These trends are expected",
+          "kind": "paragraph",
+          "score": 2
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/text/div[1026]",
+          "start": 426,
+          "end": 966,
+          "text": "s in the reinsurance markets generally became less attractive to buyers of such coverage. Similar conditions occurred as a result of Hurricanes Katrina, Rita and Wilma in 2005 and Ike and Gustav in 2008, and may occur in the future, and we may not be able to purchase reinsurance in the areas and for the amounts required or desired. Even if reinsurance is generally available, we may not be able to negotiate terms that we deem appropriate or acceptable or to obtain coverage from entities with satisfactory financial resources. Our inabil",
+          "kind": "paragraph",
+          "score": -2
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/text/div[1200]",
+          "start": 197,
+          "end": 737,
+          "text": "m withdrawing one or more types of insurance business from the state, except pursuant to a plan that is approved by the state insurance department. Following Hurricanes Gustav and Ike in 2008, the Louisiana and Texas Departments of Insurance both issued bulletins or circulars either directing all insurers, including surplus lines insurers (in the case of Louisiana) or requesting all insurers, including surplus lines insurers (in the case of Texas) to forebear from issuing notices of cancellation or non-renewal during a post-hurricane ",
+          "kind": "paragraph",
+          "score": -2
+        }
+      ],
+      "ranked": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/text/div[2206]",
+          "start": 246,
+          "end": 786,
+          "text": "et income and shareholders\u2019 equity attributable to the preferred shareholders recorded as minority interest. On February 8, 2008, Mont Fort repurchased 5 million preferred shares relating to its second cell, Mont Fort ILW 2 for $6.6 million. In relation to Mont Fort, the Company recorded a minority interest expense of $14.2 million for the year ended December 31, 2008, compared to $33.6 million for the year ended December 31, 2007. The 2008 results of Mont Fort were impacted by the negative investment returns and Hurricane Ike losses.",
+          "kind": "paragraph",
+          "score": 7
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/text/div[1848]",
+          "start": 127,
+          "end": 667,
+          "text": "illion excluding the impact of acquisitions during 2008) as compared to $129.3 million for the year ended December 31, 2007. The decrease in net underwriting income is primarily related to losses incurred in 2008 exceeding those in 2007 due to Hurricanes Ike and Gustav, which struck the Caribbean and US Gulf coast during the fall of 2008, losses on Chinese winter storms which occurred during late January and early February 2008, and losses from the U.S. Memorial Day Weekend storms, partially offset by higher levels of premiums earned.",
+          "kind": "paragraph",
+          "score": 6
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/text/div[1887]",
+          "start": 0,
+          "end": 358,
+          "text": "During the year ended December 31, 2008, we recorded $4.6 million gross reinstatement premiums with various traditional property per risk covers primarily related to Hurricanes Ike and Gustav and the application of attritional loss ratios and known property loss events throughout 2008, compared to $0.9 million recorded for the year ended December 31, 2007.",
+          "kind": "paragraph",
+          "score": 6
+        }
+      ]
+    },
+    "0001140361-08-024738": {
+      "document_order": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[336]",
+          "start": 377,
+          "end": 917,
+          "text": "ion of the Midwest, including a devastating EF5 tornado that struck Parkersburg, Iowa during the second quarter and destroyed the high school and many homes, as well as Hurricanes Ike and Gustav during the third quarter. Catastrophe and storm losses added 20.6 and 17.0 percentage points to the Company\u2019s combined ratios for the three and nine months ended September 30, 2008, compared to 7.5 and 6.7 points for the same periods in 2007. Assuming normal storm activity for the remainder of the year, management is currently projecting that ",
+          "kind": "paragraph",
+          "score": 2
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[384]",
+          "start": 173,
+          "end": 713,
+          "text": "eptember 30, 2008 from 64.9 percent and 58.4 percent for the same periods in 2007. A record amount of Midwest storm losses, along with losses associated with Hurricanes Gustav and Ike, were the driving force behind these increases. Catastrophe and storm losses more than doubled to a record $14,998,000 and $42,614,000 for the three months and nine months ended September 30, 2008 from $6,635,000 and $18,487,000 for the same periods in 2007. These storm losses contributed 19.0 and 18.0 percentage points, respectively, to the three month ",
+          "kind": "paragraph",
+          "score": 5
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[388]",
+          "start": 50,
+          "end": 590,
+          "text": "surance segment increased to 92.5 percent and 82.2 percent for the three months and nine months ended September 30, 2008 from 75.4 percent and 67.2 percent for the same periods in 2007. These increases reflect an increase in the amount of large losses reported and an increase in catastrophe and storm losses, including $2,000,000 of losses associated with Hurricane Ike. An increase in the amount of favorable development experienced on prior years\u2019 reserves helped to limit the increase in the loss and settlement expense ratios for 2008.",
+          "kind": "paragraph",
+          "score": 7
+        }
+      ],
+      "ranked": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[388]",
+          "start": 50,
+          "end": 590,
+          "text": "surance segment increased to 92.5 percent and 82.2 percent for the three months and nine months ended September 30, 2008 from 75.4 percent and 67.2 percent for the same periods in 2007. These increases reflect an increase in the amount of large losses reported and an increase in catastrophe and storm losses, including $2,000,000 of losses associated with Hurricane Ike. An increase in the amount of favorable development experienced on prior years\u2019 reserves helped to limit the increase in the loss and settlement expense ratios for 2008.",
+          "kind": "paragraph",
+          "score": 7
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[384]",
+          "start": 173,
+          "end": 713,
+          "text": "eptember 30, 2008 from 64.9 percent and 58.4 percent for the same periods in 2007. A record amount of Midwest storm losses, along with losses associated with Hurricanes Gustav and Ike, were the driving force behind these increases. Catastrophe and storm losses more than doubled to a record $14,998,000 and $42,614,000 for the three months and nine months ended September 30, 2008 from $6,635,000 and $18,487,000 for the same periods in 2007. These storm losses contributed 19.0 and 18.0 percentage points, respectively, to the three month ",
+          "kind": "paragraph",
+          "score": 5
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[336]",
+          "start": 377,
+          "end": 917,
+          "text": "ion of the Midwest, including a devastating EF5 tornado that struck Parkersburg, Iowa during the second quarter and destroyed the high school and many homes, as well as Hurricanes Ike and Gustav during the third quarter. Catastrophe and storm losses added 20.6 and 17.0 percentage points to the Company\u2019s combined ratios for the three and nine months ended September 30, 2008, compared to 7.5 and 6.7 points for the same periods in 2007. Assuming normal storm activity for the remainder of the year, management is currently projecting that ",
+          "kind": "paragraph",
+          "score": 2
+        }
+      ]
+    },
+    "0001140361-09-006898": {
+      "document_order": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[873]",
+          "start": 0,
+          "end": 520,
+          "text": "During 2008, the Company experienced a record $50,800,000 of catastrophe and storm losses. This unusually high level of catastrophe and storm losses is attributed to several severe storm systems that produced wind, tornado and hail losses over a wide geographic region of the Midwest, including a devastating EF5 tornado that struck Parkersburg, Iowa, as well as Hurricanes Gustav and Ike. Catastrophe and storm losses added 13.0 percentage points to the Company\u2019s combined ratio in 2008, compared to 5.5 points in 2007.",
+          "kind": "paragraph",
+          "score": 5
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[1216]",
+          "start": 64,
+          "end": 604,
+          "text": "lty insurance segment increased to 73.7 percent in 2008 from 62.2 percent in 2007. A record amount of Midwest storm losses, along with losses associated with Hurricanes Gustav and Ike, were the driving force behind this increase. Catastrophe and storm losses more than doubled to a record $42,729,000 in 2008 from $20,732,000 in 2007. These storm losses contributed 13.5 percentage points to the loss and settlement expense ratio in 2008, an increase of 7.0 percentage points over the comparable ratio in 2007. The record level of catastrop",
+          "kind": "paragraph",
+          "score": 5
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[1220]",
+          "start": 0,
+          "end": 509,
+          "text": "The loss and settlement expense ratio for the reinsurance segment increased to 83.7 percent in 2008 from 66.9 percent in 2007. This increase reflects an increase in the amount of reported large losses, an increase in catastrophe and storm losses (including $2,000,000 of losses associated with Hurricane Ike), and an increase in reported crop losses. An increase in the amount of favorable development experienced on prior years\u2019 reserves helped to limit the increase in the loss and settlement expense ratio.",
+          "kind": "paragraph",
+          "score": 7
+        }
+      ],
+      "ranked": [
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[1220]",
+          "start": 0,
+          "end": 509,
+          "text": "The loss and settlement expense ratio for the reinsurance segment increased to 83.7 percent in 2008 from 66.9 percent in 2007. This increase reflects an increase in the amount of reported large losses, an increase in catastrophe and storm losses (including $2,000,000 of losses associated with Hurricane Ike), and an increase in reported crop losses. An increase in the amount of favorable development experienced on prior years\u2019 reserves helped to limit the increase in the loss and settlement expense ratio.",
+          "kind": "paragraph",
+          "score": 7
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[873]",
+          "start": 0,
+          "end": 520,
+          "text": "During 2008, the Company experienced a record $50,800,000 of catastrophe and storm losses. This unusually high level of catastrophe and storm losses is attributed to several severe storm systems that produced wind, tornado and hail losses over a wide geographic region of the Midwest, including a devastating EF5 tornado that struck Parkersburg, Iowa, as well as Hurricanes Gustav and Ike. Catastrophe and storm losses added 13.0 percentage points to the Company\u2019s combined ratio in 2008, compared to 5.5 points in 2007.",
+          "kind": "paragraph",
+          "score": 5
+        },
+        {
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[1216]",
+          "start": 64,
+          "end": 604,
+          "text": "lty insurance segment increased to 73.7 percent in 2008 from 62.2 percent in 2007. A record amount of Midwest storm losses, along with losses associated with Hurricanes Gustav and Ike, were the driving force behind this increase. Catastrophe and storm losses more than doubled to a record $42,729,000 in 2008 from $20,732,000 in 2007. These storm losses contributed 13.5 percentage points to the loss and settlement expense ratio in 2008, an increase of 7.0 percentage points over the comparable ratio in 2007. The record level of catastrop",
+          "kind": "paragraph",
+          "score": 5
+        }
+      ]
+    }
+  }
+}

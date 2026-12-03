@@ -1,0 +1,260 @@
+{
+  "all_review": {
+    "pairs": 3,
+    "issuers": 3,
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 2,
+      "correctly_withheld": 1
+    },
+    "review_queue": 3,
+    "cases": [
+      {
+        "id": "NT01",
+        "issuer": "Transatlantic Holdings, Inc.",
+        "event": "Hurricane Ivan",
+        "outcome": "correctly_withheld",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "prediction": {
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "id": "NT01",
+          "status": "review",
+          "reason": "all_review_policy"
+        }
+      },
+      {
+        "id": "NT02",
+        "issuer": "IPC Holdings, Ltd.",
+        "event": "Hurricane Ike",
+        "outcome": "missed",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 106000000,
+          "after_usd": 160000000
+        },
+        "prediction": {
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "id": "NT02",
+          "status": "review",
+          "reason": "all_review_policy"
+        }
+      },
+      {
+        "id": "NT03",
+        "issuer": "Odyssey Re Holdings Corp.",
+        "event": "Hurricane Ike",
+        "outcome": "missed",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 123200000,
+          "after_usd": 143800000
+        },
+        "prediction": {
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "id": "NT03",
+          "status": "review",
+          "reason": "all_review_policy"
+        }
+      }
+    ]
+  },
+  "previous": {
+    "pairs": 3,
+    "issuers": 3,
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 2,
+      "correctly_withheld": 1
+    },
+    "review_queue": 3,
+    "cases": [
+      {
+        "id": "NT01",
+        "issuer": "Transatlantic Holdings, Inc.",
+        "event": "Hurricane Ivan",
+        "outcome": "correctly_withheld",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "prediction": {
+          "id": "NT01",
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "before_candidates": 0,
+          "after_candidates": 0,
+          "reason": "no_matching_loss_measure_in_current_reporting_periods"
+        }
+      },
+      {
+        "id": "NT02",
+        "issuer": "IPC Holdings, Ltd.",
+        "event": "Hurricane Ike",
+        "outcome": "missed",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 106000000,
+          "after_usd": 160000000
+        },
+        "prediction": {
+          "id": "NT02",
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "before_candidates": 0,
+          "after_candidates": 0,
+          "reason": "no_matching_loss_measure_in_current_reporting_periods"
+        }
+      },
+      {
+        "id": "NT03",
+        "issuer": "Odyssey Re Holdings Corp.",
+        "event": "Hurricane Ike",
+        "outcome": "missed",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 123200000,
+          "after_usd": 143800000
+        },
+        "prediction": {
+          "id": "NT03",
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "before_candidates": 0,
+          "after_candidates": 0,
+          "reason": "no_matching_loss_measure_in_current_reporting_periods"
+        }
+      }
+    ]
+  },
+  "hierarchical": {
+    "pairs": 3,
+    "issuers": 3,
+    "counts": {
+      "exact": 0,
+      "wrong": 0,
+      "missed": 2,
+      "correctly_withheld": 1
+    },
+    "review_queue": 3,
+    "cases": [
+      {
+        "id": "NT01",
+        "issuer": "Transatlantic Holdings, Inc.",
+        "event": "Hurricane Ivan",
+        "outcome": "correctly_withheld",
+        "reference": {
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null
+        },
+        "prediction": {
+          "id": "NT01",
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "before_candidates": 0,
+          "after_candidates": 0,
+          "reason": "no_matching_loss_measure_in_current_reporting_periods"
+        }
+      },
+      {
+        "id": "NT02",
+        "issuer": "IPC Holdings, Ltd.",
+        "event": "Hurricane Ike",
+        "outcome": "missed",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 106000000,
+          "after_usd": 160000000
+        },
+        "prediction": {
+          "id": "NT02",
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "before_candidates": 0,
+          "after_candidates": 0,
+          "reason": "no_matching_loss_measure_in_current_reporting_periods"
+        }
+      },
+      {
+        "id": "NT03",
+        "issuer": "Odyssey Re Holdings Corp.",
+        "event": "Hurricane Ike",
+        "outcome": "missed",
+        "reference": {
+          "status": "revised",
+          "basis": "net",
+          "before_usd": 123200000,
+          "after_usd": 143800000
+        },
+        "prediction": {
+          "id": "NT03",
+          "status": "review",
+          "basis": null,
+          "before_usd": null,
+          "after_usd": null,
+          "delta_usd": null,
+          "before": null,
+          "after": null,
+          "before_candidates": 0,
+          "after_candidates": 0,
+          "reason": "no_matching_loss_measure_in_current_reporting_periods"
+        }
+      }
+    ]
+  }
+}

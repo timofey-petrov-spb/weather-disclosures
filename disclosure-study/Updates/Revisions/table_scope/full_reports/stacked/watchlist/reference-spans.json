@@ -1,0 +1,58 @@
+{
+  "0000101199-08-000048": [
+    {
+      "xpath": "/html/body/document/type/sequence/filename/text/p[184]",
+      "start": 591,
+      "end": 655,
+      "quote": "We recorded $23.7 million in losses related to these two events."
+    },
+    {
+      "xpath": "/html/body/document/type/sequence/filename/text/p[171]",
+      "start": 30,
+      "end": 99,
+      "quote": "Hurricanes Gustav and Ike together were considerable financial events"
+    }
+  ],
+  "0001362310-09-003045": [
+    {
+      "xpath": "/html/body/document/type/sequence/filename/description/text/div[30]/div[8]",
+      "start": 737,
+      "end": 851,
+      "quote": "Our largest losses during 2008 were related to Hurricane Ike ($20.2 million) and Hurricane Gustav ($15.8 million)."
+    },
+    {
+      "xpath": "/html/body/document/type/sequence/filename/description/text/div[30]/div[8]",
+      "start": 1003,
+      "end": 1069,
+      "quote": "a reinsurance recoverable of $2.4 million related to Hurricane Ike"
+    }
+  ],
+  "0001171500-08-000017": [
+    {
+      "xpath": "/html/body/document/type/sequence/filename/description/text/div[5]/div[262]",
+      "start": 764,
+      "end": 850,
+      "quote": "The net after tax adverse impact of Hurricanes Gustav and Ike in 2008 was $124,287,000"
+    }
+  ],
+  "0001171500-09-000004": [
+    {
+      "xpath": "/html/body/document/type/sequence/filename/description/text/div[4]/div[831]/div/div/table/tr[3]/td[1]",
+      "start": 0,
+      "end": 44,
+      "quote": "Hurricane Ike losses as of December 31, 2008"
+    },
+    {
+      "xpath": "/html/body/document/type/sequence/filename/description/text/div[4]/div[831]/div/div/table/tr[3]",
+      "start": 0,
+      "end": 54,
+      "quote": "Hurricane Ike losses as of December 31, 2008 36 % 47 %"
+    },
+    {
+      "xpath": "/html/body/document/type/sequence/filename/description/text/div[4]/div[885]",
+      "start": 285,
+      "end": 324,
+      "quote": "approximately $197,982,000 before taxes"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+[
+  {
+    "cik": "101199",
+    "accession": "0000101199-08-000048",
+    "available_utc": "2008-10-30T16:03:00.000Z",
+    "candidate_count": 0,
+    "decision": null
+  },
+  {
+    "cik": "1171500",
+    "accession": "0001171500-08-000017",
+    "available_utc": "2008-10-30T20:27:44.000Z",
+    "candidate_count": 0,
+    "decision": null
+  },
+  {
+    "cik": "1348259",
+    "accession": "0000950123-08-015219",
+    "available_utc": "2008-11-13T19:31:02.000Z",
+    "candidate_count": 2,
+    "decision": null
+  },
+  {
+    "cik": "1171500",
+    "accession": "0001171500-09-000004",
+    "available_utc": "2009-02-27T16:03:14.000Z",
+    "candidate_count": 0,
+    "decision": {
+      "id": "IKE1171500-1",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    "prior_accession": "0001171500-08-000017"
+  },
+  {
+    "cik": "1348259",
+    "accession": "0000950123-09-003667",
+    "available_utc": "2009-02-27T19:10:10.000Z",
+    "candidate_count": 2,
+    "decision": {
+      "id": "IKE1348259-1",
+      "status": "revised",
+      "basis": "net",
+      "before_usd": 183372000,
+      "after_usd": 260567000,
+      "delta_usd": 77195000,
+      "before": {
+        "event": "Hurricane Ike",
+        "footprint": "event",
+        "measure": "reported_loss_and_loss_expenses",
+        "basis": "net",
+        "entity_scope": "consolidated",
+        "period_start": "2008-01-01",
+        "period_end": "2008-09-30",
+        "usd": 183372000,
+        "evidence": {
+          "column": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[4]/td[3]",
+            "text": "Loss Expenses (1)"
+          },
+          "scope": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[1]",
+            "text": "During the nine months ended September 30, 2008, the Company incurred losses related to Hurricanes Ike and Gustav of $183.4 million and $22.1 million, respectively, as detailed in the chart below."
+          },
+          "column_part_1": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[3]/td[3]",
+            "text": "Net Losses and"
+          },
+          "column_part_2": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[4]/td[3]",
+            "text": "Loss Expenses (1)"
+          },
+          "event_section": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[5]/td[1]",
+            "text": "Hurricane Ike"
+          },
+          "total_section": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[21]/td[1]",
+            "text": "Total \u0097 Hurricane Ike"
+          },
+          "line_scope": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[26]/td[1]",
+            "text": "All lines"
+          },
+          "period": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[1]",
+            "text": "During the nine months ended September 30, 2008, the Company incurred losses related to Hurricanes Ike and Gustav of $183.4 million and $22.1 million, respectively, as detailed in the chart below."
+          },
+          "unit": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[1]",
+            "text": "Hurricanes Ike and Gustav of $183.4 million and $22.1 million, respectively"
+          },
+          "amount": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[26]/td[4]",
+            "text": "183,372"
+          }
+        }
+      },
+      "after": {
+        "event": "Hurricane Ike",
+        "footprint": "event",
+        "measure": "reported_loss_and_loss_expenses",
+        "basis": "net",
+        "entity_scope": "consolidated",
+        "period_start": "2008-01-01",
+        "period_end": "2008-12-31",
+        "usd": 260567000,
+        "evidence": {
+          "column": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[5]/td[17]",
+            "text": "Expenses"
+          },
+          "scope": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/div[4]",
+            "text": "The following table reflects losses and loss expenses, net of reinsurance, for each segment and includes the impact of catastrophe losses and other notable loss events, expressed as a percentage of net premiums earned (\u0093NPE\u0094), for the years ended December 31, 2008 and 2007:"
+          },
+          "column_part_1": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[4]/td[17]",
+            "text": "Losses and Loss"
+          },
+          "column_part_2": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[5]/td[17]",
+            "text": "Expenses"
+          },
+          "business_group": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[3]/td[11]",
+            "text": "Total"
+          },
+          "basis": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/div[4]",
+            "text": "losses and loss expenses, net of reinsurance"
+          },
+          "event_row": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[10]/td[1]",
+            "text": "Hurricane Ike"
+          },
+          "period_header": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[2]/td[5]",
+            "text": "Years Ended December 31,"
+          },
+          "period_group": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[9]/td[1]",
+            "text": "2008 notable loss events"
+          },
+          "period": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/div[4]",
+            "text": "The following table reflects losses and loss expenses, net of reinsurance, for each segment and includes the impact of catastrophe losses and other notable loss events, expressed as a percentage of net premiums earned (\u0093NPE\u0094), for the years ended December 31, 2008 and 2007:"
+          },
+          "unit": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[6]/td[1]",
+            "text": "Dollars in thousands"
+          },
+          "amount": {
+            "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[10]/td[22]",
+            "text": "260,567"
+          }
+        }
+      },
+      "before_candidates": 2,
+      "after_candidates": 2,
+      "reason": "same_storm_loss_measure_in_dated_reports"
+    },
+    "prior_accession": "0000950123-08-015219"
+  },
+  {
+    "cik": "101199",
+    "accession": "0001362310-09-003045",
+    "available_utc": "2009-03-02T22:18:42.000Z",
+    "candidate_count": 0,
+    "decision": {
+      "id": "IKE101199-1",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    "prior_accession": "0000101199-08-000048"
+  }
+]

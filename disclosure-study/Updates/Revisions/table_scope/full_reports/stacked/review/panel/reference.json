@@ -1,0 +1,94 @@
+[
+  {
+    "id": "RT01",
+    "side": "before",
+    "accession": "0001347815-08-000004",
+    "scope": "Reinsurance Segment",
+    "basis_in_passage": "gross, explicitly worded",
+    "source_period": "quarter ended 2008-09-30",
+    "amount_usd": 129600000,
+    "targets": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/description/text/div[617]",
+        "needle": "$129.6 million",
+        "start": 505,
+        "end": 519,
+        "context": "Hurricane Ike ($129.6 million)",
+        "context_start": 490,
+        "context_end": 520,
+        "scope_xpath": "/html/body/document/type/sequence/filename/description/text/div[560]",
+        "scope_start": 0,
+        "scope_end": 19
+      }
+    ]
+  },
+  {
+    "id": "RT01",
+    "side": "after",
+    "accession": "0001347815-09-000013",
+    "scope": "Reinsurance Segment",
+    "basis_in_passage": "loss, gross/net unspecified in the selected annual passage",
+    "source_period": "year ended 2008-12-31",
+    "amount_usd": 158400000,
+    "targets": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/text/div[1961]",
+        "needle": "$158.4 million",
+        "start": 725,
+        "end": 739,
+        "context": "Hurricane Ike ($158.4 million)",
+        "context_start": 710,
+        "context_end": 740,
+        "scope_xpath": "/html/body/document/type/sequence/filename/text/div[1843]",
+        "scope_start": 0,
+        "scope_end": 19
+      }
+    ]
+  },
+  {
+    "id": "RT02",
+    "side": "before",
+    "accession": "0001140361-08-024738",
+    "scope": "property and casualty insurance segment",
+    "basis_in_passage": "segment loss, gross/net unspecified in the selected passage",
+    "source_period": "2008 interim report of September 30, storm occurred in Q3",
+    "amount_usd": 3407000,
+    "targets": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/description/text/div[384]",
+        "needle": "$3,407,000",
+        "start": 1376,
+        "end": 1386,
+        "context": "Hurricanes Gustav and Ike totaled $3,055,000 and $3,407,000, respectively.",
+        "context_start": 1327,
+        "context_end": 1401,
+        "scope_xpath": "/html/body/document/type/sequence/filename/description/text/div[384]",
+        "scope_start": 46,
+        "scope_end": 85
+      }
+    ]
+  },
+  {
+    "id": "RT02",
+    "side": "after",
+    "accession": "0001140361-09-006898",
+    "scope": "property and casualty insurance segment",
+    "basis_in_passage": "segment loss, gross/net unspecified in the selected passage",
+    "source_period": "year ended 2008-12-31",
+    "amount_usd": 3185000,
+    "targets": [
+      {
+        "unit_xpath": "/html/body/document/type/sequence/filename/description/text/div[1216]",
+        "needle": "$3,185,000",
+        "start": 896,
+        "end": 906,
+        "context": "Hurricanes Gustav and Ike totaled $3,065,000 and $3,185,000, respectively.",
+        "context_start": 847,
+        "context_end": 921,
+        "scope_xpath": "/html/body/document/type/sequence/filename/description/text/div[1216]",
+        "scope_start": 46,
+        "scope_end": 85
+      }
+    ]
+  }
+]

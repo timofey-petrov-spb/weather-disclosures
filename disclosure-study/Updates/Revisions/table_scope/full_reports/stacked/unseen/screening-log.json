@@ -1,0 +1,350 @@
+{
+  "order_and_eligibility": "See original selection.md. A positive or pooled control requires evidence of named-event exposure on both dates; a missing name alone is insufficient. Search counts below are case-insensitive, whole-word counts in whitespace-normalized primary-document text. Only direct scopes were retained.",
+  "screened_in_order": [
+    {
+      "year": 2004,
+      "issuer": "IPC",
+      "cik": 909815,
+      "screening_decision": "Quarter names and pools storms. Primary annual filing has none of the four names; no two-date named exposure established.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000950123-04-013241",
+          "url": "https://www.sec.gov/Archives/edgar/data/909815/000095012304013241/y68423e10vq.htm",
+          "named_word_occurrences": {
+            "Ivan": 2,
+            "Charley": 3,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0000950123-05-002609",
+          "url": "https://www.sec.gov/Archives/edgar/data/909815/000095012305002609/y05263e10vk.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "issuer": "Montpelier",
+      "cik": 1165880,
+      "screening_decision": "Neither primary filing names one of the four storms.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000950123-04-012957",
+          "url": "https://www.sec.gov/Archives/edgar/data/1165880/000095012304012957/y68304ae10vq.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0000950123-05-002607",
+          "url": "https://www.sec.gov/Archives/edgar/data/1165880/000095012305002607/y06307e10vk.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "issuer": "Endurance",
+      "cik": 1179755,
+      "screening_decision": "Quarter groups four storms. Primary annual filing names none of the four.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000950136-04-003890",
+          "url": "https://www.sec.gov/Archives/edgar/data/1179755/000095013604003890/file001.htm",
+          "named_word_occurrences": {
+            "Ivan": 12,
+            "Charley": 12,
+            "Frances": 12,
+            "Jeanne": 12
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0000950136-05-001258",
+          "url": "https://www.sec.gov/Archives/edgar/data/1179755/000095013605001258/file001.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "issuer": "Odyssey",
+      "cik": 1137048,
+      "screening_decision": "Neither primary filing names one of the four storms.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000909567-04-001538",
+          "url": "https://www.sec.gov/Archives/edgar/data/1137048/000090956704001538/t14360e10vq.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0000909567-05-000513",
+          "url": "https://www.sec.gov/Archives/edgar/data/1137048/000090956705000513/t15321e10vk.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "issuer": "Transatlantic",
+      "cik": 862510,
+      "screening_decision": "NT01, control: both filings name Ivan in a pooled financial disclosure.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000950117-04-003838",
+          "url": "https://www.sec.gov/Archives/edgar/data/862510/000095011704003838/a38676.txt",
+          "named_word_occurrences": {
+            "Ivan": 2,
+            "Charley": 2,
+            "Frances": 2,
+            "Jeanne": 2
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0000950117-05-000980",
+          "url": "https://www.sec.gov/Archives/edgar/data/862510/000095011705000980/a38958.htm",
+          "named_word_occurrences": {
+            "Ivan": 3,
+            "Charley": 3,
+            "Frances": 3,
+            "Jeanne": 3
+          }
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "issuer": "Harleysville",
+      "cik": 792013,
+      "screening_decision": "Neither primary filing names one of the four storms.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000792013-04-000137",
+          "url": "https://www.sec.gov/Archives/edgar/data/792013/000079201304000137/doc1.txt",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0001116502-05-000419",
+          "url": "https://www.sec.gov/Archives/edgar/data/792013/000111650205000419/harleysville10k.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "issuer": "EMC",
+      "cik": 356130,
+      "screening_decision": "Quarter discusses a pooled four-event estimate and marks Ivan as a principal cause. Primary annual has none of the four storm names.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000356130-04-000059",
+          "url": "https://www.sec.gov/Archives/edgar/data/356130/000035613004000059/q3rd2004.txt",
+          "named_word_occurrences": {
+            "Ivan": 1,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0000356130-05-000037",
+          "url": "https://www.sec.gov/Archives/edgar/data/356130/000035613005000037/form10k.txt",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "issuer": "Donegal",
+      "cik": 800457,
+      "screening_decision": "Neither primary filing names one of the four storms.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000893220-04-002302",
+          "url": "https://www.sec.gov/Archives/edgar/data/800457/000089322004002302/w68153e10vq.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0000893220-05-000559",
+          "url": "https://www.sec.gov/Archives/edgar/data/800457/000089322005000559/w06760e10vk.htm",
+          "named_word_occurrences": {
+            "Ivan": 0,
+            "Charley": 0,
+            "Frances": 0,
+            "Jeanne": 0
+          }
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "issuer": "IPC",
+      "cik": 909815,
+      "screening_decision": "NT02, first comparable pair. Both dates support a storm-specific consolidated loss in prose.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0001193125-08-223011",
+          "url": "https://www.sec.gov/Archives/edgar/data/909815/000119312508223011/d10q.htm",
+          "named_word_occurrences": {
+            "Ike": 7,
+            "Gustav": 1
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0001193125-09-040990",
+          "url": "https://www.sec.gov/Archives/edgar/data/909815/000119312509040990/d10k.htm",
+          "named_word_occurrences": {
+            "Ike": 5,
+            "Gustav": 1
+          }
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "issuer": "Montpelier",
+      "cik": 1165880,
+      "screening_decision": "Financial disclosures combine Ike and Gustav. Control quota already filled.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0001104659-08-068740",
+          "url": "https://www.sec.gov/Archives/edgar/data/1165880/000110465908068740/a08-25806_110q.htm",
+          "named_word_occurrences": {
+            "Ike": 7,
+            "Gustav": 4
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0001104659-09-012740",
+          "url": "https://www.sec.gov/Archives/edgar/data/1165880/000110465909012740/a09-1705_110k.htm",
+          "named_word_occurrences": {
+            "Ike": 7,
+            "Gustav": 5
+          }
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "issuer": "Endurance",
+      "cik": 1179755,
+      "screening_decision": "Losses combine Ike and Gustav, along with adjustments for reinstatement premiums. Control quota already filled.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000930413-08-006574",
+          "url": "https://www.sec.gov/Archives/edgar/data/1179755/000093041308006574/c55545_10q.htm",
+          "named_word_occurrences": {
+            "Ike": 13,
+            "Gustav": 13
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0001362310-09-003036",
+          "url": "https://www.sec.gov/Archives/edgar/data/1179755/000136231009003036/c81795e10vk.htm",
+          "named_word_occurrences": {
+            "Ike": 6,
+            "Gustav": 6
+          }
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "issuer": "Odyssey",
+      "cik": 1137048,
+      "screening_decision": "NT03, second comparable pair. Consolidated loss and LAE by storm in both tables. Stop.",
+      "primaries": [
+        {
+          "form": "10-Q",
+          "accession": "0000909567-08-001125",
+          "url": "https://www.sec.gov/Archives/edgar/data/1137048/000090956708001125/o42291e10vq.htm",
+          "named_word_occurrences": {
+            "Ike": 11,
+            "Gustav": 7
+          }
+        },
+        {
+          "form": "10-K",
+          "accession": "0001130319-09-000109",
+          "url": "https://www.sec.gov/Archives/edgar/data/1137048/000113031909000109/o53536e10vk.htm",
+          "named_word_occurrences": {
+            "Ike": 8,
+            "Gustav": 4
+          }
+        }
+      ]
+    }
+  ],
+  "outside_stopping_rule": "Transatlantic, Harleysville, EMC, Donegal and the fallback Flagstone 2008 incoming documents were opportunistically prefetched, with some keyword snippets viewed during batch triage. None was selected or scored after the stop at Odyssey. No 2017 candidate was required."
+}

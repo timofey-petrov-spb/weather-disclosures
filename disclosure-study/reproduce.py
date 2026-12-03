@@ -201,6 +201,27 @@ def main():
                 print(f"Archived full-filing decisions ({name}): {counts['exact']} exact, "
                       f"{counts['wrong']} wrong, {counts['missed']} supported changes withheld. "
                       f"Review queue: {replayed['review_queue']}/{replayed['pairs']}.")
+            stacked = tables / "full_reports" / "stacked"
+            if stacked.is_dir():
+                for relative, digest in load(stacked / "archive-hashes.json").items():
+                    if hashlib.sha256((stacked / relative).read_bytes()).hexdigest() != digest:
+                        raise ValueError(f"Different archived study file: {relative}")
+                for panel in ("laura", "reopened", "unseen"):
+                    compared = json.loads(run(stacked / "evaluate_panels.py", panel, "--check"))
+                    policy = compared["hierarchical"]
+                    print(f"Hierarchical reader ({panel}): {policy['counts']['exact']} exact, "
+                          f"{policy['counts']['wrong']} wrong, {policy['counts']['missed']} missed, "
+                          f"{policy['review_queue']}/{policy['pairs']} in review.")
+                watch = stacked / "watchlist"
+                run(watch / "as_of.py", "--check")
+                run(watch / "as_of.py", "--as-of", "2009-02-27T19:10:09Z", "--check")
+                dated = compare(json.loads(run(watch / "score.py")), watch / "score.json")
+                print(f"Ike dated watchlist: {dated['filings']} filings, {dated['counts']['exact']} exact, "
+                      f"{dated['counts']['correctly_withheld']} incomparable pairs withheld.")
+                access = json.loads(run(stacked / "review/evaluate_access.py", "--check"))
+                ranked = access["metrics"]["ranked"]
+                print(f"Ranked evidence access: {ranked['hits_at_3']}/{access['filings']} marked "
+                      f"amounts visible in up to three passages per filing.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

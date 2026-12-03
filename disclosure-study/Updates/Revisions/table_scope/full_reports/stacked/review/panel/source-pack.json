@@ -1,0 +1,44 @@
+[
+  {
+    "id": "RT01",
+    "issuer": "Flagstone Reinsurance Holdings Limited",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0001347815-08-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1347815/000134781508000004/form10q-093008.htm",
+      "accepted_at_utc": "2008-11-07T20:44:39.000Z",
+      "sha256": "52ede2286052e721bd8b7c51651310aabdf435b6fb22c8ddd91debffa2ec449d",
+      "form": "10-Q",
+      "report_date": "2008-09-30"
+    },
+    "after": {
+      "accession": "0001347815-09-000013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1347815/000134781509000013/form_10k.htm",
+      "accepted_at_utc": "2009-03-13T20:35:35.000Z",
+      "sha256": "70f28b4a7d718fd20eccef81a51e40f3d24d67b3bcd35ce6fd98ed27c90346cd",
+      "form": "10-K",
+      "report_date": "2008-12-31"
+    }
+  },
+  {
+    "id": "RT02",
+    "issuer": "EMC Insurance Group Inc.",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0001140361-08-024738",
+      "url": "https://www.sec.gov/Archives/edgar/data/356130/000114036108024738/form10q.htm",
+      "accepted_at_utc": "2008-11-07T21:29:24.000Z",
+      "sha256": "92984153694da7bd44d19e799898f7120397dc52cd0f527d092cdcf15891e455",
+      "form": "10-Q",
+      "report_date": "2008-09-30"
+    },
+    "after": {
+      "accession": "0001140361-09-006898",
+      "url": "https://www.sec.gov/Archives/edgar/data/356130/000114036109006898/form10k.htm",
+      "accepted_at_utc": "2009-03-13T16:55:54.000Z",
+      "sha256": "be0b2e34065acc22a10d3e6d410cd1e5d2deb3ecddc8244974e92495593cc6d6",
+      "form": "10-K",
+      "report_date": "2008-12-31"
+    }
+  }
+]

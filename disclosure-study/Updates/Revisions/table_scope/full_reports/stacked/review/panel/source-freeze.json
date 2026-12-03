@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-12-03T20:00:23.295936+00:00",
+  "sha256": {
+    "selection.md": "30e387dc6a5ddfa2d5dd9f1c2099e4c22df53e2a03475c59a6f7619570927db3",
+    "source-pack.json": "3c35d556503d23f11f3de5c870bdab0d58772d6133c424dc8d7a958365f7ed92",
+    "reference.json": "dc30926c45c320fa6f220d1207f9c70d23ba328ac2ec0abf7b56d6f0699321e8",
+    "screening-log.json": "d7f840207a070beb08e32f26941c4ada1f20b647ebf994e7e7c756b011a5b882",
+    "source-notes.md": "86fe6b665ded5885fc0880e6709011977b129902cf81997fe02fed393065991e",
+    "verify_reference_sources.py": "ddbb9305f1f401002be030ad85a6f035de36cefeeade07eaba228bbba6383272"
+  },
+  "scope": "Independent reference for four passage-retrieval endpoints; no retrieval output was supplied to selection or inspection."
+}

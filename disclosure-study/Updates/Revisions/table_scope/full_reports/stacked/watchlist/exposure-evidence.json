@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "property",
+    "available_utc": "2008-02-27T21:19:37Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/101199/000010119908000012/form10k2007.htm",
+    "sha256": "62358939938bbe6a88f7f31e19cbe1306b579b21bf7c574b531ced8e106dd351",
+    "xpath": "/html/body/document/type/sequence/filename/text/div[3]/div[9]/table/tr[7]",
+    "start": 0,
+    "end": 100,
+    "quote": "Gulf Coast Regional Office – Galveston, Texas Property and Casualty Segment Leased November 30, 2014"
+  },
+  {
+    "kind": "bulletin",
+    "available_utc": "2008-09-13T09:00:00Z",
+    "url": "https://www.nhc.noaa.gov/archive/2008/al09/al092008.public.049.shtml",
+    "sha256": "da6a8f042b96f2d385c560303d281d2824c61ea81cd20dd4e6013e8e8721866d",
+    "xpath": "/html/body/div[5]/div/pre",
+    "start": 162,
+    "end": 220,
+    "quote": "EYE OF IKE MOVING INLAND ACROSS THE GALVESTON-HOUSTON AREA"
+  },
+  {
+    "kind": "closure",
+    "available_utc": "2008-10-30T16:03:00Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/101199/000010119908000048/form10q0908.htm",
+    "sha256": "e6e4ed2a40b2a52fe3b2c594fdb0c9700c2634781770d485c8837f846d756396",
+    "xpath": "/html/body/document/type/sequence/filename/text/p[79]",
+    "start": 122,
+    "end": 232,
+    "quote": "our Gulf Coast regional office in Galveston, Texas was temporarily closed for three weeks due to Hurricane Ike"
+  }
+]

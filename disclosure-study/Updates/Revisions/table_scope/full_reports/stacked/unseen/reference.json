@@ -1,0 +1,26 @@
+[
+  {
+    "id": "NT01",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The quarterly loss pools four named U.S. hurricanes with Japanese typhoons. The annual loss also includes the South Asian tsunami. All mentions of Ivan and the named storms in each primary filing were reviewed. Neither filing isolates an Ivan-only loss in the reported figures. Neither aggregate, geographic subtotal nor after-tax measure is a target."
+  },
+  {
+    "id": "NT02",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 106000000,
+    "after_usd": 160000000,
+    "reason": "Consolidated net losses and loss adjustment expenses. The quarterly paragraph allocates the quarter-of-occurrence loss to Ike, separating Gustav, Australian-storm changes and prior-year releases. The annual report explicitly states the net amount recorded for Ike. Both are positive expense magnitudes in USD millions."
+  },
+  {
+    "id": "NT03",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 123200000,
+    "after_usd": 143800000,
+    "reason": "The Ike row of the net incurred losses and LAE analysis splits divisional amounts and their ratios from the consolidated dollar total. The nine-month quarter-end table and full-year table use USD millions. The consolidated expense totals reconcile to the net loss reserve roll-forward in USD thousands. The three-month duplicate reports the same interim dollar amount and a different ratio."
+  }
+]
