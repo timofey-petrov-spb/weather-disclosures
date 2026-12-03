@@ -1,0 +1,9 @@
+# A numbered footnote on a storm row
+
+The deterministic results for the fixed 2022 time test were sealed before reading the reports for this follow-up. The September Travelers table labels Hurricane Ian with a numbered footnote. It says that the PCS designation extends beyond September 30 and that the amounts in the table include only losses incurred through the financial statement date. That qualifier can be material. A program that simply deletes all parenthetical text could give an answer with the wrong reporting cutoff.
+
+Extend only the original incurred-column channel. A marked row may supply an additional candidate if the same storm's unique footnote explicitly limits losses to the filing's current date and the existing tests for column, period, scope and reinsurance basis still pass. Keep the primary freeze and all its scores. Additional output must identify the original marked row, the source footnote and the amount. An unresolved mark remains a referral.
+
+The 2022 Travelers comparison is development for this narrow extension. Test the final frozen extension on the entire independently selected modern cohort, whose identities, documents and labels remain hidden until the extension is fixed. Recheck all earlier development pairs for regressions. The 2005/2008 cohort remains a test of the original primary freeze. No historical or modern case will be removed because the program abstains.
+
+The Everest time control also referred both dates, although its source reader could tie the catastrophe amount to the consolidated net loss note. Before opening the modern roster, investigate whether a narrowly defined reporting-layout change can be supported with the same checks for period, issuer, consolidated basis and arithmetic. Include it in this follow-up only with positive and mutation tests on the original filings. The 2022 pair is then development for that addition. Its original primary-test score remains recorded.

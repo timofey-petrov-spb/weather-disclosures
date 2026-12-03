@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-12-03T21:11:18.994165+00:00",
+  "primary_freeze": "41ecfc3",
+  "source_manifest_preannounced_sha256": "8f3b51572c2ba40227cd9a42df810ee11e365ae8616ec14be291b73135e90ecb",
+  "scope": "The four modern reporters, documents, and source labels were withheld from method authors. Previously examined 2022 time controls are development for these two extensions. The original freeze is retained.",
+  "sha256": {
+    "cutoff.py": "fd9c0f00e768f29c56528c1e5da491a2644536a41ad7b0bd9c0788b1f58523a6",
+    "cutoff-design.md": "cd112b9bef7a55629a0ecf099c734b90a0226a4430c01127d5dc1c9442cfabce",
+    "footnote.py": "22afa3cbfaa45dc047257babb79636431bd436520c2f176276bce3a87763c61b",
+    "test_footnote.py": "c753e24a5f3e85c998ebaa518d7c0704a64350987e754e4770d647fa340330c3",
+    "reserve_layout.py": "28563d3552efe1472d56aa187307a0212114d83030dec60fba2d1ab9ef3c0833",
+    "test_reserve_layout.py": "a190123f5c13901c0996030bf7ad22d4e4fd5150c27e1089c061a2b2e81d7a47",
+    "freeze.json": "e2d33258ad3e76bd7f63f1338743d5ea1dc29ad66232ca824c2fc98cf86229fe",
+    "incurred.py": "93ff3f164a5bcf1465a118845802511326b464fdb938abd5f060a84044005b12",
+    "reserve.py": "4ad561617f95582313f089417fd5a92d6eee8b6672d1614fd6e07bee3611ef5e",
+    "predict.py": "7a5b2e4ec594a44acd1ddcfadb6d168eba0460bfb286ad10e6e82a8fd086fcbc"
+  }
+}
