@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-12-03T19:32:40+00:00",
+  "sha256": {
+    "guarded.py": "361011ea57dc615284d1c2f46cbcd38e9205294e16e72baad237112c59e55a2c",
+    "test_guarded.py": "017cafff99fd964fdcc208be1cc143d6f272bd26c957477f53aa792cfdef67a7",
+    "table_method.py": "e65e27b35b18b17dd6d6d218cca05eb7b04c718ea3ffd57a1e46b67edd6d1a7a",
+    "freeze.json": "9ae7a47f2f3b7ed0f5b91b704efbb95c50779cbef3c05c9343840b3e773f0d4b",
+    "context-supplement.json": "24c4fca46dc4ee00003f05a245a839ff39931d86433f003eabd8f59b4f109df2",
+    "../scoped/method_v2.py": "0e25de3fdaede6c8f4a9a02955090f975111491348757df1d804e939bca3c830",
+    "../method.py": "07b61a884f69053d8ad19b168c99707d5ea9e9dfa6024de5b123c2527d2567ca"
+  },
+  "development": "Two failure modes found in deliberate synthetic counterexamples after the first freeze: mismatched regional footprints and ambiguous or explicitly negated calendar-year context. Only already opened inputs, synthetic counterexamples and previously documented supplemental fields used.",
+  "interface": "guarded.compare_pair(pair) or python guarded.py input.json. Retains the complete frozen table rule and the existing prose fallback.",
+  "interpretation": "Matching regional labels and a complete affirmative calendar-year description are required when relevant. The guards can abstain on semantically equivalent rewordings; no coverage claim."
+}
