@@ -1,0 +1,98 @@
+[
+  {
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "trial": "original",
+    "amounts_usd": [
+      463000000
+    ]
+  },
+  {
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "trial": "change the named storm amount",
+    "amounts_usd": [
+      418000000
+    ]
+  },
+  {
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "trial": "replace a neighboring storm amount",
+    "amounts_usd": [
+      463000000
+    ]
+  },
+  {
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "trial": "break the current catastrophe subtotal",
+    "amounts_usd": []
+  },
+  {
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "trial": "break the incurred operating total",
+    "amounts_usd": []
+  },
+  {
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "trial": "alter a component of the net note",
+    "amounts_usd": []
+  },
+  {
+    "side": "before",
+    "accession": "0001095073-21-000035",
+    "trial": "remove reported capture of the whole group",
+    "amounts_usd": []
+  },
+  {
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "trial": "original",
+    "amounts_usd": [
+      460000000
+    ]
+  },
+  {
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "trial": "change the named storm amount",
+    "amounts_usd": [
+      418000000
+    ]
+  },
+  {
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "trial": "replace a neighboring storm amount",
+    "amounts_usd": [
+      460000000
+    ]
+  },
+  {
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "trial": "break the current catastrophe subtotal",
+    "amounts_usd": []
+  },
+  {
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "trial": "break the incurred operating total",
+    "amounts_usd": []
+  },
+  {
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "trial": "alter a component of the net note",
+    "amounts_usd": []
+  },
+  {
+    "side": "after",
+    "accession": "0001095073-22-000005",
+    "trial": "remove reported capture of the whole group",
+    "amounts_usd": []
+  }
+]
