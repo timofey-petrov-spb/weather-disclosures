@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-12-03T19:43:23.857662+00:00",
+  "sha256": {
+    "alias.py": "52e1ef84361923759041cb1d8e0c5cbc9b977d14f8f97fda3492f63e9b3bd20f",
+    "locator.py": "568f78eed33447507e5a00c379bd93a36182a654660341ccf3785043b0843bfa",
+    "compare.py": "b1746725fb2ec1f2cacaf7369d2e3075d8e57cf0b0718f07c4f1ba9386fe058d",
+    "test_alias.py": "ee51a2d05380e42ee8be2f579b688a91b595939c8293120752b3f20cda568d8c",
+    "test_locator.py": "3f13ee47722e29ff82af8e84e33311f2a507ff135186e5f23713552e372a2ef4",
+    "test_compare.py": "63168c9c8575cf6b2481a669e94fe24f17b9dfcdde39739019062958add43895",
+    "protocol.md": "7b988834c54d7f6374d62967e0572febe152f63445366d466d0de9664ebb7c2e",
+    "development/manifest.json": "89fff95a9a0ef524771f3be13b4c3039227fd4239dd538dfcd551e6a0876e9e9"
+  },
+  "predictor": [
+    "alias.py",
+    "locator.py",
+    "compare.py"
+  ],
+  "access": "The predictor was fixed on the three previously evaluated Laura development pairs and synthetic controls before the new issuer cases or their labels were disclosed to the method authors or scorer."
+}

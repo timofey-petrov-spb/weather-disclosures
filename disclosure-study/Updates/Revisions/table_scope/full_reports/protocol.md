@@ -1,0 +1,11 @@
+# Full-filing storm loss comparison
+
+The previous comparison missed both supported changes on the Hurricane Laura panel. Cincinnati Financial and National Security Group now serve as development examples. The earlier score remains available in the [original experiment](../laura/README.md).
+
+**Input.** For each pair, the caller provides an insurer, a named storm, two SEC filing URLs and accessions, acceptance timestamps, report dates and hashes of the complete HTML documents. This experiment starts from the specified filings. Discovering which insurers or filings to follow is a separate task. No row, amount, code, page, location hint or reference label is provided to the predictor.
+
+**Target.** Report a pair of individually attributed, numerically comparable gross or net loss amounts with their business scope and periods. For each filing, use the widest supported reporting window ending on its own report date for that measure. Compare nested periods with strictly increasing end dates, a common insurer, storm and economic scope. Duplicate mentions with the same meaning and amount may count once. Conflicting amounts or multiple comparable measures go to review. A change in the amount reported between two periods is distinct from a change in management’s estimate of the ultimate cost of the storm.
+
+**Evaluation.** Freeze code and tests before opening the new issuers’ reference labels or running predictions on their filings. At the pair level, publish exact comparisons, incorrect assertions, withheld supported changes and withheld noncomparable pairs. An exact numerical comparison must match status, gross or net basis, both endpoints and signed difference. Inspect the source locations, units, scope and reporting periods for any numerical claim. Identify and disclose any case where full-document evidence supports a different valid measure from the reference. Publish all cases, including empty results. Always requesting review makes zero numerical assertions and sends every pair to a human.
+
+The unit of evaluation is one pair of filings. Report development and new insurers separately. These small, deliberately selected panels cannot establish an all-insurer success rate.

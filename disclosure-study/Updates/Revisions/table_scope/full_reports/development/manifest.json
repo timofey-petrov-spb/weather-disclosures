@@ -1,0 +1,65 @@
+[
+  {
+    "id": "FT01",
+    "event": "Hurricane Laura",
+    "issuer": "Cincinnati Financial Corporation",
+    "before": {
+      "accession": "0000020286-20-000082",
+      "accepted_at_utc": "2020-10-26T20:11:21.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028620000082/cinf-20200930.htm",
+      "report_date": "2020-09-30",
+      "form": "10-Q",
+      "sha256": "2f67173a73d8272785f7f4cdc0b31629b719038102bcd931d13933c90bd2ecff"
+    },
+    "after": {
+      "accession": "0000020286-21-000013",
+      "accepted_at_utc": "2021-02-25T14:20:12.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028621000013/cinf-20201231.htm",
+      "report_date": "2020-12-31",
+      "form": "10-K",
+      "sha256": "9683c6f43728b100e39ad645754fe197e22205fc3c2f12039db66c751cfc950e"
+    }
+  },
+  {
+    "id": "FT02",
+    "event": "Hurricane Laura",
+    "issuer": "The National Security Group, Inc.",
+    "before": {
+      "accession": "0000865058-20-000051",
+      "accepted_at_utc": "2020-11-13T22:02:51.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/865058/000086505820000051/nsec-20200930.htm",
+      "report_date": "2020-09-30",
+      "form": "10-Q",
+      "sha256": "3e2db04a5f84c9d840015318cc52579b1c89e5906d9b9cb94fee223f9854a93d"
+    },
+    "after": {
+      "accession": "0000865058-21-000010",
+      "accepted_at_utc": "2021-03-19T20:16:24.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/865058/000086505821000010/nsec-20201231.htm",
+      "report_date": "2020-12-31",
+      "form": "10-K",
+      "sha256": "ea061a2ba4cc4777d82baf603782fd8debc0da52bcc29ab121232a5e315326e2"
+    }
+  },
+  {
+    "id": "FT03",
+    "event": "Hurricane Laura",
+    "issuer": "RenaissanceRe Holdings Ltd.",
+    "before": {
+      "accession": "0000913144-20-000117",
+      "accepted_at_utc": "2020-10-28T20:23:51.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314420000117/rnr-20200930.htm",
+      "report_date": "2020-09-30",
+      "form": "10-Q",
+      "sha256": "8ab7391c29ebdc52abfce272f61b194dc4d1ca41f266e87972c805dd6f00d612"
+    },
+    "after": {
+      "accession": "0000913144-21-000029",
+      "accepted_at_utc": "2021-02-05T21:23:28.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/913144/000091314421000029/rnr-20201231.htm",
+      "report_date": "2020-12-31",
+      "form": "10-K",
+      "sha256": "01695cee256e0b4014e2de0d8495e3df9e06038622b86c0f302cf4c6cd2850b0"
+    }
+  }
+]
