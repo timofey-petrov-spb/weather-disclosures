@@ -1,0 +1,54 @@
+[
+  {
+    "id": "TY01",
+    "side": "before",
+    "accession": "0000086312-22-000065",
+    "usd": 326000000,
+    "evidence_entries": 14,
+    "amount": {
+      "xpath": "/html/body/div[384]/table/tr[54]/td[8]",
+      "text": "326"
+    },
+    "exact_independent_amount_location": true
+  },
+  {
+    "id": "TY01",
+    "side": "after",
+    "accession": "0000086312-23-000011",
+    "usd": 227000000,
+    "evidence_entries": 12,
+    "amount": {
+      "xpath": "/html/body/div[1053]/table/tr[49]/td[3]",
+      "text": "227"
+    },
+    "exact_independent_amount_location": true
+  },
+  {
+    "id": "TY02",
+    "side": "before",
+    "accession": "0001095073-22-000026",
+    "usd": 700000000,
+    "evidence_entries": 24,
+    "amount": {
+      "xpath": "/html/body/div[3]/div[34]/div/div[513]",
+      "start": 94,
+      "end": 106,
+      "text": "$700 million"
+    },
+    "exact_independent_amount_location": true
+  },
+  {
+    "id": "TY02",
+    "side": "after",
+    "accession": "0001095073-23-000007",
+    "usd": 699000000,
+    "evidence_entries": 25,
+    "amount": {
+      "xpath": "/html/body/div[3]/div[47]/div/div[474]",
+      "start": 96,
+      "end": 108,
+      "text": "$699 million"
+    },
+    "exact_independent_amount_location": true
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "prior_commit": "6dc9c7ad7fda87a6b6d54af223ea019db00c602c",
+  "scope": "Prior single-report filing manifests contain all four exact documents and the same storm. Both issuers also appear in the earlier scoped-events new-issuers Hurricane Ida paired filing study with different original filings. The current controls test a different storm/year for known companies. They are paired-task time transfer, with neither underlying documents nor cases independent of all historical single-report research. Roles are those recorded in the historical manifests.",
+  "matches": [
+    {
+      "id": "TY01",
+      "path": "insurer-transfer/panel/filings.json",
+      "equal_accessions": [
+        "before",
+        "after"
+      ],
+      "role": "held-out",
+      "old_doc_ids": [
+        "TQ",
+        "TK"
+      ]
+    },
+    {
+      "id": "TY01",
+      "path": "insurer-transfer/table-study/filings.json",
+      "equal_accessions": [
+        "before",
+        "after"
+      ],
+      "role": "development",
+      "old_doc_ids": [
+        "TQ",
+        "TK"
+      ]
+    },
+    {
+      "id": "TY02",
+      "path": "insurer-transfer/table-study/filings.json",
+      "equal_accessions": [
+        "before",
+        "after"
+      ],
+      "role": "held-out",
+      "old_doc_ids": [
+        "EVQ",
+        "EVK"
+      ]
+    }
+  ]
+}

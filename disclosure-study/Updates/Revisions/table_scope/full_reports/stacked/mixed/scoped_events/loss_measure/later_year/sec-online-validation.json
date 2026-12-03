@@ -1,0 +1,38 @@
+[
+  {
+    "accession": "0000086312-22-000065",
+    "requested_at_utc": "2026-12-03T21:02:05.927914+00:00",
+    "completed_at_utc": "2026-12-03T21:02:10.098009+00:00",
+    "http_status": 200,
+    "bytes": 3410399,
+    "sha256": "d7d8270b830d1052fa937e8628aa2f3fb61d329edce46713ea2cff0a75b61346",
+    "matches": true
+  },
+  {
+    "accession": "0000086312-23-000011",
+    "requested_at_utc": "2026-12-03T21:02:10.449122+00:00",
+    "completed_at_utc": "2026-12-03T21:02:17.966562+00:00",
+    "http_status": 200,
+    "bytes": 8692662,
+    "sha256": "36c92f88b7d854db2dec2a759e0870f85655e51661885b418cdac7a6d65a7f6d",
+    "matches": true
+  },
+  {
+    "accession": "0001095073-22-000026",
+    "requested_at_utc": "2026-12-03T21:02:18.317456+00:00",
+    "completed_at_utc": "2026-12-03T21:02:26.944219+00:00",
+    "http_status": 200,
+    "bytes": 3196783,
+    "sha256": "bef8ce5dc4d3cd46cd5aa970d12b523353fff11629a01b9c8ca99a9fa4f97a20",
+    "matches": true
+  },
+  {
+    "accession": "0001095073-23-000007",
+    "requested_at_utc": "2026-12-03T21:02:27.294913+00:00",
+    "completed_at_utc": "2026-12-03T21:02:41.185966+00:00",
+    "http_status": 200,
+    "bytes": 7101809,
+    "sha256": "97058a6f0e3c3a1e22bed1a8e10ca2e5248c35bee9e5db2e56d1a844f736bc0e",
+    "matches": true
+  }
+]

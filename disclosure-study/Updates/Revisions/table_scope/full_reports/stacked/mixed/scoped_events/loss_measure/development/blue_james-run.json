@@ -1,0 +1,1461 @@
+{
+  "filings": {
+    "MX01": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [
+          {
+            "event": "Hurricane Irma",
+            "footprint": "event in 2017",
+            "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2017-07-01",
+            "period_end": "2017-09-30",
+            "usd": 35700000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[2]",
+                "text": "Hurricane Irma"
+              },
+              "column": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+                "text": "Loss and Loss Adjustment Expenses"
+              },
+              "event_header": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[2]",
+                "text": "Event"
+              },
+              "basis": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+                "text": "The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+                "text": "Loss and Loss Adjustment Expenses"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+                "text": "During the three and nine months ended September 30, 2017, we established $67.8 million and $70.4 million of loss and LAE reserves, respectively, driven primarily by the catastrophe events summarized in the following table, nearly all of which constituted IBNR reserves. The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement."
+              },
+              "event_date": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[1]",
+                "text": "September 2017"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[3]",
+                "text": "Three Months Ended September 30, 2017"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[2]",
+                "text": "U.S. dollars in millions"
+              },
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[4]",
+                "text": "35.7"
+              }
+            }
+          },
+          {
+            "event": "Hurricane Irma",
+            "footprint": "event in 2017",
+            "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2017-01-01",
+            "period_end": "2017-09-30",
+            "usd": 35700000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[2]",
+                "text": "Hurricane Irma"
+              },
+              "column": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+                "text": "Loss and Loss Adjustment Expenses"
+              },
+              "event_header": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[2]",
+                "text": "Event"
+              },
+              "basis": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+                "text": "The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+                "text": "Loss and Loss Adjustment Expenses"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+                "text": "During the three and nine months ended September 30, 2017, we established $67.8 million and $70.4 million of loss and LAE reserves, respectively, driven primarily by the catastrophe events summarized in the following table, nearly all of which constituted IBNR reserves. The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement."
+              },
+              "event_date": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[1]",
+                "text": "September 2017"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[5]",
+                "text": "Nine Months Ended September 30, 2017"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[2]",
+                "text": "U.S. dollars in millions"
+              },
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[8]",
+                "text": "35.7"
+              }
+            }
+          }
+        ],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [
+          {
+            "event": "Hurricane Irma",
+            "footprint": "event in 2017",
+            "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2017-01-01",
+            "period_end": "2017-12-31",
+            "usd": 36600000,
+            "evidence": {
+              "event_row": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[3]",
+                "text": "Hurricane Irma"
+              },
+              "column": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+                "text": "Loss and loss adjustment expenses"
+              },
+              "event_header": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[3]",
+                "text": "Event"
+              },
+              "basis": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+                "text": "The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+              },
+              "measure": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+                "text": "Loss and loss adjustment expenses"
+              },
+              "scope": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+                "text": "During 2017 we established $79.0 million of loss and LAE reserves for estimated losses incurred during the year primarily driven by the catastrophe events summarized in the following table together with reported attritional losses and incurred but not reported (\"IBNR\") reserves. The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement. In addition, during the year ended December 31, 2017, we recognized $1.1 million of net adverse loss and LAE reserve development for estimated losses incurred primarily during 2016. The prior year loss and LAE development we recognized during 2017 was the result of new or revised loss information received from our cedants in respect of multiple 2016 loss events."
+              },
+              "event_date": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[1]",
+                "text": "September 2017"
+              },
+              "period": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[5]",
+                "text": "Year Ended December 31, 2017"
+              },
+              "unit": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[3]",
+                "text": "U.S. dollars in millions"
+              },
+              "amount": {
+                "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[5]",
+                "text": "36.6"
+              }
+            }
+          }
+        ],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    },
+    "MX02": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    },
+    "MX03": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [
+          {
+            "event": "Hurricane Ian",
+            "footprint": "event",
+            "entity_scope": "consolidated",
+            "measure": "reported_catastrophe_losses",
+            "basis": "net",
+            "period_start": "2022-01-01",
+            "period_end": "2022-09-30",
+            "usd": 5000000,
+            "source_kind": "dated_loss_prose",
+            "evidence": {
+              "amount": {
+                "xpath": "/html/body/div[283]",
+                "start": 38,
+                "end": 50,
+                "text": "$5.0 million"
+              },
+              "measure": {
+                "xpath": "/html/body/div[283]",
+                "start": 54,
+                "end": 76,
+                "text": "net catastrophe losses"
+              },
+              "event": {
+                "xpath": "/html/body/div[283]",
+                "start": 88,
+                "end": 101,
+                "text": "Hurricane Ian"
+              },
+              "period": {
+                "xpath": "/html/body/div[283]",
+                "start": 119,
+                "end": 155,
+                "text": "nine months ended September 30, 2022"
+              },
+              "basis": {
+                "xpath": "/html/body/div[283]",
+                "start": 54,
+                "end": 57,
+                "text": "net"
+              },
+              "scope": {
+                "xpath": "/html/body/div[279]",
+                "start": 4,
+                "end": 42,
+                "text": "following table summarizes our results"
+              },
+              "unit": {
+                "xpath": "/html/body/div[283]",
+                "start": 38,
+                "end": 50,
+                "text": "$5.0 million"
+              },
+              "reporting_currency": {
+                "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+                "start": 0,
+                "end": 11,
+                "text": "iso4217:USD"
+              }
+            }
+          },
+          {
+            "event": "Hurricane Ian",
+            "footprint": "event",
+            "entity_scope": "consolidated",
+            "measure": "reported_catastrophe_losses",
+            "basis": "net",
+            "period_start": "2022-07-01",
+            "period_end": "2022-09-30",
+            "usd": 5000000,
+            "source_kind": "dated_loss_prose",
+            "evidence": {
+              "amount": {
+                "xpath": "/html/body/div[290]",
+                "start": 502,
+                "end": 514,
+                "text": "$5.0 million"
+              },
+              "measure": {
+                "xpath": "/html/body/div[290]",
+                "start": 531,
+                "end": 553,
+                "text": "net catastrophe losses"
+              },
+              "event": {
+                "xpath": "/html/body/div[290]",
+                "start": 558,
+                "end": 571,
+                "text": "Hurricane Ian"
+              },
+              "period": {
+                "xpath": "/html/body/div[290]",
+                "start": 442,
+                "end": 479,
+                "text": "three months ended September 30, 2022"
+              },
+              "basis": {
+                "xpath": "/html/body/div[290]",
+                "start": 531,
+                "end": 534,
+                "text": "net"
+              },
+              "scope": {
+                "xpath": "/html/body/div[290]",
+                "start": 481,
+                "end": 501,
+                "text": "the Company recorded"
+              },
+              "unit": {
+                "xpath": "/html/body/div[290]",
+                "start": 502,
+                "end": 514,
+                "text": "$5.0 million"
+              },
+              "reporting_currency": {
+                "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+                "start": 0,
+                "end": 11,
+                "text": "iso4217:USD"
+              }
+            }
+          }
+        ],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [
+          {
+            "event": "Hurricane Ian",
+            "footprint": "event",
+            "entity_scope": "consolidated",
+            "measure": "reported_catastrophe_losses",
+            "basis": "net",
+            "period_start": "2022-01-01",
+            "period_end": "2022-12-31",
+            "usd": 5000000,
+            "source_kind": "dated_loss_prose",
+            "evidence": {
+              "amount": {
+                "xpath": "/html/body/div[1112]",
+                "start": 39,
+                "end": 51,
+                "text": "$5.0 million"
+              },
+              "measure": {
+                "xpath": "/html/body/div[1112]",
+                "start": 55,
+                "end": 77,
+                "text": "net catastrophe losses"
+              },
+              "event": {
+                "xpath": "/html/body/div[1112]",
+                "start": 89,
+                "end": 102,
+                "text": "Hurricane Ian"
+              },
+              "period": {
+                "xpath": "/html/body/div[1112]",
+                "start": 110,
+                "end": 138,
+                "text": "year ended December 31, 2022"
+              },
+              "basis": {
+                "xpath": "/html/body/div[1112]",
+                "start": 55,
+                "end": 58,
+                "text": "net"
+              },
+              "scope": {
+                "xpath": "/html/body/div[1107]",
+                "start": 4,
+                "end": 42,
+                "text": "following table summarizes our results"
+              },
+              "unit": {
+                "xpath": "/html/body/div[1112]",
+                "start": 39,
+                "end": 51,
+                "text": "$5.0 million"
+              },
+              "reporting_currency": {
+                "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[1]",
+                "start": 0,
+                "end": 11,
+                "text": "iso4217:USD"
+              }
+            }
+          }
+        ],
+        "incurred_column": [],
+        "net_note": []
+      }
+    }
+  },
+  "decisions": {
+    "previous": [
+      {
+        "id": "MX01",
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 35700000,
+        "after_usd": 36600000,
+        "delta_usd": 900000,
+        "before": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-09-30",
+          "usd": 35700000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[2]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[2]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "During the three and nine months ended September 30, 2017, we established $67.8 million and $70.4 million of loss and LAE reserves, respectively, driven primarily by the catastrophe events summarized in the following table, nearly all of which constituted IBNR reserves. The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[5]",
+              "text": "Nine Months Ended September 30, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[2]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[8]",
+              "text": "35.7"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-12-31",
+          "usd": 36600000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[3]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[3]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "During 2017 we established $79.0 million of loss and LAE reserves for estimated losses incurred during the year primarily driven by the catastrophe events summarized in the following table together with reported attritional losses and incurred but not reported (\"IBNR\") reserves. The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement. In addition, during the year ended December 31, 2017, we recognized $1.1 million of net adverse loss and LAE reserve development for estimated losses incurred primarily during 2016. The prior year loss and LAE development we recognized during 2017 was the result of new or revised loss information received from our cedants in respect of multiple 2016 loss events."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[5]",
+              "text": "Year Ended December 31, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[3]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[5]",
+              "text": "36.6"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      },
+      {
+        "id": "MX02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "MX03",
+        "status": "repeated",
+        "basis": "net",
+        "before_usd": 5000000,
+        "after_usd": 5000000,
+        "delta_usd": 0,
+        "before": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-09-30",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 76,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[283]",
+              "start": 88,
+              "end": 101,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[283]",
+              "start": 119,
+              "end": 155,
+              "text": "nine months ended September 30, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 57,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[279]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-12-31",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 77,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[1112]",
+              "start": 89,
+              "end": 102,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[1112]",
+              "start": 110,
+              "end": 138,
+              "text": "year ended December 31, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 58,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[1107]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[1]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      }
+    ],
+    "incurred_only": [
+      {
+        "id": "MX01",
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 35700000,
+        "after_usd": 36600000,
+        "delta_usd": 900000,
+        "before": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-09-30",
+          "usd": 35700000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[2]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[2]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "During the three and nine months ended September 30, 2017, we established $67.8 million and $70.4 million of loss and LAE reserves, respectively, driven primarily by the catastrophe events summarized in the following table, nearly all of which constituted IBNR reserves. The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[5]",
+              "text": "Nine Months Ended September 30, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[2]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[8]",
+              "text": "35.7"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-12-31",
+          "usd": 36600000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[3]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[3]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "During 2017 we established $79.0 million of loss and LAE reserves for estimated losses incurred during the year primarily driven by the catastrophe events summarized in the following table together with reported attritional losses and incurred but not reported (\"IBNR\") reserves. The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement. In addition, during the year ended December 31, 2017, we recognized $1.1 million of net adverse loss and LAE reserve development for estimated losses incurred primarily during 2016. The prior year loss and LAE development we recognized during 2017 was the result of new or revised loss information received from our cedants in respect of multiple 2016 loss events."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[5]",
+              "text": "Year Ended December 31, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[3]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[5]",
+              "text": "36.6"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      },
+      {
+        "id": "MX02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "MX03",
+        "status": "repeated",
+        "basis": "net",
+        "before_usd": 5000000,
+        "after_usd": 5000000,
+        "delta_usd": 0,
+        "before": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-09-30",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 76,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[283]",
+              "start": 88,
+              "end": 101,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[283]",
+              "start": 119,
+              "end": 155,
+              "text": "nine months ended September 30, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 57,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[279]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-12-31",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 77,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[1112]",
+              "start": 89,
+              "end": 102,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[1112]",
+              "start": 110,
+              "end": 138,
+              "text": "year ended December 31, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 58,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[1107]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[1]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      }
+    ],
+    "note_only": [
+      {
+        "id": "MX01",
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 35700000,
+        "after_usd": 36600000,
+        "delta_usd": 900000,
+        "before": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-09-30",
+          "usd": 35700000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[2]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[2]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "During the three and nine months ended September 30, 2017, we established $67.8 million and $70.4 million of loss and LAE reserves, respectively, driven primarily by the catastrophe events summarized in the following table, nearly all of which constituted IBNR reserves. The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[5]",
+              "text": "Nine Months Ended September 30, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[2]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[8]",
+              "text": "35.7"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-12-31",
+          "usd": 36600000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[3]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[3]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "During 2017 we established $79.0 million of loss and LAE reserves for estimated losses incurred during the year primarily driven by the catastrophe events summarized in the following table together with reported attritional losses and incurred but not reported (\"IBNR\") reserves. The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement. In addition, during the year ended December 31, 2017, we recognized $1.1 million of net adverse loss and LAE reserve development for estimated losses incurred primarily during 2016. The prior year loss and LAE development we recognized during 2017 was the result of new or revised loss information received from our cedants in respect of multiple 2016 loss events."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[5]",
+              "text": "Year Ended December 31, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[3]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[5]",
+              "text": "36.6"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      },
+      {
+        "id": "MX02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "MX03",
+        "status": "repeated",
+        "basis": "net",
+        "before_usd": 5000000,
+        "after_usd": 5000000,
+        "delta_usd": 0,
+        "before": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-09-30",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 76,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[283]",
+              "start": 88,
+              "end": 101,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[283]",
+              "start": 119,
+              "end": 155,
+              "text": "nine months ended September 30, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 57,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[279]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-12-31",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 77,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[1112]",
+              "start": 89,
+              "end": 102,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[1112]",
+              "start": 110,
+              "end": 138,
+              "text": "year ended December 31, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 58,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[1107]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[1]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      }
+    ],
+    "combined": [
+      {
+        "id": "MX01",
+        "status": "revised",
+        "basis": "net",
+        "before_usd": 35700000,
+        "after_usd": 36600000,
+        "delta_usd": 900000,
+        "before": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-09-30",
+          "usd": 35700000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[2]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[2]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[3]/td[3]",
+              "text": "Loss and Loss Adjustment Expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[463]",
+              "text": "During the three and nine months ended September 30, 2017, we established $67.8 million and $70.4 million of loss and LAE reserves, respectively, driven primarily by the catastrophe events summarized in the following table, nearly all of which constituted IBNR reserves. The losses shown are net of a $5.0 million recovery (separate to the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[5]",
+              "text": "Nine Months Ended September 30, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[4]/td[2]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[8]",
+              "text": "35.7"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Irma",
+          "footprint": "event in 2017",
+          "measure": "reported_loss_and_loss_expenses net of bw retrocessional agreement; excluding ilw swap",
+          "basis": "net",
+          "entity_scope": "consolidated",
+          "period_start": "2017-01-01",
+          "period_end": "2017-12-31",
+          "usd": 36600000,
+          "evidence": {
+            "event_row": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[3]",
+              "text": "Hurricane Irma"
+            },
+            "column": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "event_header": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[3]",
+              "text": "Event"
+            },
+            "basis": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement"
+            },
+            "measure": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[3]/td[5]",
+              "text": "Loss and loss adjustment expenses"
+            },
+            "scope": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1440]",
+              "text": "During 2017 we established $79.0 million of loss and LAE reserves for estimated losses incurred during the year primarily driven by the catastrophe events summarized in the following table together with reported attritional losses and incurred but not reported (\"IBNR\") reserves. The losses shown are net of an estimated $5.0 million recovery (separate from the $4.7 million ILW Swap recovery) associated with Hurricane Irma that the Company benefited from through the BW Retrocessional Agreement. In addition, during the year ended December 31, 2017, we recognized $1.1 million of net adverse loss and LAE reserve development for estimated losses incurred primarily during 2016. The prior year loss and LAE development we recognized during 2017 was the result of new or revised loss information received from our cedants in respect of multiple 2016 loss events."
+            },
+            "event_date": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[1]",
+              "text": "September 2017"
+            },
+            "period": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[5]",
+              "text": "Year Ended December 31, 2017"
+            },
+            "unit": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[4]/td[3]",
+              "text": "U.S. dollars in millions"
+            },
+            "amount": {
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[5]",
+              "text": "36.6"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      },
+      {
+        "id": "MX02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "MX03",
+        "status": "repeated",
+        "basis": "net",
+        "before_usd": 5000000,
+        "after_usd": 5000000,
+        "delta_usd": 0,
+        "before": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-09-30",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 76,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[283]",
+              "start": 88,
+              "end": 101,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[283]",
+              "start": 119,
+              "end": 155,
+              "text": "nine months ended September 30, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[283]",
+              "start": 54,
+              "end": 57,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[279]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[283]",
+              "start": 38,
+              "end": 50,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "after": {
+          "event": "Hurricane Ian",
+          "footprint": "event",
+          "entity_scope": "consolidated",
+          "measure": "reported_catastrophe_losses",
+          "basis": "net",
+          "period_start": "2022-01-01",
+          "period_end": "2022-12-31",
+          "usd": 5000000,
+          "source_kind": "dated_loss_prose",
+          "evidence": {
+            "amount": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "measure": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 77,
+              "text": "net catastrophe losses"
+            },
+            "event": {
+              "xpath": "/html/body/div[1112]",
+              "start": 89,
+              "end": 102,
+              "text": "Hurricane Ian"
+            },
+            "period": {
+              "xpath": "/html/body/div[1112]",
+              "start": 110,
+              "end": 138,
+              "text": "year ended December 31, 2022"
+            },
+            "basis": {
+              "xpath": "/html/body/div[1112]",
+              "start": 55,
+              "end": 58,
+              "text": "net"
+            },
+            "scope": {
+              "xpath": "/html/body/div[1107]",
+              "start": 4,
+              "end": 42,
+              "text": "following table summarizes our results"
+            },
+            "unit": {
+              "xpath": "/html/body/div[1112]",
+              "start": 39,
+              "end": 51,
+              "text": "$5.0 million"
+            },
+            "reporting_currency": {
+              "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[1]",
+              "start": 0,
+              "end": 11,
+              "text": "iso4217:USD"
+            }
+          }
+        },
+        "before_candidates": 2,
+        "after_candidates": 1,
+        "reason": "same_storm_loss_measure_in_dated_reports"
+      }
+    ]
+  }
+}

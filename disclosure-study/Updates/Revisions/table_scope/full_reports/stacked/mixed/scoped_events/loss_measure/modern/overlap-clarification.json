@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-12-03T21:06:04.777990+00:00",
+  "source_commit": "6fcc7141ffa4eea2c53769410dc8f8390f34562d",
+  "source": "Supplement describing issuer-level overlap already present in prior-overlap.json; original sealed source-pack and reference unchanged. New to this specific paired task is distinct from never used anywhere. All eight accession numbers in this panel are new to scoring; one Hamilton annual filing had previously been screened. Three registrants had been used for other single-filing experiments; Hamilton has no earlier scored source manifest in the tracked corpus.",
+  "other_separately_scored_source_records": {
+    "MX01": [
+      {
+        "issuer": "White Mountains Insurance Group, Ltd.",
+        "doc_id": "WME05",
+        "form": "EX-99.1",
+        "accession": "0001104659-06-006162",
+        "period": "2005-12-31",
+        "event": "Katrina",
+        "manifest": "insurer-transfer/event-linkage/filings.json"
+      }
+    ],
+    "MX02": [
+      {
+        "issuer": "Berkshire Hathaway Inc.",
+        "doc_id": "BA05",
+        "form": "10-K",
+        "accession": "0000950129-06-002521",
+        "period": "2005-12-31",
+        "event": "Katrina",
+        "manifest": "insurer-transfer/event-linkage/filings.json"
+      }
+    ],
+    "MX03": [
+      {
+        "issuer": "The Hartford Financial Services Group, Inc.",
+        "period": "2022-09-30",
+        "form": "10-Q",
+        "filing_date": "2022-10-27",
+        "accession": "0000874766-22-000102",
+        "manifest": "insurer-transfer/panel/filings.json",
+        "event": "Ian"
+      },
+      {
+        "issuer": "The Hartford Financial Services Group, Inc.",
+        "period": "2022-12-31",
+        "form": "10-K",
+        "filing_date": "2023-02-24",
+        "accession": "0000874766-23-000023",
+        "manifest": "insurer-transfer/panel/filings.json",
+        "event": "Ian"
+      },
+      {
+        "issuer": "The Hartford Financial Services Group, Inc.",
+        "period": "2022-09-30",
+        "form": "10-Q",
+        "filing_date": "2022-10-27",
+        "accession": "0000874766-22-000102",
+        "manifest": "insurer-transfer/table-study/filings.json",
+        "event": "Ian"
+      },
+      {
+        "issuer": "The Hartford Financial Services Group, Inc.",
+        "period": "2022-12-31",
+        "form": "10-K",
+        "filing_date": "2023-02-24",
+        "accession": "0000874766-23-000023",
+        "manifest": "insurer-transfer/table-study/filings.json",
+        "event": "Ian"
+      }
+    ],
+    "MX04": []
+  }
+}

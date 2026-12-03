@@ -1,0 +1,99 @@
+{
+  "prior_commit": "6fcc7141ffa4eea2c53769410dc8f8390f34562d",
+  "scope": "Checked tracked text for each accession dashed and compact. None of the eight modern originals was scored in any prior project task. Hamilton annual had been in candidate screening. Hartford was scored on other years in a single-filing study. All four registrants are distinct from the original paired cohorts, the six historical transfer registrants and the six previous development registrants. Entries list exact CIK and both accession matches.",
+  "matches": [
+    {
+      "id": "MX01",
+      "cik": "776867",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0000776867-22-000016",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0000776867-23-000004",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": [
+        "insurer-transfer/event-linkage/filings.json",
+        "insurer-transfer/event-linkage/source-filings.json"
+      ]
+    },
+    {
+      "id": "MX02",
+      "cik": "1067983",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0000950170-22-022287",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0000950170-23-004451",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": [
+        "insurer-transfer/event-linkage/filings.json",
+        "insurer-transfer/event-linkage/source-filings.json"
+      ]
+    },
+    {
+      "id": "MX03",
+      "cik": "874766",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0000874766-24-000122",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0000874766-25-000023",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": [
+        "insurer-transfer/panel/filings.json",
+        "insurer-transfer/table-study/filings.json"
+      ]
+    },
+    {
+      "id": "MX04",
+      "cik": "1593275",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0001593275-24-000112",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0001593275-25-000023",
+          "previous_screening_files": [
+            "insurer-transfer/table-context/screen.json"
+          ],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": []
+    }
+  ],
+  "scope_notes": [
+    {
+      "id": "MX02",
+      "detail": "Alleghany joined Berkshire on October 19, 2022, after the interim reporting date. GEICO is retained because the company explicitly assigns the acquired businesses to BH Primary and BHRG. Annual group figures cannot isolate an acquisition-neutral change from the original note."
+    }
+  ]
+}

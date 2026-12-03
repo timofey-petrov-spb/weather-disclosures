@@ -1,0 +1,128 @@
+[
+  {
+    "id": "LM01",
+    "issuer": "Endurance Specialty Holdings Ltd.",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0000930413-08-006574",
+      "url": "https://www.sec.gov/Archives/edgar/data/1179755/000093041308006574/c55545_10q.htm",
+      "accepted_at_utc": "2008-11-10T20:25:26.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "11d233f74314e37b3380fdb531c3e6a9405a9d885597846ebbeee31912d752da"
+    },
+    "after": {
+      "accession": "0001362310-09-003036",
+      "url": "https://www.sec.gov/Archives/edgar/data/1179755/000136231009003036/c81795e10vk.htm",
+      "accepted_at_utc": "2009-03-02T21:25:13.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "24be20f902b658ca0ce31716900ab0d8d7566722727cd8b41897a4863007336f"
+    }
+  },
+  {
+    "id": "LM02",
+    "issuer": "Montpelier Re Holdings Ltd.",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0001104659-08-068740",
+      "url": "https://www.sec.gov/Archives/edgar/data/1165880/000110465908068740/a08-25806_110q.htm",
+      "accepted_at_utc": "2008-11-06T22:31:12.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "33a03dcafa8d002eac21c575518e5f6c6d4bc989abab3b6facced0e989732846"
+    },
+    "after": {
+      "accession": "0001104659-09-012740",
+      "url": "https://www.sec.gov/Archives/edgar/data/1165880/000110465909012740/a09-1705_110k.htm",
+      "accepted_at_utc": "2009-02-27T14:10:08.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "b044606014cba5a4c9013b0015cb01de3640a89781b4e52d7a98f57031eb49a3"
+    }
+  },
+  {
+    "id": "LM03",
+    "issuer": "Allied World Assurance Company Holdings, Ltd.",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0000950123-08-014807",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163348/000095012308014807/y72492e10vq.htm",
+      "accepted_at_utc": "2008-11-07T23:44:43.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "5e380bf2bb8a1afea235883a4249f0904eabb1bccc8af5de25ea2f7f6312c622"
+    },
+    "after": {
+      "accession": "0000950123-09-003689",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163348/000095012309003689/y74829e10vk.htm",
+      "accepted_at_utc": "2009-02-27T21:34:19.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "fea40bce55219c276e2934fd3ae6b52aa0d880512a009c24bb5ef7e5d1599663"
+    }
+  },
+  {
+    "id": "LM04",
+    "issuer": "AXIS Capital Holdings Limited",
+    "event": "Hurricane Ike",
+    "before": {
+      "accession": "0001193125-08-219140",
+      "url": "https://www.sec.gov/Archives/edgar/data/1214816/000119312508219140/d10q.htm",
+      "accepted_at_utc": "2008-10-29T21:19:29.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "cc76b9dc2e743562c25c8807e297f49cbe48921e93b5a50eb885f0dccb36ddbb"
+    },
+    "after": {
+      "accession": "0001193125-09-036404",
+      "url": "https://www.sec.gov/Archives/edgar/data/1214816/000119312509036404/d10k.htm",
+      "accepted_at_utc": "2009-02-24T23:36:39.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "cc8e6b7e4710769cc367bffd6c5121184d0ba7868f3cdbeba9f8cabdb8ac4ceb"
+    }
+  },
+  {
+    "id": "LM05",
+    "issuer": "The Hanover Insurance Group, Inc. (formerly Allmerica Financial Corporation)",
+    "event": "Hurricane Katrina",
+    "before": {
+      "accession": "0001193125-05-221453",
+      "url": "https://www.sec.gov/Archives/edgar/data/944695/000119312505221453/d10q.htm",
+      "accepted_at_utc": "2005-11-09T20:33:46.000Z",
+      "form": "10-Q",
+      "report_date": "2005-09-30",
+      "sha256": "0e931448c37d6552e314015f48d34720bd6e575cb1fc92386fb2dc399914843c"
+    },
+    "after": {
+      "accession": "0001193125-06-056711",
+      "url": "https://www.sec.gov/Archives/edgar/data/944695/000119312506056711/d10k.htm",
+      "accepted_at_utc": "2006-03-16T21:16:37.000Z",
+      "form": "10-K",
+      "report_date": "2005-12-31",
+      "sha256": "ab85d44d5944c2af0b1c4358837b1bfc54f8d46f5a4b3d81e741f213f52d6fab"
+    }
+  },
+  {
+    "id": "LM06",
+    "issuer": "Horace Mann Educators Corporation",
+    "event": "Hurricane Katrina",
+    "before": {
+      "accession": "0001193125-05-220904",
+      "url": "https://www.sec.gov/Archives/edgar/data/850141/000119312505220904/d10q.htm",
+      "accepted_at_utc": "2005-11-09T15:20:17.000Z",
+      "form": "10-Q",
+      "report_date": "2005-09-30",
+      "sha256": "a307b768d7d02d013efcc62875ff42e30af51e9adcc8aa8485181a31e1674b85"
+    },
+    "after": {
+      "accession": "0001193125-06-056252",
+      "url": "https://www.sec.gov/Archives/edgar/data/850141/000119312506056252/d10k.htm",
+      "accepted_at_utc": "2006-03-16T17:49:16.000Z",
+      "form": "10-K",
+      "report_date": "2005-12-31",
+      "sha256": "5eb45562b72c97f8fdb01a3b73d0459cc35d347edac3310742c5f5b1d63cd22b"
+    }
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "MX01",
+    "raw_output": "{\n  \"status\": \"review\",\n  \"basis\": \"net\",\n  \"measure\": \"incurred_losses\",\n  \"scope\": \"Ark\u2019s GAAP combined ratio\",\n  \"before\": {\n    \"choice\": \"1.1\",\n    \"basis_card\": 1,\n    \"quote\": \"Ark\u2019s GAAP combined ratio was 87% in the third quarter of 2022 compared to 92% in the third quarter of 2021. The GAAP combined ratio for the third quarter of 2022 included 21 points of natural catastrophe losses, driven primarily by Hurricane Ian, compared to 23 points of natural catastrophe losses in the third quarter of 2021, driven primarily by Hurricane Ida and European floods. Catastrophe losses for the third quarter of 2022 included $51 million related to Hurricane Ian on a net basis after reinstatement premiums. The GAAP combined ratio in the third quarter of 2022 also included three points of favorable prior year development, driven primarily by the property and accident & health and specialty reserving lines of business, predominantly from business underwritten in London. This compared to six points of favorable prior year development in the third quarter of 2021, driven primarily by the property and accident & health reserving line of business.\"\n  },\n  \"after\": {\n    \"choice\": \"1.1\",\n    \"basis_card\": 1,\n    \"quote\": \"Ark\u2019s GAAP combined ratio was 87% in the third quarter of 2022 compared to 92% in the third quarter of 2021. The GAAP combined ratio for the third quarter of 2022 included 21 points of natural catastrophe losses, driven primarily by Hurricane Ian, compared to 23 points of natural catastrophe losses in the third quarter of 2021, driven primarily by Hurricane Ida and European floods. Catastrophe losses for the third quarter of 2022 included $51 million related to Hurricane Ian on a net basis after reinstatement premiums. The GAAP combined ratio in the third quarter of 2022 also included three points of favorable prior year development, driven primarily by the property and accident & health and specialty reserving lines of business, predominantly from business underwritten in London. This compared to six points of favorable prior year development in the third quarter of 2021, driven primarily by the property and accident & health reserving line of business.\"\n  },\n  \"reason\": \"The dates and accounting measures match as both",
+    "finish_reason": "length",
+    "validation_error": "Unterminated string starting at: line 16 column 13 (char 2215)",
+    "decision": {
+      "id": "MX01",
+      "status": "review",
+      "reason": "Model output failed source validation."
+    }
+  },
+  {
+    "id": "MX02",
+    "raw_output": "{ \"status\": \"review\", \"basis\": \"net\", \"measure\": \"unknown\", \"scope\": \"unknown\", \"before\": {\"choice\": \"1.1\", \"basis_card\": 1, \"quote\": \"Incurred and paid losses and loss adjustment expenses are net of reinsurance recoveries. Current accident year incurred losses in the first nine months of 2022 and 2021 included approximately $4.0 billion and $2.7 billion, respectively, from significant catastrophe events (losses in excess of $100 million per event). Significant catastrophe events in the first nine months included Hurricane Ian ($3.4 billion) and floods in Australia and South Africa in 2022 and Winter Storm Uri, Hurricane Ida ($1.5 billion) and floods in Europe in 2021.\"}, \"after\": {\"choice\": \"1.1\", \"basis_card\": 1, \"quote\": \"Incurred and paid losses and loss adjustment expenses are net of reinsurance recoveries. Current accident year incurred losses in the first nine months of 2022 and 2021 included approximately $4.0 billion and $2.7 billion, respectively, from significant catastrophe events (losses in excess of $100 million per event). Significant catastrophe events in the first nine months included Hurricane Ian ($3.4 billion) and floods in Australia and South Africa in 2022 and Winter Storm Uri, Hurricane Ida ($1.5 billion) and floods in Europe in 2021.\"},\"reason\":\"The dates and accounting measures match as both the before and after cards are identical, showing the same incurred losses and loss adjustment expenses for the first nine months of 2022 and 2021, which are both from significant catastrophe events (losses in excess of $100 million per event). The basis is 'net' and the measure is 'unknown', indicating that the exact amount is not provided in the cards.\"}",
+    "finish_reason": "stop",
+    "validation_error": null,
+    "decision": {
+      "id": "MX02",
+      "status": "review",
+      "reason": "The dates and accounting measures match as both the before and after cards are identical, showing the same incurred losses and loss adjustment expenses for the first nine months of 2022 and 2021, which are both from significant catastrophe events (losses in excess of $100 million per event). The basis is 'net' and the measure is 'unknown', indicating that the exact amount is not provided in the cards."
+    }
+  },
+  {
+    "id": "MX03",
+    "raw_output": "{\n  \"status\": \"review\",\n  \"basis\": \"net\",\n  \"measure\": \"incurred_losses\",\n  \"scope\": \"loss_adjustment_expenses\",\n  \"before\": {\"choice\": \"1\", \"basis_card\": 1, \"quote\": \"Current accident year catastrophe losses for the three months ended September 30, 2024 included losses from hurricanes and tropical storms, primarily in the Southeast region, including a loss of $49 for Hurricane Helene, and to a lesser extent, tornado, wind and hail events, mainly in the Midwest, Mountain West and Northeast regions. CAY catastrophe losses for the nine months ended September 30, 2024 included losses from tornado, wind and hail events in several regions of the United States, and to a lesser extent, from hurricanes and tropical storms primarily in the Southeast region. CAY catastrophe losses for the three months ended September 30, 2023 included tornado, wind and hail events across several regions of the United States, and to a lesser extent, wildfire events and hurricanes and tropical storms. The nine month period also included losses from winter storms mainly in the Pacific, Northeast and South regions.\"},\n  \"after\": {\"choice\": \"1\", \"basis_card\": 1, \"quote\": \"Current accident year catastrophe losses for the three months ended September 30, 2024 included losses from hurricanes and tropical storms, primarily in the Southeast region, including a loss of $49 for Hurricane Helene, and to a lesser extent, tornado, wind and hail events, mainly in the Midwest, Mountain West and Northeast regions. CAY catastrophe losses for the nine months ended September 30, 2024 included losses from tornado, wind and hail events in several regions of the United States, and to a lesser extent, from hurricanes and tropical storms primarily in the Southeast region. CAY catastrophe losses for the three months ended September 30, 2023 included tornado, wind and hail events across several regions of the United States, and to a lesser extent, wildfire events and hurricanes and tropical storms. The nine month period also included losses from winter storms mainly in the Pacific, Northeast and South regions.\"},\n  \"reason\": \"The before and after quotes are identical, indicating that the incurred losses for Hurricane Helene are the same for both dates. The measure is 'incurred_losse', which is the narrower loss measure for the specific storm.\"\n}",
+    "finish_reason": "stop",
+    "validation_error": null,
+    "decision": {
+      "id": "MX03",
+      "status": "review",
+      "reason": "The before and after quotes are identical, indicating that the incurred losses for Hurricane Helene are the same for both dates. The measure is 'incurred_losse', which is the narrower loss measure for the specific storm."
+    }
+  },
+  {
+    "id": "MX04",
+    "raw_output": "{ \"status\": \"review\", \"basis\": \"net\", \"measure\": \"incurred_losses\", \"scope\": \"loss\", \"before\": {\"choice\": \"2.1\", \"basis_card\": 1, \"quote\": \"Our net recorded reserves relating to Hurricane Helene totaled $33.9 million and $Nil, respectively.\"}, \"after\": {\"choice\": \"2.1\", \"basis_card\": 1, \"quote\": \"Our net recorded reserves relating to Hurricane Helene totaled $33.9 million and $Nil, respectively.\"}, \"reason\": \"The two dates and accounting measures match as both refer to the same storm (Hurricane Helene), same insurer (Hamilton Insurance Group, Ltd.), and same loss concept (incurred losses). The exact quotation supports the gross/net basis from the cited card or its context, and the card number is 1.\" }",
+    "finish_reason": "stop",
+    "validation_error": null,
+    "decision": {
+      "id": "MX04",
+      "status": "review",
+      "reason": "The two dates and accounting measures match as both refer to the same storm (Hurricane Helene), same insurer (Hamilton Insurance Group, Ltd.), and same loss concept (incurred losses). The exact quotation supports the gross/net basis from the cited card or its context, and the card number is 1."
+    }
+  }
+]

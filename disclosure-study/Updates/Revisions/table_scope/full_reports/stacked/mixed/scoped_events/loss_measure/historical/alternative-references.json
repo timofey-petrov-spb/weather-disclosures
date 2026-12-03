@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LM05",
+    "alternatives": [
+      {
+        "basis": "net",
+        "before_usd": 187700000,
+        "after_usd": 222700000,
+        "measure": "losses plus LAE, summing two component rows",
+        "reason": "The primary reference uses the directly printed pre-tax loss-only row. The total-including-fees row is not a comparable pure loss measure."
+      }
+    ]
+  },
+  {
+    "id": "LM06",
+    "alternatives": [
+      {
+        "basis": "gross",
+        "before_usd": 70000000,
+        "after_usd": 73000000,
+        "measure": "estimated gross Katrina losses",
+        "reason": "Both values are explicit. The primary preference is net after anticipated reinsurance."
+      }
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "additional_candidates": {
+    "MX01": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "MX02": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "MX03": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "MX04": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    }
+  },
+  "decisions": [
+    {
+      "id": "MX01",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    {
+      "id": "MX02",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    {
+      "id": "MX03",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    {
+      "id": "MX04",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "TY01",
+    "side": "before",
+    "accession": "0000086312-22-000065",
+    "note_result": "could not reconcile the recognized statement and note layouts",
+    "visible_leaf_tables_naming_event": 1,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": null
+  },
+  {
+    "id": "TY01",
+    "side": "after",
+    "accession": "0000086312-23-000011",
+    "note_result": "could not reconcile the recognized statement and note layouts",
+    "visible_leaf_tables_naming_event": 1,
+    "incurred_column_candidates": 1,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 1,
+    "offered_model_amounts": null
+  },
+  {
+    "id": "TY02",
+    "side": "before",
+    "accession": "0001095073-22-000026",
+    "note_result": "could not reconcile the recognized statement and note layouts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": null
+  },
+  {
+    "id": "TY02",
+    "side": "after",
+    "accession": "0001095073-23-000007",
+    "note_result": "could not reconcile the recognized statement and note layouts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": null
+  }
+]

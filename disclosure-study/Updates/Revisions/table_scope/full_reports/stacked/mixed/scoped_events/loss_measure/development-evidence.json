@@ -1,0 +1,299 @@
+{
+  "released_endpoints": 20,
+  "proof_entries": 239,
+  "distinct_source_elements": 190,
+  "same_value_wrong_column_checks": [
+    {
+      "accession": "0000086312-21-000042",
+      "wrong_column": "estimated_ultimate",
+      "same_dollars": true,
+      "rejection": "The measure header does not span the claimed dollar cell"
+    },
+    {
+      "accession": "0000086312-21-000042",
+      "wrong_column": "other_period_incurred",
+      "same_dollars": true,
+      "rejection": "The period header does not span the claimed dollar cell"
+    },
+    {
+      "accession": "0000086312-22-000013",
+      "wrong_column": "estimated_ultimate",
+      "same_dollars": true,
+      "rejection": "The measure header does not span the claimed dollar cell"
+    }
+  ],
+  "endpoints": [
+    {
+      "panel": "laura",
+      "case": "FT01",
+      "side": "before",
+      "accession": "0000020286-20-000082",
+      "usd": 46000000,
+      "source_sha256": "2f67173a73d8272785f7f4cdc0b31629b719038102bcd931d13933c90bd2ecff",
+      "source_amount": {
+        "xpath": "/html/body/div[382]/table/tr[18]/td[31]",
+        "text": "46"
+      },
+      "reopened_evidence_entries": 8
+    },
+    {
+      "panel": "laura",
+      "case": "FT01",
+      "side": "after",
+      "accession": "0000020286-21-000013",
+      "usd": 45000000,
+      "source_sha256": "9683c6f43728b100e39ad645754fe197e22205fc3c2f12039db66c751cfc950e",
+      "source_amount": {
+        "xpath": "/html/body/div[1114]/table/tr[18]/td[17]",
+        "text": "45"
+      },
+      "reopened_evidence_entries": 8
+    },
+    {
+      "panel": "laura",
+      "case": "FT02",
+      "side": "before",
+      "accession": "0000865058-20-000051",
+      "usd": 11476000,
+      "source_sha256": "3e2db04a5f84c9d840015318cc52579b1c89e5906d9b9cb94fee223f9854a93d",
+      "source_amount": {
+        "xpath": "/html/body/div[585]/table/tr[21]/td[3]",
+        "text": "11,476"
+      },
+      "reopened_evidence_entries": 7
+    },
+    {
+      "panel": "laura",
+      "case": "FT02",
+      "side": "after",
+      "accession": "0000865058-21-000010",
+      "usd": 18000000,
+      "source_sha256": "ea061a2ba4cc4777d82baf603782fd8debc0da52bcc29ab121232a5e315326e2",
+      "source_amount": {
+        "xpath": "/html/body/div[607]/table/tr[21]/td[3]",
+        "text": "18,000"
+      },
+      "reopened_evidence_entries": 7
+    },
+    {
+      "panel": "reopened",
+      "case": "NF01",
+      "side": "before",
+      "accession": "0001193125-05-211253",
+      "usd": 15750000,
+      "source_sha256": "3794beadd506c9a2f47eb84e4655fa2311d67c7135125d05cc9c7d2876ba5006",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[13]/tr[6]/td[4]",
+        "text": "15,750"
+      },
+      "reopened_evidence_entries": 7
+    },
+    {
+      "panel": "reopened",
+      "case": "NF01",
+      "side": "after",
+      "accession": "0000950137-06-002442",
+      "usd": 178193000,
+      "source_sha256": "057f6388e620b6270ad9020501c630b799164f5e033b0f29d2d6db490f3c2a5d",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[19]/div[2]/table/tr[7]/td[4]",
+        "text": "178,193"
+      },
+      "reopened_evidence_entries": 9
+    },
+    {
+      "panel": "reopened",
+      "case": "NF02",
+      "side": "before",
+      "accession": "0000950123-08-015219",
+      "usd": 183372000,
+      "source_sha256": "e6149807d4361d507feec574f2a1a3adcd3505884863f7181ec42ed9631d9f85",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[69]/div[2]/table/tr[26]/td[4]",
+        "text": "183,372"
+      },
+      "reopened_evidence_entries": 10
+    },
+    {
+      "panel": "reopened",
+      "case": "NF02",
+      "side": "after",
+      "accession": "0000950123-09-003667",
+      "usd": 260567000,
+      "source_sha256": "ae207a01f9fb79c66aa040138c7b7c7f5490cead3eaa204c98ed78d5672e3b1f",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[93]/table[2]/tr[10]/td[22]",
+        "text": "260,567"
+      },
+      "reopened_evidence_entries": 12
+    },
+    {
+      "panel": "ipc_odyssey",
+      "case": "NT02",
+      "side": "before",
+      "accession": "0001193125-08-223011",
+      "usd": 106000000,
+      "source_sha256": "d366853a6eaf8576c7c1f64102ce067562c701f0e4842f5703d9137e2b63004a",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[181]",
+        "start": 212,
+        "end": 226,
+        "text": "$106.0 million"
+      },
+      "reopened_evidence_entries": 8
+    },
+    {
+      "panel": "ipc_odyssey",
+      "case": "NT02",
+      "side": "after",
+      "accession": "0001193125-09-040990",
+      "usd": 160000000,
+      "source_sha256": "d9ff6aa007b86ffc61e1f47afe86f417b7a7a9f7ea2f23ec190a458e1674e759",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[249]",
+        "start": 328,
+        "end": 340,
+        "text": "$160 million"
+      },
+      "reopened_evidence_entries": 8
+    },
+    {
+      "panel": "ipc_odyssey",
+      "case": "NT03",
+      "side": "before",
+      "accession": "0000909567-08-001125",
+      "usd": 123200000,
+      "source_sha256": "6b7575239611738e4982298aecf5c5f1fbba784fea94ad6b03df1a0ccdda15cf",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[54]/table[1]/tr[14]/td[36]",
+        "text": "123.2"
+      },
+      "reopened_evidence_entries": 19
+    },
+    {
+      "panel": "ipc_odyssey",
+      "case": "NT03",
+      "side": "after",
+      "accession": "0001130319-09-000109",
+      "usd": 143800000,
+      "source_sha256": "9789fd579240cc7f59bd1acb9e07cbe1ff40180f3366d55dce238c9b87615b01",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[71]/table/tr[10]/td[36]",
+        "text": "143.8"
+      },
+      "reopened_evidence_entries": 19
+    },
+    {
+      "panel": "blue_james",
+      "case": "MX01",
+      "side": "before",
+      "accession": "0001582086-17-000038",
+      "usd": 35700000,
+      "source_sha256": "0f4f6016a462166767872d303f280d9222e7e421141baba24fb73084330d4c12",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[464]/div/table/tr[6]/td[8]",
+        "text": "35.7"
+      },
+      "reopened_evidence_entries": 10
+    },
+    {
+      "panel": "blue_james",
+      "case": "MX01",
+      "side": "after",
+      "accession": "0001582086-18-000007",
+      "usd": 36600000,
+      "source_sha256": "44ccb9e43934e571f42e36fe7f36529b30dd29718b525c6929eb536c78687abe",
+      "source_amount": {
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[1449]/div/table/tr[6]/td[5]",
+        "text": "36.6"
+      },
+      "reopened_evidence_entries": 10
+    },
+    {
+      "panel": "blue_james",
+      "case": "MX03",
+      "side": "before",
+      "accession": "0001620459-22-000118",
+      "usd": 5000000,
+      "source_sha256": "e87fcb763893f7efc39746069875bc0ea1180f1fa903258526e932d7fad85b76",
+      "source_amount": {
+        "xpath": "/html/body/div[283]",
+        "start": 38,
+        "end": 50,
+        "text": "$5.0 million"
+      },
+      "reopened_evidence_entries": 8
+    },
+    {
+      "panel": "blue_james",
+      "case": "MX03",
+      "side": "after",
+      "accession": "0001620459-23-000026",
+      "usd": 5000000,
+      "source_sha256": "1d0126e8741d349444465fb6fbcd5e382fa4aaab0f5c9b2da2c3213f3897a969",
+      "source_amount": {
+        "xpath": "/html/body/div[1112]",
+        "start": 39,
+        "end": 51,
+        "text": "$5.0 million"
+      },
+      "reopened_evidence_entries": 8
+    },
+    {
+      "panel": "new_issuers",
+      "case": "EV04",
+      "side": "before",
+      "accession": "0000086312-21-000042",
+      "usd": 425000000,
+      "source_sha256": "27bd14fb2f8eefa96a033a3a962cf53f77f46154420cc9ac7808ff714c474df7",
+      "source_amount": {
+        "xpath": "/html/body/div[387]/table/tr[46]/td[8]",
+        "text": "425"
+      },
+      "reopened_evidence_entries": 12
+    },
+    {
+      "panel": "new_issuers",
+      "case": "EV04",
+      "side": "after",
+      "accession": "0000086312-22-000013",
+      "usd": 417000000,
+      "source_sha256": "344cc77b9fb7f288b6334284d370c55ae072c0b06a5934ecbdba0830452138ef",
+      "source_amount": {
+        "xpath": "/html/body/div[1077]/table/tr[41]/td[3]",
+        "text": "417"
+      },
+      "reopened_evidence_entries": 12
+    },
+    {
+      "panel": "new_issuers",
+      "case": "EV05",
+      "side": "before",
+      "accession": "0001095073-21-000035",
+      "usd": 463000000,
+      "source_sha256": "9f8c0f792f95d7a37948082cd044268e92bdd5c8d25e49c1a19e81202899e5dc",
+      "source_amount": {
+        "xpath": "/html/body/div[2]/div[110]/p[3]",
+        "start": 677,
+        "end": 691,
+        "text": "$463.0 million"
+      },
+      "reopened_evidence_entries": 29
+    },
+    {
+      "panel": "new_issuers",
+      "case": "EV05",
+      "side": "after",
+      "accession": "0001095073-22-000005",
+      "usd": 460000000,
+      "source_sha256": "ac48f1d3a64ce64adcb1a7deb46c3fefb451d4dd84939c529d99e8b8e666489d",
+      "source_amount": {
+        "xpath": "/html/body/div[2]/div[143]/p[1]",
+        "start": 508,
+        "end": 522,
+        "text": "$460.0 million"
+      },
+      "reopened_evidence_entries": 28
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "positive_filing_dates": 6,
+  "seen_at_annotated_position": 6,
+  "offered_at_annotated_position": 4,
+  "filings": [
+    {
+      "id": "MX02",
+      "side": "before",
+      "accession": "0000950170-22-022287",
+      "source_target": {
+        "role": "event value",
+        "xpath": "/html/body/p[166]",
+        "start": 908,
+        "stop": 920,
+        "text": "$600 million"
+      },
+      "cards_showing_target": [
+        4
+      ],
+      "eligible_money_choices": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "MX02",
+      "side": "after",
+      "accession": "0000950170-23-004451",
+      "source_target": {
+        "role": "event value",
+        "xpath": "/html/body/p[494]",
+        "start": 855,
+        "stop": 867,
+        "text": "$400 million"
+      },
+      "cards_showing_target": [
+        2
+      ],
+      "eligible_money_choices": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "MX03",
+      "side": "before",
+      "accession": "0000874766-24-000122",
+      "source_target": {
+        "role": "event value",
+        "xpath": "/html/body/div[370]",
+        "start": 100,
+        "stop": 104,
+        "text": "$104"
+      },
+      "cards_showing_target": [
+        2
+      ],
+      "eligible_money_choices": []
+    },
+    {
+      "id": "MX03",
+      "side": "after",
+      "accession": "0000874766-25-000023",
+      "source_target": {
+        "role": "event value",
+        "xpath": "/html/body/div[371]",
+        "start": 44,
+        "stop": 48,
+        "text": "$121"
+      },
+      "cards_showing_target": [
+        1
+      ],
+      "eligible_money_choices": []
+    },
+    {
+      "id": "MX04",
+      "side": "before",
+      "accession": "0001593275-24-000112",
+      "source_target": {
+        "role": "event value",
+        "xpath": "/html/body/div[633]",
+        "start": 264,
+        "stop": 277,
+        "text": "$33.9 million"
+      },
+      "cards_showing_target": [
+        6
+      ],
+      "eligible_money_choices": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "MX04",
+      "side": "after",
+      "accession": "0001593275-25-000023",
+      "source_target": {
+        "role": "event value",
+        "xpath": "/html/body/div[2112]",
+        "start": 266,
+        "stop": 279,
+        "text": "$52.6 million"
+      },
+      "cards_showing_target": [
+        1
+      ],
+      "eligible_money_choices": [
+        "1.4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "filings": {
+    "LM01": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    },
+    "LM02": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    },
+    "LM03": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    },
+    "LM04": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    },
+    "LM05": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    },
+    "LM06": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    }
+  },
+  "decisions": {
+    "previous": [
+      {
+        "id": "LM01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM03",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM04",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM05",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM06",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ],
+    "incurred_only": [
+      {
+        "id": "LM01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM03",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM04",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM05",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM06",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ],
+    "note_only": [
+      {
+        "id": "LM01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM03",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM04",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM05",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM06",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ],
+    "combined": [
+      {
+        "id": "LM01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM03",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM04",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM05",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "LM06",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ]
+  }
+}

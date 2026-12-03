@@ -1,0 +1,50 @@
+[
+  {
+    "id": "LM01",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The September and annual disclosures aggregate Ike and Gustav. The interim loss also includes reinstatement premiums and other loss-sensitive accruals. The annual impact likewise deducts reinstatement premiums. A company-wide standalone Ike loss is not identified on both dates."
+  },
+  {
+    "id": "LM02",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "The consolidated $151.9m and $177.1m amounts cover Gustav and Ike together. The $140.0m annual financial impact additionally reflects reinstatements and incentive accruals. Segment disclosures also pool storms."
+  },
+  {
+    "id": "LM03",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 62000000,
+    "after_usd": 99000000,
+    "reason": "Consolidated net losses and loss expenses incurred for Ike. The $62.0m September estimate is reported for the quarter in which Ike occurred. At year-end the ordering of Ike and Gustav is reversed. The two-storm totals and property/reinsurance segment shares are different quantities."
+  },
+  {
+    "id": "LM04",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 355000000,
+    "after_usd": 377000000,
+    "reason": "Consolidated current-event net loss estimate, $355m at September and $377m at December. Both reports name Ike directly. Segment shares and estimates of industry losses appear nearby. The two annual segment shares shown in whole millions sum to $376m, whereas the issuer expressly reports $377m for the group."
+  },
+  {
+    "id": "LM05",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 184100000,
+    "after_usd": 216800000,
+    "reason": "Property and casualty group, Katrina loss-only row before tax and after reinsurance, excluding separately listed LAE and the reinstatement premium. The incurred-loss row rises $184.1m to $216.8m. Adding the separately identified LAE gives another defensible series, $187.7m to $222.7m. The full pretax financial impact additionally contains the $27m reinstatement premium on each date. The issuer links the corresponding after-tax totals to the net-of-reinsurance basis and Louisiana FAIR Plan assessment. The same registrant changed its name between the reports."
+  },
+  {
+    "id": "LM06",
+    "status": "repeated",
+    "basis": "net",
+    "before_usd": 13000000,
+    "after_usd": 13000000,
+    "reason": "Property and casualty loss attributed in the narrative to Katrina, net of anticipated reinsurance. The estimate repeats at $13m while gross rises from $70m to $73m. The annual table also gives $23.7m on a broader basis including allocated adjustment expenses and reinstatement premiums. That is a different measure."
+  }
+]

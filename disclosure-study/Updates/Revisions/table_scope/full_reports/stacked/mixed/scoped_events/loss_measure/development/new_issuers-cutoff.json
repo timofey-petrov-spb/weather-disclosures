@@ -1,0 +1,526 @@
+{
+  "additional_candidates": {
+    "EV01": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "EV02": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "EV03": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "EV04": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "EV05": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    },
+    "EV06": {
+      "before": {
+        "period_note": [],
+        "reserve_layout": []
+      },
+      "after": {
+        "period_note": [],
+        "reserve_layout": []
+      }
+    }
+  },
+  "decisions": [
+    {
+      "id": "EV01",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    {
+      "id": "EV02",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    {
+      "id": "EV03",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    },
+    {
+      "id": "EV04",
+      "status": "revised",
+      "basis": "net",
+      "before_usd": 425000000,
+      "after_usd": 417000000,
+      "delta_usd": -8000000,
+      "before": {
+        "event": "Hurricane Ida",
+        "footprint": "event in 2021",
+        "measure": "incurred losses; pre-tax; excluding 2021, 2020 and 2019 underlying property aggregate catastrophe excess-of-loss treaties",
+        "basis": "net",
+        "entity_scope": "consolidated",
+        "period_start": "2021-01-01",
+        "period_end": "2021-09-30",
+        "usd": 425000000,
+        "evidence": {
+          "basis": {
+            "xpath": "/html/body/div[387]/table/tr[5]/td[1]",
+            "text": "net of reinsurance"
+          },
+          "reinsurance_note": {
+            "xpath": "/html/body/div[389]",
+            "text": "(1) Amounts are reported pre-tax and net of recoveries under all applicable reinsurance treaties, except for the Company's 2021, 2020 and 2019 Underlying Property Aggregate Catastrophe Excess-of-Loss Treaties, the terms of which are described in \"Part I\u2014Item 1\u2014Business\" in the Company's 2020 Annual Report"
+          },
+          "event_row": {
+            "xpath": "/html/body/div[387]/table/tr[46]/td[1]",
+            "text": "60 \u2014 Hurricane Ida"
+          },
+          "measure": {
+            "xpath": "/html/body/div[387]/table/tr[2]/td[3]",
+            "text": "Losses Incurred/Unfavorable (Favorable) Prior Year Reserve Development"
+          },
+          "scope": {
+            "xpath": "/html/body/div[384]",
+            "text": "The following table presents the amount of losses recorded by the Company for significant catastrophes that occurred in the three months and nine months ended September 30, 2021 and 2020, the amount of net unfavorable (favorable) prior year reserve development recognized in the three months and nine months ended September 30, 2021 and 2020 for significant catastrophes that occurred in 2020 and 2019, and the estimate of ultimate losses for those catastrophes at September 30, 2021 and December 31, 2020."
+          },
+          "accident_year": {
+            "xpath": "/html/body/div[387]/table/tr[41]/td[1]",
+            "text": "2021"
+          },
+          "period": {
+            "xpath": "/html/body/div[387]/table/tr[3]/td[5]",
+            "text": "Nine Months Ended September 30"
+          },
+          "year": {
+            "xpath": "/html/body/div[387]/table/tr[5]/td[6]",
+            "text": "2021"
+          },
+          "unit": {
+            "xpath": "/html/body/div[387]/table/tr[5]/td[1]",
+            "text": "(in millions, pre-tax and net of reinsurance) (1)"
+          },
+          "currency": {
+            "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+            "text": "iso4217:USD"
+          },
+          "reporting_assets": {
+            "xpath": "/html/body/div[129]/table/tr[22]/td[4]/span[1]/ix:nonfraction",
+            "text": "120,706"
+          },
+          "amount": {
+            "xpath": "/html/body/div[387]/table/tr[46]/td[8]",
+            "text": "425"
+          }
+        }
+      },
+      "after": {
+        "event": "Hurricane Ida",
+        "footprint": "event in 2021",
+        "measure": "incurred losses; pre-tax; excluding 2021, 2020 and 2019 underlying property aggregate catastrophe excess-of-loss treaties",
+        "basis": "net",
+        "entity_scope": "consolidated",
+        "period_start": "2021-01-01",
+        "period_end": "2021-12-31",
+        "usd": 417000000,
+        "evidence": {
+          "basis": {
+            "xpath": "/html/body/div[1077]/table/tr[3]/td[1]",
+            "text": "net of reinsurance"
+          },
+          "reinsurance_note": {
+            "xpath": "/html/body/div[1079]",
+            "text": "(1) Amounts are reported pre-tax and net of recoveries under all applicable reinsurance treaties, except for the Company's 2021, 2020 and 2019 Underlying Property Aggregate Catastrophe Excess-of-Loss Treaties"
+          },
+          "event_row": {
+            "xpath": "/html/body/div[1077]/table/tr[41]/td[1]",
+            "text": "60 \u2014 Hurricane Ida"
+          },
+          "measure": {
+            "xpath": "/html/body/div[1077]/table/tr[2]/td[3]",
+            "text": "Losses Incurred / Unfavorable (Favorable) Prior Year Reserve Development for the Year Ended December 31,"
+          },
+          "scope": {
+            "xpath": "/html/body/div[1076]",
+            "text": "The following table presents the amount of losses recorded by the Company for significant catastrophes that occurred in 2021, 2020 and 2019, the amount of net unfavorable (favorable) prior year reserve development recognized in 2021 and 2020 for catastrophes that occurred in 2020 and 2019, and the estimate of ultimate losses for those catastrophes at December 31, 2021, 2020 and 2019."
+          },
+          "accident_year": {
+            "xpath": "/html/body/div[1077]/table/tr[36]/td[1]",
+            "text": "2021"
+          },
+          "period": {
+            "xpath": "/html/body/div[1077]/table/tr[2]/td[3]",
+            "text": "Year Ended December 31"
+          },
+          "year": {
+            "xpath": "/html/body/div[1077]/table/tr[3]/td[3]",
+            "text": "2021"
+          },
+          "unit": {
+            "xpath": "/html/body/div[1077]/table/tr[3]/td[1]",
+            "text": "(in millions, pre-tax and net of reinsurance)(1)"
+          },
+          "currency": {
+            "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[1]",
+            "text": "iso4217:USD"
+          },
+          "reporting_assets": {
+            "xpath": "/html/body/div[2314]/table/tr[21]/td[4]/span[1]/ix:nonfraction",
+            "text": "120,466"
+          },
+          "amount": {
+            "xpath": "/html/body/div[1077]/table/tr[41]/td[3]",
+            "text": "417"
+          }
+        }
+      },
+      "before_candidates": 1,
+      "after_candidates": 1,
+      "reason": "same_storm_loss_measure_in_dated_reports"
+    },
+    {
+      "id": "EV05",
+      "status": "revised",
+      "basis": "net",
+      "before_usd": 463000000,
+      "after_usd": 460000000,
+      "delta_usd": -3000000,
+      "before": {
+        "event": "Hurricane Ida",
+        "footprint": "event",
+        "entity_scope": "consolidated",
+        "measure": "reported_loss_and_loss_expenses",
+        "basis": "net",
+        "period_start": "2021-01-01",
+        "period_end": "2021-09-30",
+        "usd": 463000000,
+        "source_kind": "reconciled_incurred_prose",
+        "evidence": {
+          "basis": {
+            "xpath": "/html/body/div[2]/div[44]/ix:continuation/ix:nonnumeric/table/tr[6]/td[1]",
+            "text": "Net reserves beginning of period"
+          },
+          "reinsurance": {
+            "xpath": "/html/body/div[2]/div[44]/ix:continuation/ix:nonnumeric/table/tr[5]/td[1]",
+            "text": "Less reinsurance recoverables on unpaid losses"
+          },
+          "ending_net_reserves": {
+            "xpath": "/html/body/div[2]/div[44]/ix:continuation/ix:nonnumeric/table/tr[20]/td[1]",
+            "text": "Net reserves end of period"
+          },
+          "net_note_total": {
+            "xpath": "/html/body/div[2]/div[44]/ix:continuation/ix:nonnumeric/table/tr[11]/td[3]/p/span/ix:nonfraction",
+            "text": "5,571,861"
+          },
+          "prior_display": {
+            "xpath": "/html/body/div[2]/div[44]/ix:continuation/ix:nonnumeric/table/tr[10]/td[3]",
+            "text": "(6,050)"
+          },
+          "note_current": {
+            "xpath": "/html/body/div[2]/div[44]/ix:continuation/ix:nonnumeric/table/tr[9]/td[3]/p/span/ix:nonfraction",
+            "text": "5,577,911"
+          },
+          "note_prior": {
+            "xpath": "/html/body/div[2]/div[44]/ix:continuation/ix:nonnumeric/table/tr[10]/td[3]/p/span[2]/ix:nonfraction",
+            "text": "6,050"
+          },
+          "consolidated_incurred": {
+            "xpath": "/html/body/div[2]/div[11]/table/tr[16]/td[9]/p/span/ix:nonfraction",
+            "text": "5,571,861"
+          },
+          "statement_heading": {
+            "xpath": "/html/body/div[2]/div[11]/p[2]",
+            "text": "CONSOLIDATED STATEMENTS OF OPERATIONS"
+          },
+          "scope": {
+            "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:context[1]/xbrli:entity/xbrli:identifier",
+            "text": "0001095073"
+          },
+          "reporting_currency": {
+            "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[2]",
+            "text": "iso4217:USD"
+          },
+          "operating_scope": {
+            "xpath": "/html/body/div[2]/div[101]/p[5]",
+            "text": "We monitor and evaluate our overall performance based upon financial results. The following table displays a summary of the consolidated net income (loss), ratios and shareholders\u2019 equity for the periods indicated."
+          },
+          "operating_measure": {
+            "xpath": "/html/body/div[2]/div[107]/p[6]",
+            "text": "Incurred Losses and Loss Adjustment Expenses. The following tables present our incurred losses and loss adjustment expenses (\u201cLAE\u201d) for the periods indicated."
+          },
+          "table_unit": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[3]/td[1]",
+            "text": "(Dollar in millions)"
+          },
+          "table_period": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[1]/td[2]",
+            "text": "Nine Months Ended September 30,"
+          },
+          "table_year": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[4]/td[1]",
+            "text": "2021"
+          },
+          "current_catastrophes": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[6]/td[3]",
+            "text": "1,010.0"
+          },
+          "current_catastrophes_label": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[6]/td[1]",
+            "text": "Catastrophes"
+          },
+          "current_catastrophes_current": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[2]/td[2]",
+            "text": "Current"
+          },
+          "current_catastrophes_year": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[3]/td[2]",
+            "text": "Year"
+          },
+          "operating_total": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[7]/td[15]",
+            "text": "5,571.9"
+          },
+          "operating_total_label": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[7]/td[1]",
+            "text": "Total"
+          },
+          "operating_total_total": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[2]/td[10]",
+            "text": "Total"
+          },
+          "operating_total_incurred": {
+            "xpath": "/html/body/div[2]/div[107]/table[2]/tr[3]/td[10]",
+            "text": "Incurred"
+          },
+          "amount": {
+            "xpath": "/html/body/div[2]/div[110]/p[3]",
+            "start": 677,
+            "end": 691,
+            "text": "$463.0 million"
+          },
+          "event": {
+            "xpath": "/html/body/div[2]/div[110]/p[3]",
+            "start": 662,
+            "end": 675,
+            "text": "Hurricane Ida"
+          },
+          "measure": {
+            "xpath": "/html/body/div[2]/div[110]/p[3]",
+            "start": 544,
+            "end": 595,
+            "text": "current year catastrophe losses of $1,010.0 million"
+          },
+          "period": {
+            "xpath": "/html/body/div[2]/div[110]/p[3]",
+            "text": "for the nine months ended September 30, 2021 related primarily to"
+          },
+          "unit": {
+            "xpath": "/html/body/div[2]/div[110]/p[3]",
+            "text": "$463.0 million"
+          }
+        }
+      },
+      "after": {
+        "event": "Hurricane Ida",
+        "footprint": "event",
+        "entity_scope": "consolidated",
+        "measure": "reported_loss_and_loss_expenses",
+        "basis": "net",
+        "period_start": "2021-01-01",
+        "period_end": "2021-12-31",
+        "usd": 460000000,
+        "source_kind": "reconciled_incurred_prose",
+        "evidence": {
+          "basis": {
+            "xpath": "/html/body/div[2]/div[388]/ix:nonnumeric/ix:continuation/table/tr[19]/td[1]",
+            "text": "Net incurred losses and LAE"
+          },
+          "net_note_total": {
+            "xpath": "/html/body/div[2]/div[388]/ix:nonnumeric/ix:continuation/table/tr[19]/td[3]/p/span/ix:nonfraction",
+            "text": "7,391,253"
+          },
+          "ceded_display": {
+            "xpath": "/html/body/div[2]/div[388]/ix:nonnumeric/ix:continuation/table/tr[18]/td[3]",
+            "text": "(734,816)"
+          },
+          "note_direct": {
+            "xpath": "/html/body/div[2]/div[388]/ix:nonnumeric/ix:continuation/table/tr[16]/td[3]/p/span/ix:nonfraction",
+            "text": "2,384,960"
+          },
+          "note_assumed": {
+            "xpath": "/html/body/div[2]/div[388]/ix:nonnumeric/ix:continuation/table/tr[17]/td[3]/p/span/ix:nonfraction",
+            "text": "5,741,109"
+          },
+          "note_ceded": {
+            "xpath": "/html/body/div[2]/div[388]/ix:nonnumeric/ix:continuation/table/tr[18]/td[3]/p/span[2]/ix:nonfraction",
+            "text": "734,816"
+          },
+          "consolidated_incurred": {
+            "xpath": "/html/body/div[2]/div[256]/table/tr[14]/td[3]/p/span/ix:nonfraction",
+            "text": "7,391,253"
+          },
+          "statement_heading": {
+            "xpath": "/html/body/div[2]/div[256]/p[2]",
+            "text": "CONSOLIDATED STATEMENTS OF OPERATIONS"
+          },
+          "scope": {
+            "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:context[1]/xbrli:entity/xbrli:identifier",
+            "text": "0001095073"
+          },
+          "reporting_currency": {
+            "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[3]",
+            "text": "iso4217:USD"
+          },
+          "operating_scope": {
+            "xpath": "/html/body/div[2]/div[137]/p[3]",
+            "text": "We monitor and evaluate our overall performance based upon financial results. The following table displays a summary of the consolidated net income (loss), ratios and shareholders\u2019 equity for the periods indicated."
+          },
+          "operating_measure": {
+            "xpath": "/html/body/div[2]/div[140]/p[7]",
+            "text": "Incurred Losses and Loss Adjustment Expenses. The following table presents our incurred losses and loss adjustment expenses (\u201cLAE\u201d) for the periods indicated."
+          },
+          "table_unit": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[3]/td[1]",
+            "text": "(Dollars in millions)"
+          },
+          "table_period": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[1]/td[2]",
+            "text": "Years Ended December 31,"
+          },
+          "table_year": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[4]/td[1]",
+            "text": "2021"
+          },
+          "current_catastrophes": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[6]/td[3]",
+            "text": "1,135.0"
+          },
+          "current_catastrophes_label": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[6]/td[1]",
+            "text": "Catastrophes"
+          },
+          "current_catastrophes_current": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[2]/td[2]",
+            "text": "Current"
+          },
+          "current_catastrophes_year": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[3]/td[2]",
+            "text": "Year"
+          },
+          "operating_total": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[7]/td[15]",
+            "text": "7,391.3"
+          },
+          "operating_total_label": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[7]/td[1]",
+            "text": "Total segment"
+          },
+          "operating_total_total": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[2]/td[10]",
+            "text": "Total"
+          },
+          "operating_total_incurred": {
+            "xpath": "/html/body/div[2]/div[140]/table/tr[3]/td[10]",
+            "text": "Incurred"
+          },
+          "amount": {
+            "xpath": "/html/body/div[2]/div[143]/p[1]",
+            "start": 508,
+            "end": 522,
+            "text": "$460.0 million"
+          },
+          "event": {
+            "xpath": "/html/body/div[2]/div[143]/p[1]",
+            "start": 493,
+            "end": 506,
+            "text": "Hurricane Ida"
+          },
+          "measure": {
+            "xpath": "/html/body/div[2]/div[143]/p[1]",
+            "start": 416,
+            "end": 463,
+            "text": "current year catastrophe losses of $1.1 billion"
+          },
+          "period": {
+            "xpath": "/html/body/div[2]/div[143]/p[1]",
+            "text": "in 2021 related primarily to"
+          },
+          "unit": {
+            "xpath": "/html/body/div[2]/div[143]/p[1]",
+            "text": "$460.0 million"
+          }
+        }
+      },
+      "before_candidates": 1,
+      "after_candidates": 1,
+      "reason": "same_storm_loss_measure_in_dated_reports"
+    },
+    {
+      "id": "EV06",
+      "status": "review",
+      "basis": null,
+      "before_usd": null,
+      "after_usd": null,
+      "delta_usd": null,
+      "before": null,
+      "after": null,
+      "before_candidates": 0,
+      "after_candidates": 0,
+      "reason": "no_matching_loss_measure_in_current_reporting_periods"
+    }
+  ]
+}

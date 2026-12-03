@@ -1,0 +1,372 @@
+[
+  {
+    "id": "TY01",
+    "side": "before",
+    "cik": 86312,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000086312.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[384]/table/tr[54]/td[8]",
+        "start": 0,
+        "stop": 3,
+        "text": "326"
+      },
+      {
+        "role": "event",
+        "xpath": "/html/body/div[384]/table/tr[54]/td[1]",
+        "start": 5,
+        "stop": 18,
+        "text": "Hurricane Ian"
+      },
+      {
+        "role": "accident year",
+        "xpath": "/html/body/div[384]/table/tr[49]/td[1]",
+        "start": 0,
+        "stop": 4,
+        "text": "2022"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[384]/table/tr[3]/td[5]",
+        "start": 0,
+        "stop": 30,
+        "text": "Nine Months EndedSeptember 30,"
+      },
+      {
+        "role": "year column",
+        "xpath": "/html/body/div[384]/table/tr[5]/td[6]",
+        "start": 0,
+        "stop": 4,
+        "text": "2022"
+      },
+      {
+        "role": "quantity",
+        "xpath": "/html/body/div[384]/table/tr[2]/td[3]",
+        "start": 0,
+        "stop": 15,
+        "text": "Losses Incurred"
+      },
+      {
+        "role": "unit and basis",
+        "xpath": "/html/body/div[384]/table/tr[5]/td[1]",
+        "start": 1,
+        "stop": 44,
+        "text": "in millions, pre-tax and net of reinsurance"
+      },
+      {
+        "role": "reinsurance exception",
+        "xpath": "/html/body/div[386]",
+        "start": 37,
+        "stop": 108,
+        "text": "net of recoveries under all applicable reinsurance treaties, except for"
+      },
+      {
+        "role": "excluded treaties",
+        "xpath": "/html/body/div[386]",
+        "start": 143,
+        "stop": 208,
+        "text": "Underlying Property Aggregate Catastrophe Excess-of-Loss Treaties"
+      },
+      {
+        "role": "ultimate comparator",
+        "xpath": "/html/body/div[384]/table/tr[4]/td[2]",
+        "start": 0,
+        "stop": 25,
+        "text": "Estimated Ultimate Losses"
+      },
+      {
+        "role": "interim cutoff",
+        "xpath": "/html/body/div[388]",
+        "start": 375,
+        "stop": 436,
+        "text": "include only those losses incurred through September 30, 2022"
+      },
+      {
+        "role": "storm dates",
+        "xpath": "/html/body/div[388]",
+        "start": 96,
+        "stop": 138,
+        "text": "September 27, 2022 through October 1, 2022"
+      }
+    ],
+    "display_value": "326",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "TY01",
+    "side": "after",
+    "cik": 86312,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000086312.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[1053]/table/tr[49]/td[3]",
+        "start": 0,
+        "stop": 3,
+        "text": "227"
+      },
+      {
+        "role": "event",
+        "xpath": "/html/body/div[1053]/table/tr[49]/td[1]",
+        "start": 5,
+        "stop": 18,
+        "text": "Hurricane Ian"
+      },
+      {
+        "role": "accident year",
+        "xpath": "/html/body/div[1053]/table/tr[44]/td[1]",
+        "start": 0,
+        "stop": 4,
+        "text": "2022"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[1053]/table/tr[2]/td[3]",
+        "start": 80,
+        "stop": 103,
+        "text": "Year Ended December 31,"
+      },
+      {
+        "role": "year column",
+        "xpath": "/html/body/div[1053]/table/tr[3]/td[3]",
+        "start": 0,
+        "stop": 4,
+        "text": "2022"
+      },
+      {
+        "role": "quantity",
+        "xpath": "/html/body/div[1053]/table/tr[2]/td[3]",
+        "start": 0,
+        "stop": 15,
+        "text": "Losses Incurred"
+      },
+      {
+        "role": "unit and basis",
+        "xpath": "/html/body/div[1053]/table/tr[3]/td[1]",
+        "start": 1,
+        "stop": 44,
+        "text": "in millions, pre-tax and net of reinsurance"
+      },
+      {
+        "role": "reinsurance exception",
+        "xpath": "/html/body/div[1055]",
+        "start": 37,
+        "stop": 108,
+        "text": "net of recoveries under all applicable reinsurance treaties, except for"
+      },
+      {
+        "role": "excluded treaties",
+        "xpath": "/html/body/div[1055]",
+        "start": 143,
+        "stop": 208,
+        "text": "Underlying Property Aggregate Catastrophe Excess-of-Loss Treaties"
+      },
+      {
+        "role": "ultimate comparator",
+        "xpath": "/html/body/div[1053]/table/tr[2]/td[5]",
+        "start": 0,
+        "stop": 25,
+        "text": "Estimated Ultimate Losses"
+      }
+    ],
+    "display_value": "227",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "TY02",
+    "side": "before",
+    "cik": 1095073,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001095073.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative with separate financial statement reconciliation",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[3]/div[34]/div/div[513]",
+        "start": 79,
+        "stop": 107,
+        "text": "Hurricane Ian ($700 million)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[3]/div[34]/div/div[513]",
+        "start": 21,
+        "stop": 57,
+        "text": "nine months ended September 30, 2022"
+      },
+      {
+        "role": "current year catastrophe loss attribution",
+        "xpath": "/html/body/div[3]/div[34]/div/div[512]",
+        "start": 78,
+        "stop": 109,
+        "text": "current year catastrophe losses"
+      },
+      {
+        "role": "loss accounting",
+        "xpath": "/html/body/div[3]/div[34]/div/div[508]",
+        "start": 0,
+        "stop": 33,
+        "text": "Incurred losses and LAE increased"
+      },
+      {
+        "role": "consolidation",
+        "xpath": "/html/body/div[3]/div[32]/div/div[325]",
+        "start": 0,
+        "stop": 38,
+        "text": "summary of the consolidated net income"
+      },
+      {
+        "role": "unit",
+        "xpath": "/html/body/div[3]/div[32]/div/div[334]",
+        "start": 1,
+        "stop": 20,
+        "text": "Dollars in millions"
+      },
+      {
+        "role": "consolidated operating table label",
+        "xpath": "/html/body/div[3]/div[32]/div/div[466]",
+        "start": 0,
+        "stop": 44,
+        "text": "Incurred losses and loss adjustment expenses"
+      },
+      {
+        "role": "consolidated operating table amount",
+        "xpath": "/html/body/div[3]/div[32]/div/div[475]",
+        "start": 0,
+        "stop": 5,
+        "text": "6,289"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/div[3]/div[16]/div/div[62]",
+        "start": 178,
+        "stop": 210,
+        "text": "Net reserves beginning of period"
+      },
+      {
+        "role": "separate reserve roll-forward",
+        "xpath": "/html/body/div[3]/div[16]/div/div[62]",
+        "start": 287,
+        "stop": 322,
+        "text": "Total incurred losses and LAE 6,289"
+      },
+      {
+        "role": "note period and unit",
+        "xpath": "/html/body/div[3]/div[16]/div/div[62]",
+        "start": 0,
+        "stop": 58,
+        "text": "Nine Months Ended September 30, (Dollars in millions) 2022"
+      },
+      {
+        "role": "unrecognized cat bond recovery",
+        "xpath": "/html/body/div[3]/div[35]/div/div[21]",
+        "start": 0,
+        "stop": 87,
+        "text": "recovery under the CAT Bond is not included in the Company’s estimate for Hurricane Ian"
+      }
+    ],
+    "display_value": "700",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "TY02",
+    "side": "after",
+    "cik": 1095073,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001095073.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative with separate financial statement reconciliation",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[3]/div[47]/div/div[474]",
+        "start": 81,
+        "stop": 109,
+        "text": "Hurricane Ian ($699 million)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[3]/div[47]/div/div[474]",
+        "start": 52,
+        "stop": 59,
+        "text": "in 2022"
+      },
+      {
+        "role": "current year catastrophe loss attribution",
+        "xpath": "/html/body/div[3]/div[47]/div/div[474]",
+        "start": 4,
+        "stop": 35,
+        "text": "current year catastrophe losses"
+      },
+      {
+        "role": "loss accounting",
+        "xpath": "/html/body/div[3]/div[47]/div/div[470]",
+        "start": 0,
+        "stop": 33,
+        "text": "Incurred losses and LAE increased"
+      },
+      {
+        "role": "consolidation",
+        "xpath": "/html/body/div[3]/div[45]/div/div[196]",
+        "start": 0,
+        "stop": 38,
+        "text": "summary of the consolidated net income"
+      },
+      {
+        "role": "unit",
+        "xpath": "/html/body/div[3]/div[45]/div/div[199]",
+        "start": 1,
+        "stop": 20,
+        "text": "Dollars in millions"
+      },
+      {
+        "role": "consolidated operating table label",
+        "xpath": "/html/body/div[3]/div[45]/div/div[255]",
+        "start": 0,
+        "stop": 44,
+        "text": "Incurred losses and loss adjustment expenses"
+      },
+      {
+        "role": "consolidated operating table amount",
+        "xpath": "/html/body/div[3]/div[45]/div/div[256]",
+        "start": 0,
+        "stop": 5,
+        "text": "8,100"
+      },
+      {
+        "role": "net incurred reinsurance note",
+        "xpath": "/html/body/div[3]/div[125]/div/div[119]",
+        "start": 437,
+        "stop": 472,
+        "text": "Net incurred losses and LAE $ 8,100"
+      },
+      {
+        "role": "ceded losses in same note",
+        "xpath": "/html/body/div[3]/div[125]/div/div[119]",
+        "start": 416,
+        "stop": 427,
+        "text": "Ceded (988)"
+      },
+      {
+        "role": "note period and unit",
+        "xpath": "/html/body/div[3]/div[125]/div/div[119]",
+        "start": 0,
+        "stop": 51,
+        "text": "Years Ended December 31, (Dollars in millions) 2022"
+      },
+      {
+        "role": "unrecognized cat bond recovery",
+        "xpath": "/html/body/div[3]/div[47]/div/div[488]",
+        "start": 0,
+        "stop": 87,
+        "text": "recovery under the CAT Bond is not included in the Company’s estimate for Hurricane Ian"
+      }
+    ],
+    "display_value": "699",
+    "factor_to_usd": 1000000
+  }
+]

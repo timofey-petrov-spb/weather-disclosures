@@ -1,0 +1,18 @@
+[
+  {
+    "id": "TY01",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 326000000,
+    "after_usd": 227000000,
+    "reason": "Travelers gives 2022 accident-year Hurricane Ian losses incurred through September 30 and December 31 in millions before tax. Both tables exclude the designated underlying property aggregate catastrophe excess-of-loss treaties and report other applicable recoveries net. The interim note limits the measure to losses incurred through September 30 even though the designated storm period extends to October 1. The annual and interim incurred columns are distinct from their estimated ultimate columns, even where displayed amounts agree."
+  },
+  {
+    "id": "TY02",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 700000000,
+    "after_usd": 699000000,
+    "reason": "Everest gives Hurricane Ian as a component of consolidated current-year catastrophe losses within incurred losses and loss adjustment expenses, for the nine months through September 30 and the year through December 31. The nine-month consolidated incurred total agrees to the net reserve roll-forward ($6,289 million). The annual consolidated incurred total agrees to the reinsurance note on net incurred losses and LAE ($8,100 million). The event values come from the consolidated text. The issuer separately discloses rounded segment values and potential CAT bond recovery excluded from its Ian estimate at both dates."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-12-03T20:54:21.319613+00:00",
+  "sha256": {
+    "selection.md": "8bea134350c1798645cb05edb0a41cc7f5ed88078bfea8903f405d9f1af3ef45",
+    "source-pack.json": "8ffc48417ffc2470bab8d677a5e968068845e2b8e4554791fd998d7ef61a96a6",
+    "reference.json": "7dd4d7e7710daf037784677eeb8c6e632e38099c5e9cdbc19703df96af3dd7f3",
+    "source-audit.json": "0b194ff77eb2e4729371125ab374732ac011415fd8446cfa4b4c9ee97f08b547",
+    "alternative-references.json": "4b23e7fe2e05ed5a9ea0aed204d37a0866de2e617a3e843f800c04998ab789e2",
+    "screening-log.json": "35fa033ae36aca31f57195743b4e6b610969783406ccb40877a58571e8a7b37e",
+    "prior-overlap.json": "9f978b2f679c6a48d8b4103b73331a90838995ff44eff48f8fdc742fe7719e0b",
+    "source-notes.md": "cd4b4cc3a326b11c676a3df226f152b90b0a875f06f5dba6344f2ba70133bd82",
+    "verify_reference_sources.py": "f79d0b4943d37f0fe0e6ed52fc4c0f413e96d923db17cfe9746436cf7f076121"
+  },
+  "scope": "Independent reference, source documents and exact financial definitions frozen before any prediction or issuer identity was shared with the method owner."
+}

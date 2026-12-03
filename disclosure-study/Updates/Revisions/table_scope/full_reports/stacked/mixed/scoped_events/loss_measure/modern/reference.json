@@ -1,0 +1,34 @@
+[
+  {
+    "id": "MX01",
+    "status": "review",
+    "basis": null,
+    "before_usd": null,
+    "after_usd": null,
+    "reason": "Ark estimated $51m in the September report and $44m in the annual report for Ian, net after reinstatement premiums. These are valid reported underwriting impacts, but neither filing isolates the loss component from the premium adjustment in this pair. Do not treat either amount as pure incurred loss after reinsurance."
+  },
+  {
+    "id": "MX02",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 600000000,
+    "after_usd": 400000000,
+    "reason": "GEICO segment, estimated loss and loss adjustment expenses due to Ian, approximately $600m in the September quarter when the hurricane occurred and $400m for the year. Holdings-wide net incurred figures ($3.4bn/$2.5bn as reported) are both real, but the annual reserve note includes Alleghany from the October 19 acquisition. Berkshire assigned the acquired underwriting activity to BH Primary and BHRG, leaving the GEICO segment comparable; the sources do not isolate an acquisition-neutral consolidated revision. The after-tax amount and the two other underwriting segments are different measures."
+  },
+  {
+    "id": "MX03",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 104000000,
+    "after_usd": 121000000,
+    "reason": "Year-to-date consolidated P&C current-accident-year catastrophe loss net of reinsurance, including assumed global reinsurance. The table notes tie $104m and $121m to Helene. The assumed reinsurance pieces ($8m and $20m) are included within the group totals."
+  },
+  {
+    "id": "MX04",
+    "status": "revised",
+    "basis": "net",
+    "before_usd": 33900000,
+    "after_usd": 52600000,
+    "reason": "Consolidated net catastrophe losses and LAE attributable to Helene in current-year operating results. The net incurred-loss note reconciles to the same $720.478m and $1,010.173m all-loss totals in MD&A. International/Bermuda figures are subsets; the interim $33.9m also appears as a reserve at quarter end, a distinct measure from the selected operating loss."
+  }
+]

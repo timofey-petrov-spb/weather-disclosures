@@ -1,0 +1,9 @@
+{
+  "sealed_utc": "2026-12-03T21:02:13.871508+00:00",
+  "freeze_commit": "41ecfc3",
+  "scope": "Original reports and complete automatic outputs before disclosure of reference answers. Deterministic arms only.",
+  "sha256": {
+    "source-pack.json": "07103f13d8df23c75e6c85f8a8dbf5f83534c669cdd03cec4e034003b21a6576",
+    "predictions.json": "f7e5cad7b84fbdd36a4d45cbf399d398750b640536e1dc5786a0534cce434bbf"
+  }
+}

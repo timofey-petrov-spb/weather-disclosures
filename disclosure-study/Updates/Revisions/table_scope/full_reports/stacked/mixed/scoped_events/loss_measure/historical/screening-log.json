@@ -1,0 +1,492 @@
+[
+  {
+    "position": 1,
+    "issuer_roster_name": "Endurance",
+    "cik": 1179755,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001362310-09-003036",
+      "10-Q": "0000930413-08-006574"
+    },
+    "disposition": "Enrolled pooled two-storm losses; neither event has an issuer-specific amount separately identified."
+  },
+  {
+    "position": 2,
+    "issuer_roster_name": "Montpelier",
+    "cik": 1165880,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001104659-09-012740",
+      "10-Q": "0001104659-08-068740"
+    },
+    "disposition": "Enrolled pooled two-storm losses and distinct reinstatement/financial impact measures."
+  },
+  {
+    "position": 3,
+    "issuer_roster_name": "Allied",
+    "cik": 1163348,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0000950123-09-003689",
+      "10-Q": "0000950123-08-014807"
+    },
+    "disposition": "Enrolled Ike. Both reports individually attribute a consolidated net loss and loss expense."
+  },
+  {
+    "position": 4,
+    "issuer_roster_name": "AXIS",
+    "cik": 1214816,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-09-036404",
+      "10-Q": "0001193125-08-219140"
+    },
+    "disposition": "Enrolled Ike. Both dates give a group-wide net estimate independently of industry and segment figures."
+  },
+  {
+    "position": 5,
+    "issuer_roster_name": "Max",
+    "cik": 1141719,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-09-033152",
+      "10-Q": "0001193125-08-224012"
+    },
+    "disposition": "Additional control beyond quota: two-storm losses net of reinstatement premiums."
+  },
+  {
+    "position": 6,
+    "issuer_roster_name": "Aspen",
+    "cik": 1267395,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001156973-09-000107",
+      "10-Q": "0001156973-08-000941"
+    },
+    "disposition": "Interim property reinsurance and US amounts split certain storms, but the annual group and segment loss disclosures pool both."
+  },
+  {
+    "position": 7,
+    "issuer_roster_name": "Partner",
+    "cik": 911421,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-09-040482",
+      "10-Q": "0001193125-08-228163"
+    },
+    "disposition": "Annual standalone net incurred amount; interim contact points pool storms, except a segment impact explicitly net of reinstatement premiums."
+  },
+  {
+    "position": 8,
+    "issuer_roster_name": "XL",
+    "cik": 875159,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0000930413-09-001131",
+      "10-Q": "0000930413-08-006326"
+    },
+    "disposition": "The standalone figures expressly deduct reinstatement premiums along with ceded reinsurance; excluded definition."
+  },
+  {
+    "position": 9,
+    "issuer_roster_name": "AIG",
+    "cik": 5272,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0000950123-09-003734",
+      "10-Q": "0000950123-08-014821"
+    },
+    "disposition": "Catastrophe losses in both reports are attributed principally to both storms; no comparable standalone issuer loss."
+  },
+  {
+    "position": 10,
+    "issuer_roster_name": "Berkley",
+    "cik": 11544,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0000950123-09-003653",
+      "10-Q": "0000950123-08-014872"
+    },
+    "disposition": "Names of both target storms missing from primary reports."
+  },
+  {
+    "position": 11,
+    "issuer_roster_name": "AFG",
+    "cik": 1042046,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001042046-09-000011",
+      "10-Q": "0001042046-08-000037"
+    },
+    "disposition": "Amounts for both storms and other catastrophic weather are pooled."
+  },
+  {
+    "position": 12,
+    "issuer_roster_name": "Hanover",
+    "cik": 944695,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-09-040951",
+      "10-Q": "0001193125-08-229399"
+    },
+    "disposition": "Both hurricanes are pooled in the Katrina/Ike period discussion; the 2008 annual table reports a single amount for Ike and Gustav."
+  },
+  {
+    "position": 13,
+    "issuer_roster_name": "Assurant",
+    "cik": 1267238,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-09-040498",
+      "10-Q": "0001193125-08-224398"
+    },
+    "disposition": "Both hurricanes pooled, including the $132.6m net impact; reinstatement expenses distinguished."
+  },
+  {
+    "position": 14,
+    "issuer_roster_name": "Horace",
+    "cik": 850141,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-09-042231",
+      "10-Q": "0001193125-08-229718"
+    },
+    "disposition": "Annual report reports individual storms; interim figure pools them without an individual loss."
+  },
+  {
+    "position": 15,
+    "issuer_roster_name": "RLI",
+    "cik": 84246,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001104659-09-012028",
+      "10-Q": "0001104659-08-065882"
+    },
+    "disposition": "Figures pool Gustav and Ike."
+  },
+  {
+    "position": 16,
+    "issuer_roster_name": "Philadelphia",
+    "cik": 909109,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-Q": "0000893220-08-002944"
+    },
+    "disposition": "No qualifying full-year 10-K at this registrant, despite an interim 10-Q."
+  },
+  {
+    "position": 17,
+    "issuer_roster_name": "Safety",
+    "cik": 1172052,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001047469-09-002666",
+      "10-Q": "0001104659-08-069163"
+    },
+    "disposition": "Neither named storm appears in the source documents."
+  },
+  {
+    "position": 18,
+    "issuer_roster_name": "Maiden",
+    "cik": 1412100,
+    "year": 2008,
+    "event_order": [
+      "Ike",
+      "Gustav"
+    ],
+    "available_originals": {
+      "10-K": "0001144204-09-017924",
+      "10-Q": "0001144204-08-064024"
+    },
+    "disposition": "Interim pooled ratio impact and annual company discussion of industry events; no standalone loss mapping on both dates."
+  },
+  {
+    "position": 19,
+    "issuer_roster_name": "Endurance",
+    "cik": 1179755,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0000950136-06-001522",
+      "10-Q": "0000950136-05-007027"
+    },
+    "disposition": "Registrant already enrolled for 2008; one pair per CIK."
+  },
+  {
+    "position": 20,
+    "issuer_roster_name": "Montpelier",
+    "cik": 1165880,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0000950123-06-003059",
+      "10-Q": "0000950123-05-013369"
+    },
+    "disposition": "Registrant already enrolled for 2008; one pair per CIK."
+  },
+  {
+    "position": 21,
+    "issuer_roster_name": "Allied",
+    "cik": 1163348,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {},
+    "disposition": "Registrant already enrolled for 2008; one pair per CIK."
+  },
+  {
+    "position": 22,
+    "issuer_roster_name": "AXIS",
+    "cik": 1214816,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0001104659-06-015328",
+      "10-Q": "0001104659-05-052989"
+    },
+    "disposition": "Registrant already enrolled for 2008; one pair per CIK."
+  },
+  {
+    "position": 23,
+    "issuer_roster_name": "Max",
+    "cik": 1141719,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-06-032703",
+      "10-Q": "0001193125-05-212098"
+    },
+    "disposition": "The company and segments report combined storms; separate private-equity investment losses also include other events."
+  },
+  {
+    "position": 24,
+    "issuer_roster_name": "Aspen",
+    "cik": 1267395,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0000950136-06-001663",
+      "10-Q": "0000950136-05-007024"
+    },
+    "disposition": "Prior scored 2005 annual accession in insurer-transfer/filing-tables/filings.json."
+  },
+  {
+    "position": 25,
+    "issuer_roster_name": "Partner",
+    "cik": 911421,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-06-043961",
+      "10-Q": "0001193125-05-221008"
+    },
+    "disposition": "Prior scored 2005 annual accession in insurer-transfer/filing-tables/filings.json."
+  },
+  {
+    "position": 26,
+    "issuer_roster_name": "XL",
+    "cik": 875159,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0000930413-06-001850",
+      "10-Q": "0000930413-05-007570"
+    },
+    "disposition": "Prior scored 2005 annual accession in insurer-transfer/filing-tables/filings.json."
+  },
+  {
+    "position": 27,
+    "issuer_roster_name": "AIG",
+    "cik": 5272,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0000950123-06-003276",
+      "10-Q": "0000950123-05-013632"
+    },
+    "disposition": "Interim narrative about several storms and premium growth. Annual $62m references consumer finance exposures, not an insurance loss."
+  },
+  {
+    "position": 28,
+    "issuer_roster_name": "Berkley",
+    "cik": 11544,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0000950123-06-003047",
+      "10-Q": "0000950123-05-013020"
+    },
+    "disposition": "Primary annual report contains no named storm; interim weather losses combine events."
+  },
+  {
+    "position": 29,
+    "issuer_roster_name": "AFG",
+    "cik": 1042046,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0001042046-06-000014",
+      "10-Q": "0001042046-05-000032"
+    },
+    "disposition": "Primary annual report contains no named storm; interim pre-tax figures pool Katrina and Rita."
+  },
+  {
+    "position": 30,
+    "issuer_roster_name": "Hanover",
+    "cik": 944695,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-06-056711",
+      "10-Q": "0001193125-05-221453"
+    },
+    "disposition": "Enrolled Katrina. Matched P&C loss-only component within the same catastrophe table structure on both dates."
+  },
+  {
+    "position": 31,
+    "issuer_roster_name": "Assurant",
+    "cik": 1267238,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-06-051258",
+      "10-Q": "0000950123-05-013636"
+    },
+    "disposition": "The interim primary report lacks the named storms. The year-end primary report mentions pooled losses for several hurricanes."
+  },
+  {
+    "position": 32,
+    "issuer_roster_name": "Horace",
+    "cik": 850141,
+    "year": 2005,
+    "event_order": [
+      "Katrina",
+      "Rita",
+      "Wilma"
+    ],
+    "available_originals": {
+      "10-K": "0001193125-06-056252",
+      "10-Q": "0001193125-05-220904"
+    },
+    "disposition": "Enrolled Katrina. Both narratives state the gross estimate and the net amount after anticipated reinsurance. Four positives and two controls reached."
+  }
+]

@@ -1,0 +1,2060 @@
+[
+  {
+    "id": "MX01",
+    "event": "Hurricane Ian",
+    "issuer": "White Mountains Insurance Group, Ltd.",
+    "before": {
+      "accession": "0000776867-22-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/776867/000077686722000016/wtm-20220930.htm",
+      "accepted_at_utc": "2022-11-07T13:24:42.000Z",
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "sha256": "91429d6914d1e01fc4bf8d467975befbb34209e540cdcd5679ba0bf2b80ee2f3",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[325]",
+          "body": "le to TPC providers, was 86% and 90% in the third quarter and first nine months of 2022 compared to 89% and 93% in the third quarter and first nine months of 2021. The adjusted combined ratio for the third quarter and first nine months of 2022 included 21 points and 17 points of catastrophe losses compared to 21 points and 16 points in the third quarter and first nine months of 2021. Catastrophe losses for the third quarter and first nine months of 2022 included $51 million related to Hurricane Ian on a net basis after reinstatement premiums. The adjusted combined ratio in the third quarter and first nine months of 2022 also included four points and five points of favorable prior year development compared to six points and five points in the third quarter and first nine months of 2021, principally in property lines. Ark reported gross written premiums of $216 million and $1,253 million, net written premiums of $193 million and $1,007 million and net earned premiums of $346 million and ",
+          "context": [
+            "",
+            "Kudu reported total revenue of $56 million, pre-tax income of $47 million and adjusted EBITDA of $12 million in the third quarter of 2022 compared to total revenue of $29 million, pre-tax income of $23 million and adjusted EBITDA of $7 million in the third quarter of 2021. Total revenues and pre-tax income in the third quarter of 2022 included $41 million of net realized and unrealized investment gains on Kudu\u2019s participation contracts "
+          ],
+          "choices": [
+            {
+              "text": "$51 million",
+              "usd": 51000000,
+              "xpath": "/html/body/div[325]",
+              "offset_in_excerpt": 467,
+              "headers": [],
+              "id": "1.1"
+            },
+            {
+              "text": "$216 million",
+              "usd": 216000000,
+              "xpath": "/html/body/div[325]",
+              "offset_in_excerpt": 867,
+              "headers": [],
+              "id": "1.2"
+            },
+            {
+              "text": "$1,253 million",
+              "usd": 1253000000,
+              "xpath": "/html/body/div[325]",
+              "offset_in_excerpt": 884,
+              "headers": [],
+              "id": "1.3"
+            },
+            {
+              "text": "$193 million",
+              "usd": 193000000,
+              "xpath": "/html/body/div[325]",
+              "offset_in_excerpt": 924,
+              "headers": [],
+              "id": "1.4"
+            },
+            {
+              "text": "$1,007 million",
+              "usd": 1007000000,
+              "xpath": "/html/body/div[325]",
+              "offset_in_excerpt": 941,
+              "headers": [],
+              "id": "1.5"
+            },
+            {
+              "text": "$346 million",
+              "usd": 346000000,
+              "xpath": "/html/body/div[325]",
+              "offset_in_excerpt": 983,
+              "headers": [],
+              "id": "1.6"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[448]",
+          "body": "Ark\u2019s GAAP combined ratio was 87% in the third quarter of 2022 compared to 92% in the third quarter of 2021. The GAAP combined ratio for the third quarter of 2022 included 21 points of natural catastrophe losses, driven primarily by Hurricane Ian, compared to 23 points of natural catastrophe losses in the third quarter of 2021, driven primarily by Hurricane Ida and European floods. Catastrophe losses for the third quarter of 2022 included $51 million related to Hurricane Ian on a net basis after reinstatement premiums. The GAAP combined ratio for the third quarter of 2022 included three points of favorable prior year development, driven primarily by the property and accident & health and specialty reserving lines of business, predominantly from business underwritten in London. This compared to six points of favorable prior year development in the third quarter of 2021, driven primarily by the property and accident & health reserving line of business.",
+          "context": [
+            "ion in the third quarter of 2022 compared to $11 million in the third quarter of 2021. Ark\u2019s pre-tax income for the third quarter of 2022 included $14 million of net realized and unrealized investment losses, driven primarily by unrealized losses on fixed income securities and the impact of foreign currency on its investment portfolio, compared to $0.3 million of net realized and unrealized investment gains in the third quarter of 2021.",
+            "Ark\u2019s adjusted combined ratio, which adds back amounts attributable to TPC Providers, was 86% in the third quarter of 2022 compared to 89% in the third quarter of 2021. The adjusted combined ratio for the third quarter of 2022 and 2021 both included 21 points of natural catastrophe losses. The adjusted combined ratio for the third quarter of 2022 included four points of favorable prior year development compared to six points of favorabl"
+          ],
+          "choices": [
+            {
+              "text": "$51 million",
+              "usd": 51000000,
+              "xpath": "/html/body/div[448]",
+              "offset_in_excerpt": 443,
+              "headers": [],
+              "id": "2.1"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[471]",
+          "body": "Ark\u2019s GAAP combined ratio was 90% in the first nine months of 2022 compared to 95% in the first nine months of 2021. The GAAP combined ratio for the first nine months of 2022 included 13 points of natural catastrophe losses, driven primarily by Hurricane Ian. This compared to 16 points of natural catastrophe losses in the first nine months of 2021, driven primarily by Hurricane Ida, Winter Storm Uri and European floods. Catastrophe losses for the first nine months of 2022 included $51 million related to Hurricane Ian on a net basis after reinstatement premiums. The GAAP combined ratio for the first nine months of 2022 also included four points related to the ongoing conflict in Ukraine within the specialty and marine & energy lines of business. The GAAP combined ratio for the first nine months of 2022 included five points of favorable prior year development, driven primarily by the property and accident & health and specialty reserving lines of business, predominantly from business und",
+          "context": [
+            "22 included $77 million of net realized and unrealized investment losses, driven primarily by unrealized losses on fixed income securities and the impact of foreign currency on its investment portfolio, compared to $10 million of net realized and unrealized investment gains in the third quarter of 2021. Ark\u2019s pre-tax loss for the first nine months of 2021 also reflected $25 million of transaction expenses related to the Ark Transaction.",
+            "Ark\u2019s adjusted combined ratio, which adds back amounts attributable to TPC Providers, was 90% in the first nine months of 2022 compared to 93% in the first nine months of 2021. The adjusted combined ratio for the first nine months of 2022 included 13 points of natural catastrophe losses compared to 16 points of natural catastrophe losses in the first nine months of 2021. The adjusted combined ratio for the first nine months of 2022 also"
+          ],
+          "choices": [
+            {
+              "text": "$51 million",
+              "usd": 51000000,
+              "xpath": "/html/body/div[471]",
+              "offset_in_excerpt": 486,
+              "headers": [],
+              "id": "3.1"
+            }
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[471]",
+          "body": " ratio was 90% in the first nine months of 2022 compared to 95% in the first nine months of 2021. The GAAP combined ratio for the first nine months of 2022 included 13 points of natural catastrophe losses, driven primarily by Hurricane Ian. This compared to 16 points of natural catastrophe losses in the first nine months of 2021, driven primarily by Hurricane Ida, Winter Storm Uri and European floods. Catastrophe losses for the first nine months of 2022 included $51 million related to Hurricane Ian on a net basis after reinstatement premiums. The GAAP combined ratio for the first nine months of 2022 also included four points related to the ongoing conflict in Ukraine within the specialty and marine & energy lines of business. The GAAP combined ratio for the first nine months of 2022 included five points of favorable prior year development, driven primarily by the property and accident & health and specialty reserving lines of business, predominantly from business underwritten in London",
+          "context": [
+            "22 included $77 million of net realized and unrealized investment losses, driven primarily by unrealized losses on fixed income securities and the impact of foreign currency on its investment portfolio, compared to $10 million of net realized and unrealized investment gains in the third quarter of 2021. Ark\u2019s pre-tax loss for the first nine months of 2021 also reflected $25 million of transaction expenses related to the Ark Transaction.",
+            "Ark\u2019s adjusted combined ratio, which adds back amounts attributable to TPC Providers, was 90% in the first nine months of 2022 compared to 93% in the first nine months of 2021. The adjusted combined ratio for the first nine months of 2022 included 13 points of natural catastrophe losses compared to 16 points of natural catastrophe losses in the first nine months of 2021. The adjusted combined ratio for the first nine months of 2022 also"
+          ],
+          "choices": [
+            {
+              "text": "$51 million",
+              "usd": 51000000,
+              "xpath": "/html/body/div[471]",
+              "offset_in_excerpt": 467,
+              "headers": [],
+              "id": "4.1"
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "accession": "0000776867-23-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/776867/000077686723000004/wtm-20221231.htm",
+      "accepted_at_utc": "2023-02-27T21:47:41.000Z",
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "sha256": "ff7a1d0edaa1cd188b62b98bd4b0f46fbd4319607b8e5edbfc37caf8956a716a",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[795]",
+          "body": "pared to 87% in 2021. Ark\u2019s adjusted combined ratio, which adds back amounts ceded to TPC Providers, was 81% in 2022 compared to 85% in 2021. The GAAP combined ratio in 2022 included six points of favorable prior year loss reserve development compared to three points in 2021. The GAAP combined ratio for 2022 included 13 points of catastrophe losses compared to 10 points in 2021. Catastrophe losses in 2022 included $45 million related to events in the Ukraine and $44 million related to Hurricane Ian on a net basis after reinstatement premiums. Ark reported gross written premiums of $1,452 million, net written premiums of $1,195 million and net earned premiums of $1,043 million in 2022 compared to gross written premiums of $1,059 million, net written premiums of $859 million and net earned premiums of $637 million in 2021. Ark reported pre-tax income of $95 million in 2022 compared to $53 million in 2021, which reflected $25 million of transaction expenses related to the Ark Transaction.",
+          "context": [
+            "BAM completed reinsurance agreements with Fidus Re that increased BAM\u2019s claims paying resources by $150 million in each year. In December 2022, BAM made a $36 million cash payment of principal and interest on the BAM Surplus Notes held by HG Global. In December 2021, BAM made a $34 million cash payment of principal and interest on the BAM Surplus Notes held by HG Global. In June 2022, Standard & Poor\u2019s affirmed BAM\u2019s \u201cAA/stable\u201d rating.",
+            "During the fourth quarter of 2022, White Mountains invested $205 million into Outrigger Re Ltd., a newly-formed Bermuda special purpose insurer that will provide reinsurance protection on a portion of Ark\u2019s Bermuda global property catastrophe portfolio written in calendar year 2023."
+          ],
+          "choices": [
+            {
+              "text": "$45 million",
+              "usd": 45000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 418,
+              "headers": [],
+              "id": "1.1"
+            },
+            {
+              "text": "$44 million",
+              "usd": 44000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 467,
+              "headers": [],
+              "id": "1.2"
+            },
+            {
+              "text": "$1,452 million",
+              "usd": 1452000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 588,
+              "headers": [],
+              "id": "1.3"
+            },
+            {
+              "text": "$1,195 million",
+              "usd": 1195000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 628,
+              "headers": [],
+              "id": "1.4"
+            },
+            {
+              "text": "$1,043 million",
+              "usd": 1043000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 670,
+              "headers": [],
+              "id": "1.5"
+            },
+            {
+              "text": "$1,059 million",
+              "usd": 1059000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 731,
+              "headers": [],
+              "id": "1.6"
+            },
+            {
+              "text": "$859 million",
+              "usd": 859000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 771,
+              "headers": [],
+              "id": "1.7"
+            },
+            {
+              "text": "$637 million",
+              "usd": 637000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 811,
+              "headers": [],
+              "id": "1.8"
+            },
+            {
+              "text": "$95 million",
+              "usd": 95000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 864,
+              "headers": [],
+              "id": "1.9"
+            },
+            {
+              "text": "$53 million",
+              "usd": 53000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 896,
+              "headers": [],
+              "id": "1.10"
+            },
+            {
+              "text": "$25 million",
+              "usd": 25000000,
+              "xpath": "/html/body/div[795]",
+              "offset_in_excerpt": 933,
+              "headers": [],
+              "id": "1.11"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[940]",
+          "body": "Ark\u2019s GAAP combined ratio was 82% in 2022 compared to 87% in 2021. The GAAP combined ratio for 2022 included 13 points of catastrophe losses, driven primarily by the events in Ukraine and Hurricane Ian, compared to 10 points of catastrophe losses in 2021, driven primarily by Hurricane Ida, Winter Storm Uri and European floods. Catastrophe losses for 2022 included $45 million related to events in the Ukraine and $44 million related to Hurricane Ian on a net basis after reinstatement premiums. The GAAP combined ratio for 2022 included five points of favorable prior year loss reserve development, driven primarily by the property and accident & health, specialty and marine & energy reserving lines of business, predominantly from business underwritten in London. This compared to three points of favorable prior year loss reserve development in 2021, driven primarily by the property and accident & health reserving line of business.",
+          "context": [
+            "",
+            "Ark\u2019s adjusted combined ratio, which adds back amounts attributable to TPC Providers, was 81% in 2022 compared to 85% in 2021. The adjusted combined ratio for 2022 included 13 points of catastrophe losses compared to 10 points of catastrophe losses in 2021. The adjusted combined ratio for 2022 included seven points of favorable prior year loss reserve development compared to six points of favorable prior year loss reserve development in"
+          ],
+          "choices": [
+            {
+              "text": "$45 million",
+              "usd": 45000000,
+              "xpath": "/html/body/div[940]",
+              "offset_in_excerpt": 366,
+              "headers": [],
+              "id": "2.1"
+            },
+            {
+              "text": "$44 million",
+              "usd": 44000000,
+              "xpath": "/html/body/div[940]",
+              "offset_in_excerpt": 415,
+              "headers": [],
+              "id": "2.2"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "MX02",
+    "event": "Hurricane Ian",
+    "issuer": "Berkshire Hathaway Inc.",
+    "before": {
+      "accession": "0000950170-22-022287",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017022022287/brka-20220930.htm",
+      "accepted_at_utc": "2022-11-07T11:04:15.000Z",
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "sha256": "ea431e8d25ce4814ba65b62f7f4c1f9166f09f71e4e60d3732b1c6690c1a076c",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[14]/ix:nonnumeric/p[3]",
+          "body": "Incurred losses and loss adjustment expenses shown in the preceding table were recorded in earnings and related to insured events occurring in the current year (\u201ccurrent accident year\u201d) and events occurring in all prior years (\u201cprior accident years\u201d). Incurred and paid losses and loss adjustment expenses are net of reinsurance recoveries. Current accident year incurred losses in the first nine months of 2022 and 2021 included approximately $4.0 billion and $2.7 billion, respectively, from significant catastrophe events (losses in excess of $100 million per event). Significant catastrophe events in the first nine months included Hurricane Ian ($3.4 billion) and floods in Australia and South Africa in 2022 and Winter Storm Uri, Hurricane Ida ($1.5 billion) and floods in Europe in 2021.",
+          "context": [
+            "",
+            "In the first nine months, we recorded net reductions of estimated ultimate liabilities for prior accident years of $2.1 billion in 2022 and $2.2 billion in 2021, which produced corresponding reductions in incurred losses and loss adjustment expenses in those periods. These reductions, as percentages of the net liabilities at the beginning of each year, were 2.6% in 2022 and 2.8% in 2021."
+          ],
+          "choices": [
+            {
+              "text": "$4.0 billion",
+              "usd": 4000000000,
+              "xpath": "/html/body/div[14]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 444,
+              "headers": [],
+              "id": "1.1"
+            },
+            {
+              "text": "$2.7 billion",
+              "usd": 2700000000,
+              "xpath": "/html/body/div[14]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 461,
+              "headers": [],
+              "id": "1.2"
+            },
+            {
+              "text": "$100 million",
+              "usd": 100000000,
+              "xpath": "/html/body/div[14]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 546,
+              "headers": [],
+              "id": "1.3"
+            },
+            {
+              "text": "$3.4 billion",
+              "usd": 3400000000,
+              "xpath": "/html/body/div[14]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 651,
+              "headers": [],
+              "id": "1.4"
+            },
+            {
+              "text": "$1.5 billion",
+              "usd": 1500000000,
+              "xpath": "/html/body/div[14]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 751,
+              "headers": [],
+              "id": "1.5"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/p[143]",
+          "body": "Insurance underwriting after-tax earnings decreased $178 million in the third quarter and $690 million in the first nine months of 2022 versus 2021. After-tax incurred losses attributable to significant catastrophe occurrences in the third quarter were approximately $2.7 billion from Hurricane Ian in 2022 and $1.7 billion from Hurricane Ida and floods in Europe in 2021. Underwriting results in 2022 were also negatively impacted by increases in private passenger automobile claims frequencies and severities, and favorably impacted by higher foreign currency exchange rate gains arising from the remeasurement of non-U.S. Dollar denominated liabilities of our U.S. insurance subsidiaries and improved life and health reinsurance results. After-tax earnings from insurance investment income increased $247 million in the third quarter and $896 million in the first nine months of 2022 compared to 2021, attributable to increased dividend income and higher interest rates.",
+          "context": [
+            "cant disruptions of supply chains and higher costs emerged in 2021 and have persisted in 2022. Further, geopolitical conflicts, including the Russia-Ukraine conflict, have developed in 2022. We cannot reliably predict future economic effects of these events on our businesses or when our operations will normalize. Nor can we reliably predict how these events will alter the future consumption patterns of consumers and businesses we serve.",
+            "After-tax earnings of our railroad, BNSF, declined 6.2% in the third quarter and increased 4.0% in the first nine months of 2022 compared to 2021. The comparative changes in earnings in 2022 reflected higher revenue per car/unit, lower overall freight volumes and higher fuel and other operating costs. After-tax earnings of our utilities and energy business increased 5.9% in the third quarter and 5.5% in the first nine months of 2022 com"
+          ],
+          "choices": [
+            {
+              "text": "$178 million",
+              "usd": 178000000,
+              "xpath": "/html/body/p[143]",
+              "offset_in_excerpt": 52,
+              "headers": [],
+              "id": "2.1"
+            },
+            {
+              "text": "$690 million",
+              "usd": 690000000,
+              "xpath": "/html/body/p[143]",
+              "offset_in_excerpt": 90,
+              "headers": [],
+              "id": "2.2"
+            },
+            {
+              "text": "$2.7 billion",
+              "usd": 2700000000,
+              "xpath": "/html/body/p[143]",
+              "offset_in_excerpt": 267,
+              "headers": [],
+              "id": "2.3"
+            },
+            {
+              "text": "$1.7 billion",
+              "usd": 1700000000,
+              "xpath": "/html/body/p[143]",
+              "offset_in_excerpt": 311,
+              "headers": [],
+              "id": "2.4"
+            },
+            {
+              "text": "$247 million",
+              "usd": 247000000,
+              "xpath": "/html/body/p[143]",
+              "offset_in_excerpt": 803,
+              "headers": [],
+              "id": "2.5"
+            },
+            {
+              "text": "$896 million",
+              "usd": 896000000,
+              "xpath": "/html/body/p[143]",
+              "offset_in_excerpt": 841,
+              "headers": [],
+              "id": "2.6"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/p[151]",
+          "body": "The timing and magnitude of catastrophe losses can produce significant volatility in our periodic underwriting results, particularly with respect to our reinsurance businesses. Generally, we consider incurred losses exceeding $100 million from a current year catastrophic event to be significant. Significant catastrophe events in 2022 included Hurricane Ian in the third quarter and floods in Australia and South Africa during the first six months, while significant events in 2021 included Hurricane Ida and floods in Europe in the third quarter and Winter Storm Uri in the first quarter. We recorded estimated pre-tax losses of $3.4 billion from Hurricane Ian in the third quarter of 2022 and $2.2 billion from Hurricane Ida and European floods in the third quarter of 2021.",
+          "context": [
+            "writing operations without any allocation of investment income or investment gains and losses. We consider investment income as an integral component of our aggregate insurance operating results. However, we consider investment gains and losses, whether realized or unrealized, as non-operating. We believe that such gains and losses are not meaningful in understanding the quarterly or annual operating results of our insurance businesses.",
+            "Changes in estimates for unpaid losses and loss adjustment expenses, including amounts established for occurrences in prior years, can also significantly affect our periodic underwriting results. Unpaid loss estimates, including estimates under retroactive reinsurance contracts, were approximately $128 billion as of September 30, 2022. Our periodic underwriting results may also include significant foreign currency transaction gains and "
+          ],
+          "choices": [
+            {
+              "text": "$100 million",
+              "usd": 100000000,
+              "xpath": "/html/body/p[151]",
+              "offset_in_excerpt": 226,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$3.4 billion",
+              "usd": 3400000000,
+              "xpath": "/html/body/p[151]",
+              "offset_in_excerpt": 631,
+              "headers": [],
+              "id": "3.2"
+            },
+            {
+              "text": "$2.2 billion",
+              "usd": 2200000000,
+              "xpath": "/html/body/p[151]",
+              "offset_in_excerpt": 696,
+              "headers": [],
+              "id": "3.3"
+            }
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/p[166]",
+          "body": "Claims frequencies in the first nine months of 2022 were higher for all coverages, including property damage (one to two percent range), bodily injury and personal injury (four to five percent range) and collision (six to seven percent range). Average claims severities in the first nine months of 2022 were higher for property damage and collision coverages (seventeen to nineteen percent range) and bodily injury coverage (nine to eleven percent range). Losses and loss adjustment expenses reflected reductions in the ultimate loss estimates for prior years\u2019 loss events of $386 million in the first nine months of 2022 compared to $1.2 billion in 2021. The reductions in 2022 reflected decreases in all major coverages except collision and property damage coverages, while the reductions in 2021 were across all major coverages. Losses and loss adjustment expenses in the third quarter were approximately $600 million from Hurricane Ian in 2022 and $400 million from Hurricane Ida in 2021.",
+          "context": [
+            "djustment expenses to premiums earned was 97.0% in the third quarter and 93.1% in the first nine months of 2022, increases of 8.6 percentage points and 12.7 percentage points, respectively, compared to the same periods in 2021. The increases were primarily attributable to higher claims frequencies and severities, as well as lower reductions of loss estimates for prior years\u2019 loss events and an increase in significant catastrophe losses.",
+            "Underwriting expenses decreased $355 million (25.2%) in the third quarter and $718 million (17.3%) in the first nine months of 2022 compared to 2021, primarily due to significant reductions in advertising costs in both periods and lower employee-related costs in the first nine months. GEICO\u2019s expense ratio (underwriting expense to premiums earned) was 10.7% in the third quarter and 11.8% in the first nine months of 2022, decreases of 3."
+          ],
+          "choices": [
+            {
+              "text": "$386 million",
+              "usd": 386000000,
+              "xpath": "/html/body/p[166]",
+              "offset_in_excerpt": 576,
+              "headers": [],
+              "id": "4.1"
+            },
+            {
+              "text": "$1.2 billion",
+              "usd": 1200000000,
+              "xpath": "/html/body/p[166]",
+              "offset_in_excerpt": 634,
+              "headers": [],
+              "id": "4.2"
+            },
+            {
+              "text": "$600 million",
+              "usd": 600000000,
+              "xpath": "/html/body/p[166]",
+              "offset_in_excerpt": 908,
+              "headers": [],
+              "id": "4.3"
+            },
+            {
+              "text": "$400 million",
+              "usd": 400000000,
+              "xpath": "/html/body/p[166]",
+              "offset_in_excerpt": 952,
+              "headers": [],
+              "id": "4.4"
+            }
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/p[176]",
+          "body": "BH Primary\u2019s loss ratio was 81.1% in the third quarter and 74.0% in the first nine months of 2022, an increase of 5.5 percentage points in the third quarter and 1.8 percentage points in the first nine months compared to 2021. Losses from catastrophe events in 2022 were approximately $660 million in the third quarter (Hurricane Ian) and $740 million in the first nine months. Losses from catastrophe events in 2021 were approximately $260 million in the third quarter (largely Hurricane Ida) and $420 million in the first nine months. Losses and loss adjustment expenses also included net reductions in estimated ultimate liabilities for prior years\u2019 loss events in the first nine months of $348 million in 2022 and $420 million in 2021. BH Primary insurers write significant levels of workers\u2019 compensation, commercial and professional liability insurance and the related claim costs may be subject to high severity and long claim-tails. Claims liabilities could be greater than anticipated due to ",
+          "context": [
+            "Berkshire Hathaway Primary Group (Continued)",
+            "Underwriting expenses increased $194 million (26.0%) in the third quarter and $541 million (27.3%) in the first nine months of 2022 compared to the same periods in 2021. The expense ratio increased 1.8 percentage points in the third quarter and 1.9 percentage points in the first nine months of 2022 compared to 2021. These increases reflected costs associated with new business development programs and changes in business mix."
+          ],
+          "choices": [
+            {
+              "text": "$660 million",
+              "usd": 660000000,
+              "xpath": "/html/body/p[176]",
+              "offset_in_excerpt": 284,
+              "headers": [],
+              "id": "5.1"
+            },
+            {
+              "text": "$740 million",
+              "usd": 740000000,
+              "xpath": "/html/body/p[176]",
+              "offset_in_excerpt": 338,
+              "headers": [],
+              "id": "5.2"
+            },
+            {
+              "text": "$260 million",
+              "usd": 260000000,
+              "xpath": "/html/body/p[176]",
+              "offset_in_excerpt": 435,
+              "headers": [],
+              "id": "5.3"
+            },
+            {
+              "text": "$420 million",
+              "usd": 420000000,
+              "xpath": "/html/body/p[176]",
+              "offset_in_excerpt": 497,
+              "headers": [],
+              "id": "5.4"
+            },
+            {
+              "text": "$348 million",
+              "usd": 348000000,
+              "xpath": "/html/body/p[176]",
+              "offset_in_excerpt": 692,
+              "headers": [],
+              "id": "5.5"
+            },
+            {
+              "text": "$420 million",
+              "usd": 420000000,
+              "xpath": "/html/body/p[176]",
+              "offset_in_excerpt": 717,
+              "headers": [],
+              "id": "5.6"
+            }
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/p[190]",
+          "body": "Premiums written increased $459 million (11.2%) in the third quarter and $1.2 billion (10.0%) in the first nine months of 2022 compared to the same periods in 2021, primarily due to net increases in new property business and higher rates, partially offset by unfavorable foreign currency translation effects. Losses and loss adjustment expenses increased $465 million (15.6%) in the third quarter and $136 million (1.8%) in the first nine months of 2022 compared to 2021. Losses incurred from catastrophe events were $1.9 billion in the third quarter (primarily Hurricane Ian) and $2.6 billion in the first nine months of 2022 and were $1.5 billion in the third quarter and $1.9 billion in the first nine months of 2021. Reductions in estimated ultimate liabilities for losses occurring in prior years were $833 million in the third quarter and $1.4 billion in the first nine months of 2022 and were $599 million in the third quarter and $564 million in the first nine months of 2021.",
+          "context": [
+            "Property/casualty (Continued)",
+            "Underwriting expenses as percentages of premiums earned decreased 11.3 percentage points in the third quarter and 9.1 percentage points in the first nine months of 2022 compared to 2021, primarily attributable to foreign currency exchange rate effects and changes in business mix. Underwriting expenses included foreign currency exchange gains of $315 million in the third quarter and $704 million in the first nine months of 2022, primaril"
+          ],
+          "choices": [
+            {
+              "text": "$459 million",
+              "usd": 459000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 27,
+              "headers": [],
+              "id": "6.1"
+            },
+            {
+              "text": "$1.2 billion",
+              "usd": 1200000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 73,
+              "headers": [],
+              "id": "6.2"
+            },
+            {
+              "text": "$465 million",
+              "usd": 465000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 355,
+              "headers": [],
+              "id": "6.3"
+            },
+            {
+              "text": "$136 million",
+              "usd": 136000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 401,
+              "headers": [],
+              "id": "6.4"
+            },
+            {
+              "text": "$1.9 billion",
+              "usd": 1900000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 517,
+              "headers": [],
+              "id": "6.5"
+            },
+            {
+              "text": "$2.6 billion",
+              "usd": 2600000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 581,
+              "headers": [],
+              "id": "6.6"
+            },
+            {
+              "text": "$1.5 billion",
+              "usd": 1500000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 636,
+              "headers": [],
+              "id": "6.7"
+            },
+            {
+              "text": "$1.9 billion",
+              "usd": 1900000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 674,
+              "headers": [],
+              "id": "6.8"
+            },
+            {
+              "text": "$833 million",
+              "usd": 833000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 807,
+              "headers": [],
+              "id": "6.9"
+            },
+            {
+              "text": "$1.4 billion",
+              "usd": 1400000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 845,
+              "headers": [],
+              "id": "6.10"
+            },
+            {
+              "text": "$599 million",
+              "usd": 599000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 900,
+              "headers": [],
+              "id": "6.11"
+            },
+            {
+              "text": "$564 million",
+              "usd": 564000000,
+              "xpath": "/html/body/p[190]",
+              "offset_in_excerpt": 938,
+              "headers": [],
+              "id": "6.12"
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "accession": "0000950170-23-004451",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/brka-20221231.htm",
+      "accepted_at_utc": "2023-02-27T11:04:49.000Z",
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "sha256": "85c0102eb6f78a411749a2575dfd4cf1ebb0a8544e1b505e1263800f497fcbbe",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/p[470]",
+          "body": "The timing and magnitude of catastrophe losses can produce significant volatility in our periodic underwriting results, particularly with respect to our reinsurance businesses. We currently consider pre-tax incurred losses exceeding $150 million from a current year catastrophic event to be significant. Significant catastrophe events in 2022 included Hurricane Ian and floods in Australia, while significant events in 2021 included Hurricane Ida, floods in Europe and Winter Storm Uri.",
+          "context": [
+            "ce of underwriting operations without any allocation of investment income or investment gains and losses. We consider investment income as an integral component of our aggregate insurance operating results. However, we consider investment gains and losses, whether realized or unrealized, as non-operating. We believe that such gains and losses are not meaningful in understanding the periodic operating results of our insurance businesses.",
+            "Changes in estimates for unpaid losses and loss adjustment expenses, including amounts established for occurrences in prior years, can also significantly affect our periodic underwriting results. Unpaid loss estimates, including estimates under retroactive reinsurance contracts, were approximately $143 billion as of December 31, 2022 and $125 billion as of December 31, 2021. Our periodic underwriting results may also include significant"
+          ],
+          "choices": [
+            {
+              "text": "$150 million",
+              "usd": 150000000,
+              "xpath": "/html/body/p[470]",
+              "offset_in_excerpt": 233,
+              "headers": [],
+              "id": "1.1"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/p[494]",
+          "body": "Claims frequencies in 2022 were higher for all coverages, including property damage (one to two percent range), bodily injury and collision (four to five percent range) and personal injury (three to four percent range). Average claims severities in 2022 were higher for all coverages, including property damage (twenty-one to twenty-two percent range), collision (fourteen to sixteen percent range) and bodily injury (nine to eleven percent range). Losses and loss adjustment expenses reflected reductions in the ultimate loss estimates for prior years\u2019 loss events of $653 million in 2022 compared to $1.8 billion in 2021. The reductions in 2022 reflected decreases in all major coverages except collision and property damage coverages, while the reductions in 2021 were across all major coverages. Losses and loss adjustment expenses were approximately $400 million from Hurricane Ian in 2022 and $375 million from Hurricane Ida in 2021.",
+          "context": [
+            "Losses and loss adjustment expenses increased $5.3 billion (17.1%) in 2022 compared to 2021. GEICO\u2019s ratio of losses and loss adjustment expenses to premiums earned (the \u201closs ratio\u201d) was 93.1% in 2022, an increase of 10.9 percentage points over 2021. The increase was primarily attributable to higher claims frequencies and severities, as well as lower reductions of ultimate loss estimates for prior years\u2019 events.",
+            "Underwriting expenses decreased $881 million (16.2%) in 2022 compared to 2021, primarily due to significant reductions in advertising costs and lower employee-related costs. GEICO\u2019s expense ratio (underwriting expense to premiums earned) was 11.7% in 2022, a decrease of 2.8 percentage points compared to 2021, attributable to both the decrease in expenses as well as the increase in earned premiums."
+          ],
+          "choices": [
+            {
+              "text": "$653 million",
+              "usd": 653000000,
+              "xpath": "/html/body/p[494]",
+              "offset_in_excerpt": 569,
+              "headers": [],
+              "id": "2.1"
+            },
+            {
+              "text": "$1.8 billion",
+              "usd": 1800000000,
+              "xpath": "/html/body/p[494]",
+              "offset_in_excerpt": 602,
+              "headers": [],
+              "id": "2.2"
+            },
+            {
+              "text": "$400 million",
+              "usd": 400000000,
+              "xpath": "/html/body/p[494]",
+              "offset_in_excerpt": 855,
+              "headers": [],
+              "id": "2.3"
+            },
+            {
+              "text": "$375 million",
+              "usd": 375000000,
+              "xpath": "/html/body/p[494]",
+              "offset_in_excerpt": 899,
+              "headers": [],
+              "id": "2.4"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/p[511]",
+          "body": "BH Primary\u2019s loss ratio increased 1.9 percentage points compared to 2021, which decreased 4.1 percentage points versus 2020. Incurred losses from significant catastrophe events were $641 million in 2022 ($554 from Hurricane Ian), $433 million in 2021 ($239 million from Hurricane Ida) and $207 million in 2020 ($160 million from Hurricanes Laura and Sally). Incurred losses in 2020 also included increased liabilities attributable to the pandemic of $167 million. Incurred losses and loss adjustment expenses reflected net reductions in estimated ultimate liabilities for prior years\u2019 loss events of $428 million in 2022, $631 million in 2021 and $265 million in 2020. BH Primary insurers continue to write significant levels of workers\u2019 compensation, commercial and professional liability insurance and the related claim costs may be subject to high severity and long claim-tails. Claims liabilities could be greater than anticipated due to a variety of factors.",
+          "context": [
+            "to 2021, reflecting increases at BH Specialty (16%), USLI (16%), BHHC (15%) and MedPro Group (10%), and from the inclusion of Alleghany Insurance ($435 million). Premiums written increased $2.4 billion (23.3%) in 2021 compared to 2020, primarily due to increases from BH Specialty (36%), MedPro Group (16%), NICO Primary (25%), GUARD (7%) and USLI (20%). The increases in each year were across a variety of coverages and in several markets.",
+            "Underwriting expenses increased $603 million (21.1%) in 2022 compared to 2021, while underwriting expenses increased $485 million (20.4%) in 2021 compared to 2020. These increases reflected the increases in premiums earned and changes in business mix."
+          ],
+          "choices": [
+            {
+              "text": "$641 million",
+              "usd": 641000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 182,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$433 million",
+              "usd": 433000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 230,
+              "headers": [],
+              "id": "3.2"
+            },
+            {
+              "text": "$239 million",
+              "usd": 239000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 252,
+              "headers": [],
+              "id": "3.3"
+            },
+            {
+              "text": "$207 million",
+              "usd": 207000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 289,
+              "headers": [],
+              "id": "3.4"
+            },
+            {
+              "text": "$160 million",
+              "usd": 160000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 311,
+              "headers": [],
+              "id": "3.5"
+            },
+            {
+              "text": "$167 million",
+              "usd": 167000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 450,
+              "headers": [],
+              "id": "3.6"
+            },
+            {
+              "text": "$428 million",
+              "usd": 428000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 600,
+              "headers": [],
+              "id": "3.7"
+            },
+            {
+              "text": "$631 million",
+              "usd": 631000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 622,
+              "headers": [],
+              "id": "3.8"
+            },
+            {
+              "text": "$265 million",
+              "usd": 265000000,
+              "xpath": "/html/body/p[511]",
+              "offset_in_excerpt": 647,
+              "headers": [],
+              "id": "3.9"
+            }
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/p[527]",
+          "body": "Losses and loss adjustment expenses increased $727 million (7.4%) in 2022 compared to 2021 and were relatively unchanged in 2021 compared to 2020. Losses incurred from significant catastrophe events were $2.0 billion in 2022 ($1.6 billion from Hurricane Ian), $2.1 billion ($933 million from Hurricane Ida) in 2021 and $667 million in 2020 ($357 million in the aggregate from Hurricanes Laura and Sally). Losses incurred in 2020 also included $964 million attributable to the COVID-19 pandemic. Losses and loss adjustment expenses included reductions in estimated ultimate liabilities for prior years\u2019 events of $1.6 billion in 2022 and $718 million in 2021 and increases of $162 million in 2020.",
+          "context": [
+            "roperty business and higher rates, and the inclusion of the TransRe Group ($986 million), partially offset by unfavorable foreign currency translation effects. Premiums written increased $854 million (6.4%) in 2021 compared to 2020, primarily attributable to net new business, increased participations and improved prices on renewals and favorable currency translation effects. The increase was primarily attributable to property coverages.",
+            "Underwriting expenses as percentages of premiums earned decreased 2.9 percentage points in 2022 compared to 2021, primarily attributable to foreign currency exchange rate effects and changes in business mix. Underwriting expenses included foreign currency exchange gains of $371 million in 2022 compared to $173 million in 2021, related to the remeasurement of certain non-U.S. Dollar denominated liabilities of our U.S. insurance subsidiar"
+          ],
+          "choices": [
+            {
+              "text": "$727 million",
+              "usd": 727000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 46,
+              "headers": [],
+              "id": "4.1"
+            },
+            {
+              "text": "$2.0 billion",
+              "usd": 2000000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 204,
+              "headers": [],
+              "id": "4.2"
+            },
+            {
+              "text": "$1.6 billion",
+              "usd": 1600000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 226,
+              "headers": [],
+              "id": "4.3"
+            },
+            {
+              "text": "$2.1 billion",
+              "usd": 2100000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 260,
+              "headers": [],
+              "id": "4.4"
+            },
+            {
+              "text": "$933 million",
+              "usd": 933000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 274,
+              "headers": [],
+              "id": "4.5"
+            },
+            {
+              "text": "$667 million",
+              "usd": 667000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 319,
+              "headers": [],
+              "id": "4.6"
+            },
+            {
+              "text": "$357 million",
+              "usd": 357000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 341,
+              "headers": [],
+              "id": "4.7"
+            },
+            {
+              "text": "$964 million",
+              "usd": 964000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 443,
+              "headers": [],
+              "id": "4.8"
+            },
+            {
+              "text": "$1.6 billion",
+              "usd": 1600000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 612,
+              "headers": [],
+              "id": "4.9"
+            },
+            {
+              "text": "$718 million",
+              "usd": 718000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 637,
+              "headers": [],
+              "id": "4.10"
+            },
+            {
+              "text": "$162 million",
+              "usd": 162000000,
+              "xpath": "/html/body/p[527]",
+              "offset_in_excerpt": 675,
+              "headers": [],
+              "id": "4.11"
+            }
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+          "body": "stment expenses shown in the preceding table were recorded in earnings and related to insured events occurring in the current year (\u201ccurrent accident year\u201d) and events occurring in all prior years (\u201cprior accident years\u201d). Incurred and paid losses and loss adjustment expenses are net of reinsurance recoveries. Current accident year incurred losses from significant catastrophe events (losses in excess of $150 million per event) were approximately $3.1 billion in 2022 ($2.5 billion from Hurricane Ian), $2.9 billion in 2021 and $950 million in 2020. Significant catastrophe events in 2021 included Hurricane Ida ($1.5 billion), Winter Storm Uri and floods in Europe, while significant catastrophe events in 2020 included losses from Hurricanes Laura and Sally (about $600 million in the aggregate) and U.S. wildfires. Current accident year incurred losses for private passenger auto insurance increased significantly in 2022 and 2021, attributable to increases in claims frequencies and severities",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$150 million",
+              "usd": 150000000,
+              "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 407,
+              "headers": [],
+              "id": "5.1"
+            },
+            {
+              "text": "$3.1 billion",
+              "usd": 3100000000,
+              "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 450,
+              "headers": [],
+              "id": "5.2"
+            },
+            {
+              "text": "$2.5 billion",
+              "usd": 2500000000,
+              "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 472,
+              "headers": [],
+              "id": "5.3"
+            },
+            {
+              "text": "$2.9 billion",
+              "usd": 2900000000,
+              "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 506,
+              "headers": [],
+              "id": "5.4"
+            },
+            {
+              "text": "$950 million",
+              "usd": 950000000,
+              "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 531,
+              "headers": [],
+              "id": "5.5"
+            },
+            {
+              "text": "$1.5 billion",
+              "usd": 1500000000,
+              "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 616,
+              "headers": [],
+              "id": "5.6"
+            },
+            {
+              "text": "$600 million",
+              "usd": 600000000,
+              "xpath": "/html/body/div[45]/ix:nonnumeric/p[3]",
+              "offset_in_excerpt": 770,
+              "headers": [],
+              "id": "5.7"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "MX03",
+    "event": "Hurricane Helene",
+    "issuer": "The Hartford Financial Services Group, Inc. / The Hartford Insurance Group, Inc.",
+    "before": {
+      "accession": "0000874766-24-000122",
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476624000122/hig-20240930.htm",
+      "accepted_at_utc": "2024-10-24T20:16:55.000Z",
+      "form": "10-Q",
+      "report_date": "2024-09-30",
+      "sha256": "3eda08f17e4b1f2fe2351b77dee43c9e06514ff991e28c1f59e3d847adbd5dd6",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[323]/div[1]/div[6]",
+          "body": "\u2013An increase in CAY catastrophe losses of $63, before tax. Catastrophe losses in the 2024 period included losses from hurricanes, including a loss of $104 from Hurricane Helene, and tropical storms primarily in the Southeast and South regions, and to a lesser extent, tornado, wind and hail events primarily in the Midwest, Northeast and Mountain West regions. Catastrophe losses in the 2023 period included losses from tornado, wind and hail events across several regions of the United States and, to a lesser extent, losses from hurricanes and tropical storms in the Southeast and West Coast.",
+          "context": [
+            "\u2013An increase in P&C CAY loss and loss adjustment expenses before catastrophes of $209, before tax, primarily due to the effect of higher earned premiums and a slightly higher CAY loss and LAE ratio before catastrophes in Commercial Lines, partially offset by a lower CAY loss and LAE ratio before catastrophes in Personal Lines.",
+            "Partially offset by:"
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[370]",
+          "body": "[1]For the three and nine months ended September 30, 2024, included losses from Hurricane Helene of $104, net of reinsurance, with $8 of the losses in the global assumed reinsurance business.",
+          "context": [
+            "",
+            "[2]Catastrophe losses incurred on global assumed reinsurance business are not covered under the Company's aggregate property catastrophe treaty. For further information on the treaty, refer to Enterprise Risk Management \u2014 Insurance Risk section of this MD&A."
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[431]/div[3]/div[2]",
+          "body": "Current accident year catastrophe losses for the three months ended September 30, 2024 included losses from hurricanes, including a loss of $55 from Hurricane Helene, and tropical storms primarily in the Southeast and South regions and, to a lesser extent, tornado, wind and hail events primarily in the Midwest and Northeast regions.",
+          "context": [
+            "Three and nine months ended September 30, 2024 compared to the three and nine months ended September 30, 2023",
+            "Current accident year catastrophe losses for the nine month period included losses from tornado, wind and hail events across several regions of the United States, hurricanes and tropical storms primarily in the Southeast and South regions and, to a lesser extent, winter storms mainly in the Pacific, Northeast and South regions."
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[461]/div[3]/div[5]",
+          "body": "Current accident year catastrophe losses increased for both the three and nine months ended September 30, 2024, compared to the prior year. CAY catastrophe losses for the three months ended September 30, 2024 included losses from hurricanes and tropical storms, primarily in the Southeast region, including a loss of $49 for Hurricane Helene, and to a lesser extent, tornado, wind and hail events, mainly in the Midwest, Mountain West and Northeast regions. CAY catastrophe losses for the nine months ended September 30, 2024 included losses from tornado, wind and hail events in several regions of the United States, and to a lesser extent, from hurricanes and tropical storms primarily in the Southeast region. CAY catastrophe losses for the three months ended September 30, 2023 included tornado, wind and hail events across several regions of the United States, and to a lesser extent, wildfire events and hurricanes and tropical storms. The nine month period also included losses from winter sto",
+          "context": [
+            "Three and nine months ended September 30, 2024 compared to the three and nine months ended September 30, 2023",
+            "Prior accident year development was favorable for the three and nine months ended September 30, 2024, primarily driven by lower estimated severity on automobile physical damage and homeowners, and for the nine month period, automobile liability. Prior accident year development was an unfavorable $1 in the three months ended September 30, 2023. Net unfavorable prior accident year development in the nine months ended September 30, 2023 wa"
+          ],
+          "choices": []
+        }
+      ]
+    },
+    "after": {
+      "accession": "0000874766-25-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476625000023/hig-20241231.htm",
+      "accepted_at_utc": "2025-02-21T21:18:27.000Z",
+      "form": "10-K",
+      "report_date": "2024-12-31",
+      "sha256": "568c5df3c1b2389142120e7a9f933c02b7c3dc7b24ea86dbd2b05a60ac946652",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[371]",
+          "body": "[1]Includes losses from Hurricane Helene of $121, net of reinsurance, including $20 of hurricane losses in the global assumed reinsurance business.",
+          "context": [
+            "",
+            "[2]Catastrophe losses incurred on global assumed reinsurance business are not covered under the Company's aggregate property catastrophe treaty. For further information on the treaty, refer to Enterprise Risk Management \u2014 Insurance Risk section of this MD&A."
+          ],
+          "choices": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "MX04",
+    "event": "Hurricane Helene",
+    "issuer": "Hamilton Insurance Group, Ltd.",
+    "before": {
+      "accession": "0001593275-24-000112",
+      "url": "https://www.sec.gov/Archives/edgar/data/1593275/000159327524000112/hg-20240930.htm",
+      "accepted_at_utc": "2024-11-07T21:23:59.000Z",
+      "form": "10-Q",
+      "report_date": "2024-09-30",
+      "sha256": "271ab7b5309cf71494842a1ea5c5baa8a0dde8c1b80a18ed6163c857a676374b",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/ix:continuation[16]/div[10]",
+          "body": "Hurricane Helene",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/ix:continuation[16]/div[12]",
+          "body": "On September 26, 2024, Hurricane Helene made landfall near the Big Bend region of Florida before traveling inland across the southeastern U.S. and dissipating over Tennessee on September 29, 2024. The level of uncertainty within the Company\u2019s loss estimates for Hurricane Helene is increased by the fact that this event occurred in the final days of the fiscal quarter. As at September 30, 2024 and December 31, 2023, our net recorded reserves relating to Hurricane Helene totaled $33.9 million and $Nil, respectively.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$33.9 million",
+              "usd": 33900000,
+              "xpath": "/html/body/ix:continuation[16]/div[12]",
+              "offset_in_excerpt": 481,
+              "headers": [],
+              "id": "2.1"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[377]",
+          "body": "Catastrophe losses - current year and prior year development were $38.3 million and $7.2 million for the three months ended September 30, 2024 and 2023, respectively. Catastrophe losses for the three months ended September 30, 2024 were driven by Hurricane Helene ($33.9 million), the Calgary hailstorms ($12.3 million), and Hurricane Debby ($5.5 million), partially offset by favorable prior year development of $13.4 million. Catastrophe losses for the three months ended September 30, 2023 were driven by the Hawaii wildfires ($8.4 million), Hurricane Idalia ($6.6 million), the Vermont floods ($5.0 million) and certain smaller wind events ($0.2 million), partially offset by favorable development in respect of the June 2023 severe convective storms ($6.9 million) and favorable prior year development of $6.0 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$38.3 million",
+              "usd": 38300000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 66,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$7.2 million",
+              "usd": 7200000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 84,
+              "headers": [],
+              "id": "3.2"
+            },
+            {
+              "text": "$33.9 million",
+              "usd": 33900000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 265,
+              "headers": [],
+              "id": "3.3"
+            },
+            {
+              "text": "$12.3 million",
+              "usd": 12300000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 305,
+              "headers": [],
+              "id": "3.4"
+            },
+            {
+              "text": "$5.5 million",
+              "usd": 5500000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 342,
+              "headers": [],
+              "id": "3.5"
+            },
+            {
+              "text": "$13.4 million",
+              "usd": 13400000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 413,
+              "headers": [],
+              "id": "3.6"
+            },
+            {
+              "text": "$8.4 million",
+              "usd": 8400000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 530,
+              "headers": [],
+              "id": "3.7"
+            },
+            {
+              "text": "$6.6 million",
+              "usd": 6600000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 563,
+              "headers": [],
+              "id": "3.8"
+            },
+            {
+              "text": "$5.0 million",
+              "usd": 5000000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 598,
+              "headers": [],
+              "id": "3.9"
+            },
+            {
+              "text": "$0.2 million",
+              "usd": 200000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 645,
+              "headers": [],
+              "id": "3.10"
+            },
+            {
+              "text": "$6.9 million",
+              "usd": 6900000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 756,
+              "headers": [],
+              "id": "3.11"
+            },
+            {
+              "text": "$6.0 million",
+              "usd": 6000000,
+              "xpath": "/html/body/div[377]",
+              "offset_in_excerpt": 810,
+              "headers": [],
+              "id": "3.12"
+            }
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/div[450]",
+          "body": "Catastrophe losses - current year and prior year were $8.9 million and $9.8 million for the three months ended September 30, 2024 and 2023, respectively. Catastrophe losses for the three months ended September 30, 2024 were driven by Hurricane Helene ($12.9 million) and Hurricane Debby ($1.5 million), partially offset by favorable prior year development of $5.5 million. Catastrophe losses for the three months ended September 30, 2023 were primarily driven by the Vermont floods ($4.5 million), Hurricane Idalia ($3.0 million), the Hawaii wildfires ($2.7 million) and unfavorable prior year development of $0.6 million, partially offset by favorable development on the June 2023 severe convective storms ($1.0 million).",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$8.9 million",
+              "usd": 8900000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 54,
+              "headers": [],
+              "id": "4.1"
+            },
+            {
+              "text": "$9.8 million",
+              "usd": 9800000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 71,
+              "headers": [],
+              "id": "4.2"
+            },
+            {
+              "text": "$12.9 million",
+              "usd": 12900000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 252,
+              "headers": [],
+              "id": "4.3"
+            },
+            {
+              "text": "$1.5 million",
+              "usd": 1500000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 288,
+              "headers": [],
+              "id": "4.4"
+            },
+            {
+              "text": "$5.5 million",
+              "usd": 5500000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 359,
+              "headers": [],
+              "id": "4.5"
+            },
+            {
+              "text": "$4.5 million",
+              "usd": 4500000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 483,
+              "headers": [],
+              "id": "4.6"
+            },
+            {
+              "text": "$3.0 million",
+              "usd": 3000000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 516,
+              "headers": [],
+              "id": "4.7"
+            },
+            {
+              "text": "$2.7 million",
+              "usd": 2700000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 553,
+              "headers": [],
+              "id": "4.8"
+            },
+            {
+              "text": "$0.6 million",
+              "usd": 600000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 609,
+              "headers": [],
+              "id": "4.9"
+            },
+            {
+              "text": "$1.0 million",
+              "usd": 1000000,
+              "xpath": "/html/body/div[450]",
+              "offset_in_excerpt": 708,
+              "headers": [],
+              "id": "4.10"
+            }
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/div[508]",
+          "body": "Catastrophe losses - current year and prior year were $29.4 million for the three months ended September 30, 2024 and favorable development of $2.5 million for the three months ended September 30, 2023. Catastrophe losses for the three months ended September 30, 2024 were driven by Hurricane Helene ($21.0 million), the Calgary hailstorms ($12.3 million), and Hurricane Debby ($4.0 million), partially offset by favorable prior year development of $7.9 million. Catastrophe losses for the three months ended September 30, 2023 were primarily driven by favorable development on the June 2023 severe convective storms ($5.9 million) and favorable prior year development of $6.6 million, partially offset by the Hawaii wildfires ($5.7 million), Hurricane Idalia ($3.6 million), and various smaller wind and flood events ($0.7 million).",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$29.4 million",
+              "usd": 29400000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 54,
+              "headers": [],
+              "id": "5.1"
+            },
+            {
+              "text": "$2.5 million",
+              "usd": 2500000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 143,
+              "headers": [],
+              "id": "5.2"
+            },
+            {
+              "text": "$21.0 million",
+              "usd": 21000000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 301,
+              "headers": [],
+              "id": "5.3"
+            },
+            {
+              "text": "$12.3 million",
+              "usd": 12300000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 341,
+              "headers": [],
+              "id": "5.4"
+            },
+            {
+              "text": "$4.0 million",
+              "usd": 4000000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 378,
+              "headers": [],
+              "id": "5.5"
+            },
+            {
+              "text": "$7.9 million",
+              "usd": 7900000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 449,
+              "headers": [],
+              "id": "5.6"
+            },
+            {
+              "text": "$5.9 million",
+              "usd": 5900000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 618,
+              "headers": [],
+              "id": "5.7"
+            },
+            {
+              "text": "$6.6 million",
+              "usd": 6600000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 672,
+              "headers": [],
+              "id": "5.8"
+            },
+            {
+              "text": "$5.7 million",
+              "usd": 5700000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 728,
+              "headers": [],
+              "id": "5.9"
+            },
+            {
+              "text": "$3.6 million",
+              "usd": 3600000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 761,
+              "headers": [],
+              "id": "5.10"
+            },
+            {
+              "text": "$0.7 million",
+              "usd": 700000,
+              "xpath": "/html/body/div[508]",
+              "offset_in_excerpt": 819,
+              "headers": [],
+              "id": "5.11"
+            }
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/div[633]",
+          "body": "Catastrophe losses - current year and prior year development were $38.5 million and $30.4 million for the nine months ended September 30, 2024 and 2023, respectively. Catastrophe losses for the nine months ended September 30, 2024 were driven by Hurricane Helene ($33.9 million), the Calgary hailstorms ($12.3 million), and Hurricane Debby ($5.5 million), partially offset by favorable prior year development of $13.2 million. Catastrophe losses for the nine months ended September 30, 2023 were driven by the Hawaii wildfires ($8.4 million), severe convective storms in June 2023 ($7.7 million), the wind and thunderstorm events which impacted states in both the Southern and Midwest U.S. during March 2023 ($7.6 million), Hurricane Idalia ($6.6 million), and the Vermont floods ($5.0 million), partially offset by favorable prior year development of $4.9 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$38.5 million",
+              "usd": 38500000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 66,
+              "headers": [],
+              "id": "6.1"
+            },
+            {
+              "text": "$30.4 million",
+              "usd": 30400000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 84,
+              "headers": [],
+              "id": "6.2"
+            },
+            {
+              "text": "$33.9 million",
+              "usd": 33900000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 264,
+              "headers": [],
+              "id": "6.3"
+            },
+            {
+              "text": "$12.3 million",
+              "usd": 12300000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 304,
+              "headers": [],
+              "id": "6.4"
+            },
+            {
+              "text": "$5.5 million",
+              "usd": 5500000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 341,
+              "headers": [],
+              "id": "6.5"
+            },
+            {
+              "text": "$13.2 million",
+              "usd": 13200000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 412,
+              "headers": [],
+              "id": "6.6"
+            },
+            {
+              "text": "$8.4 million",
+              "usd": 8400000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 528,
+              "headers": [],
+              "id": "6.7"
+            },
+            {
+              "text": "$7.7 million",
+              "usd": 7700000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 582,
+              "headers": [],
+              "id": "6.8"
+            },
+            {
+              "text": "$7.6 million",
+              "usd": 7600000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 709,
+              "headers": [],
+              "id": "6.9"
+            },
+            {
+              "text": "$6.6 million",
+              "usd": 6600000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 742,
+              "headers": [],
+              "id": "6.10"
+            },
+            {
+              "text": "$5.0 million",
+              "usd": 5000000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 781,
+              "headers": [],
+              "id": "6.11"
+            },
+            {
+              "text": "$4.9 million",
+              "usd": 4900000,
+              "xpath": "/html/body/div[633]",
+              "offset_in_excerpt": 852,
+              "headers": [],
+              "id": "6.12"
+            }
+          ]
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/div[693]",
+          "body": "Catastrophe losses - current year and prior year were $9.1 million and $11.8 million for the nine months ended September 30, 2024 and 2023, respectively. Catastrophe losses for the nine months ended September 30, 2024 were driven by Hurricane Helene ($12.9 million) and Hurricane Debby ($1.5 million), partially offset by favorable prior year development of $5.3 million. Catastrophe losses for the nine months ended September 30, 2023 were primarily driven by the Vermont floods ($4.5 million), Hurricane Idalia ($3.0 million), the Hawaii wildfires ($2.7 million) and certain other wind events ($0.5 million), in addition to unfavorable prior year development of $1.1 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$9.1 million",
+              "usd": 9100000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 54,
+              "headers": [],
+              "id": "7.1"
+            },
+            {
+              "text": "$11.8 million",
+              "usd": 11800000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 71,
+              "headers": [],
+              "id": "7.2"
+            },
+            {
+              "text": "$12.9 million",
+              "usd": 12900000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 251,
+              "headers": [],
+              "id": "7.3"
+            },
+            {
+              "text": "$1.5 million",
+              "usd": 1500000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 287,
+              "headers": [],
+              "id": "7.4"
+            },
+            {
+              "text": "$5.3 million",
+              "usd": 5300000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 358,
+              "headers": [],
+              "id": "7.5"
+            },
+            {
+              "text": "$4.5 million",
+              "usd": 4500000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 481,
+              "headers": [],
+              "id": "7.6"
+            },
+            {
+              "text": "$3.0 million",
+              "usd": 3000000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 514,
+              "headers": [],
+              "id": "7.7"
+            },
+            {
+              "text": "$2.7 million",
+              "usd": 2700000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 551,
+              "headers": [],
+              "id": "7.8"
+            },
+            {
+              "text": "$0.5 million",
+              "usd": 500000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 596,
+              "headers": [],
+              "id": "7.9"
+            },
+            {
+              "text": "$1.1 million",
+              "usd": 1100000,
+              "xpath": "/html/body/div[693]",
+              "offset_in_excerpt": 664,
+              "headers": [],
+              "id": "7.10"
+            }
+          ]
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/div[752]",
+          "body": "Catastrophe losses - current year and prior year were $29.4 million and $18.6 million for the nine months ended September 30, 2024 and 2023, respectively. Catastrophe losses for the nine months ended September 30, 2024 were driven by Hurricane Helene ($21.0 million), the Calgary hailstorms ($12.3 million), and Hurricane Debby ($4.0 million), partially offset by favorable prior year development of $7.9 million. Catastrophe losses for the nine months ended September 30, 2023 were primarily driven by wind and thunderstorm events which impacted states in both the Southern and Midwest U.S. during March 2023 ($7.6 million), severe convective storms in June 2023 ($7.2 million), the Hawaii wildfires ($5.7 million), Hurricane Idalia ($3.6 million), and smaller flood events ($0.5 million), partially offset by favorable prior year development of $6.0 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$29.4 million",
+              "usd": 29400000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 54,
+              "headers": [],
+              "id": "8.1"
+            },
+            {
+              "text": "$18.6 million",
+              "usd": 18600000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 72,
+              "headers": [],
+              "id": "8.2"
+            },
+            {
+              "text": "$21.0 million",
+              "usd": 21000000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 252,
+              "headers": [],
+              "id": "8.3"
+            },
+            {
+              "text": "$12.3 million",
+              "usd": 12300000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 292,
+              "headers": [],
+              "id": "8.4"
+            },
+            {
+              "text": "$4.0 million",
+              "usd": 4000000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 329,
+              "headers": [],
+              "id": "8.5"
+            },
+            {
+              "text": "$7.9 million",
+              "usd": 7900000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 400,
+              "headers": [],
+              "id": "8.6"
+            },
+            {
+              "text": "$7.6 million",
+              "usd": 7600000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 611,
+              "headers": [],
+              "id": "8.7"
+            },
+            {
+              "text": "$7.2 million",
+              "usd": 7200000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 665,
+              "headers": [],
+              "id": "8.8"
+            },
+            {
+              "text": "$5.7 million",
+              "usd": 5700000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 702,
+              "headers": [],
+              "id": "8.9"
+            },
+            {
+              "text": "$3.6 million",
+              "usd": 3600000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 735,
+              "headers": [],
+              "id": "8.10"
+            },
+            {
+              "text": "$0.5 million",
+              "usd": 500000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 776,
+              "headers": [],
+              "id": "8.11"
+            },
+            {
+              "text": "$6.0 million",
+              "usd": 6000000,
+              "xpath": "/html/body/div[752]",
+              "offset_in_excerpt": 847,
+              "headers": [],
+              "id": "8.12"
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "accession": "0001593275-25-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/1593275/000159327525000023/hg-20241231.htm",
+      "accepted_at_utc": "2025-02-27T21:23:46.000Z",
+      "form": "10-K",
+      "report_date": "2024-12-31",
+      "sha256": "001135676180bcad9c0fcc8adcdbea81af155caa1caecc7ef85a95426d0abbfa",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/div[2112]",
+          "body": "Catastrophe losses - current and prior year development were $87.6 million, $36.9 million and $168.9 million for the years ended December 31, 2024, 2023 and 2022, respectively. Catastrophe losses for the year ended December 31, 2024 were driven by Hurricane Helene ($52.6 million), Hurricane Milton ($37.8 million), the Calgary hailstorms ($12.9 million), and Hurricane Debby ($5.6 million), partially offset by favorable prior year development of $21.3 million. Catastrophe losses for the year ended December 31, 2023 were driven by the Hawaii wildfires ($12.0 million), the wind and thunderstorm events which impacted states in both the Southern and Midwest U.S. during March 2023 ($11.0 million), severe convective storms in June 2023 ($7.6 million), Hurricane Idalia ($6.5 million), and the Vermont floods ($5.0 million), partially offset by favorable prior year development of $5.2 million. Catastrophe losses - current and prior year development for the year ended December 31, 2022 were driven",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$87.6 million",
+              "usd": 87600000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 61,
+              "headers": [],
+              "id": "1.1"
+            },
+            {
+              "text": "$36.9 million",
+              "usd": 36900000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 76,
+              "headers": [],
+              "id": "1.2"
+            },
+            {
+              "text": "$168.9 million",
+              "usd": 168900000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 94,
+              "headers": [],
+              "id": "1.3"
+            },
+            {
+              "text": "$52.6 million",
+              "usd": 52600000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 266,
+              "headers": [],
+              "id": "1.4"
+            },
+            {
+              "text": "$37.8 million",
+              "usd": 37800000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 300,
+              "headers": [],
+              "id": "1.5"
+            },
+            {
+              "text": "$12.9 million",
+              "usd": 12900000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 340,
+              "headers": [],
+              "id": "1.6"
+            },
+            {
+              "text": "$5.6 million",
+              "usd": 5600000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 377,
+              "headers": [],
+              "id": "1.7"
+            },
+            {
+              "text": "$21.3 million",
+              "usd": 21300000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 448,
+              "headers": [],
+              "id": "1.8"
+            },
+            {
+              "text": "$12.0 million",
+              "usd": 12000000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 556,
+              "headers": [],
+              "id": "1.9"
+            },
+            {
+              "text": "$11.0 million",
+              "usd": 11000000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 684,
+              "headers": [],
+              "id": "1.10"
+            },
+            {
+              "text": "$7.6 million",
+              "usd": 7600000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 739,
+              "headers": [],
+              "id": "1.11"
+            },
+            {
+              "text": "$6.5 million",
+              "usd": 6500000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 772,
+              "headers": [],
+              "id": "1.12"
+            },
+            {
+              "text": "$5.0 million",
+              "usd": 5000000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 811,
+              "headers": [],
+              "id": "1.13"
+            },
+            {
+              "text": "$5.2 million",
+              "usd": 5200000,
+              "xpath": "/html/body/div[2112]",
+              "offset_in_excerpt": 882,
+              "headers": [],
+              "id": "1.14"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/div[2197]",
+          "body": "Catastrophe losses - current year and prior year of $26.7 million for the year ended December 31, 2024 were driven by Hurricane Helene ($19.6 million), Hurricane Milton ($12.8 million), and Hurricane Debby ($1.5 million), partially offset by favorable prior year development of $7.2 million. Catastrophe losses - current year and prior year of $12.6 million for the year ended December 31, 2023 were driven by the Vermont floods ($4.5 million), Hurricane Idalia ($2.9 million), Hawaii wildfires ($2.8 million), and other wind events ($0.5 million), in addition to unfavorable prior year development of $1.9 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$26.7 million",
+              "usd": 26700000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 52,
+              "headers": [],
+              "id": "2.1"
+            },
+            {
+              "text": "$19.6 million",
+              "usd": 19600000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 136,
+              "headers": [],
+              "id": "2.2"
+            },
+            {
+              "text": "$12.8 million",
+              "usd": 12800000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 170,
+              "headers": [],
+              "id": "2.3"
+            },
+            {
+              "text": "$1.5 million",
+              "usd": 1500000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 207,
+              "headers": [],
+              "id": "2.4"
+            },
+            {
+              "text": "$7.2 million",
+              "usd": 7200000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 278,
+              "headers": [],
+              "id": "2.5"
+            },
+            {
+              "text": "$12.6 million",
+              "usd": 12600000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 344,
+              "headers": [],
+              "id": "2.6"
+            },
+            {
+              "text": "$4.5 million",
+              "usd": 4500000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 430,
+              "headers": [],
+              "id": "2.7"
+            },
+            {
+              "text": "$2.9 million",
+              "usd": 2900000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 463,
+              "headers": [],
+              "id": "2.8"
+            },
+            {
+              "text": "$2.8 million",
+              "usd": 2800000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 496,
+              "headers": [],
+              "id": "2.9"
+            },
+            {
+              "text": "$0.5 million",
+              "usd": 500000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 534,
+              "headers": [],
+              "id": "2.10"
+            },
+            {
+              "text": "$1.9 million",
+              "usd": 1900000,
+              "xpath": "/html/body/div[2197]",
+              "offset_in_excerpt": 602,
+              "headers": [],
+              "id": "2.11"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/div[2280]",
+          "body": "Catastrophe losses - current year and prior year of $60.9 million for the year ended December 31, 2024 were driven by Hurricane Helene ($33.0 million), Hurricane Milton ($25.0 million), the Calgary hailstorms ($12.9 million), and Hurricane Debby ($4.1 million), partially offset by favorable prior year development of $14.1 million. Catastrophe losses - current year and prior year of $24.3 million for the year ended December 31, 2023 were primarily driven by wind and thunderstorm events which impacted states in both the Southern and Midwest U.S. during March 2023 ($11.0 million), the Hawaii wildfires ($9.2 million), severe convective storms in June 2023 ($7.1 million), Hurricane Idalia ($3.6 million) and various flood events ($0.5 million), partially offset by favorable prior year development of $7.1 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$60.9 million",
+              "usd": 60900000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 52,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$33.0 million",
+              "usd": 33000000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 136,
+              "headers": [],
+              "id": "3.2"
+            },
+            {
+              "text": "$25.0 million",
+              "usd": 25000000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 170,
+              "headers": [],
+              "id": "3.3"
+            },
+            {
+              "text": "$12.9 million",
+              "usd": 12900000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 210,
+              "headers": [],
+              "id": "3.4"
+            },
+            {
+              "text": "$4.1 million",
+              "usd": 4100000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 247,
+              "headers": [],
+              "id": "3.5"
+            },
+            {
+              "text": "$14.1 million",
+              "usd": 14100000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 318,
+              "headers": [],
+              "id": "3.6"
+            },
+            {
+              "text": "$24.3 million",
+              "usd": 24300000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 385,
+              "headers": [],
+              "id": "3.7"
+            },
+            {
+              "text": "$11.0 million",
+              "usd": 11000000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 569,
+              "headers": [],
+              "id": "3.8"
+            },
+            {
+              "text": "$9.2 million",
+              "usd": 9200000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 607,
+              "headers": [],
+              "id": "3.9"
+            },
+            {
+              "text": "$7.1 million",
+              "usd": 7100000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 661,
+              "headers": [],
+              "id": "3.10"
+            },
+            {
+              "text": "$3.6 million",
+              "usd": 3600000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 694,
+              "headers": [],
+              "id": "3.11"
+            },
+            {
+              "text": "$0.5 million",
+              "usd": 500000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 734,
+              "headers": [],
+              "id": "3.12"
+            },
+            {
+              "text": "$7.1 million",
+              "usd": 7100000,
+              "xpath": "/html/body/div[2280]",
+              "offset_in_excerpt": 805,
+              "headers": [],
+              "id": "3.13"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

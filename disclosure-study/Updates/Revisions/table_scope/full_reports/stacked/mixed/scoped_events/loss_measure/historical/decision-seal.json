@@ -1,0 +1,11 @@
+{
+  "sealed_utc": "2026-12-03T21:09:02.554731+00:00",
+  "freeze_commit": "41ecfc3",
+  "scope": "All applicable prediction arms. The registered secondary 8B weights did not arrive by the deadline; see model-runtime.json.",
+  "sha256": {
+    "source-pack.json": "8ffc48417ffc2470bab8d677a5e968068845e2b8e4554791fd998d7ef61a96a6",
+    "predictions.json": "c5357a40b90d2aaa892cedb17429a0f8c0e93a7b32f80a4380d666e1ab6ebdd3",
+    "packets.json": "57137f993676303cf2941baf4bc40d4290cbbf535a3a7576e64898cee7a4c6ab",
+    "1p5b.json": "b13df184e1bdeb54035febfba65faafe62a79d75d167b2ac0f1bd4a4a586237c"
+  }
+}

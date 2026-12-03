@@ -250,6 +250,15 @@ def main():
                               f"matched the numbers; {measures['full_measure_matches']}/{measures['eligible_pairs']} "
                               f"also matched the financial measure, and {measures['controls_correctly_withheld']}/"
                               f"{measures['controls']} pooled pairs were withheld.")
+                        audit = event_scope / "loss_measure" / "replay.py"
+                        if audit.is_file():
+                            final = json.loads(run(audit, "--check"))
+                            for panel in ("historical", "modern"):
+                                choice = "with_cutoff" if panel == "modern" else "combined"
+                                c = final[panel][choice]["counts"]
+                                print(f"Frozen financial-definition reader ({panel}): {c['full_matches']}/{c['supported']} "
+                                      f"strict matches; {c['wrong_releases']} incorrect releases; "
+                                      f"{c['controls_withheld']}/{c['controls']} noncomparable controls withheld.")
     print("\nReproduced the archived results without writing to the study directory.")
 
 

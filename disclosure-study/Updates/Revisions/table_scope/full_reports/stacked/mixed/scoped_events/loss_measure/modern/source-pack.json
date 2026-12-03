@@ -1,0 +1,86 @@
+[
+  {
+    "id": "MX01",
+    "issuer": "White Mountains Insurance Group, Ltd.",
+    "event": "Hurricane Ian",
+    "before": {
+      "accession": "0000776867-22-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/776867/000077686722000016/wtm-20220930.htm",
+      "accepted_at_utc": "2022-11-07T13:24:42.000Z",
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "sha256": "91429d6914d1e01fc4bf8d467975befbb34209e540cdcd5679ba0bf2b80ee2f3"
+    },
+    "after": {
+      "accession": "0000776867-23-000004",
+      "url": "https://www.sec.gov/Archives/edgar/data/776867/000077686723000004/wtm-20221231.htm",
+      "accepted_at_utc": "2023-02-27T21:47:41.000Z",
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "sha256": "ff7a1d0edaa1cd188b62b98bd4b0f46fbd4319607b8e5edbfc37caf8956a716a"
+    }
+  },
+  {
+    "id": "MX02",
+    "issuer": "Berkshire Hathaway Inc.",
+    "event": "Hurricane Ian",
+    "before": {
+      "accession": "0000950170-22-022287",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017022022287/brka-20220930.htm",
+      "accepted_at_utc": "2022-11-07T11:04:15.000Z",
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "sha256": "ea431e8d25ce4814ba65b62f7f4c1f9166f09f71e4e60d3732b1c6690c1a076c"
+    },
+    "after": {
+      "accession": "0000950170-23-004451",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/brka-20221231.htm",
+      "accepted_at_utc": "2023-02-27T11:04:49.000Z",
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "sha256": "85c0102eb6f78a411749a2575dfd4cf1ebb0a8544e1b505e1263800f497fcbbe"
+    }
+  },
+  {
+    "id": "MX03",
+    "issuer": "The Hartford Financial Services Group, Inc. / The Hartford Insurance Group, Inc.",
+    "event": "Hurricane Helene",
+    "before": {
+      "accession": "0000874766-24-000122",
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476624000122/hig-20240930.htm",
+      "accepted_at_utc": "2024-10-24T20:16:55.000Z",
+      "form": "10-Q",
+      "report_date": "2024-09-30",
+      "sha256": "3eda08f17e4b1f2fe2351b77dee43c9e06514ff991e28c1f59e3d847adbd5dd6"
+    },
+    "after": {
+      "accession": "0000874766-25-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476625000023/hig-20241231.htm",
+      "accepted_at_utc": "2025-02-21T21:18:27.000Z",
+      "form": "10-K",
+      "report_date": "2024-12-31",
+      "sha256": "568c5df3c1b2389142120e7a9f933c02b7c3dc7b24ea86dbd2b05a60ac946652"
+    }
+  },
+  {
+    "id": "MX04",
+    "issuer": "Hamilton Insurance Group, Ltd.",
+    "event": "Hurricane Helene",
+    "before": {
+      "accession": "0001593275-24-000112",
+      "url": "https://www.sec.gov/Archives/edgar/data/1593275/000159327524000112/hg-20240930.htm",
+      "accepted_at_utc": "2024-11-07T21:23:59.000Z",
+      "form": "10-Q",
+      "report_date": "2024-09-30",
+      "sha256": "271ab7b5309cf71494842a1ea5c5baa8a0dde8c1b80a18ed6163c857a676374b"
+    },
+    "after": {
+      "accession": "0001593275-25-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/1593275/000159327525000023/hg-20241231.htm",
+      "accepted_at_utc": "2025-02-27T21:23:46.000Z",
+      "form": "10-K",
+      "report_date": "2024-12-31",
+      "sha256": "001135676180bcad9c0fcc8adcdbea81af155caa1caecc7ef85a95426d0abbfa"
+    }
+  }
+]

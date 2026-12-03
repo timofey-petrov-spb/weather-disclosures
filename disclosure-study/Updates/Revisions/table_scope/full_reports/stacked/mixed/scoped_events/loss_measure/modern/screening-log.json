@@ -1,0 +1,444 @@
+[
+  {
+    "position": 1,
+    "issuer_roster_name": "Hartford",
+    "cik": 874766,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000874766-23-000023",
+      "10-Q": "0000874766-22-000102"
+    },
+    "disposition": "Previously scored Hartford 2022 accessions in insurer-transfer/panel/filings.json."
+  },
+  {
+    "position": 2,
+    "issuer_roster_name": "White",
+    "cik": 776867,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000776867-23-000004",
+      "10-Q": "0000776867-22-000016"
+    },
+    "disposition": "Enrolled informative noncomparable. The named Ark event impact deducts reinstatement premiums."
+  },
+  {
+    "position": 3,
+    "issuer_roster_name": "Berkshire",
+    "cik": 1067983,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000950170-23-004451",
+      "10-Q": "0000950170-22-022287"
+    },
+    "disposition": "Enrolled comparable. After October acquisition, underwriting perimeter of BH Primary and BHRG changed. GEICO is a stable named segment."
+  },
+  {
+    "position": 4,
+    "issuer_roster_name": "AIG",
+    "cik": 5272,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000005272-23-000007",
+      "10-Q": "0000005272-22-000027"
+    },
+    "disposition": "Ian absent from both primary periodic reports."
+  },
+  {
+    "position": 5,
+    "issuer_roster_name": "Assurant",
+    "cik": 1267238,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001267238-23-000007",
+      "10-Q": "0001267238-22-000040"
+    },
+    "disposition": "Interim storm figure includes reinstatement premiums and client profit sharing. Annual report describes mostly-Ian total."
+  },
+  {
+    "position": 6,
+    "issuer_roster_name": "Berkley",
+    "cik": 11544,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000011544-23-000004",
+      "10-Q": "0000011544-22-000032"
+    },
+    "disposition": "Annual primary report does not name Ian. Interim losses primarily attributed to Ian along with other causes."
+  },
+  {
+    "position": 7,
+    "issuer_roster_name": "AFG",
+    "cik": 1042046,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001042046-23-000009",
+      "10-Q": "0001042046-22-000032"
+    },
+    "disposition": "Annual figure pools events. Fourth-quarter change in reinstatements is not cumulative loss."
+  },
+  {
+    "position": 8,
+    "issuer_roster_name": "Palomar",
+    "cik": 1761312,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001558370-23-002465",
+      "10-Q": "0001558370-22-016296"
+    },
+    "disposition": "Interim accession already scored in insurer-transfer/table-study/supplemental-filings.json."
+  },
+  {
+    "position": 9,
+    "issuer_roster_name": "Argo",
+    "cik": 1091748,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001628280-23-006451",
+      "10-Q": "0001628280-22-029243"
+    },
+    "disposition": "Annual whole-company and segment figures pool Ian with Elliott and other events."
+  },
+  {
+    "position": 10,
+    "issuer_roster_name": "RLI",
+    "cik": 84246,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001558370-23-002011",
+      "10-Q": "0001558370-22-015172"
+    },
+    "disposition": "Quarterly primary does not name Ian; annual individually identifies a pre-tax figure."
+  },
+  {
+    "position": 11,
+    "issuer_roster_name": "Chubb",
+    "cik": 896159,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000896159-23-000007",
+      "10-Q": "0000896159-22-000014"
+    },
+    "disposition": "Both 2022 accessions previously scored in insurer-transfer/panel/filings.json."
+  },
+  {
+    "position": 12,
+    "issuer_roster_name": "Hamilton",
+    "cik": 1593275,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {},
+    "disposition": "No qualifying 2022 quarterly and annual original pair from this registrant."
+  },
+  {
+    "position": 13,
+    "issuer_roster_name": "Baldwin",
+    "cik": 1781755,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001781755-23-000006",
+      "10-Q": "0001781755-22-000033"
+    },
+    "disposition": "Neither primary periodic form names Ian."
+  },
+  {
+    "position": 14,
+    "issuer_roster_name": "Employers",
+    "cik": 1379041,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001379041-23-000024",
+      "10-Q": "0001379041-22-000125"
+    },
+    "disposition": "Neither primary periodic form names Ian."
+  },
+  {
+    "position": 15,
+    "issuer_roster_name": "Kemper",
+    "cik": 860748,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000860748-23-000056",
+      "10-Q": "0000860748-22-000172"
+    },
+    "disposition": "Annual amounts primarily attributable to Ian, with other storms also represented. Interim amounts include Ian."
+  },
+  {
+    "position": 16,
+    "issuer_roster_name": "Skyward",
+    "cik": 1519449,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001519449-23-000008"
+    },
+    "disposition": "No September 2022 10-Q."
+  },
+  {
+    "position": 17,
+    "issuer_roster_name": "Global",
+    "cik": 1494904,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0000950170-23-008195",
+      "10-Q": "0000950170-22-023720"
+    },
+    "disposition": "Interim names an estimate; full-year form does not name Ian."
+  },
+  {
+    "position": 18,
+    "issuer_roster_name": "Enstar",
+    "cik": 1363829,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001363829-23-000020",
+      "10-Q": "0001363829-22-000200"
+    },
+    "disposition": "Interim mentions equity/strategic investments and disclaims significant direct exposure. Annual primary does not name Ian."
+  },
+  {
+    "position": 19,
+    "issuer_roster_name": "Donegal",
+    "cik": 800457,
+    "year": 2022,
+    "event_order": [
+      "Ian"
+    ],
+    "available_originals": {
+      "10-K": "0001140361-23-010291",
+      "10-Q": "0001140361-22-040009"
+    },
+    "disposition": "Neither primary form names Ian."
+  },
+  {
+    "position": 20,
+    "issuer_roster_name": "Hartford",
+    "cik": 874766,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0000874766-25-000023",
+      "10-Q": "0000874766-24-000122"
+    },
+    "disposition": "Enrolled Helene: dated footnotes distinguish overall current-event losses from the assumed-reinsurance subset."
+  },
+  {
+    "position": 21,
+    "issuer_roster_name": "White",
+    "cik": 776867,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0000776867-25-000003",
+      "10-Q": "0000776867-24-000019"
+    },
+    "disposition": "Registrant already enrolled for 2022."
+  },
+  {
+    "position": 22,
+    "issuer_roster_name": "Berkshire",
+    "cik": 1067983,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0000950170-25-025210",
+      "10-Q": "0000950170-24-120241"
+    },
+    "disposition": "Registrant already enrolled for 2022."
+  },
+  {
+    "position": 23,
+    "issuer_roster_name": "AIG",
+    "cik": 5272,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0000005272-25-000012",
+      "10-Q": "0000005272-24-000126"
+    },
+    "disposition": "Neither primary form individually names Helene/Milton."
+  },
+  {
+    "position": 24,
+    "issuer_roster_name": "Assurant",
+    "cik": 1267238,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0001267238-25-000008",
+      "10-Q": "0001267238-24-000047"
+    },
+    "disposition": "Quarterly subsequent-event estimate for Milton is a range; annual primary does not name either storm."
+  },
+  {
+    "position": 25,
+    "issuer_roster_name": "Berkley",
+    "cik": 11544,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0000011544-25-000005",
+      "10-Q": "0000011544-24-000028"
+    },
+    "disposition": "Quarterly and annual loss amounts both pool storms."
+  },
+  {
+    "position": 26,
+    "issuer_roster_name": "AFG",
+    "cik": 1042046,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0001042046-25-000011",
+      "10-Q": "0001042046-24-000034"
+    },
+    "disposition": "Helene/Milton discussed as drivers or incremental development, without point values on matching bases."
+  },
+  {
+    "position": 27,
+    "issuer_roster_name": "Palomar",
+    "cik": 1761312,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0001437749-25-005069",
+      "10-Q": "0001437749-24-033403"
+    },
+    "disposition": "Quarterly and annual loss amounts include several storms."
+  },
+  {
+    "position": 28,
+    "issuer_roster_name": "Argo",
+    "cik": 1091748,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0001628280-25-014609",
+      "10-Q": "0001628280-24-047747"
+    },
+    "disposition": "Neither primary names either storm."
+  },
+  {
+    "position": 29,
+    "issuer_roster_name": "RLI",
+    "cik": 84246,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0001558370-25-001301",
+      "10-Q": "0001558370-24-013506"
+    },
+    "disposition": "Quarterly Milton subsequent-event range; annual pools Milton with Beryl and Helene."
+  },
+  {
+    "position": 30,
+    "issuer_roster_name": "Chubb",
+    "cik": 896159,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0000896159-25-000004",
+      "10-Q": "0000896159-24-000013"
+    },
+    "disposition": "Quarterly Helene is part of group/segment loss baskets. Annual gives named amounts. No matched Milton figure from the September report."
+  },
+  {
+    "position": 31,
+    "issuer_roster_name": "Hamilton",
+    "cik": 1593275,
+    "year": 2024,
+    "event_order": [
+      "Helene",
+      "Milton"
+    ],
+    "available_originals": {
+      "10-K": "0001593275-25-000023",
+      "10-Q": "0001593275-24-000112"
+    },
+    "disposition": "Enrolled Helene: consolidated catastrophe loss and LAE by storm, reconciled to consolidated net incurred expense in a separate note."
+  }
+]

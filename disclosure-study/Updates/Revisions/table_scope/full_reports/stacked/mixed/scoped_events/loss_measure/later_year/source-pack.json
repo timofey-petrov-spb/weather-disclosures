@@ -1,0 +1,44 @@
+[
+  {
+    "id": "TY01",
+    "issuer": "The Travelers Companies, Inc.",
+    "event": "Hurricane Ian",
+    "before": {
+      "accession": "0000086312-22-000065",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631222000065/trv-20220930.htm",
+      "accepted_at_utc": "2022-10-19T11:01:06.000Z",
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "sha256": "d7d8270b830d1052fa937e8628aa2f3fb61d329edce46713ea2cff0a75b61346"
+    },
+    "after": {
+      "accession": "0000086312-23-000011",
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631223000011/trv-20221231.htm",
+      "accepted_at_utc": "2023-02-16T11:49:14.000Z",
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "sha256": "36c92f88b7d854db2dec2a759e0870f85655e51661885b418cdac7a6d65a7f6d"
+    }
+  },
+  {
+    "id": "TY02",
+    "issuer": "Everest Re Group, Ltd.",
+    "event": "Hurricane Ian",
+    "before": {
+      "accession": "0001095073-22-000026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507322000026/re-20220930.htm",
+      "accepted_at_utc": "2022-11-03T18:10:53.000Z",
+      "form": "10-Q",
+      "report_date": "2022-09-30",
+      "sha256": "bef8ce5dc4d3cd46cd5aa970d12b523353fff11629a01b9c8ca99a9fa4f97a20"
+    },
+    "after": {
+      "accession": "0001095073-23-000007",
+      "url": "https://www.sec.gov/Archives/edgar/data/1095073/000109507323000007/re-20221231.htm",
+      "accepted_at_utc": "2023-02-24T18:00:25.000Z",
+      "form": "10-K",
+      "report_date": "2022-12-31",
+      "sha256": "97058a6f0e3c3a1e22bed1a8e10ca2e5248c35bee9e5db2e56d1a844f736bc0e"
+    }
+  }
+]

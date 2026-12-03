@@ -1,0 +1,11 @@
+{
+  "eligibility_cutoff_utc": "2026-12-03T21:08:51.185492+00:00",
+  "observed_utc": "2026-12-03T21:08:51.185868+00:00",
+  "verified_8b_available": false,
+  "required_bytes": 5027783488,
+  "required_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+  "small_model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "runtime": "llama.cpp b12969, Vulkan backend, RTX 5060 Ti, greedy decoding, 24576-token context, seed 42, 550 output tokens.",
+  "note": "The 8B comparison runs only if the complete pinned weights are available by the prespecified deadline. The small-model experiment uses separately verified local weights.",
+  "diagnostic_parts_with_data_of_300": 98
+}

@@ -1,0 +1,146 @@
+{
+  "prior_commit": "6fcc7141ffa4eea2c53769410dc8f8390f34562d",
+  "scope": "Checked tracked text for each accession dashed and compact. None of the twelve original filings has been scored in the preceding project. Six were encountered in candidate screening. Prior scored single-filing issuer appearance was also checked in filing and source-pack manifests by CIK. The six CIKs were unseen in the original paired revision tasks. Two registrants (AXIS, Hanover) had different filings in earlier single-report tasks. Source evidence and registered names determine the cohort, not membership in a current insurance group.",
+  "matches": [
+    {
+      "id": "LM01",
+      "cik": "1179755",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0000930413-08-006574",
+          "previous_screening_files": [
+            "disclosure-study/Updates/Revisions/table_scope/full_reports/stacked/unseen/screening-log.json"
+          ],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0001362310-09-003036",
+          "previous_screening_files": [
+            "disclosure-study/Updates/Revisions/table_scope/full_reports/stacked/unseen/screening-log.json"
+          ],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": []
+    },
+    {
+      "id": "LM02",
+      "cik": "1165880",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0001104659-08-068740",
+          "previous_screening_files": [
+            "disclosure-study/Updates/Revisions/table_scope/full_reports/stacked/unseen/screening-log.json"
+          ],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0001104659-09-012740",
+          "previous_screening_files": [
+            "disclosure-study/Updates/Revisions/table_scope/full_reports/stacked/unseen/screening-log.json"
+          ],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": []
+    },
+    {
+      "id": "LM03",
+      "cik": "1163348",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0000950123-08-014807",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0000950123-09-003689",
+          "previous_screening_files": [
+            "insurer-transfer/event-accounting/main-screen.json"
+          ],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": []
+    },
+    {
+      "id": "LM04",
+      "cik": "1214816",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0001193125-08-219140",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0001193125-09-036404",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": [
+        "insurer-transfer/table-study/filings.json"
+      ]
+    },
+    {
+      "id": "LM05",
+      "cik": "944695",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0001193125-05-221453",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0001193125-06-056711",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": [
+        "insurer-transfer/table-study/filings.json"
+      ]
+    },
+    {
+      "id": "LM06",
+      "cik": "850141",
+      "filings": [
+        {
+          "side": "before",
+          "accession": "0001193125-05-220904",
+          "previous_screening_files": [],
+          "previous_scored_files": []
+        },
+        {
+          "side": "after",
+          "accession": "0001193125-06-056252",
+          "previous_screening_files": [
+            "insurer-transfer/event-accounting/main-screen.json"
+          ],
+          "previous_scored_files": []
+        }
+      ],
+      "previous_issuer_hits_in_filing_manifests": []
+    }
+  ],
+  "family_notes": [
+    {
+      "event": "Endurance and Montpelier had separate SEC registrants in 2008, then merged in 2015. The transaction also connects both groups to Blue Capital, which appears in the development set.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1179755/000117975517000008/enh10-k12312016.htm"
+    },
+    {
+      "event": "Allied World later joined Fairfax, the same later group as the earlier Odyssey Re.",
+      "source": "https://www.fairfax.ca/press-releases/fairfax-financial-successfully-completes-acquisition-of-allied-world-and-closes-exchange-offer-2017-07-06/"
+    }
+  ]
+}

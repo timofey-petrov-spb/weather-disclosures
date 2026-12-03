@@ -1,0 +1,558 @@
+[
+  {
+    "id": "LM01",
+    "side": "before",
+    "cik": 1179755,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001179755.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event basket",
+        "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[2]",
+        "start": 539,
+        "stop": 593,
+        "text": "related to Hurricanes Gustav and Ike of $139.9 million"
+      },
+      {
+        "role": "basis adjustment",
+        "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[2]",
+        "start": 474,
+        "stop": 537,
+        "text": "net of reinstatement premiums and other loss sensitive accruals"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[2]",
+        "start": 234,
+        "stop": 271,
+        "text": "three months ended September 30, 2008"
+      }
+    ]
+  },
+  {
+    "id": "LM01",
+    "side": "after",
+    "cik": 1179755,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001179755.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[4]",
+        "start": 472,
+        "stop": 538,
+        "text": "related to Hurricanes Gustav and Ike during 2008 of $148.0 million"
+      },
+      {
+        "role": "basis adjustment",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[4]",
+        "start": 441,
+        "stop": 470,
+        "text": "net of reinstatement premiums"
+      },
+      {
+        "role": "scope",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[4]",
+        "start": 539,
+        "stop": 575,
+        "text": "primarily in the Reinsurance segment"
+      }
+    ]
+  },
+  {
+    "id": "LM02",
+    "side": "before",
+    "cik": 1165880,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001165880.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div/p[15]",
+        "start": 64,
+        "stop": 123,
+        "text": "$151.9 million of net losses from hurricanes Gustav and Ike"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div/p[15]",
+        "start": 33,
+        "stop": 54,
+        "text": "third quarter of 2008"
+      }
+    ]
+  },
+  {
+    "id": "LM02",
+    "side": "after",
+    "cik": 1165880,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001165880.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event basket",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[39]/div[1]/p[19]",
+        "start": 43,
+        "stop": 102,
+        "text": "$177.1 million of net losses from hurricanes Gustav and Ike"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[39]/div[1]/p[19]",
+        "start": 4,
+        "stop": 33,
+        "text": "underwriting results for 2008"
+      },
+      {
+        "role": "noncomparable alternate",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[39]/div[1]/p[19]",
+        "start": 244,
+        "stop": 349,
+        "text": "net of reinsurance, reinstatements and reductions in incentive accruals, was approximately $140.0 million"
+      }
+    ]
+  },
+  {
+    "id": "LM03",
+    "side": "before",
+    "cik": 1163348,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001163348.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+        "start": 367,
+        "stop": 380,
+        "text": "$62.0 million"
+      },
+      {
+        "role": "mapping",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+        "start": 338,
+        "stop": 411,
+        "text": "Hurricanes Ike and Gustav of $62.0 million and $9.6 million, respectively"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+        "start": 295,
+        "stop": 332,
+        "text": "net losses and loss expenses incurred"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+        "start": 73,
+        "stop": 110,
+        "text": "three months ended September 30, 2008"
+      },
+      {
+        "role": "segments",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+        "start": 495,
+        "stop": 607,
+        "text": "$49.3 million was recognized in our property segment and $22.3 million was recognized in our reinsurance segment"
+      }
+    ],
+    "display_value": "62.0",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "LM03",
+    "side": "after",
+    "cik": 1163348,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001163348.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+        "start": 451,
+        "stop": 464,
+        "text": "$99.0 million"
+      },
+      {
+        "role": "mapping",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+        "start": 404,
+        "stop": 478,
+        "text": "Hurricanes Gustav and Ike of $14.3 million and $99.0 million, respectively"
+      },
+      {
+        "role": "basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+        "start": 361,
+        "stop": 398,
+        "text": "net losses and loss expenses incurred"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+        "start": 74,
+        "stop": 102,
+        "text": "year ended December 31, 2008"
+      },
+      {
+        "role": "combined figure",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+        "start": 487,
+        "stop": 578,
+        "text": "total $113.3 million of net losses and loss expenses incurred for Hurricanes Gustav and Ike"
+      }
+    ],
+    "display_value": "99.0",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "LM04",
+    "side": "before",
+    "cik": 1214816,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001214816.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[448]",
+        "start": 574,
+        "stop": 586,
+        "text": "$355 million"
+      },
+      {
+        "role": "mapping and scope",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[448]",
+        "start": 525,
+        "stop": 586,
+        "text": "Our estimate of net losses from Hurricane Ike is $355 million"
+      },
+      {
+        "role": "segments",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[448]",
+        "start": 597,
+        "stop": 690,
+        "text": "$85 million emanates from our insurance segment and $270 million from our reinsurance segment"
+      },
+      {
+        "role": "industry alternative",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[448]",
+        "start": 414,
+        "stop": 440,
+        "text": "$13 billion to $21 billion"
+      }
+    ],
+    "display_value": "355",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "LM04",
+    "side": "after",
+    "cik": 1214816,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001214816.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[634]",
+        "start": 574,
+        "stop": 586,
+        "text": "$377 million"
+      },
+      {
+        "role": "mapping and scope",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[634]",
+        "start": 525,
+        "stop": 586,
+        "text": "Our estimate of net losses from Hurricane Ike is $377 million"
+      },
+      {
+        "role": "segments",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[634]",
+        "start": 597,
+        "stop": 690,
+        "text": "$98 million emanates from our insurance segment and $278 million from our reinsurance segment"
+      },
+      {
+        "role": "industry alternative",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[634]",
+        "start": 414,
+        "stop": 440,
+        "text": "$13 billion to $21 billion"
+      }
+    ],
+    "display_value": "377",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "LM05",
+    "side": "before",
+    "cik": 944695,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000944695.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table and narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[5]/td[4]",
+        "start": 0,
+        "stop": 5,
+        "text": "184.1"
+      },
+      {
+        "role": "measure",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[5]/td[1]",
+        "start": 0,
+        "stop": 6,
+        "text": "Losses"
+      },
+      {
+        "role": "storm header",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[4]/td[1]",
+        "start": 0,
+        "stop": 18,
+        "text": "Hurricane Katrina:"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[2]",
+        "start": 0,
+        "stop": 31,
+        "text": "Nine Months Ended September 30,"
+      },
+      {
+        "role": "current year",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[3]/td[3]",
+        "start": 0,
+        "stop": 4,
+        "text": "2005"
+      },
+      {
+        "role": "unit",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[3]",
+        "start": 1,
+        "stop": 12,
+        "text": "In millions"
+      },
+      {
+        "role": "additional adjustment expenses",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[6]",
+        "start": 0,
+        "stop": 7,
+        "text": "LAE 3.6"
+      },
+      {
+        "role": "separate fee",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[7]",
+        "start": 0,
+        "stop": 27,
+        "text": "Reinstatement premiums 27.0"
+      },
+      {
+        "role": "pretax total",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[52]/tr[9]",
+        "start": 0,
+        "stop": 29,
+        "text": "Total impact of Katrina 214.7"
+      },
+      {
+        "role": "net basis of combined total",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[350]",
+        "start": 446,
+        "stop": 552,
+        "text": "net of reinsurance and includes the cost of reinsurance reinstatement premiums and loss adjustment expense"
+      },
+      {
+        "role": "legal assessment",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[350]",
+        "start": 585,
+        "stop": 624,
+        "text": "Louisiana Citizens Fair Plan assessment"
+      }
+    ],
+    "display_value": "184.1",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "LM05",
+    "side": "after",
+    "cik": 944695,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000944695.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table and narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[5]/td[4]",
+        "start": 0,
+        "stop": 5,
+        "text": "216.8"
+      },
+      {
+        "role": "measure",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[5]/td[1]",
+        "start": 0,
+        "stop": 6,
+        "text": "Losses"
+      },
+      {
+        "role": "storm header",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[4]/td[1]",
+        "start": 0,
+        "stop": 18,
+        "text": "Hurricane Katrina:"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[2]",
+        "start": 0,
+        "stop": 31,
+        "text": "FOR THE YEARS ENDED DECEMBER 31"
+      },
+      {
+        "role": "current year",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[2]/td[3]",
+        "start": 0,
+        "stop": 4,
+        "text": "2005"
+      },
+      {
+        "role": "unit",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[3]",
+        "start": 1,
+        "stop": 12,
+        "text": "In millions"
+      },
+      {
+        "role": "additional adjustment expenses",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[6]",
+        "start": 0,
+        "stop": 7,
+        "text": "LAE 5.9"
+      },
+      {
+        "role": "separate fee",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[7]",
+        "start": 0,
+        "stop": 27,
+        "text": "Reinstatement premiums 27.0"
+      },
+      {
+        "role": "pretax total",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[42]/tr[9]",
+        "start": 0,
+        "stop": 29,
+        "text": "Total impact of Katrina 249.7"
+      },
+      {
+        "role": "net basis of combined total",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[328]",
+        "start": 386,
+        "stop": 492,
+        "text": "net of reinsurance and includes the cost of reinsurance reinstatement premiums and loss adjustment expense"
+      },
+      {
+        "role": "legal assessment",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[328]",
+        "start": 525,
+        "stop": 555,
+        "text": "Louisiana Fair Plan assessment"
+      }
+    ],
+    "display_value": "216.8",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "LM06",
+    "side": "before",
+    "cik": 850141,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000850141.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[460]",
+        "start": 457,
+        "stop": 468,
+        "text": "$13 million"
+      },
+      {
+        "role": "event and both bases",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[460]",
+        "start": 382,
+        "stop": 500,
+        "text": "Hurricane Katrina, with estimated gross losses of $70 million, represented $13 million, net of anticipated reinsurance"
+      },
+      {
+        "role": "current period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[460]",
+        "start": 352,
+        "stop": 380,
+        "text": "In the third quarter of 2005"
+      },
+      {
+        "role": "nine-month context",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[460]",
+        "start": 176,
+        "stop": 221,
+        "text": "nine months ended September 30, 2005 and 2004"
+      }
+    ],
+    "display_value": "13",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "LM06",
+    "side": "after",
+    "cik": 850141,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000850141.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[993]",
+        "start": 150,
+        "stop": 161,
+        "text": "$13 million"
+      },
+      {
+        "role": "event and both bases",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[993]",
+        "start": 75,
+        "stop": 204,
+        "text": "Hurricane Katrina, with estimated gross losses of $73 million, represented $13 million, net of anticipated reinsurance recoveries"
+      },
+      {
+        "role": "current period",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/p[993]",
+        "start": 0,
+        "stop": 35,
+        "text": "Catastrophe losses in 2005 and 2004"
+      },
+      {
+        "role": "other basis",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[25]/tr",
+        "start": 63,
+        "stop": 146,
+        "text": "Includes allocated loss adjustment expenses and reinsurance reinstatement premiums."
+      },
+      {
+        "role": "wider figure",
+        "xpath": "/html/body/document/type/sequence/filename/description/text/table[26]/tr[2]",
+        "start": 7,
+        "stop": 39,
+        "text": "$23.7 million, Hurricane Katrina"
+      }
+    ],
+    "display_value": "13",
+    "factor_to_usd": 1000000
+  }
+]

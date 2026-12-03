@@ -1,0 +1,738 @@
+{
+  "development": {
+    "laura": {
+      "previous": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "incurred_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "note_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "combined": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "with_cutoff": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      }
+    },
+    "reopened": {
+      "previous": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "incurred_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "note_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "combined": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "with_cutoff": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      }
+    },
+    "ipc_odyssey": {
+      "previous": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "incurred_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "note_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "combined": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "with_cutoff": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      }
+    },
+    "blue_james": {
+      "previous": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "incurred_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "note_only": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "combined": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      },
+      "with_cutoff": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 0,
+        "correctly_withheld": 1
+      }
+    },
+    "new_issuers": {
+      "previous": {
+        "exact": 0,
+        "wrong": 0,
+        "missed": 4,
+        "correctly_withheld": 2
+      },
+      "incurred_only": {
+        "exact": 1,
+        "wrong": 0,
+        "missed": 3,
+        "correctly_withheld": 2
+      },
+      "note_only": {
+        "exact": 1,
+        "wrong": 0,
+        "missed": 3,
+        "correctly_withheld": 2
+      },
+      "combined": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 2,
+        "correctly_withheld": 2
+      },
+      "with_cutoff": {
+        "exact": 2,
+        "wrong": 0,
+        "missed": 2,
+        "correctly_withheld": 2
+      }
+    }
+  },
+  "historical": {
+    "previous": {
+      "counts": {
+        "supported": 4,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 4,
+        "controls": 2,
+        "controls_withheld": 2,
+        "referred": 6
+      },
+      "cases": [
+        {
+          "id": "LM01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM02",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM04",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM05",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM06",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "incurred_only": {
+      "counts": {
+        "supported": 4,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 4,
+        "controls": 2,
+        "controls_withheld": 2,
+        "referred": 6
+      },
+      "cases": [
+        {
+          "id": "LM01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM02",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM04",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM05",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM06",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "note_only": {
+      "counts": {
+        "supported": 4,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 4,
+        "controls": 2,
+        "controls_withheld": 2,
+        "referred": 6
+      },
+      "cases": [
+        {
+          "id": "LM01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM02",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM04",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM05",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM06",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "combined": {
+      "counts": {
+        "supported": 4,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 4,
+        "controls": 2,
+        "controls_withheld": 2,
+        "referred": 6
+      },
+      "cases": [
+        {
+          "id": "LM01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM02",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM04",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM05",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM06",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "1p5b": {
+      "counts": {
+        "supported": 4,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 4,
+        "controls": 2,
+        "controls_withheld": 2,
+        "referred": 6
+      },
+      "cases": [
+        {
+          "id": "LM01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM02",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM04",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM05",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM06",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "rules_then_1p5b": {
+      "counts": {
+        "supported": 4,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 4,
+        "controls": 2,
+        "controls_withheld": 2,
+        "referred": 6
+      },
+      "cases": [
+        {
+          "id": "LM01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM02",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "LM03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM04",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM05",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "LM06",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    }
+  },
+  "modern": {
+    "previous": {
+      "counts": {
+        "supported": 3,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 3,
+        "controls": 1,
+        "controls_withheld": 1,
+        "referred": 4
+      },
+      "cases": [
+        {
+          "id": "MX01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "MX02",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX04",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "incurred_only": {
+      "counts": {
+        "supported": 3,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 3,
+        "controls": 1,
+        "controls_withheld": 1,
+        "referred": 4
+      },
+      "cases": [
+        {
+          "id": "MX01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "MX02",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX04",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "note_only": {
+      "counts": {
+        "supported": 3,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 3,
+        "controls": 1,
+        "controls_withheld": 1,
+        "referred": 4
+      },
+      "cases": [
+        {
+          "id": "MX01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "MX02",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX04",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "combined": {
+      "counts": {
+        "supported": 3,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 3,
+        "controls": 1,
+        "controls_withheld": 1,
+        "referred": 4
+      },
+      "cases": [
+        {
+          "id": "MX01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "MX02",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX04",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "with_cutoff": {
+      "counts": {
+        "supported": 3,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 3,
+        "controls": 1,
+        "controls_withheld": 1,
+        "referred": 4
+      },
+      "cases": [
+        {
+          "id": "MX01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "MX02",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX04",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "1p5b": {
+      "counts": {
+        "supported": 3,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 3,
+        "controls": 1,
+        "controls_withheld": 1,
+        "referred": 4
+      },
+      "cases": [
+        {
+          "id": "MX01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "MX02",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX04",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "rules_then_1p5b": {
+      "counts": {
+        "supported": 3,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 3,
+        "controls": 1,
+        "controls_withheld": 1,
+        "referred": 4
+      },
+      "cases": [
+        {
+          "id": "MX01",
+          "outcome": "controls_withheld"
+        },
+        {
+          "id": "MX02",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX03",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "MX04",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    }
+  },
+  "later_year": {
+    "previous": {
+      "counts": {
+        "supported": 2,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 2,
+        "controls": 0,
+        "controls_withheld": 0,
+        "referred": 2
+      },
+      "cases": [
+        {
+          "id": "TY01",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "TY02",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "incurred_only": {
+      "counts": {
+        "supported": 2,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 2,
+        "controls": 0,
+        "controls_withheld": 0,
+        "referred": 2
+      },
+      "cases": [
+        {
+          "id": "TY01",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "TY02",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "note_only": {
+      "counts": {
+        "supported": 2,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 2,
+        "controls": 0,
+        "controls_withheld": 0,
+        "referred": 2
+      },
+      "cases": [
+        {
+          "id": "TY01",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "TY02",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "combined": {
+      "counts": {
+        "supported": 2,
+        "issued": 0,
+        "numeric_matches": 0,
+        "full_matches": 0,
+        "wrong_releases": 0,
+        "missed_on_referral": 2,
+        "controls": 0,
+        "controls_withheld": 0,
+        "referred": 2
+      },
+      "cases": [
+        {
+          "id": "TY01",
+          "outcome": "missed_on_referral"
+        },
+        {
+          "id": "TY02",
+          "outcome": "missed_on_referral"
+        }
+      ]
+    },
+    "with_cutoff": {
+      "counts": {
+        "supported": 2,
+        "issued": 2,
+        "numeric_matches": 2,
+        "full_matches": 2,
+        "wrong_releases": 0,
+        "missed_on_referral": 0,
+        "controls": 0,
+        "controls_withheld": 0,
+        "referred": 0
+      },
+      "cases": [
+        {
+          "id": "TY01",
+          "outcome": "full_matches",
+          "matching_numbers": true
+        },
+        {
+          "id": "TY02",
+          "outcome": "full_matches",
+          "matching_numbers": true
+        }
+      ]
+    }
+  }
+}

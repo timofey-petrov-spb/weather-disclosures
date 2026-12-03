@@ -1,0 +1,423 @@
+[
+  {
+    "id": "MX01",
+    "side": "before",
+    "cik": 776867,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000776867.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event and premium adjustment",
+        "xpath": "/html/body/div[325]",
+        "start": 709,
+        "stop": 789,
+        "text": "$51 million related to Hurricane Ian on a net basis after reinstatement premiums"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[325]",
+        "start": 57,
+        "stop": 100,
+        "text": "third quarter and first nine months of 2022"
+      },
+      {
+        "role": "entity",
+        "xpath": "/html/body/div[471]",
+        "start": 0,
+        "stop": 25,
+        "text": "Ark’s GAAP combined ratio"
+      }
+    ]
+  },
+  {
+    "id": "MX01",
+    "side": "after",
+    "cik": 776867,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000776867.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event and premium adjustment",
+        "xpath": "/html/body/div[795]",
+        "start": 512,
+        "stop": 592,
+        "text": "$44 million related to Hurricane Ian on a net basis after reinstatement premiums"
+      },
+      {
+        "role": "other event",
+        "xpath": "/html/body/div[795]",
+        "start": 463,
+        "stop": 507,
+        "text": "$45 million related to events in the Ukraine"
+      },
+      {
+        "role": "entity",
+        "xpath": "/html/body/div[940]",
+        "start": 0,
+        "stop": 25,
+        "text": "Ark’s GAAP combined ratio"
+      }
+    ]
+  },
+  {
+    "id": "MX02",
+    "side": "before",
+    "cik": 1067983,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001067983.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/p[166]",
+        "start": 908,
+        "stop": 920,
+        "text": "$600 million"
+      },
+      {
+        "role": "segment",
+        "xpath": "/html/body/p[155]",
+        "start": 0,
+        "stop": 5,
+        "text": "GEICO"
+      },
+      {
+        "role": "storm and period",
+        "xpath": "/html/body/p[166]",
+        "start": 832,
+        "stop": 947,
+        "text": "Losses and loss adjustment expenses in the third quarter were approximately $600 million from Hurricane Ian in 2022"
+      },
+      {
+        "role": "consolidated accounting basis",
+        "xpath": "/html/body/div[14]/*[name()='ix:nonnumeric']/p[3]",
+        "start": 252,
+        "stop": 340,
+        "text": "Incurred and paid losses and loss adjustment expenses are net of reinsurance recoveries."
+      },
+      {
+        "role": "post-quarter change in scope",
+        "xpath": "/html/body/p[154]",
+        "start": 278,
+        "stop": 404,
+        "text": "These businesses will be incorporated into our reinsurance and primary insurance results beginning as of the acquisition date."
+      },
+      {
+        "role": "group-wide reported comparator",
+        "xpath": "/html/body/div[14]/*[name()='ix:nonnumeric']/p[3]",
+        "start": 636,
+        "stop": 664,
+        "text": "Hurricane Ian ($3.4 billion)"
+      }
+    ],
+    "display_value": "600",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "MX02",
+    "side": "after",
+    "cik": 1067983,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001067983.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/p[494]",
+        "start": 855,
+        "stop": 867,
+        "text": "$400 million"
+      },
+      {
+        "role": "segment",
+        "xpath": "/html/body/p[481]",
+        "start": 0,
+        "stop": 5,
+        "text": "GEICO"
+      },
+      {
+        "role": "storm and period",
+        "xpath": "/html/body/p[494]",
+        "start": 800,
+        "stop": 894,
+        "text": "Losses and loss adjustment expenses were approximately $400 million from Hurricane Ian in 2022"
+      },
+      {
+        "role": "consolidated accounting basis",
+        "xpath": "/html/body/div[45]/*[name()='ix:nonnumeric']/p[3]",
+        "start": 252,
+        "stop": 340,
+        "text": "Incurred and paid losses and loss adjustment expenses are net of reinsurance recoveries."
+      },
+      {
+        "role": "changed reporting perimeter",
+        "xpath": "/html/body/div[45]/*[name()='ix:nonnumeric']/p[1]",
+        "start": 620,
+        "stop": 734,
+        "text": "include Alleghany’s property and casualty claim liabilities beginning as of the October 19, 2022 acquisition date."
+      },
+      {
+        "role": "affected segments",
+        "xpath": "/html/body/p[476]",
+        "start": 429,
+        "stop": 533,
+        "text": "These businesses were included in the BH Primary and BHRG underwriting results beginning as of that date"
+      },
+      {
+        "role": "group-wide reported comparator",
+        "xpath": "/html/body/div[45]/*[name()='ix:nonnumeric']/p[3]",
+        "start": 501,
+        "stop": 532,
+        "text": "$2.5 billion from Hurricane Ian"
+      }
+    ],
+    "display_value": "400",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "MX03",
+    "side": "before",
+    "cik": 874766,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000874766.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table footnote",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[370]",
+        "start": 100,
+        "stop": 104,
+        "text": "$104"
+      },
+      {
+        "role": "storm and net basis",
+        "xpath": "/html/body/div[370]",
+        "start": 68,
+        "stop": 124,
+        "text": "losses from Hurricane Helene of $104, net of reinsurance"
+      },
+      {
+        "role": "scope",
+        "xpath": "/html/body/div[370]",
+        "start": 131,
+        "stop": 190,
+        "text": "$8 of the losses in the global assumed reinsurance business"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[370]",
+        "start": 11,
+        "stop": 57,
+        "text": "three and nine months ended September 30, 2024"
+      },
+      {
+        "role": "table definition",
+        "xpath": "/html/body/div[369]/table/tr[2]",
+        "start": 0,
+        "stop": 60,
+        "text": "Current Accident Year Catastrophe Losses, Net of Reinsurance"
+      },
+      {
+        "role": "scale",
+        "xpath": "/html/body/div[272]/div[1]/div[1]",
+        "start": 1,
+        "stop": 27,
+        "text": "Dollar amounts in millions"
+      }
+    ],
+    "display_value": "104",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "MX03",
+    "side": "after",
+    "cik": 874766,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0000874766.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "table footnote",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[371]",
+        "start": 44,
+        "stop": 48,
+        "text": "$121"
+      },
+      {
+        "role": "storm and net basis",
+        "xpath": "/html/body/div[371]",
+        "start": 12,
+        "stop": 68,
+        "text": "losses from Hurricane Helene of $121, net of reinsurance"
+      },
+      {
+        "role": "scope",
+        "xpath": "/html/body/div[371]",
+        "start": 80,
+        "stop": 146,
+        "text": "$20 of hurricane losses in the global assumed reinsurance business"
+      },
+      {
+        "role": "table definition and period",
+        "xpath": "/html/body/div[370]/table/tr[2]",
+        "start": 0,
+        "stop": 97,
+        "text": "Current Accident Year Catastrophe Losses for the Year Ended December 31, 2024, Net of Reinsurance"
+      },
+      {
+        "role": "scale",
+        "xpath": "/html/body/div[258]/div[1]/div[2]",
+        "start": 1,
+        "stop": 27,
+        "text": "Dollar amounts in millions"
+      }
+    ],
+    "display_value": "121",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "MX04",
+    "side": "before",
+    "cik": 1593275,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001593275.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative, operating table and reserve note",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[633]",
+        "start": 264,
+        "stop": 277,
+        "text": "$33.9 million"
+      },
+      {
+        "role": "attribution",
+        "xpath": "/html/body/div[633]",
+        "start": 246,
+        "stop": 278,
+        "text": "Hurricane Helene ($33.9 million)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[633]",
+        "start": 106,
+        "stop": 142,
+        "text": "nine months ended September 30, 2024"
+      },
+      {
+        "role": "scope",
+        "xpath": "/html/body/div[618]",
+        "start": 45,
+        "stop": 79,
+        "text": "consolidated results of operations"
+      },
+      {
+        "role": "operating total",
+        "xpath": "/html/body/div[627]/table",
+        "start": 351,
+        "stop": 358,
+        "text": "720,478"
+      },
+      {
+        "role": "net basis",
+        "xpath": "/html/body/*[name()='ix:continuation'][15]/*[name()='ix:nonnumeric']/div[3]/table/tr[9]",
+        "start": 0,
+        "stop": 48,
+        "text": "Net losses and loss adjustment expenses incurred"
+      },
+      {
+        "role": "net total in thousands",
+        "xpath": "/html/body/*[name()='ix:continuation'][15]/*[name()='ix:nonnumeric']/div[3]/table/tr[12]",
+        "start": 0,
+        "stop": 21,
+        "text": "Total incurred720,478"
+      },
+      {
+        "role": "separate reserve",
+        "xpath": "/html/body/*[name()='ix:continuation'][16]/div[12]",
+        "start": 422,
+        "stop": 494,
+        "text": "net recorded reserves relating to Hurricane Helene totaled $33.9 million"
+      }
+    ],
+    "display_value": "33.9",
+    "factor_to_usd": 1000000
+  },
+  {
+    "id": "MX04",
+    "side": "after",
+    "cik": 1593275,
+    "sec_submissions": "https://data.sec.gov/submissions/CIK0001593275.json",
+    "format": "primary EDGAR HTML",
+    "source_type": "narrative, operating table and reserve/reinsurance notes",
+    "support": [
+      {
+        "role": "event value",
+        "xpath": "/html/body/div[2112]",
+        "start": 266,
+        "stop": 279,
+        "text": "$52.6 million"
+      },
+      {
+        "role": "attribution",
+        "xpath": "/html/body/div[2112]",
+        "start": 248,
+        "stop": 280,
+        "text": "Hurricane Helene ($52.6 million)"
+      },
+      {
+        "role": "period",
+        "xpath": "/html/body/div[2112]",
+        "start": 204,
+        "stop": 232,
+        "text": "year ended December 31, 2024"
+      },
+      {
+        "role": "scope",
+        "xpath": "/html/body/div[2096]",
+        "start": 45,
+        "stop": 79,
+        "text": "consolidated results of operations"
+      },
+      {
+        "role": "operating total",
+        "xpath": "/html/body/div[2104]/table",
+        "start": 327,
+        "stop": 336,
+        "text": "1,010,173"
+      },
+      {
+        "role": "net basis",
+        "xpath": "/html/body/*[name()='ix:continuation'][23]/*[name()='ix:nonnumeric']/div[2]/table/tr[8]",
+        "start": 0,
+        "stop": 48,
+        "text": "Net losses and loss adjustment expenses incurred"
+      },
+      {
+        "role": "net total in thousands",
+        "xpath": "/html/body/*[name()='ix:continuation'][23]/*[name()='ix:nonnumeric']/div[2]/table/tr[11]",
+        "start": 0,
+        "stop": 23,
+        "text": "Total incurred1,010,173"
+      },
+      {
+        "role": "ceded amount",
+        "xpath": "/html/body/*[name()='ix:continuation'][20]/*[name()='ix:nonnumeric']/div[7]/table/tr[6]",
+        "start": 0,
+        "stop": 50,
+        "text": "Losses and loss adjustment expenses ceded(279,958)"
+      },
+      {
+        "role": "gross-to-net corroboration",
+        "xpath": "/html/body/*[name()='ix:continuation'][20]/*[name()='ix:nonnumeric']/div[7]/table/tr[7]",
+        "start": 0,
+        "stop": 13,
+        "text": "Net$1,010,173"
+      }
+    ],
+    "display_value": "52.6",
+    "factor_to_usd": 1000000
+  }
+]

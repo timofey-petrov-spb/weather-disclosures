@@ -1,0 +1,13 @@
+{
+  "sealed_utc": "2026-12-03T21:13:12.191409+00:00",
+  "primary_freeze_commit": "41ecfc3",
+  "final_freeze_commit": "b8541cc",
+  "scope": "All original primary, final extension and available secondary financial observations sealed on the unlabeled cohort before reference release.",
+  "sha256": {
+    "source-pack.json": "8f3b51572c2ba40227cd9a42df810ee11e365ae8616ec14be291b73135e90ecb",
+    "predictions.json": "95f240238a6abd16c88cac7ae08a4a20449fddbce94d048e2f2432025e208e4f",
+    "cutoff.json": "eb1bb69a9de32446842fca1c9eb08aa61aee5313050f04ffc07ed5bf6ec2a9d7",
+    "packets.json": "84c843350ce23db1e9d64ad32df3429d370002806c1da4cc67cebbbf41476e12",
+    "1p5b.json": "1084efe53896a8d6817a9eebbfb90909c5016ee0999d86b842855a8d3c8349ed"
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "LM01",
+    "side": "before",
+    "accession": "0000930413-08-006574",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 13
+  },
+  {
+    "id": "LM01",
+    "side": "after",
+    "accession": "0001362310-09-003036",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 6
+  },
+  {
+    "id": "LM02",
+    "side": "before",
+    "accession": "0001104659-08-068740",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 0
+  },
+  {
+    "id": "LM02",
+    "side": "after",
+    "accession": "0001104659-09-012740",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 0
+  },
+  {
+    "id": "LM03",
+    "side": "before",
+    "accession": "0000950123-08-014807",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 1,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 32
+  },
+  {
+    "id": "LM03",
+    "side": "after",
+    "accession": "0000950123-09-003689",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 36
+  },
+  {
+    "id": "LM04",
+    "side": "before",
+    "accession": "0001193125-08-219140",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 0
+  },
+  {
+    "id": "LM04",
+    "side": "after",
+    "accession": "0001193125-09-036404",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 7
+  },
+  {
+    "id": "LM05",
+    "side": "before",
+    "accession": "0001193125-05-221453",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 4,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 0
+  },
+  {
+    "id": "LM05",
+    "side": "after",
+    "accession": "0001193125-06-056711",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 2,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 0
+  },
+  {
+    "id": "LM06",
+    "side": "before",
+    "accession": "0001193125-05-220904",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 0,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 0
+  },
+  {
+    "id": "LM06",
+    "side": "after",
+    "accession": "0001193125-06-056252",
+    "note_result": "no inline numeric XBRL facts",
+    "visible_leaf_tables_naming_event": 1,
+    "incurred_column_candidates": 0,
+    "net_note_candidates": 0,
+    "all_channel_candidates": 0,
+    "offered_model_amounts": 0
+  }
+]

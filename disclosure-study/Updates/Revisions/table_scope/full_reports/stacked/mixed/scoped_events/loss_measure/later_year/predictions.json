@@ -1,0 +1,219 @@
+{
+  "filings": {
+    "TY01": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [
+          {
+            "event": "Hurricane Ian",
+            "footprint": "event in 2022",
+            "measure": "incurred losses; pre-tax; excluding 2022, 2021 and 2020 underlying property aggregate catastrophe excess-of-loss treaties",
+            "basis": "net",
+            "entity_scope": "consolidated",
+            "period_start": "2022-01-01",
+            "period_end": "2022-12-31",
+            "usd": 227000000,
+            "evidence": {
+              "basis": {
+                "xpath": "/html/body/div[1053]/table/tr[3]/td[1]",
+                "text": "net of reinsurance"
+              },
+              "reinsurance_note": {
+                "xpath": "/html/body/div[1055]",
+                "text": "(1) Amounts are reported pre-tax and net of recoveries under all applicable reinsurance treaties, except for the Company's 2022, 2021 and 2020 Underlying Property Aggregate Catastrophe Excess-of-Loss Treaties"
+              },
+              "event_row": {
+                "xpath": "/html/body/div[1053]/table/tr[49]/td[1]",
+                "text": "61 \u2014 Hurricane Ian"
+              },
+              "measure": {
+                "xpath": "/html/body/div[1053]/table/tr[2]/td[3]",
+                "text": "Losses Incurred / Unfavorable (Favorable) Prior Year Reserve Development for the Year Ended December 31,"
+              },
+              "scope": {
+                "xpath": "/html/body/div[1052]",
+                "text": "The following table presents the amount of losses recorded by the Company for significant catastrophes that occurred in 2022, 2021 and 2020, the amount of net unfavorable (favorable) prior year reserve development recognized in 2022 and 2021 for catastrophes that occurred in 2021 and 2020, and the estimate of ultimate losses for those catastrophes at December 31, 2022, 2021 and 2020."
+              },
+              "accident_year": {
+                "xpath": "/html/body/div[1053]/table/tr[44]/td[1]",
+                "text": "2022"
+              },
+              "period": {
+                "xpath": "/html/body/div[1053]/table/tr[2]/td[3]",
+                "text": "Year Ended December 31"
+              },
+              "year": {
+                "xpath": "/html/body/div[1053]/table/tr[3]/td[3]",
+                "text": "2022"
+              },
+              "unit": {
+                "xpath": "/html/body/div[1053]/table/tr[3]/td[1]",
+                "text": "(in millions, pre-tax and net of reinsurance)(1)"
+              },
+              "currency": {
+                "xpath": "/html/body/div[1]/ix:header/ix:resources/xbrli:unit[1]",
+                "text": "iso4217:USD"
+              },
+              "reporting_assets": {
+                "xpath": "/html/body/div[2267]/table/tr[21]/td[4]/span[1]/ix:nonfraction",
+                "text": "115,717"
+              },
+              "amount": {
+                "xpath": "/html/body/div[1053]/table/tr[49]/td[3]",
+                "text": "227"
+              }
+            }
+          }
+        ],
+        "net_note": []
+      }
+    },
+    "TY02": {
+      "before": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      },
+      "after": {
+        "prior": [],
+        "columns": [],
+        "text": [],
+        "period_table": [],
+        "event_prose": [],
+        "incurred_column": [],
+        "net_note": []
+      }
+    }
+  },
+  "decisions": {
+    "previous": [
+      {
+        "id": "TY01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "TY02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ],
+    "incurred_only": [
+      {
+        "id": "TY01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 1,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "TY02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ],
+    "note_only": [
+      {
+        "id": "TY01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "TY02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ],
+    "combined": [
+      {
+        "id": "TY01",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 1,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      },
+      {
+        "id": "TY02",
+        "status": "review",
+        "basis": null,
+        "before_usd": null,
+        "after_usd": null,
+        "delta_usd": null,
+        "before": null,
+        "after": null,
+        "before_candidates": 0,
+        "after_candidates": 0,
+        "reason": "no_matching_loss_measure_in_current_reporting_periods"
+      }
+    ]
+  }
+}

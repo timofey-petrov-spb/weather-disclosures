@@ -1,0 +1,8 @@
+{
+  "sealed_utc": "2026-12-03T21:11:40.789494+00:00",
+  "freeze_commit": "b8541cc",
+  "scope": "Development replay of the fixed 2022 time test after the two additional repairs. References were already known.",
+  "sha256": {
+    "cutoff.json": "cedf94e32c096bc6b2d3a27462c241fade9a0c44c5ded6f0cb67daeafc2fe20e"
+  }
+}

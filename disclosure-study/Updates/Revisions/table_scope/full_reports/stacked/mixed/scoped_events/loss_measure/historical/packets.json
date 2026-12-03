@@ -1,0 +1,1840 @@
+[
+  {
+    "id": "LM01",
+    "event": "Hurricane Ike",
+    "issuer": "Endurance Specialty Holdings Ltd.",
+    "before": {
+      "accession": "0000930413-08-006574",
+      "url": "https://www.sec.gov/Archives/edgar/data/1179755/000093041308006574/c55545_10q.htm",
+      "accepted_at_utc": "2008-11-10T20:25:26.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "11d233f74314e37b3380fdb531c3e6a9405a9d885597846ebbeee31912d752da",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[42]/page/p[7]",
+          "body": "Gross premiums written in the three months ended September 30, 2008 were $624.1 million, an increase of $200.9 million, or 47.5%, compared to the same period in 2007. The increase was driven by $192.9 million of additional premiums written in the Insurance segment in the current quarter compared to the same period of 2007. The additional premiums in the Insurance segment were recorded in the agriculture line, as a result of the acquisition of ARMtech at the end of 2007. Gross premiums written in the Reinsurance segment included $21.4 million of reinstatement premiums related to Hurricanes Gustav and Ike. Excluding reinstatement premiums, gross premiums written declined in the Reinsurance segment due to increased risk retentions by clients, rate reductions and non-renewals of business which failed to meet the Company\u0092s underwriting standards.",
+          "context": [
+            "Premiums",
+            "Ceded premiums written increased in the third quarter of 2008 compared to the same period in 2007 as a result of ceded premiums related to the Insurance segment\u0092s agriculture line. The majority of premiums ceded by the Insurance segment\u0092s agriculture line were to the U.S. government through a federally sponsored crop reinsurance program. The Company\u0092s net premiums written increased in"
+          ],
+          "choices": [
+            {
+              "text": "$624.1 million",
+              "usd": 624100000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[42]/page/p[7]",
+              "offset_in_excerpt": 73,
+              "headers": [],
+              "id": "1.1"
+            },
+            {
+              "text": "$200.9 million",
+              "usd": 200900000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[42]/page/p[7]",
+              "offset_in_excerpt": 104,
+              "headers": [],
+              "id": "1.2"
+            },
+            {
+              "text": "$192.9 million",
+              "usd": 192900000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[42]/page/p[7]",
+              "offset_in_excerpt": 194,
+              "headers": [],
+              "id": "1.3"
+            },
+            {
+              "text": "$21.4 million",
+              "usd": 21400000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[42]/page/p[7]",
+              "offset_in_excerpt": 534,
+              "headers": [],
+              "id": "1.4"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[2]",
+          "body": "The Company\u0092s reported net losses and loss expenses are characterized by various factors and are significantly impacted by the occurrence or absence of catastrophic events and subsequent loss emergence related to such events. For the three months ended September 30, 2008, Hurricanes Gustav and Ike adversely affected the Company\u0092s net loss ratio primarily in the Reinsurance segment\u0092s catastrophe line of business. The Company recorded in the third quarter of 2008 losses, net of reinstatement premiums and other loss sensitive accruals, related to Hurricanes Gustav and Ike of $139.9 million. The net losses from Hurricanes Gustav and Ike added 28.9 percentage points to the Company\u0092s net loss ratio for the third quarter of 2008. During the three months ended September 30, 2007, the Company\u0092s net loss ratio benefited from the absence of significant catastrophe and attritional loss activity.",
+          "context": [
+            "Net Losses and Loss Expenses",
+            "Favorable prior year loss reserve development was $18.4 million for the third quarter of 2008 as compared to $37.5 million during the same period in 2007. In the third quarter of 2008, prior year loss reserves emerged favorably primarily in the short and long tail Insurance lines and the other lines of the Reinsurance segment. In the third quarter of 2007, prior year loss reserve development was recorded primarily in the short and long "
+          ],
+          "choices": [
+            {
+              "text": "$139.9 million",
+              "usd": 139900000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[2]",
+              "offset_in_excerpt": 579,
+              "headers": [],
+              "id": "2.1"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[10]",
+          "body": "The Company incurred a net loss of $99.4 million in the three months ended September 30, 2008, compared to net income of $131.4 million in the same period of 2007. The decrease in net income for the current period compared to 2007 was primarily due to an increase in losses and loss expenses recorded due to Hurricanes Gustav and Ike, a decline in net investment income from mark to market reductions in the value of the Company\u0092s alternative investments and high yield loan funds and increased realized losses on investments.",
+          "context": [
+            "Net (Loss) Income",
+            "29"
+          ],
+          "choices": [
+            {
+              "text": "$99.4 million",
+              "usd": 99400000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[10]",
+              "offset_in_excerpt": 35,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$131.4 million",
+              "usd": 131400000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[45]/page/p[10]",
+              "offset_in_excerpt": 121,
+              "headers": [],
+              "id": "3.2"
+            }
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[48]/page/p[8]",
+          "body": "The Company\u0092s reported net losses and loss expenses are characterized by various factors and are significantly impacted by the occurrence or absence of catastrophic events and subsequent loss emergence related to such events. For the nine months ended September 30, 2008, losses from Hurricanes Gustav and Ike adversely impacted the Company\u0092s net loss ratio primarily in the",
+          "context": [
+            "Net Losses and Loss Expenses",
+            "32"
+          ],
+          "choices": []
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[49]/page/p[1]",
+          "body": "Reinsurance segment\u0092s catastrophe line of business. The Company recorded losses, net of reinstatement premiums and other loss sensitive accruals, related to Hurricanes Gustav and Ike during the third quarter of 2008 of $139.9 million. The net losses from Hurricanes Gustav and Ike added 11.1 percentage points to the Company\u0092s net loss ratio for the first nine months of 2008. In addition for the nine months ended September 30, 2008, severe weather and worse than expected growing conditions for major crops in the U.S impacted the agriculture line of the Insurance segment. For the nine months ended September 30, 2007, the Company\u0092s net loss ratio was adversely impacted by net losses related to European Windstorm Kyrill, which added 3.3 percentage points to the Company\u0092s net loss ratio.",
+          "context": [
+            "",
+            "Favorable prior year loss reserve development was $115.6 million for the first nine months of 2008 as compared to $121.0 million for the same period in 2007. For the nine months ended September 30, 2008, prior year reserves emerged favorably due to lower than expected reported claims in both short and long tail lines of the Insurance segment and the short tail and other lines within the Reinsurance segment. Favorable loss development fo"
+          ],
+          "choices": [
+            {
+              "text": "$139.9 million",
+              "usd": 139900000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[49]/page/p[1]",
+              "offset_in_excerpt": 219,
+              "headers": [],
+              "id": "5.1"
+            }
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[49]/page/p[9]",
+          "body": "The Company produced net income of $81.8 million in the nine months ended September 30, 2008, compared to net income of $368.6 million in the same period of 2007. The decrease in net income for the current period compared to 2007 was primarily due to an increase in losses and loss expenses recorded due to Hurricanes Gustav and Ike, a decline in net investment income from mark to market reductions in the value of the Company\u0092s alternative investments and high yield loan funds and increased realized losses from investments.",
+          "context": [
+            "Net Income",
+            "Reserve for losses and loss expenses"
+          ],
+          "choices": [
+            {
+              "text": "$81.8 million",
+              "usd": 81800000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[49]/page/p[9]",
+              "offset_in_excerpt": 35,
+              "headers": [],
+              "id": "6.1"
+            },
+            {
+              "text": "$368.6 million",
+              "usd": 368600000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[49]/page/p[9]",
+              "offset_in_excerpt": 120,
+              "headers": [],
+              "id": "6.2"
+            }
+          ]
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[58]/page/p[1]",
+          "body": "relation to Hurricanes Gustav and Ike. For the nine months ended September 30, 2008, agriculture premiums declined due to expected attrition stemming from the Company\u0092s acquisition of ARMtech within the Insurance segment in December of 2007 and non-renewal of contracts that no longer met the Company\u0092s pricing and underwriting requirements. Declines in the Company\u0092s other reinsurance business lines resulted from increases in client retentions, rate reductions and non-renewal of contracts that no longer met the Company\u0092s underwriting standards.",
+          "context": [
+            "",
+            "Net premiums earned by the Company in the Reinsurance segment for the three and nine months ended September 30, 2008 decreased compared to the same periods in 2007, due to the decrease in total premiums written in this business segment in more recent periods. For the nine months ended September 30, 2008, the rate of decrease in net premiums earned was less than the decline in premiums written due to the continued earning of premiums wri"
+          ],
+          "choices": []
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/text/p[58]/page/p[3]",
+          "body": "Losses and Loss Expenses. The net loss ratios in the Company\u0092s Reinsurance segment for the three and nine months ended September 30, 2008 increased compared to the same periods in 2007 as a result of losses recorded in relation to Hurricanes Gustav and Ike. In the third quarter, the Company recorded combined losses, net of reinstatement premiums and other loss sensitive accruals, of $139.9 million due to Hurricanes Gustav and Ike which added 62.5 percentage points to the net loss ratio. For the nine months ended September 30, 2008, Hurricanes Gustav and Ike contributed 23.1 percentage points to the net loss ratio. The nine months ended September 30, 2007 included losses due to Windstorm Kyrill that added 3.2 percentage points to the net loss ratio. In addition, the Company recorded $1.8 million of unfavorable prior year loss reserve development in the third quarter of 2008 and $66.7 million of favorable prior year loss reserve development in the nine months ended September 30, 2008. Fo",
+          "context": [
+            "in the Reinsurance segment for the three and nine months ended September 30, 2008 decreased compared to the same periods in 2007, due to the decrease in total premiums written in this business segment in more recent periods. For the nine months ended September 30, 2008, the rate of decrease in net premiums earned was less than the decline in premiums written due to the continued earning of premiums written by the Company in prior years.",
+            "Acquisition Expenses. The Reinsurance segment\u0092s acquisition expense ratio decreased for the three months ended September 30, 2008 as compared to the same period in 2007. The decline in the third quarter 2008 acquisition expense ratio compared to third quarter 2007 was generally due to reduced brokerage costs on reinstatement premiums recorded. The increase in the acquisition expense ratio for the nine months ended September 30, 2008 was"
+          ],
+          "choices": [
+            {
+              "text": "$139.9 million",
+              "usd": 139900000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[58]/page/p[3]",
+              "offset_in_excerpt": 386,
+              "headers": [],
+              "id": "8.1"
+            },
+            {
+              "text": "$1.8 million",
+              "usd": 1800000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[58]/page/p[3]",
+              "offset_in_excerpt": 793,
+              "headers": [],
+              "id": "8.2"
+            },
+            {
+              "text": "$66.7 million",
+              "usd": 66700000,
+              "xpath": "/html/body/document/type/sequence/filename/text/p[58]/page/p[3]",
+              "offset_in_excerpt": 890,
+              "headers": [],
+              "id": "8.3"
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "accession": "0001362310-09-003036",
+      "url": "https://www.sec.gov/Archives/edgar/data/1179755/000136231009003036/c81795e10vk.htm",
+      "accepted_at_utc": "2009-03-02T21:25:13.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "24be20f902b658ca0ce31716900ab0d8d7566722727cd8b41897a4863007336f",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[4]",
+          "body": "The Company\u0092s reported net losses and loss expenses are characterized by various factors and are significantly impacted by the occurrence or absence of catastrophic events and subsequent loss emergence related to such events. For 2008, the Company\u0092s net loss ratio was adversely impacted by losses from Hurricanes Gustav and Ike compared to 2007 and 2006, which benefited from the absence of major catastrophes. The Company recorded losses, net of reinstatement premiums, related to Hurricanes Gustav and Ike during 2008 of $148.0 million primarily in the Reinsurance segment. Losses from Hurricanes Gustav and Ike added 8.9 percentage points to the Company\u0092s net loss ratio for 2008. In addition, decreased commodity prices for certain agriculture products, severe weather and worse than expected growing conditions for major crops in the U.S. adversely impacted the agriculture line of the Insurance segment.",
+          "context": [
+            "Net Losses and Loss Expenses",
+            "Partially offsetting the adverse impact of the hurricanes in 2008 was loss emergence related to prior accident years that was lower than expected, resulting in the reserves held by the Company for those accident years being moderately redundant. During 2008, 2007 and 2006, the Company\u0092s previously estimated ultimate losses for prior accident years were reduced by $156.5 million, $159.4 million and $57.7 million, respectively. The overal"
+          ],
+          "choices": [
+            {
+              "text": "$148.0 million",
+              "usd": 148000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[4]",
+              "offset_in_excerpt": 524,
+              "headers": [],
+              "id": "1.1"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[12]",
+          "body": "The Company produced net income of $98.6 million in 2008 compared to $521.1 million in 2007 and $498.1 million in 2006. The decrease in net income for 2008 compared to 2007 and 2006 was primarily due to losses and loss expenses recorded for Hurricanes Gustav and Ike, a decline in net investment income from mark to market reductions in the value of the Company\u0092s alternative investments and high yield loan funds, increased realized losses from investments and higher foreign exchange losses.",
+          "context": [
+            "Net Income",
+            "Underwriting Results by Business Segment"
+          ],
+          "choices": [
+            {
+              "text": "$98.6 million",
+              "usd": 98600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[12]",
+              "offset_in_excerpt": 35,
+              "headers": [],
+              "id": "2.1"
+            },
+            {
+              "text": "$521.1 million",
+              "usd": 521100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[12]",
+              "offset_in_excerpt": 69,
+              "headers": [],
+              "id": "2.2"
+            },
+            {
+              "text": "$498.1 million",
+              "usd": 498100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[75]/div[12]",
+              "offset_in_excerpt": 96,
+              "headers": [],
+              "id": "2.3"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[79]/div[3]",
+          "body": "Net losses and Loss Expenses. The net loss ratio in the Company\u0092s Reinsurance segment for 2008 increased as a result of losses recorded in relation to Hurricanes Gustav and Ike as compared to the low level of catastrophic loss activity, in particular outside of Europe, in 2007 and 2006. In 2008, the Company recorded combined losses, net of reinstatement premiums, of approximately $148 million due to Hurricanes Gustav and Ike, which added 18.9 percentage points to the net loss ratio as compared to 2007, which was impacted by $33.9 million of net losses or 3.2 net loss ratio points due to European Windstorm Kyrill.",
+          "context": [
+            "Net premiums earned by the Company in 2008 in the Reinsurance segment decreased compared to 2007 and 2006 due to the lower levels of total premiums written.",
+            "In each year, the Company experienced favorable loss reserve development from prior years in its Reinsurance segment, with the majority of the current year favorable loss reserve development emanating from this segment\u0092s short tail catastrophe, other tail agriculture and long tail casualty lines. During 2008, 2007 and 2006, the Company\u0092s previously estimated ultimate losses for the Reinsurance segment for prior accident years were reduc"
+          ],
+          "choices": [
+            {
+              "text": "$148 million",
+              "usd": 148000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[79]/div[3]",
+              "offset_in_excerpt": 383,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$33.9 million",
+              "usd": 33900000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[79]/div[3]",
+              "offset_in_excerpt": 530,
+              "headers": [],
+              "id": "3.2"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "LM02",
+    "event": "Hurricane Ike",
+    "issuer": "Montpelier Re Holdings Ltd.",
+    "before": {
+      "accession": "0001104659-08-068740",
+      "url": "https://www.sec.gov/Archives/edgar/data/1165880/000110465908068740/a08-25806_110q.htm",
+      "accepted_at_utc": "2008-11-06T22:31:12.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "33a03dcafa8d002eac21c575518e5f6c6d4bc989abab3b6facced0e989732846",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div/p[25]",
+          "body": "It is currently unclear as to whether hurricane Ike will represent a Class B, Group I event or Group II event (as defined below). Holders of the Class B notes suffer a loss of principal and interest if both a Group I (U.S. hurricane generating modeled losses of $10 billion or more or a U.S. earthquake generating modeled losses of $5 billion or more) and a Group II event (U.S. hurricane generating modeled losses of $20 billion or more or a U.S. earthquake generating modeled losses of $10 billion or more) occur within the risk period ending December 31, 2008.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div/p[15]",
+          "body": "Our underwriting results for the third quarter of 2008 included $151.9 million of net losses from hurricanes Gustav and Ike, partially offset by $23.1 million of prior year favorable loss development. Our underwriting results for the third quarter of 2007 included a net loss of $11.4 million relating to July U.K. floods, partially offset by $4.6 million of prior year favorable loss development.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[47]/div[2]/p[9]",
+          "body": "Reinstatement premiums included in gross premiums written were $7.9 million and $3.7 million during the three months ended September 30, 2008 and 2007, respectively, and $7.2 million and $7.4 million during the nine months ended September 30, 2008 and 2007, respectively. The reinstatement premiums recognized during the 2008 periods related primarily to hurricane Ike. The reinstatement premiums recognized during the first nine months of 2007 related primarily to European windstorm Kyrill and U.K. floods.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[3]/p[4]",
+          "body": "Net loss and LAE relating to current year losses were $168.1 million and $41.3 million for the three months ended September 30, 2008 and 2007, respectively. The sizable increase from 2007 to 2008 is primarily the result of hurricanes Ike and Gustav, which generated $143.7 million of net losses within the Montpelier Bermuda segment in the third quarter of 2008. During the third quarter of 2007, we incurred a net loss of $11.4 million relating to the July U.K. floods.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[49]/div[3]/p[2]",
+          "body": "As of September 30, 2008 and December 31, 2007, Montpelier Bermuda\u0092s gross IBNR reserves represented 60% and 53% of its total gross reserves, respectively. The increase in gross IBNR reserves (as a percentage of total gross reserves) experienced from period to period is largely the result of significant losses recorded during the third quarter of 2008 associated with hurricane Ike, the predominance of which were IBNR losses at September 30, 2008.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[53]/div[2]/p[1]",
+          "body": "Net loss and LAE relating to current year losses totaled $15.6 million and $0.4 million for the three months ended September 30, 2008 and 2007. The net loss and LAE incurred in the 2008 period includes $8.2 million of net losses relating to hurricanes Gustav and Ike, partially offset by $1.2 million of favorable loss development relating to prior year losses. Of the total current year net loss and LAE recorded during the three months ended September 30, 2008, $11.2 million related to business underwritten by our U.S.-based underwriters and $4.4 million related to business underwritten by our U.K.-based underwriters.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[53]/div[2]/p[3]",
+          "body": "Net loss and LAE relating to current year losses were $29.7 million for the nine months ended September 30, 2008. The net loss and LAE incurred in this period includes $8.2 million of net losses relating to hurricanes Gustav and Ike, partially offset by $1.3 million of favorable loss development relating to prior year losses. Of the total current year loss and LAE recorded during the nine months ended September 30, 2008, $17.6 million related to business underwritten by our U.S. underwriters and $12.1 million related to business underwritten by our U.K. underwriters.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        }
+      ]
+    },
+    "after": {
+      "accession": "0001104659-09-012740",
+      "url": "https://www.sec.gov/Archives/edgar/data/1165880/000110465909012740/a09-1705_110k.htm",
+      "accepted_at_utc": "2009-02-27T14:10:08.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "b044606014cba5a4c9013b0015cb01de3640a89781b4e52d7a98f57031eb49a3",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[38]/div[3]/p[7]",
+          "body": "(d) During 2008, we incurred substantial catastrophe losses associated with hurricane Ike. During 2005, we incurred substantial catastrophe losses associated with hurricanes Katrina, Wilma and Rita.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[39]/div[1]/p[17]",
+          "body": "We ended 2008 with a fully converted tangible book value per share of $15.88, a decrease of 9.2% for the year inclusive of dividends. The decrease in fully converted tangible book value per share experienced during 2008 was largely the result of catastrophe losses from hurricanes Gustav and Ike and realized and unrealized losses associated with our investment portfolio. Our comprehensive loss for 2008 was $150.9 million and our GAAP combined ratio was 91.0%.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[39]/div[1]/p[19]",
+          "body": "Our underwriting results for 2008 included $177.1 million of net losses from hurricanes Gustav and Ike, partially offset by $104.1 million of prior year favorable loss development. The Company\u0092s financial impact from hurricanes Gustav and Ike, net of reinsurance, reinstatements and reductions in incentive accruals, was approximately $140.0 million. Our investment results for 2008 included $244.9 million of net realized and unrealized investment losses which were comprised of $82.4 million in net losses from fixed maturities, $103.5 million in net losses from equity securities and $59.0 million in net losses from other investments.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[45]/div[2]/p[1]",
+          "body": "\u00b7 Property Catastrophe premiums written during 2008 decreased by 9% over 2007, reflecting softening prices in the property catastrophe market as a whole experienced throughout most of 2008. This deterioration in pricing had the dual effect of: (i) reducing the premium written on many contract renewals, and (ii) causing Montpelier Bermuda not to renew other contracts. Additionally, approximately $30.0 million of Property Catastrophe premium that would have been written within this segment was written within our Montpelier Syndicate 5151 segment. These factors were partially offset by an increase in reinstatement premiums, which totaled $21.2 million and $8.4 million during 2008 and 2007, respectively. The reinstatement premiums recognized during the 2008 period related primarily to hurricane Ike. The reinstatement premiums recognized during 2007 related primarily to European windstorm Kyrill and U.K. floods.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[48]/div[3]/p[2]",
+          "body": "During 2008, Montpelier Bermuda incurred significant catastrophic losses from European Windstorm Emma and hurricanes Ike and Gustav, representing a combined net loss of $181.2 million. Additionally, Montpelier Bermuda incurred $49.2 million of net losses as a result of four individual risk losses within our Other Specialty line of business.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[53]/div[3]/p[2]",
+          "body": "Loss and LAE relating to current year losses amounted to $46.7 million in 2008 and related to several individual risk losses, as well as $6.8 million of losses relating to hurricanes Gustav and Ike. Of the total current year loss and LAE recorded by Montpelier Syndicate 5151 during 2008, $23.7 million related to business underwritten by our U.S. underwriters and $23.0 million related to business underwritten by our U.K. underwriters.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "LM03",
+    "event": "Hurricane Ike",
+    "issuer": "Allied World Assurance Company Holdings, Ltd.",
+    "before": {
+      "accession": "0000950123-08-014807",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163348/000095012308014807/y72492e10vq.htm",
+      "accepted_at_utc": "2008-11-07T23:44:43.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "5e380bf2bb8a1afea235883a4249f0904eabb1bccc8af5de25ea2f7f6312c622",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+          "body": "ross premiums written increased $14.7 million, or 5.3%, for the three months ended September 30, 2008 compared to the three months ended September 30, 2007. Our consolidated gross premiums decreased $110.6 million, or 8.9%, for the nine months ended September 30, 2008 compared to the nine months ended September 30, 2007. Our net income for the three months ended September 30, 2008 decreased $155.4 million, or 142.6%, to a net loss of $46.4 million compared to net income of $109.0 million for the three months ended September 30, 2007. During the three months ended September 30, 2008, we were negatively impacted by net losses and loss expenses recognized of $71.6 million related to Hurricanes Ike and Gustav, as well as realized investment losses, including other-than-temporary charges, of $151.9 million. Our net income for the nine months ended September 30, 2008 decreased $182.4 million, or 52.7%, to $163.8 million compared to $346.2 million for the nine months ended September 30, 2007.",
+          "context": [
+            "rance lines of business internationally through our subsidiaries or branches based in Bermuda, the United States, Ireland, Switzerland and the United Kingdom. We manage our business through three operating segments: property, casualty and reinsurance. As of September 30, 2008, we had $8.1 billion of total assets, $2.3 billion of shareholders\u0092 equity and $2.8 billion of total capital, which includes shareholders\u0092 equity and senior notes.",
+            "Recent Developments"
+          ],
+          "choices": [
+            {
+              "text": "$14.7 million",
+              "usd": 14700000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 32,
+              "headers": [],
+              "id": "1.1"
+            },
+            {
+              "text": "$110.6 million",
+              "usd": 110600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 199,
+              "headers": [],
+              "id": "1.2"
+            },
+            {
+              "text": "$155.4 million",
+              "usd": 155400000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 394,
+              "headers": [],
+              "id": "1.3"
+            },
+            {
+              "text": "$46.4 million",
+              "usd": 46400000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 438,
+              "headers": [],
+              "id": "1.4"
+            },
+            {
+              "text": "$109.0 million",
+              "usd": 109000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 478,
+              "headers": [],
+              "id": "1.5"
+            },
+            {
+              "text": "$71.6 million",
+              "usd": 71600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 664,
+              "headers": [],
+              "id": "1.6"
+            },
+            {
+              "text": "$151.9 million",
+              "usd": 151900000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 798,
+              "headers": [],
+              "id": "1.7"
+            },
+            {
+              "text": "$182.4 million",
+              "usd": 182400000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 884,
+              "headers": [],
+              "id": "1.8"
+            },
+            {
+              "text": "$163.8 million",
+              "usd": 163800000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 913,
+              "headers": [],
+              "id": "1.9"
+            },
+            {
+              "text": "$346.2 million",
+              "usd": 346200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[21]/div[9]",
+              "offset_in_excerpt": 940,
+              "headers": [],
+              "id": "1.10"
+            }
+          ]
+        },
+        {
+          "card": 2,
+          "kind": "row",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[26]/div[8]/table/tr[3]",
+          "body": "\u0095 | In our reinsurance segment, adjustments on estimated premiums were higher by $1.7 million during the three months ended September 30, 2008 compared to the three months ended September 30, 2007. We recognized net upward adjustments of $2.8 million during the three months ended September 30, 2008 compared to net upward adjustments of $1.1 million during the three months ended September 30, 2007. We also recognized $2.7 million in reinstatement premiums related to Hurricane Ike during the three months ended September 30, 2008.",
+          "context": [
+            "Gross premiums written increased by $14.7 million, or 5.3%, for the three months ended September 30, 2008 compared to the three months ended September 30, 2007. The increase in gross premiums written was primarily the result of the following:",
+            "Premiums",
+            "Comparison of Three Months Ended September 30, 2008 and 2007",
+            "\u0095 | In our casualty segment, our gross premiums written increased by $17.8 million, primarily due to increased gross premiums written by our U.S. offices. Gross premiums written by our U.S. offices increased by $12.4 million, or 32.1%, for the three months ended September 30, 2008 compared to the three months ended September 30, 2007.",
+            "\u0095 | Offsetting the increased gross premiums written in our casualty segment was the continued trend of the non-renewal of business that did not meet our underwriting requirements (which included inadequate pricing and/or policy or contract terms and conditions), increased competition and inadequate pricing for new business in each of our operating "
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+          "body": "Net losses and loss expenses increased by $2.8 million, or 1.6%, for the three months ended September 30, 2008 compared to the three months ended September 30, 2007. The increase in net losses and loss expenses was due to higher than expected loss activity in the current period, which included net losses and loss expenses incurred from Hurricanes Ike and Gustav of $62.0 million and $9.6 million, respectively. Of the total net losses and loss expenses incurred for Hurricanes Ike and Gustav, $49.3 million was recognized in our property segment and $22.3 million was recognized in our reinsurance segment. Our loss estimate is derived from preliminary claims information obtained from clients and brokers, a review of the terms of in-force policies and contracts and catastrophe modeling analysis. Our actual losses from these events may vary materially from the current estimate due to inherent uncertainties resulting from several factors, including the preliminary nature of available informati",
+          "context": [
+            "Net Losses and Loss Expenses",
+            "We recorded net favorable reserve development related to prior years of approximately $96.9 million and $28.5 million during the three months ended September 30, 2008 and 2007, respectively. The following is a breakdown of the major factors contributing to the net favorable reserve development for the three months ended September 30, 2008:"
+          ],
+          "choices": [
+            {
+              "text": "$2.8 million",
+              "usd": 2800000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+              "offset_in_excerpt": 42,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$62.0 million",
+              "usd": 62000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+              "offset_in_excerpt": 367,
+              "headers": [],
+              "id": "3.2"
+            },
+            {
+              "text": "$9.6 million",
+              "usd": 9600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+              "offset_in_excerpt": 385,
+              "headers": [],
+              "id": "3.3"
+            },
+            {
+              "text": "$49.3 million",
+              "usd": 49300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+              "offset_in_excerpt": 495,
+              "headers": [],
+              "id": "3.4"
+            },
+            {
+              "text": "$22.3 million",
+              "usd": 22300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[29]/div[4]",
+              "offset_in_excerpt": 552,
+              "headers": [],
+              "id": "3.5"
+            }
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[30]/div[4]",
+          "body": "The loss and loss expense ratio for the three months ended September 30, 2008 was 64.7%, compared to 61.1% for the three months ended September 30, 2007. Net favorable reserve development recognized in the three months ended September 30, 2008 reduced the loss and loss expense ratio by 35.6 percentage points. Thus, the loss and loss expense ratio related to the current period\u0092s business was 100.3%. Net favorable reserve development recognized in the three months ended September 30, 2007 reduced the loss and loss expense ratio by 10.1 percentage points. Thus, the loss and loss expense ratio related to that period\u0092s business was 71.2%. The increase in the current year\u0092s loss and loss expense ratio for the current period was primarily due to net incurred losses and loss expenses related to Hurricanes Ike and Gustav of $71.6 million, as well as $19.2 million due to increased loss activity in our general property and energy lines of business for the 2008 loss year.",
+          "context": [
+            "The following is a breakdown of the major factors contributing to the net favorable reserve development for the three months ended September 30, 2007:",
+            "We continue to review the impact of the subprime and credit related downturn on professional liability insurance policies and reinsurance contracts we write. We have high attachment points for our professional liability policies and contracts, which makes estimating whether losses will exceed our attachment point more difficult. An \u0093attachment point\u0094 is the loss point at which an insurance policy or reinsurance contract becomes operativ"
+          ],
+          "choices": [
+            {
+              "text": "$71.6 million",
+              "usd": 71600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[30]/div[4]",
+              "offset_in_excerpt": 827,
+              "headers": [],
+              "id": "4.1"
+            },
+            {
+              "text": "$19.2 million",
+              "usd": 19200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[30]/div[4]",
+              "offset_in_excerpt": 853,
+              "headers": [],
+              "id": "4.2"
+            }
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[32]/div[7]",
+          "body": "Net loss for the three months ended September 30, 2008 was $46.4 million compared to net income of $109.0 million for the three months ended September 30, 2007. The decrease was primarily the result of higher net realized investment losses, net losses and loss expenses for Hurricanes Ike and Gustav, lower net premiums earned and increased general and administrative expenses. Net loss for the three months ended September 30, 2008 included a net foreign exchange gain of $2.7 million and an income tax recovery $8.8 million. Net income for the three months ended September 30, 2007 included a net foreign exchange gain of $1.0 million and an income tax recovery of $0.4 million.",
+          "context": [
+            "Net Income",
+            "Comparison of Nine Months Ended September 30, 2008 and 2007"
+          ],
+          "choices": [
+            {
+              "text": "$46.4 million",
+              "usd": 46400000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[32]/div[7]",
+              "offset_in_excerpt": 59,
+              "headers": [],
+              "id": "5.1"
+            },
+            {
+              "text": "$109.0 million",
+              "usd": 109000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[32]/div[7]",
+              "offset_in_excerpt": 99,
+              "headers": [],
+              "id": "5.2"
+            },
+            {
+              "text": "$2.7 million",
+              "usd": 2700000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[32]/div[7]",
+              "offset_in_excerpt": 473,
+              "headers": [],
+              "id": "5.3"
+            },
+            {
+              "text": "$8.8 million",
+              "usd": 8800000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[32]/div[7]",
+              "offset_in_excerpt": 513,
+              "headers": [],
+              "id": "5.4"
+            },
+            {
+              "text": "$1.0 million",
+              "usd": 1000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[32]/div[7]",
+              "offset_in_excerpt": 624,
+              "headers": [],
+              "id": "5.5"
+            },
+            {
+              "text": "$0.4 million",
+              "usd": 400000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[32]/div[7]",
+              "offset_in_excerpt": 667,
+              "headers": [],
+              "id": "5.6"
+            }
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[34]/div[6]",
+          "body": "Net losses and loss expenses decreased by $17.9 million, or 3.5%, for the nine months ended September 30, 2008 compared to the nine months ended September 30, 2007. The primary reason for the reduction in these expenses was net favorable prior year reserve development during the nine months ended September 30, 2008 compared to the nine months ended September 30, 2007, partially offset by higher than expected loss activity for the current period\u0092s business, including net losses and loss expenses of $71.6 million related to Hurricanes Ike and Gustav.",
+          "context": [
+            "Net Losses and Loss Expenses",
+            "We recorded net favorable reserve development related to prior years of approximately $189.8 million and $87.1 million during the nine months ended September 30, 2008 and 2007, respectively. The following is a breakdown of the major factors contributing to the net favorable reserve development for the nine months ended September 30, 2008:"
+          ],
+          "choices": [
+            {
+              "text": "$17.9 million",
+              "usd": 17900000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[34]/div[6]",
+              "offset_in_excerpt": 42,
+              "headers": [],
+              "id": "6.1"
+            },
+            {
+              "text": "$71.6 million",
+              "usd": 71600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[34]/div[6]",
+              "offset_in_excerpt": 503,
+              "headers": [],
+              "id": "6.2"
+            }
+          ]
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[40]/div[2]",
+          "body": "The loss and loss expense ratio for the three months ended September 30, 2008 was 166.0% compared to 66.2% for the three months ended September 30, 2007. Net favorable reserve development recognized in the three months ended September 30, 2008 decreased the loss and loss expense ratio by 57.6 percentage points. Thus, the loss and loss expense ratio for this period\u0092s business was 223.6%. In comparison, net favorable reserve development recognized in the three months ended September 30, 2007 decreased the loss and loss expense ratio by 29.2 percentage points. Thus, the loss and loss expense ratio for that period\u0092s business was 95.4%. The increase in the loss and loss expense ratio for the current period\u0092s business was due to net losses and loss expenses recognized of $49.3 million related to Hurricanes Ike and Gustav, as well as $19.2 million due to increased loss activity in our general property and energy lines of business for the 2008 loss year.",
+          "context": [
+            "",
+            "Net paid losses for the three months ended September 30, 2008 and 2007 were $31.6 million and $32.5 million, respectively. The decrease in paid losses was due to lower net paid losses related to the 2004 and 2005 windstorms. During the three months ended September 30, 2008, approximately $4.5 million of net losses were paid in relation to the 2004 and 2005 windstorms compared to approximately $11.4 million during the three months ended "
+          ],
+          "choices": [
+            {
+              "text": "$49.3 million",
+              "usd": 49300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[40]/div[2]",
+              "offset_in_excerpt": 776,
+              "headers": [],
+              "id": "7.1"
+            },
+            {
+              "text": "$19.2 million",
+              "usd": 19200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[40]/div[2]",
+              "offset_in_excerpt": 839,
+              "headers": [],
+              "id": "7.2"
+            }
+          ]
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div[8]",
+          "body": "Net losses and loss expenses. Net losses and loss expenses increased by $78.3 million, or 111.4%, for the nine months ended September 30, 2008 compared to the nine months ended September 30, 2007. The increase in net losses and loss expenses was primarily the result of higher than expected loss activity for the current period\u0092s business partially offset by higher net favorable reserve development. Loss activity in the current period\u0092s business included losses and loss expenses of $6.0 million for flooding in the U.S. Midwest, $30.0 million for the gas pipeline explosion in Australia, $42.2 million for Hurricane Ike and $7.1 million for Hurricane Gustav.",
+          "context": [
+            "Net premiums earned decreased $6.3 million, or 4.6%, primarily due the continued earning of lower net premiums that were written prior to the nine months ended September 30, 2008.",
+            "Overall, our property segment recorded net favorable reserve development of $45.6 million during the nine months ended September 30, 2008 compared to net favorable reserve development of $37.3 million for the nine months ended September 30, 2007."
+          ],
+          "choices": [
+            {
+              "text": "$78.3 million",
+              "usd": 78300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div[8]",
+              "offset_in_excerpt": 72,
+              "headers": [],
+              "id": "8.1"
+            },
+            {
+              "text": "$6.0 million",
+              "usd": 6000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div[8]",
+              "offset_in_excerpt": 485,
+              "headers": [],
+              "id": "8.2"
+            },
+            {
+              "text": "$30.0 million",
+              "usd": 30000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div[8]",
+              "offset_in_excerpt": 532,
+              "headers": [],
+              "id": "8.3"
+            },
+            {
+              "text": "$42.2 million",
+              "usd": 42200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div[8]",
+              "offset_in_excerpt": 591,
+              "headers": [],
+              "id": "8.4"
+            },
+            {
+              "text": "$7.1 million",
+              "usd": 7100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[41]/div[8]",
+              "offset_in_excerpt": 627,
+              "headers": [],
+              "id": "8.5"
+            }
+          ]
+        }
+      ]
+    },
+    "after": {
+      "accession": "0000950123-09-003689",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163348/000095012309003689/y74829e10vk.htm",
+      "accepted_at_utc": "2009-02-27T21:34:19.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "fea40bce55219c276e2934fd3ae6b52aa0d880512a009c24bb5ef7e5d1599663",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[13]/div[7]",
+          "body": "During 2008, there were a number of events that impacted the property and casualty industry generally. These included catastrophes such as Hurricanes Gustav and Ike, the flooding in the U.S. Midwest and a gas pipeline explosion in Australia. The second half of 2008 witnessed unprecedented financial turmoil within the United States and internationally, accompanied by the well-publicized deterioration of the financial conditions of several major participants in our industry and the financial services industry in general. We believe that such events are likely to have a significant effect on competition and pricing, although the ultimate impact remains unclear. We continue to analyze how to best position our company to benefit from ongoing competitive developments.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+          "body": "enerate new business. For other lines of business, particularly professional liability products for the financial institutions sector, we believe rates have increased and will continue to increase as a result of the ongoing turmoil in the financial and credit markets. Given these trends, we continue to be selective in the insurance policies and reinsurance contracts we underwrite. Our consolidated gross premiums written decreased by $59.9 million, or 4.0%, for the year ended December 31, 2008 compared to the year ended December 31, 2007. Our net income for the year ended December 31, 2008 decreased by $285.6 million, or 60.9%, to $183.6 million compared to $469.2 million for the year ended December 31, 2007. During the year ended December 31, 2008, we were negatively impacted by net losses and loss expenses of $113.3 million related to Hurricanes Gustav and Ike, as well as realized investment losses of $272.9 million, including other-than-temporary impairment charges of $212.9 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$59.9 million",
+              "usd": 59900000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+              "offset_in_excerpt": 437,
+              "headers": [],
+              "id": "2.1"
+            },
+            {
+              "text": "$285.6 million",
+              "usd": 285600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+              "offset_in_excerpt": 609,
+              "headers": [],
+              "id": "2.2"
+            },
+            {
+              "text": "$183.6 million",
+              "usd": 183600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+              "offset_in_excerpt": 638,
+              "headers": [],
+              "id": "2.3"
+            },
+            {
+              "text": "$469.2 million",
+              "usd": 469200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+              "offset_in_excerpt": 665,
+              "headers": [],
+              "id": "2.4"
+            },
+            {
+              "text": "$113.3 million",
+              "usd": 113300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+              "offset_in_excerpt": 822,
+              "headers": [],
+              "id": "2.5"
+            },
+            {
+              "text": "$272.9 million",
+              "usd": 272900000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+              "offset_in_excerpt": 916,
+              "headers": [],
+              "id": "2.6"
+            },
+            {
+              "text": "$212.9 million",
+              "usd": 212900000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[61]/div[7]",
+              "offset_in_excerpt": 985,
+              "headers": [],
+              "id": "2.7"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+          "body": "Net losses and loss expenses decreased by $41.2 million, or 6.0%, for the year ended December 31, 2008 compared to the year ended December 31, 2007. The decrease in net losses and loss expenses was due to higher net favorable prior year reserve development recognized partially offset by higher than expected loss activity in the current period, which included net losses and loss expenses incurred from Hurricanes Gustav and Ike of $14.3 million and $99.0 million, respectively. Of the total $113.3 million of net losses and loss expenses incurred for Hurricanes Gustav and Ike, $74.1 million was recognized in our property segment and $39.2 million was recognized in our reinsurance segment. Our loss estimate is derived from claims information obtained from clients and brokers, a review of the terms of in-force policies and contracts and catastrophe modeling analysis. Our actual losses from these events may vary materially from the current estimate due to inherent uncertainties resulting from",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$41.2 million",
+              "usd": 41200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 42,
+              "headers": [],
+              "id": "3.1"
+            },
+            {
+              "text": "$14.3 million",
+              "usd": 14300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 433,
+              "headers": [],
+              "id": "3.2"
+            },
+            {
+              "text": "$99.0 million",
+              "usd": 99000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 451,
+              "headers": [],
+              "id": "3.3"
+            },
+            {
+              "text": "$113.3 million",
+              "usd": 113300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 493,
+              "headers": [],
+              "id": "3.4"
+            },
+            {
+              "text": "$74.1 million",
+              "usd": 74100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 580,
+              "headers": [],
+              "id": "3.5"
+            },
+            {
+              "text": "$39.2 million",
+              "usd": 39200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 637,
+              "headers": [],
+              "id": "3.6"
+            }
+          ]
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+          "body": "ear ended December 31, 2008 compared to the year ended December 31, 2007. The decrease in net losses and loss expenses was due to higher net favorable prior year reserve development recognized partially offset by higher than expected loss activity in the current period, which included net losses and loss expenses incurred from Hurricanes Gustav and Ike of $14.3 million and $99.0 million, respectively. Of the total $113.3 million of net losses and loss expenses incurred for Hurricanes Gustav and Ike, $74.1 million was recognized in our property segment and $39.2 million was recognized in our reinsurance segment. Our loss estimate is derived from claims information obtained from clients and brokers, a review of the terms of in-force policies and contracts and catastrophe modeling analysis. Our actual losses from these events may vary materially from the current estimate due to inherent uncertainties resulting from several factors, including the nature of available information, potential ",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$14.3 million",
+              "usd": 14300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 358,
+              "headers": [],
+              "id": "4.1"
+            },
+            {
+              "text": "$99.0 million",
+              "usd": 99000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 376,
+              "headers": [],
+              "id": "4.2"
+            },
+            {
+              "text": "$113.3 million",
+              "usd": 113300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 418,
+              "headers": [],
+              "id": "4.3"
+            },
+            {
+              "text": "$74.1 million",
+              "usd": 74100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 505,
+              "headers": [],
+              "id": "4.4"
+            },
+            {
+              "text": "$39.2 million",
+              "usd": 39200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[77]/div[9]",
+              "offset_in_excerpt": 562,
+              "headers": [],
+              "id": "4.5"
+            }
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[79]/div[1]",
+          "body": "2007 reduced the loss and loss expense ratio by 10.6 percentage points. Thus, the loss and loss expense ratio related to that loss year was 69.4%. The increase in the loss and loss expense ratio in 2008 for the current loss year was primarily due to net incurred losses and loss expenses related to Hurricanes Gustav and Ike of $113.3 million, or 10.1 percentage points, as well as $27.2 million, or 2.4 percentage points, from a gas pipeline explosion in Australia.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$113.3 million",
+              "usd": 113300000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[79]/div[1]",
+              "offset_in_excerpt": 328,
+              "headers": [],
+              "id": "5.1"
+            },
+            {
+              "text": "$27.2 million",
+              "usd": 27200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[79]/div[1]",
+              "offset_in_excerpt": 382,
+              "headers": [],
+              "id": "5.2"
+            }
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[81]/div[13]",
+          "body": "Net income for the year ended December 31, 2008 was $183.6 million compared to net income of $469.2 million for the year ended December 31, 2007. The decrease was primarily the result of significantly higher net realized investment losses, net losses and loss expenses related to Hurricanes Gustav and Ike and increased general and administrative expenses partially offset by net favorable prior year loss reserve development. Net income for the year ended December 31, 2008 included a net foreign exchange gain of $1.4 million and an income tax recovery of $7.6 million. Net income for the year ended December 31, 2007 included a net foreign exchange gain of $0.8 million and an income tax expense of $1.1 million.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$183.6 million",
+              "usd": 183600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[81]/div[13]",
+              "offset_in_excerpt": 52,
+              "headers": [],
+              "id": "6.1"
+            },
+            {
+              "text": "$469.2 million",
+              "usd": 469200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[81]/div[13]",
+              "offset_in_excerpt": 93,
+              "headers": [],
+              "id": "6.2"
+            },
+            {
+              "text": "$1.4 million",
+              "usd": 1400000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[81]/div[13]",
+              "offset_in_excerpt": 515,
+              "headers": [],
+              "id": "6.3"
+            },
+            {
+              "text": "$7.6 million",
+              "usd": 7600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[81]/div[13]",
+              "offset_in_excerpt": 558,
+              "headers": [],
+              "id": "6.4"
+            },
+            {
+              "text": "$0.8 million",
+              "usd": 800000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[81]/div[13]",
+              "offset_in_excerpt": 660,
+              "headers": [],
+              "id": "6.5"
+            },
+            {
+              "text": "$1.1 million",
+              "usd": 1100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[81]/div[13]",
+              "offset_in_excerpt": 702,
+              "headers": [],
+              "id": "6.6"
+            }
+          ]
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[89]/div[6]",
+          "body": "Net losses and loss expenses. Net losses and loss expenses increased by $76.5 million, or 72.4%, for the year ended December 31, 2008 compared to the year ended December 31, 2007. The increase in net losses and loss expenses was primarily the result of increased storm activity during 2008 partially offset by higher net favorable reserve development. Loss activity in the current period\u0092s business included estimated losses and loss expenses of $6.0 million for flooding in the U.S. Midwest, $27.2 million for a gas pipeline explosion in Australia, $14.1 million for Hurricane Gustav and $60.0 million for Hurricane Ike.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$76.5 million",
+              "usd": 76500000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[89]/div[6]",
+              "offset_in_excerpt": 72,
+              "headers": [],
+              "id": "7.1"
+            },
+            {
+              "text": "$6.0 million",
+              "usd": 6000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[89]/div[6]",
+              "offset_in_excerpt": 446,
+              "headers": [],
+              "id": "7.2"
+            },
+            {
+              "text": "$27.2 million",
+              "usd": 27200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[89]/div[6]",
+              "offset_in_excerpt": 493,
+              "headers": [],
+              "id": "7.3"
+            },
+            {
+              "text": "$14.1 million",
+              "usd": 14100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[89]/div[6]",
+              "offset_in_excerpt": 550,
+              "headers": [],
+              "id": "7.4"
+            },
+            {
+              "text": "$60.0 million",
+              "usd": 60000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[89]/div[6]",
+              "offset_in_excerpt": 589,
+              "headers": [],
+              "id": "7.5"
+            }
+          ]
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/div[100]/div[7]",
+          "body": "Net losses and loss expenses. Net losses and loss expenses decreased by $51.8 million, or 17.2%, for the year ended December 31, 2008 compared to the year ended December 31, 2007. The decrease in net losses and loss expenses was primarily due to higher net favorable reserve development recognized during the year ended December 31, 2008 compared to the year ended December 31, 2007, partially offset by losses and loss expenses incurred of $39.2 million related to Hurricanes Gustav and Ike and $1.6 million related to the flooding in the U.S. Midwest. Overall, our reinsurance segment recorded net favorable reserve development of $75.1 million during the year ended December 31, 2008 compared to net favorable reserve development of $7.1 million for the year ended December 31, 2007.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": [
+            {
+              "text": "$51.8 million",
+              "usd": 51800000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[100]/div[7]",
+              "offset_in_excerpt": 72,
+              "headers": [],
+              "id": "8.1"
+            },
+            {
+              "text": "$39.2 million",
+              "usd": 39200000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[100]/div[7]",
+              "offset_in_excerpt": 441,
+              "headers": [],
+              "id": "8.2"
+            },
+            {
+              "text": "$1.6 million",
+              "usd": 1600000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[100]/div[7]",
+              "offset_in_excerpt": 496,
+              "headers": [],
+              "id": "8.3"
+            },
+            {
+              "text": "$75.1 million",
+              "usd": 75100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[100]/div[7]",
+              "offset_in_excerpt": 633,
+              "headers": [],
+              "id": "8.4"
+            },
+            {
+              "text": "$7.1 million",
+              "usd": 7100000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/div[100]/div[7]",
+              "offset_in_excerpt": 736,
+              "headers": [],
+              "id": "8.5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "LM04",
+    "event": "Hurricane Ike",
+    "issuer": "AXIS Capital Holdings Limited",
+    "before": {
+      "accession": "0001193125-08-219140",
+      "url": "https://www.sec.gov/Archives/edgar/data/1214816/000119312508219140/d10q.htm",
+      "accepted_at_utc": "2008-10-29T21:19:29.000Z",
+      "form": "10-Q",
+      "report_date": "2008-09-30",
+      "sha256": "cc76b9dc2e743562c25c8807e297f49cbe48921e93b5a50eb885f0dccb36ddbb",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[37]",
+          "body": " be covered by the safe harbor provisions for forward-looking statements in the United States securities laws. In some cases, these statements can be identified by the use of forward-looking words such as \u0093may,\u0094 \u0093should,\u0094 \u0093could,\u0094 \u0093anticipate,\u0094 \u0093estimate,\u0094 \u0093expect,\u0094 \u0093plan,\u0094 \u0093believe,\u0094 \u0093predict,\u0094 \u0093potential\u0094 and \u0093intend\u0094. Forward-looking statements contained in this report may include information regarding our estimates of losses related to hurricanes and other catastrophes, including Hurricanes Ike and Gustav, measurements of potential losses in fair market values of our investment portfolio, our expectations regarding pricing and other market conditions, our growth prospects, the amount of our acquisition costs, the amount of our net losses and loss reserves, the projected amount of our capital expenditures, managing interest rate and foreign currency risks, and valuations of potential interest rate shifts and foreign currency rate changes. Forward-looking statements only reflect our ",
+          "context": [
+            "Cautionary Statement Regarding Forward-looking Statements",
+            "These statements involve risks, uncertainties and assumptions. Accordingly, there are or will be important factors that could cause actual results to differ materially from those indicated in such statements. We believe that these factors include, but are not limited to, the following:"
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[401]",
+          "body": "Total underwriting income for the three and nine months ended September 30, 2008 decreased $386 million and $440 million, respectively, over the same periods in 2007. These reductions were driven by net losses incurred from Hurricanes Ike and Gustav in the current quarter of $386 million, net of related earned premiums. Almost three-quarters of these hurricane losses were incurred within our reinsurance segment. Our year-to-date underwriting result was also impacted by a higher frequency and severity of property risk losses within our insurance segment. The overall impact of net favorable reserve development in the three and nine months ended September 30, 2008 was largely comparable with the same periods in 2007.",
+          "context": [
+            "Underwriting Results",
+            "For further discussion of our underwriting results, including segmental analysis, refer to \u0091Underwriting Results\u0092 sections below."
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[434]",
+          "body": "Gross premiums written this year have been impacted by increasing competition within the property and casualty markets. In the current quarter, gross premiums in our insurance segment were also impacted by a reduction in political risk premium. In comparison, gross premiums written in our reinsurance segment increased this quarter largely due to reinstatement premiums in connection with Hurricanes Ike and Gustav. The increase in our ceded premium ratios in 2008 reflect the purchase of additional quota share reinsurance coverage within our casualty and professional lines insurance business, together with the impact of business mix changes, particularly with respect to the quarter. Refer to the \u0093underwriting results by segment\u0094, for further discussion.",
+          "context": [
+            "",
+            "Premiums Earned: Net premiums earned by segment were as follows:"
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[446]",
+          "body": "The 53.4 ratio point increase in our quarterly loss ratio was driven by an increase in catastrophe losses this quarter, largely emanating from net losses incurred on Hurricanes Ike and Hurricane Gustav of $407 million, or 59.0 ratio points. The third quarter of 2007 included net losses incurred on Hurricane Dean of $16 million, or 2.3 ratio points.",
+          "context": [
+            "Current Year - Quarter:",
+            "On September 1, Hurricane Gustav made landfall on the Louisiana Gulf coast as a category 2 hurricane. The hurricane and tropical storm force winds of Hurricane Gustav as well as spin-off tornadoes caused damage in our coverage areas of Louisiana, Mississippi and Alabama. The industry losses estimated by Risk Management Solutions, a risk modeling agency, currently stand at $2.5 billion to $4.5 billion, and include wind-related damages, f"
+          ],
+          "choices": []
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[448]",
+          "body": " the State of Texas as a category 2 hurricane causing widespread flooding and wind damage throughout the Galveston and Houston areas. Prior to making landfall, Hurricane Ike moved through offshore energy production areas in the Gulf of Mexico. The industry losses estimated by Risk Management Solutions, a risk modeling agency, currently stand at $13 billion to $21 billion, and include wind-related damages, flood-related damages and business interruption. Our estimate of net losses from Hurricane Ike is $355 million, of which $85 million emanates from our insurance segment and $270 million from our reinsurance segment. The estimate for our reinsurance segment includes $195 million of losses relating to our exposure from the Texas Windstorm Insurance Association (\u0093TWIA\u0094) pool. TWIA is an association which provides Texas with wind and hail coverage when it is not available in the private insurance marketplace within prescribed coastal zones. Our exposure relates to a 13% share of each of t",
+          "context": [
+            "ted damages, flood-related damages and business interruption. Our estimate of net losses from Hurricane Gustav is $52 million, of which $30 million emanates from our insurance segment and $22 million from our reinsurance segment. Our estimate was derived from a combination of the output of industry models, market share analyses, a review of in-force contracts and preliminary loss information from our clients, brokers and loss adjusters.",
+            "Industry-wide insured losses and our own loss estimates for Hurricanes Gustav and Ike are subject to change as claims continue to be reported and adjusted. Actual losses may ultimately differ materially from current loss estimates."
+          ],
+          "choices": []
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[494]",
+          "body": "The 35.8 ratio point increase in our quarterly loss ratio was driven by an increase in catastrophe losses this quarter, largely emanating from net losses incurred on Hurricanes Ike and Gustav of $115 million, or 39.2 ratio points. Losses incurred from these hurricanes were primarily generated from our property and energy lines of business in connection with property damage and business interruption claims. The third quarter of 2007 included net losses incurred from Hurricane Dean of $11 million, or 3.5 ratio points.",
+          "context": [
+            "Current Year \u0096 Quarter",
+            "Current Year \u0096 Year-to-Date"
+          ],
+          "choices": []
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[530]",
+          "body": "The 3% increase in net premiums earned in the quarter was primarily due to an additional $21 million of catastrophe earned premium in connection with Hurricanes Ike and Gustav losses. Net premiums earned were otherwise down 2% for the quarter and 3% for the nine months primarily reflecting reductions in year to date gross premiums written. We expect total net premiums earned in our reinsurance segment to continue to decline modestly through the remainder of 2008.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[538]",
+          "body": "The 66.4 ratio point increase in our quarter loss ratio was driven by an increase in catastrophe losses, largely emanating from net losses incurred on Hurricanes Ike and Gustav of $292 million, or 73.7 ratio points. In comparison, the third quarter of 2007 included catastrophe losses relating to U.K flood damages, Hurricane Dean and storm activity in Midwest U.S. and Canada (6.4 ratio points).",
+          "context": [
+            "Current Year - Quarter",
+            "Current Year \u0096 Year-to-Date"
+          ],
+          "choices": []
+        }
+      ]
+    },
+    "after": {
+      "accession": "0001193125-09-036404",
+      "url": "https://www.sec.gov/Archives/edgar/data/1214816/000119312509036404/d10k.htm",
+      "accepted_at_utc": "2009-02-24T23:36:39.000Z",
+      "form": "10-K",
+      "report_date": "2008-12-31",
+      "sha256": "cc8e6b7e4710769cc367bffd6c5121184d0ba7868f3cdbeba9f8cabdb8ac4ceb",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[55]",
+          "body": "eral securities laws. We intend these forward-looking statements to be covered by the safe harbor provisions for forward-looking statements in the United States securities laws. In some cases, these statements can be identified by the use of forward-looking words such as \u0093may,\u0094 \u0093should,\u0094 \u0093could,\u0094 \u0093anticipate,\u0094 \u0093estimate,\u0094 \u0093expect,\u0094 \u0093plan,\u0094 \u0093believe,\u0094 \u0093predict,\u0094 \u0093potential\u0094 and \u0093intend.\u0094 Forward-looking statements contained in this report may include information regarding our estimates of losses related to catastrophes and other large losses, including Hurricanes Ike and Gustav, measurements of potential losses in the fair value of our investment portfolio and derivative contracts, our expectations regarding pricing and other market conditions, our growth prospects, and valuations of the potential impact of movements in interest rates, equity prices, credit spreads and foreign currency rates. Forward-looking statements only reflect our expectations and are not guarantees of performance.",
+          "context": [
+            "Cautionary Statement Regarding Forward-looking Statements",
+            "These statements involve risks, uncertainties and assumptions. Accordingly, there are or will be important factors that could cause actual results to differ materially from those indicated in such statements. We believe that these factors include, but are not limited to, the following:"
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[357]",
+          "body": "catastrophes are inherently unpredictable and our losses from catastrophes could be substantial. As an example of the impact of catastrophe events, in 2008 we incurred net losses on Hurricanes Ike and Gustav of $408 million, which materially reduced our net income for the year. Increases in the values and concentrations of insured property may also increase the severity of these occurrences in the future. Although we attempt to manage our exposure to such events through the use of underwriting controls and the purchase of third-party reinsurance, the actual nature of such events when they occur could be more frequent or severe than contemplated in our pricing and risk management expectations. As a result, the occurrence of one or more catastrophe events could have a material effect on our results of operations, financial condition and/or liquidity.",
+          "context": [
+            "",
+            "We could face unanticipated losses from war, terrorism and political unrest, and these or other unanticipated losses could have a material adverse effect on our financial condition and results of operations."
+          ],
+          "choices": [
+            {
+              "text": "$408 million",
+              "usd": 408000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/p[357]",
+              "offset_in_excerpt": 211,
+              "headers": [],
+              "id": "2.1"
+            }
+          ]
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[564]",
+          "body": "ROACE was 8.1% for 2008 compared to 24.6% and 26.7% for 2007 and 2006, respectively. Our ROACE in 2008 was negatively impacted by Hurricanes Ike and Gustav as well as investment losses relating to the financial market crisis. In comparison, our ROACE in 2007 and 2006 benefited from an absence of major catastrophe losses and stable financial market conditions.",
+          "context": [
+            ". Our objective is to generate superior returns on capital that appropriately reward our common shareholders for the risks we assume and to grow revenue only when we deem the returns meet or exceed our requirements. Although we recognize that the underwriting cycle is such that short-term excess profitability may be difficult to achieve, our current objective is to achieve an average ROACE of 15% or greater over the underwriting cycles.",
+            "Diluted book value per common share (\u0093DBV per common share\u0094): DBV per common share represents total common shareholders\u0092 equity divided by the number of common shares and diluted common share equivalents outstanding, using the treasury stock method. We consider DBV per common share an appropriate measure of our returns to common shareholders, as we believe growth in our book value on a diluted basis ultimately translates into growth of "
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[578]",
+          "body": "2008 versus 2007: Total underwriting income in 2008 decreased $431 million, or 58%, compared to 2007. The reduction was driven by net losses of $384 million, net of related earned reinstatement premiums, incurred from Hurricanes Ike and Gustav. Almost three-quarters of these hurricane losses were incurred within our reinsurance segment.",
+          "context": [
+            "Underwriting Results",
+            "2007 versus 2006: Total underwriting income in 2007 increased $63 million compared to 2006. There was an absence of major loss activity in both years and the increase in income was primarily due to additional prior period reserve development within both segments."
+          ],
+          "choices": [
+            {
+              "text": "$431 million",
+              "usd": 431000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/p[578]",
+              "offset_in_excerpt": 62,
+              "headers": [],
+              "id": "4.1"
+            },
+            {
+              "text": "$384 million",
+              "usd": 384000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/p[578]",
+              "offset_in_excerpt": 144,
+              "headers": [],
+              "id": "4.2"
+            }
+          ]
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[632]",
+          "body": "The 15.3 ratio point increase in our current year loss ratio this year was driven by higher catastrophe losses, primarily emanating from net losses incurred on Hurricanes Ike and Gustav of $408 million, or 15.2 ratio points.",
+          "context": [
+            "2008 versus 2007",
+            "On September 1, Hurricane Gustav made landfall on the Louisiana Gulf coast as a category 2 hurricane. The hurricane and tropical storm force winds of Hurricane Gustav as well as spin-off tornadoes caused damage in our coverage areas of Louisiana, Mississippi and Alabama. The industry losses estimated by Risk Management Solutions, a risk modeling agency, currently stand at $4 billion to $10 billion, and include wind-related damages, floo"
+          ],
+          "choices": [
+            {
+              "text": "$408 million",
+              "usd": 408000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/p[632]",
+              "offset_in_excerpt": 189,
+              "headers": [],
+              "id": "5.1"
+            }
+          ]
+        },
+        {
+          "card": 6,
+          "kind": "row",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/table[83]/tr",
+          "body": "\u0095 | Higher catastrophe losses in 2008, driven by net losses incurred of $127 million, or 10.7 points, on Hurricanes Ike and Gustav.",
+          "context": [
+            "The 11.0 ratio point increase in our current year loss ratio was the net result of several factors, the most significant of which were as follows:",
+            "2008 versus 2007"
+          ],
+          "choices": []
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[745]",
+          "body": "2008 versus 2007: Total underwriting income in 2008 decreased $245 million, or 67%, versus 2007. The reduction was driven by net losses of $257 million, net of related earned reinstatement premiums, incurred from Hurricanes Ike and Gustav. Partially offsetting this, 2008 benefited from a higher level of prior year favorable reserve development.",
+          "context": [
+            "",
+            "2007 versus 2006: Total underwriting income in 2007 increased $52 million, or 17%, versus 2006. The increase was driven by $74 million of additional prior period net favorable reserve development. This was partially offset by a higher current accident year loss ratio in 2007, which was in large part due to changes in our business mix. Net premiums earned increased by 10% in 2007, reflecting the impact of expanding of our reinsurance ope"
+          ],
+          "choices": [
+            {
+              "text": "$245 million",
+              "usd": 245000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/p[745]",
+              "offset_in_excerpt": 62,
+              "headers": [],
+              "id": "7.1"
+            },
+            {
+              "text": "$257 million",
+              "usd": 257000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/p[745]",
+              "offset_in_excerpt": 139,
+              "headers": [],
+              "id": "7.2"
+            }
+          ]
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[766]",
+          "body": "The 18.7 ratio point increase in our current year loss ratio was driven by net losses incurred on Hurricanes Ike and Gustav of $281 million. Other catastrophe losses in 2008, which included flood, hail and tornado losses in the U.S., an earthquake in China and storms in Australia, were broadly in line with our annual expectations for such losses. This was similar to 2007, which included a number of mid-sized catastrophes, including Windstorm Kyrill and flooding and storm damage in Australia and U.K.",
+          "context": [
+            "2008 versus 2007",
+            "Our initial expected loss ratios in 2008 were mostly higher than in 2007, reflecting the impact of pricing deterioration across many of our lines of business. The impact of this was partially offset by the incorporation of more of our own historical loss experience in our loss picks, which has generally been better than the industry benchmarks that we also incorporate. During 2008, we increased the expected loss ratios on our credit and"
+          ],
+          "choices": [
+            {
+              "text": "$281 million",
+              "usd": 281000000,
+              "xpath": "/html/body/document/type/sequence/filename/description/text/p[766]",
+              "offset_in_excerpt": 127,
+              "headers": [],
+              "id": "8.1"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "LM05",
+    "event": "Hurricane Katrina",
+    "issuer": "The Hanover Insurance Group, Inc. (formerly Allmerica Financial Corporation)",
+    "before": {
+      "accession": "0001193125-05-221453",
+      "url": "https://www.sec.gov/Archives/edgar/data/944695/000119312505221453/d10q.htm",
+      "accepted_at_utc": "2005-11-09T20:33:46.000Z",
+      "form": "10-Q",
+      "report_date": "2005-09-30",
+      "sha256": "0e931448c37d6552e314015f48d34720bd6e575cb1fc92386fb2dc399914843c",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[350]",
+          "body": "In the third quarter of 2005, the property and casualty industry was significantly and adversely affected by the damage and devastation caused by Hurricane Katrina. This catastrophe has placed unprecedented demands on both the industry and Hanover, one of our primary property and casualty companies. We estimate our after-tax loss from this catastrophe to be approximately $140 million, or $2.62 per share. The after-tax loss of $140 million is net of reinsurance and includes the cost of reinsurance reinstatement premiums and loss adjustment expense, as well as an estimate for the Louisiana Citizens Fair Plan assessment. Approximately two-thirds of the losses sustained relate to our commercial lines business and one-third is attributed to our personal lines business.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[356]",
+          "body": "During the first nine months of 2005, our property and casualty group\u0092s segment earnings decreased compared to the prior year primarily due to unusually high catastrophe losses in both our Personal Lines and Commercial Lines segments primarily as a result of Hurricane Katrina and to a lesser extent, Hurricane Rita. Partially offsetting these losses was an increase in favorable development and a decrease in underwriting expenses.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[387]",
+          "body": "Our Property and Casualty group\u0092s segment income decreased $164.4 million, to a loss of $127.7 million, in the third quarter of 2005, compared to income of $36.7 million in the third quarter of 2004. In the third quarter of 2005, we experienced significant catastrophe losses primarily due to Hurricane Katrina, and to a lesser extent, Hurricane Rita. As a result, segment income was negatively impacted by $245.5 million of catastrophe related activity, which includes $27.0 million of reinstatement premium, in the third quarter of 2005. Catastrophe losses for the third quarter of 2004 were $61.7 million primarily resulting from several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, segment income increased $19.4 million in the third quarter of 2005, compared to 2004. The primary factor positively affecting segment income was an increase of $21.9 million of favorable development on prior years\u0092 loss and loss adjustment expense (\u0093LAE\u0094) reserves. In ad",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[399]",
+          "body": "The Property and Casualty group\u0092s segment income decreased $100.2 million, or 80.5%, to $24.2 million, for the nine months ended September 30, 2005, compared to $124.4 million in the same period in 2004. The decrease in segment income is primarily attributable to unusually high catastrophe losses due to Hurricane Katrina, and to a lesser extent, Hurricane Rita. As a result, segment income was negatively impacted by $264.8 million of catastrophe related activity, which includes $27.0 million of reinstatement premium, in the nine months ended September 30, 2005. Catastrophe losses in the nine months ended September 30, 2004 were $97.9 million primarily resulting from several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, our Property and Casualty group\u0092s segment income increased $66.7 million, in the nine months ended September 30, 2005, compared to the same period in 2004. Segment income was positively affected by an increase of $32.8 million of f",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[445]",
+          "body": "The Property and Casualty group\u0092s segment income decreased $164.4 million, to a loss of $127.7 million, in the third quarter of 2005, compared to income of $36.7 million in the third quarter of 2004. In the third quarter of 2005, we experienced significant catastrophe losses due primarily to Hurricane Katrina, and to a lesser extent, Hurricane Rita. As a result, segment income was negatively impacted by $245.5 million of catastrophe related activity, which includes $27.0 million of reinstatement premium resulting from Hurricane Katrina, in the third quarter of 2005. Catastrophe losses for the third quarter of 2004 were $61.7 million. In the third quarter of 2004 we experienced significant catastrophe losses due to several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, segment income increased $19.4 million in the third quarter of 2005, compared to 2004. Segment income was positively affected by an increase of $21.9 million of favorable developmen",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[445]",
+          "body": "segment income decreased $164.4 million, to a loss of $127.7 million, in the third quarter of 2005, compared to income of $36.7 million in the third quarter of 2004. In the third quarter of 2005, we experienced significant catastrophe losses due primarily to Hurricane Katrina, and to a lesser extent, Hurricane Rita. As a result, segment income was negatively impacted by $245.5 million of catastrophe related activity, which includes $27.0 million of reinstatement premium resulting from Hurricane Katrina, in the third quarter of 2005. Catastrophe losses for the third quarter of 2004 were $61.7 million. In the third quarter of 2004 we experienced significant catastrophe losses due to several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, segment income increased $19.4 million in the third quarter of 2005, compared to 2004. Segment income was positively affected by an increase of $21.9 million of favorable development on prior years\u0092 loss and LAE res",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[470]",
+          "body": "Personal Lines\u0092 segment income decreased $69.9 million to a loss of $27.8 million for the third quarter of 2005, compared to income of $42.1 million in the third quarter of 2004, primarily due to Hurricane Katrina, and to a lesser extent, Hurricane Rita. Personal Lines\u0092 segment income was negatively impacted by $101.7 million of catastrophe related activity, which includes $17.6 million of reinstatement premium resulting from Hurricane Katrina, in the third quarter of 2005. Catastrophe losses for Personal Lines\u0092 were $24.0 million for the third quarter of 2004. In the third quarter of 2004, we experienced significant catastrophe losses due to several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, our Personal Lines\u0092 segment income increased by $7.8 million in the third quarter of 2005, compared to 2004. Segment income was positively affected by an increase of $6.4 million of favorable development on prior years\u0092 loss and LAE reserves, to $13.4 mi",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 8,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[480]",
+          "body": "Commercial Lines\u0092 segment loss increased $93.9 million to a loss of $101.0 million in the third quarter of 2005, primarily due to Hurricane Katrina and to a lesser extent, Hurricane Rita. As a result, Commercial Lines\u0092 segment results were negatively impacted by $143.8 million of catastrophe related activity, which includes $9.4 million of a reinstatement premium resulting from Hurricane Katrina, for the third quarter of 2005. Catastrophe losses for Commercial Lines were $37.7 million for the third quarter of 2004. In the third quarter of 2004 we experienced significant catastrophe losses due to several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, our Commercial Lines\u0092 segment results increased $12.2 million in the third quarter of 2005, compared to 2004. Segment income was positively affected by an increase of $15.5 million of favorable development on prior years\u0092 loss and LAE reserves, to $11.2 million of favorable development in the third qu",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        }
+      ]
+    },
+    "after": {
+      "accession": "0001193125-06-056711",
+      "url": "https://www.sec.gov/Archives/edgar/data/944695/000119312506056711/d10k.htm",
+      "accepted_at_utc": "2006-03-16T21:16:37.000Z",
+      "form": "10-K",
+      "report_date": "2005-12-31",
+      "sha256": "ab85d44d5944c2af0b1c4358837b1bfc54f8d46f5a4b3d81e741f213f52d6fab",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[120]",
+          "body": "On December 30, 2005, the Louisiana Insurance Commissioner issued Emergency Rule 23 suspending the authority of insurance companies to cancel or nonrenew certain personal and commercial property insurance policies covering properties in Louisiana that had been damaged by hurricanes Katrina and Rita. The ability to issue notices of cancellation and nonrenewal has been suspended until 60 days after the substantial",
+          "context": [
+            "he state insurance department. The state insurance departments can impose significant charges on a carrier in connection with a market withdrawal or refuse to approve these plans on the grounds that they could lead to market disruption. Laws and regulations that limit cancellation and non-renewal and that subject withdrawal plans to prior approval requirements may significantly restrict an insurer\u0092s ability to exit unprofitable markets.",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[128]",
+          "body": "tomobile liability insurance, states have developed shared market mechanisms to provide the required coverages and in many cases, optional coverages, to those drivers who, because of their driving records or other factors, cannot find insurers who will write them voluntarily. Our participation in such shared markets or pooling mechanisms is generally proportional to our direct writings for the type of coverage written by the specific pooling mechanism in the applicable state. We incurred an underwriting loss from participation in these mechanisms, mandatory pools and underwriting associations of $34.9 million and $16.7 million in 2005 and 2004, respectively, relating primarily to coverages for personal and commercial automobile, personal and commercial property, and workers\u0092 compensation. The increase in the underwriting loss in 2005, compared to 2004, is primarily the result of losses from the Louisiana Fair Access to Insurance Requirements Plan (\u0093FAIR Plan\u0094) due to Hurricane Katrina.",
+          "context": [
+            "Residual Markets and Pooling Arrangements",
+            "Reinsurance Facilities and Pools"
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[141]",
+          "body": "In 2005, the Louisiana Fair Plan experienced substantial losses primarily from Hurricane Katrina. We have estimated and recorded a liability related to Louisiana\u0092s Fair Plan for accident year 2005 at approximately $20.0 million. The maximum annual FAIR Plan assessment that can be levied against an insurer operating in Louisiana is approximately 20% of the annual direct premium written by the insurer in the prior year, representing a regular assessment of up to 10% and an emergency assessment of up to 10%. Under the state\u0092s Fair Plan, we are allowed to recover such losses from policyholders, subject to annual limitations. However, due to the uncertainty in the marketplace in Louisiana, it is unclear whether our current estimate of liability will be sufficient to cover our share of FAIR Plan losses or whether we will be able to recover such costs from policyholders. Also, the availability of private homeowners insurance in the state is declining as carriers seek to exit or significantly ",
+          "context": [
+            "t to statute or regulation. The property shared market mechanisms provide basic fire insurance and extended coverage protection for dwellings and certain commercial properties that could not be insured in the voluntary market. A few states also include a basic homeowners form of coverage in their shared market mechanism. Approximately 30 states have FAIR Plans or similar market mechanisms, including Louisiana, Florida and Massachusetts.",
+            "The Florida Plan has also experienced considerable losses during 2005 as a result of hurricanes and we believe it has a significant deficit. The Florida Plan has similar authority to the Louisiana FAIR Plan to assess insurers up to an aggregate amount of approximately 20% of direct premium written from the prior year in the form of a regular assessment not to exceed 10% and an emergency assessment that may not exceed 10%. While we belie"
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[202]",
+          "body": "Under our property catastrophe occurrence treaty, for the year ended December 31, 2005, we ceded Hurricane Katrina related losses and LAE of $312.3 million under the terms of the agreement. Also, since we had exhausted our ceding limits under the treaty, we were contractually obligated to pay $27.0 million of reinsurance reinstatement premiums in 2005. This ensured that our property catastrophe occurrence treaty was available again in the event of another large catastrophe loss during the remainder of the year.",
+          "context": [
+            "",
+            "Under our property catastrophe aggregate treaty, catastrophe losses are calculated cumulatively, in the aggregate, at the end of each quarter during the term of the contract and are subject to a retention limit based on our property lines net earned premium. For the year ended December 31, 2005, we incurred losses of $19.1 million in excess of our retention limit, of which 90%, or $17.2 million, was subsequently ceded under the terms of"
+          ],
+          "choices": []
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[351]",
+          "body": "The Property and Casualty group\u0092s segment income decreased $84.3 million, or 42.6%, to $113.7 million for the year ended December 31, 2005, compared to $198.0 million in 2004. In 2005, we experienced significant catastrophe losses due primarily to Hurricane Katrina, and to a lesser extent, Hurricane Rita. As a result, segment income was negatively impacted by $303.9 million of catastrophe related activity, which includes $27.0 million of reinsurance reinstatement premiums resulting from Hurricane Katrina, in 2005. Catastrophe losses for the year ended December 31, 2004 were $99.3 million primarily resulting from several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, our Property and Casualty group\u0092s segment income would have increased $120.3 million for the year ended December 31, 2005, compared to 2004. Segment income was positively affected as compared to 2004 by an increase of $65.0 million of favorable development on prior years\u0092 loss and LAE",
+          "context": [
+            "2005 Compared to 2004",
+            "Life Companies\u0092 segment loss was $18.7 million for the year ended December 31, 2005, compared to a loss of $22.3 million during the same period in 2004. This improvement of $3.6 million was primarily the result of lower expenses due to the run-off of our continuing life business partially offset by a $4.3 million provision for a Securities and Exchange Commission (\u0093SEC\u0094) investigation related to market timing (see Contingencies and Regu"
+          ],
+          "choices": []
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[351]",
+          "body": "e Property and Casualty group\u0092s segment income decreased $84.3 million, or 42.6%, to $113.7 million for the year ended December 31, 2005, compared to $198.0 million in 2004. In 2005, we experienced significant catastrophe losses due primarily to Hurricane Katrina, and to a lesser extent, Hurricane Rita. As a result, segment income was negatively impacted by $303.9 million of catastrophe related activity, which includes $27.0 million of reinsurance reinstatement premiums resulting from Hurricane Katrina, in 2005. Catastrophe losses for the year ended December 31, 2004 were $99.3 million primarily resulting from several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, our Property and Casualty group\u0092s segment income would have increased $120.3 million for the year ended December 31, 2005, compared to 2004. Segment income was positively affected as compared to 2004 by an increase of $65.0 million of favorable development on prior years\u0092 loss and LAE r",
+          "context": [
+            "2005 Compared to 2004",
+            "Life Companies\u0092 segment loss was $18.7 million for the year ended December 31, 2005, compared to a loss of $22.3 million during the same period in 2004. This improvement of $3.6 million was primarily the result of lower expenses due to the run-off of our continuing life business partially offset by a $4.3 million provision for a Securities and Exchange Commission (\u0093SEC\u0094) investigation related to market timing (see Contingencies and Regu"
+          ],
+          "choices": []
+        },
+        {
+          "card": 7,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[389]",
+          "body": "The Property and Casualty group\u0092s segment income decreased $84.3 million, or 42.6%, to $113.7 million for the year ended December 31, 2005, compared to $198.0 million in 2004. In 2005, we experienced significant catastrophe losses due primarily to Hurricane Katrina, and to a lesser extent, Hurricane Rita. As a result, segment income was negatively impacted by $303.9 million of catastrophe related activity, which includes $27.0 million of reinsurance reinstatement premiums resulting from Hurricane Katrina, in 2005. Catastrophe losses for the year ended December 31, 2004 were $99.3 million, primarily resulting from several hurricanes in the Southeast. Excluding the impact of all catastrophe related activity, our Property and Casualty group\u0092s segment income would have increased $120.3 million for the year ended December 31, 2005, compared to 2004. Segment income was positively affected by an increase of $65.0 million of favorable development on prior years\u0092 loss and LAE reserves, to $79.5",
+          "context": [
+            "2005 Compared to 2004",
+            "2004 Compared to 2003"
+          ],
+          "choices": []
+        },
+        {
+          "card": 8,
+          "kind": "row",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/table[186]/tr",
+          "body": "(1) | Total reserve for losses and LAE increased by $390.1 million in 2005, mostly as a result of additional direct reserves, prior to reinsurance ceded, for hurricanes Katrina and Rita.",
+          "context": [
+            "The table below provides a reconciliation of the beginning and ending reserve for the Company\u0092s property and casualty unpaid losses and LAE as follows:"
+          ],
+          "choices": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "LM06",
+    "event": "Hurricane Katrina",
+    "issuer": "Horace Mann Educators Corporation",
+    "before": {
+      "accession": "0001193125-05-220904",
+      "url": "https://www.sec.gov/Archives/edgar/data/850141/000119312505220904/d10q.htm",
+      "accepted_at_utc": "2005-11-09T15:20:17.000Z",
+      "form": "10-Q",
+      "report_date": "2005-09-30",
+      "sha256": "a307b768d7d02d013efcc62875ff42e30af51e9adcc8aa8485181a31e1674b85",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[227]",
+          "body": "For the three months ended September 30, the Company\u0092s net catastrophe losses were significant in both 2005 and 2004. For the three months ended September 30, 2005, net catastrophe losses of approximately $35,500 were primarily as a result of Hurricane Katrina, Hurricane Rita, Minnesota storms and Hurricane Dennis. Property and casualty net reserves for unpaid claims and claim expenses at September 30, 2005 of $334,266 included approximately $24,300 attributable to these catastrophes. For the three months ended September 30, 2004, net catastrophe losses of approximately $55,500 were attributable primarily to Hurricanes Charley, Frances, Ivan and Jeanne.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[460]",
+          "body": "Catastrophe losses were $39.5 million, representing 11.1 percentage points of the loss ratio, and $59.2 million, representing 14.8 percentage points of the loss ratio, for the nine months ended September 30, 2005 and 2004, respectively. In both years, these catastrophe losses were largely attributed to hurricanes which occurred in the third quarter. In the third quarter of 2005, Hurricane Katrina, with estimated gross losses of $70 million, represented $13 million, net of anticipated reinsurance. Losses from Hurricane Rita, which occurred in late September 2005, were approximately $10 million, while losses from Hurricane Dennis and storms in Minnesota were approximately $5 million each. In addition, third quarter 2005 catastrophe losses included a $1.8 million assessment from Florida Citizens, as described in \u0093Insurance Premiums and Contract Charges\u0094. In the third quarter of 2004, catastrophe losses of $55.5 million were due primarily to Hurricanes Charley, Frances, Ivan and Jeanne.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[462]",
+          "body": "The catastrophe amounts recorded in the third quarter of 2005 represent the estimated net losses both from claims reported to the Company and from future expected claims from policyholders with hurricane damage, as well as estimated reinsurance recoverables for Hurricane Katrina. These estimates are based upon information received through October 31, 2005 on claims that have been settled, on-site evaluations by loss adjusters and loss estimates from catastrophe modeling. Due to the magnitude and complexity of Hurricane Katrina, including limited access to certain portions of the affected areas, the preliminary nature of the information used to prepare the estimate and an uncertain legal and regulatory environment, there can be no assurance that the ultimate costs associated with this and other catastrophic events will not exceed the Company\u0092s current estimates. These estimates will be refined as necessary, as additional information becomes available.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[621]",
+          "body": "Information regarding the reinsurance program for the Company\u0092s property and casualty segment is located in \u0093Business \u0097 Property and Casualty Segment \u0097 Property and Casualty Reinsurance\u0094 of the Company\u0092s Annual Report on Form 10-K for the year ended December 31, 2004. The Company\u0092s catastrophe reinsurance treaty was utilized in the third quarter of 2005 as a result of claims from Hurricane Katrina. As a result of reinstatement premiums, coverage under this program was reinstated to the level described in Form 10-K which is: 95% coverage of catastrophe losses above a retention of $10.0 million per occurrence up to $80.0 million per occurrence. In addition to the Company\u0092s excess and catastrophe reinsurance program, the Company\u0092s predominant insurance subsidiary for property and casualty business written in Florida reinsures 90% of hurricane losses in that state above an estimated retention of $14.0 million up to $66.2 million with the Florida Hurricane Catastrophe Fund (\u0093FHCF\u0094), based o",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        }
+      ]
+    },
+    "after": {
+      "accession": "0001193125-06-056252",
+      "url": "https://www.sec.gov/Archives/edgar/data/850141/000119312506056252/d10k.htm",
+      "accepted_at_utc": "2006-03-16T17:49:16.000Z",
+      "form": "10-K",
+      "report_date": "2005-12-31",
+      "sha256": "5eb45562b72c97f8fdb01a3b73d0459cc35d347edac3310742c5f5b1d63cd22b",
+      "cards": [
+        {
+          "card": 1,
+          "kind": "row",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/table[26]/tr[2]",
+          "body": "2005 - | $23.7 million, Hurricane Katrina; $15.0 million, Hurricane Wilma; $10.8 million, Hurricane Rita; $6.5 million, September Minnesota tornadoes; $5.0 million, Hurricane Dennis.",
+          "context": [
+            "(Dollars in millions)",
+            "2004 - | $19.9 million, Hurricane Charley; $11.9 million, Hurricane Frances; $19.2 million, Hurricane Ivan; $18.2 million, Hurricane Jeanne.",
+            "2003 - | $12.0 million, California wildfires; $9.6 million, May hail/tornadoes/wind; $5.0 million, Hurricane Isabel; $2.7 million, early April winter storms.",
+            "2002 - | $4.2 million, Hurricane Lili; $1.7 million, April Eastern states hail, tornadoes, wind and heavy rain; $1.2 million, Eastern states winter storms.",
+            "2001 - | $3.7 million, June Midwest wind/hail/tornadoes; $2.3 million, April tornadoes; $2.2 million, Tropical Storm Allison.",
+            "2000 - | $5.0 million, May tornadoes; $2.7 million, December winter storms."
+          ],
+          "choices": []
+        },
+        {
+          "card": 2,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[268]",
+          "body": "During 2005, the Company experienced significant losses from four hurricanes, two of which \u0097 Katrina and Rita \u0097 resulted in substantial catastrophe treaty reinsurance recoveries. As a result of reinsurance claims from these two hurricanes, the first layer of the catastrophe treaty was exhausted and the second layer had $2.5 million of remaining coverage.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 3,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[993]",
+          "body": "Catastrophe losses in 2005 and 2004 were largely attributed to hurricanes. Hurricane Katrina, with estimated gross losses of $73 million, represented $13 million, net of anticipated reinsurance recoveries. Net losses from Hurricanes Wilma and Rita were approximately $15 million and $11 million, respectively, while losses from Hurricane Dennis and storms in Minnesota were approximately $5 million and $6.5 million, respectively. In addition, 2005 catastrophe losses included assessments of $1.8 million from Florida Citizens and $1.3 million from Louisiana Citizens, as described in \u0093Insurance Premiums and Contract Charges\u0094. The Company\u0092s net catastrophe losses incurred of $70.5 million for the year ended December 31, 2004 were a record high level for the Company and primarily reflected losses from Hurricanes Charley, Frances, Ivan and Jeanne, which totaled $64.2 million. Total incurred property and casualty catastrophe losses for 2003 included homeowners claims from the California wildfire",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 4,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[999]",
+          "body": "The catastrophe amounts recorded in 2005 represent the estimated net losses both from claims reported to the Company and from future expected claims from policyholders with hurricane damage, as well as estimated reinsurance recoverables for Hurricane Katrina. These estimates are based upon information received through December 31, 2005 on claims that have been settled, on-site evaluations by loss adjusters and loss estimates from catastrophe modeling. Due to the magnitude and complexity of Hurricane Katrina, including limited access to certain portions of the affected areas, the preliminary nature of the information used to prepare the estimate and an uncertain legal and regulatory environment, there can be no assurance that the ultimate costs associated with this and other catastrophic events will not exceed the Company\u0092s current estimates. These estimates will be refined as necessary, as additional information becomes available.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 5,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[1883]",
+          "body": "The Company\u0092s net catastrophe losses incurred of approximately $59,293 for the year ended December 31, 2005 primarily reflected losses from Hurricane Katrina, Hurricane Rita, Minnesota storms, Hurricane Dennis and Hurricane Wilma which totaled $52,025. The Company\u0092s net catastrophe losses incurred of approximately $70,460 for the year ended December 31, 2004 were at a record high level for the Company and primarily reflected losses from Hurricanes Charley, Frances, Ivan and Jeanne, which totaled $64,196.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        },
+        {
+          "card": 6,
+          "kind": "text",
+          "xpath": "/html/body/document/type/sequence/filename/description/text/p[1895]",
+          "body": "Gross and ceded benefits, claims and settlement expenses for the year ended December 31, 2005 reflect the impact of property and casualty losses from Hurricane Katrina, Hurricane Rita, Minnesota storms, Hurricane Dennis and Hurricane Wilma. Gross and ceded benefits, claims and settlement expenses for the year ended December 31, 2004 reflect the impact of property and casualty losses from Hurricanes Charley, Frances, Ivan and Jeanne. Ceded premiums written and earned for the years ended December 31, 2005 and 2004 included approximately $10,000 and $5,000, respectively, of catastrophe reinsurance reinstatement premium.",
+          "context": [
+            "",
+            ""
+          ],
+          "choices": []
+        }
+      ]
+    }
+  }
+]
